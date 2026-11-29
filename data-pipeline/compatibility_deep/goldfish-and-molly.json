@@ -1,0 +1,119 @@
+{
+ "pair": "goldfish-and-molly",
+ "generated_at": "2026-11-30",
+ "author": "deepseek",
+ "sections": [
+  {
+   "h2": "Water Chemistry for Goldfish and Molly",
+   "blocks": [
+    {
+     "p": "The two ranges touch over a two-degree window: the goldfish occupies 50–74°F, the molly 72–82°F, so 72–74°F is the only water in which both are inside their tolerance. That is not a comfortable overlap — it is the extreme edge of each fish's range meeting the other's."
+    },
+    {
+     "p": "Hold a goldfish at 74°F and it lives in the warmest water it can tolerate, with the lowest dissolved oxygen and the fastest metabolism it has. Hold a molly at 72°F and it lives in the coolest water it can tolerate, where its immune response and digestion slow down. Neither fish is thriving; both are surviving."
+    },
+    {
+     "ul": [
+      "Temperature: 72–74°F only. A heater failure in either direction takes one species out of range immediately.",
+      "pH: 7.5–8.0 shared, which suits both — mollies want hard, alkaline water and goldfish tolerate it.",
+      "Salinity: mollies often do better with a little aquarium salt; goldfish do not tolerate it. This is a second conflict the pH table does not show.",
+      "Water changes: 30% weekly, about 30 gallons, because a 12-inch goldfish dominates the waste load."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Feeding Both Species",
+   "blocks": [
+    {
+     "p": "Both are omnivores, which hides a size problem: a 12-inch goldfish eats anything that fits in its mouth, and a 4-inch molly is close to that limit. Feeding time is also when the size gap becomes obvious — the goldfish bulldozes the food, the molly picks at what is left."
+    },
+    {
+     "ul": [
+      "Feed sinking pellets at opposite ends of the tank so the molly is not competing at the goldfish's mouth.",
+      "Include vegetable matter for the goldfish (blanched courgette, spirulina) and a little for the molly, which grazes algae.",
+      "Molly fry will be eaten. If you keep mixed sexes, treat the population as food for the goldfish rather than as a breeding project."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Stocking Math for This Pair",
+   "blocks": [
+    {
+     "p": "Twenty-four adult inches — a 12-inch goldfish plus three mollies at 4 inches — in 100 gallons is 4.2 gallons per inch. The number looks acceptable, and it is the clearest example of why gallons per inch cannot decide a pairing: the fish are in different water."
+    },
+    {
+     "ul": [
+      "A single adult goldfish needs 50 gallons on its own; the 100-gallon floor is set by the goldfish, not shared with the mollies.",
+      "Filtration: 500 gallons per hour across two filters, because the goldfish produces most of the waste and the mollies add livebearer load on top.",
+      "No tank size fixes the temperature window. Buying 200 gallons makes the same two-degree compromise at greater expense."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Introduction Plan",
+   "blocks": [
+    {
+     "p": "If the two species already share a tank, the useful work is stabilising it rather than introducing more fish. A goldfish added to an established molly tank will outcompete them within weeks; mollies added to a goldfish tank are at risk from day one."
+    },
+    {
+     "ul": [
+      "Quarantine any newcomer for 21 days. Goldfish carry flukes and costia that hit livebearers hard.",
+      "Acclimatise to 73°F and hold it for a week before adding anything else.",
+      "Add mollies in a group of three or more, at the opposite end, with the lights off.",
+      "Watch the first feeding after introduction: a molly that will not come to the surface is already losing."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "What Goes Wrong First",
+   "blocks": [
+    {
+     "p": "Water quality first, then the mollies. The goldfish tolerates the compromise temperature far better than the livebearers do, so the tank looks fine while the mollies quietly decline."
+    },
+    {
+     "ul": [
+      "Weeks 1–3: nitrate climbs faster than expected; 30% weekly is a floor, not a comfort margin.",
+      "Weeks 3–6: mollies clamp their fins, stop feeding or develop white spot — the classic picture of livebearers kept too cool.",
+      "Any time: goldfish uproot plants and cloud the water sifting substrate, which removes the cover the mollies use."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Tank Layout for Goldfish and Molly",
+   "blocks": [
+    {
+     "p": "Build for the goldfish and give the mollies the edges. A fish that digs will rearrange anything planted in gravel, and a 100-gallon tank gives the mollies enough perimeter to stay out of its path."
+    },
+    {
+     "ul": [
+      "Substrate: large smooth gravel; fine sand gets sifted into the water column.",
+      "Plants: potted or attached to wood at the ends, where the goldfish does not patrol.",
+      "Flow: 500 gallons per hour returned across the surface — oxygen for the goldfish, calm water low down for the mollies.",
+      "Open middle, planted edges: the opposite of what a molly-only tank would look like."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Weekly Maintenance",
+   "blocks": [
+    {
+     "p": "One hundred gallons shared between a goldfish and a group of mollies is maintenance-heavy, and the schedule is set by the largest fish in the tank."
+    },
+    {
+     "ul": [
+      "Water change: 30% weekly, about 30 gallons, temperature-matched to 73°F.",
+      "Vacuum the open floor completely; goldfish waste collects in the same few spots.",
+      "Test ammonia and nitrite weekly for the first month, nitrate before each change after that.",
+      "Have a spare heater. At a two-degree margin, a failed heater is not an inconvenience — it ends the pairing."
+     ]
+    }
+   ]
+  }
+ ]
+}

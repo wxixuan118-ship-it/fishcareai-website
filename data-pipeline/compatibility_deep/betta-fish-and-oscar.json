@@ -1,0 +1,119 @@
+{
+ "pair": "betta-fish-and-oscar",
+ "generated_at": "2026-11-30",
+ "author": "deepseek",
+ "sections": [
+  {
+   "h2": "Water Chemistry for Betta Fish and Oscar",
+   "blocks": [
+    {
+     "p": "On paper the water agrees: 76–81°F sits inside the betta's 76–82 and the oscar's 74–81, and pH 6.5–7.5 is common ground. Water chemistry is the one part of this pairing that works, which is why it is worth saying plainly that the problem is not the water."
+    },
+    {
+     "p": "The problem is that both fish are aggressive, and one of them is four and a half times the other's length. An oscar at 14 inches does not need to be aggressive to kill a 3-inch betta; it needs to be hungry, or simply to investigate a moving object at the surface."
+    },
+    {
+     "ul": [
+      "Temperature: 76–81°F shared, target 78°F.",
+      "pH: 6.5–7.5 shared, target 7.0.",
+      "Load: 17 adult inches in 100 gallons is 5.9 gallons per inch — comfortable for the oscar, irrelevant to the conflict.",
+      "Water changes: 30% weekly, driven by the oscar's waste rather than the betta's."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Feeding Both Species",
+   "blocks": [
+    {
+     "p": "Both are carnivores, and both are territorial about food. An oscar eats with its whole body — it lunges, mouths the surface and takes anything edible — while a betta expects to be fed at the surface, slowly, one item at a time."
+    },
+    {
+     "ul": [
+      "The betta's pellets are exactly the size an oscar will take first; feeding them together means the betta does not eat.",
+      "Oscars need large pellets, prawn and earthworm; a betta cannot eat any of it.",
+      "Even fed separately, a hungry oscar will treat a 3-inch betta as a food item. Diet is not the fix here."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Stocking Math for This Pair",
+   "blocks": [
+    {
+     "p": "Seventeen adult inches in 100 gallons is 5.9 gallons per inch, the most comfortable arithmetic on this site — and completely irrelevant. A 14-inch oscar alone is usually given 75 gallons; the 3-inch betta contributes almost nothing to the load and everything to the risk."
+    },
+    {
+     "ul": [
+      "Volume: 100 gallons is an oscar tank with a betta in it, not a shared community tank.",
+      "Filtration: 500 gallons per hour, with heavy mechanical stages for the oscar's waste.",
+      "Ceiling: one oscar. Tank mates have to be large enough not to be food and tough enough not to be bullied — a betta is neither."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Introduction Plan",
+   "blocks": [
+    {
+     "p": "There is no safe introduction. If the two are already together, separate them now; the betta belongs in a 5–10 gallon heated tank at 78–80°F, and the oscar in a tank built around a 14-inch fish."
+    },
+    {
+     "ul": [
+      "Move the betta first — it is the fish at risk and the easiest to rehouse.",
+      "Keep the oscar at 78°F in a tank with a lid; oscars jump and are strong enough to break glass.",
+      "If a temporary shared tank is unavoidable, add a physical divider, not just plants.",
+      "Never introduce a betta as a 'dither' or a 'test fish'. Neither role fits."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "What Goes Wrong First",
+   "blocks": [
+    {
+     "p": "The betta disappears, usually within the first week, and usually without a trace. Oscars are capable of swallowing a 3-inch fish whole, and they do not need to be provoked."
+    },
+    {
+     "ul": [
+      "Day 1–3: the betta hides at the surface, in a corner, behind the filter — normal stress response to a 14-inch tank mate.",
+      "Days 3–14: the betta is gone, or found with its tail missing. Either outcome ends the pairing.",
+      "Any time: the oscar shows lip-locking or charging at the glass — that is aggression looking for a target."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Tank Layout for Betta Fish and Oscar",
+   "blocks": [
+    {
+     "p": "A 100-gallon tank decorated for an oscar is a bare, open, heavy-filtered space — the opposite of what a betta needs. Layout cannot reconcile the two, but it can keep the betta alive while you set up its own tank."
+    },
+    {
+     "ul": [
+      "Barrier: a fixed divider or a dense planted corner the oscar cannot push through.",
+      "Surface cover for the betta: floating plants at one end, away from the filter return.",
+      "Heavy décor only — an oscar rearranges anything it can move, and a falling rock kills small fish.",
+      "Bare bottom or large stones; the oscar will dig anything smaller."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Weekly Maintenance",
+   "blocks": [
+    {
+     "p": "An oscar tank is a high-load routine, and a betta sharing it needs the work done without the water quality swinging."
+    },
+    {
+     "ul": [
+      "Water change: 30% weekly, about 30 gallons, temperature-matched to 78°F.",
+      "Vacuum the whole floor; an oscar produces visible waste.",
+      "Test ammonia and nitrite weekly — an oscar's appetite can outrun a filter in days.",
+      "Keep a spare 10-gallon tank and heater ready; separation is the only real treatment."
+     ]
+    }
+   ]
+  }
+ ]
+}

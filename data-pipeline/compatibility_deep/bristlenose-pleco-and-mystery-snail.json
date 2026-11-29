@@ -1,0 +1,120 @@
+{
+ "pair": "bristlenose-pleco-and-mystery-snail",
+ "generated_at": "2026-11-30",
+ "author": "deepseek",
+ "sections": [
+  {
+   "h2": "Water Chemistry for Bristlenose Pleco and Mystery Snail",
+   "blocks": [
+    {
+     "p": "Both are peaceful grazers and neither has any interest in the other, which makes this one of the few pairings on the site where the animals genuinely ignore each other. The constraint is chemical, not behavioural: the snail needs pH 7.0–8.0 to build shell, the pleco 6.5–7.5, so 7.0–7.5 is the shared band."
+    },
+    {
+     "p": "That half-point matters more for the snail than the fish. At pH 7.0 with low carbonate hardness, a mystery snail's shell erodes at the growing edge within months — the new shell comes out thin, pitted or transparent. Hold 7.3–7.4 with a carbonate buffer and both animals are inside their range."
+    },
+    {
+     "ul": [
+      "Temperature: 68–80°F shared; 76°F suits both and leaves margin at each end.",
+      "pH: 7.0–7.5 shared, target 7.3. Below 7.0 the snail's shell suffers even though the pleco is fine.",
+      "Hardness: the snail needs carbonate hardness to build shell; the pleco tolerates it. This is the parameter to test, not just pH.",
+      "Water changes: 25% weekly, about 10 gallons in a 40-gallon tank."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Feeding Both Species",
+   "blocks": [
+    {
+     "p": "Both eat algae and biofilm, which means they compete for the same thin resource — and in a clean tank there is not enough of it for a 5-inch pleco and a 2-inch snail. The pleco will win that competition by size alone."
+    },
+    {
+     "ul": [
+      "Feed sinking wafers or blanched courgette after lights out, two or three times a week; the snail grazes what the pleco leaves.",
+      "Add a piece of driftwood — the pleco grazes the biofilm on it, and it is not a food the snail competes for.",
+      "Calcium matters for the snail: a cuttlebone or a shell-bearing supplement keeps new shell hard at pH 7.3.",
+      "Do not rely on tank algae alone. A 40-gallon tank cannot grow enough to feed both animals."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Stocking Math for This Pair",
+   "blocks": [
+    {
+     "p": "Seven adult inches — a 5-inch bristlenose and a 2-inch mystery snail — in 40 gallons is 5.7 gallons per inch. The number is almost irrelevant here, because a pleco's waste output is far higher than its length suggests."
+    },
+    {
+     "ul": [
+      "Volume: 40 gallons is comfortable for one bristlenose plus a snail; 20 gallons is not, despite the arithmetic.",
+      "Filtration: 200 gallons per hour, with strong mechanical media — pleco waste is the load, not the snail.",
+      "Ceiling: one pleco and one snail. A second pleco turns the tank into a territory dispute; a second snail adds eggs and bioload."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Introduction Plan",
+   "blocks": [
+    {
+     "p": "Order does not matter with these two, but timing does: add the snail to an established tank with visible biofilm, not to a new one. A snail in a sterile tank starves quietly over weeks."
+    },
+    {
+     "ul": [
+      "Quarantine the pleco for 14 days; wild-caught Ancistrus often carry internal parasites.",
+      "Acclimatise the snail by floating for 20 minutes and dripping for 30, then place it on the substrate rather than the glass.",
+      "Add the pleco with the lights off and a cave already in place; it will occupy the cave within a day.",
+      "Check the snail's shell edge in week two — new growth should be smooth and opaque, not thin."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "What Goes Wrong First",
+   "blocks": [
+    {
+     "p": "Shell erosion in the snail, then starvation. Neither is dramatic, and both are easy to miss because the pleco looks perfectly healthy throughout."
+    },
+    {
+     "ul": [
+      "Weeks 2–8: the snail's shell edge turns white, thin or pitted — pH or carbonate hardness is too low.",
+      "Weeks 4–12: the snail stops growing and spends days sealed in its shell; it is losing the food competition.",
+      "Any time: the pleco becomes territorial over its cave and blocks the snail's path — harmless to the snail, but it concentrates grazing in one area."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Tank Layout for Bristlenose Pleco and Mystery Snail",
+   "blocks": [
+    {
+     "p": "The layout is for the pleco; the snail uses whatever surface is left. Both want cover, and both graze surfaces rather than open water, so surface area matters more than swimming room."
+    },
+    {
+     "ul": [
+      "Driftwood or a rock pile creates both a cave for the pleco and grazing surface for both animals.",
+      "Smooth substrate — sand or rounded gravel — because a snail drags its foot across it constantly.",
+      "Keep the glass and décor free of harsh algae scrapers; the biofilm you remove is their food.",
+      "Low to moderate flow: 200 gallons per hour turned over, but not aimed along the substrate where the snail feeds."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Weekly Maintenance",
+   "blocks": [
+    {
+     "p": "Forty gallons with one pleco and one snail is a waste-management routine more than a water-chemistry one, with the snail's shell as the thing you actually watch."
+    },
+    {
+     "ul": [
+      "Water change: 25%, about 10 gallons, dechlorinated and temperature-matched to 76°F.",
+      "Vacuum around the pleco's cave weekly — that is where the waste accumulates.",
+      "Test pH and carbonate hardness monthly; adjust the buffer rather than chasing pH with chemicals.",
+      "Rinse filter media in tank water, and never strip the biofilm from the tank walls completely."
+     ]
+    }
+   ]
+  }
+ ]
+}

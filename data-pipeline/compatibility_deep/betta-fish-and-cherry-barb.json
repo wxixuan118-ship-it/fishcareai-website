@@ -1,0 +1,119 @@
+{
+ "pair": "betta-fish-and-cherry-barb",
+ "generated_at": "2026-11-30",
+ "author": "deepseek",
+ "sections": [
+  {
+   "h2": "Water Chemistry for Betta Fish and Cherry Barb",
+   "blocks": [
+    {
+     "p": "The ranges line up well: 76–81°F shared and pH 6.5–7.5, which is exactly the soft, warm water both species come from. There is no chemistry problem here — the tension is behavioural, and it plays out in a 20-gallon tank that is too small to absorb it."
+    },
+    {
+     "p": "Twenty gallons with 15 inches of adult fish is 1.3 gallons per inch, which is tight but workable for small fish. What it does not give you is escape room: a betta that decides to chase a cherry barb has eight tank-lengths of open water to do it in, and no second territory to break the chase."
+    },
+    {
+     "ul": [
+      "Temperature: 76–81°F shared, target 78°F.",
+      "pH: 6.5–7.5 shared, target 7.0.",
+      "Load: 1.3 gallons per adult inch — workable, but only with a filter and a weekly change.",
+      "Water changes: 25% weekly, about 5 gallons."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Feeding Both Species",
+   "blocks": [
+    {
+     "p": "A betta is a carnivore that feeds at the surface; a cherry barb is an omnivore that feeds at every level and eats constantly. In a 20-gallon tank the barbs will take the betta's food before it reaches it, and a betta that misses two meals starts hunting."
+    },
+    {
+     "ul": [
+      "Feed the betta first, at one end, with its own pellets; feed the barbs at the other end.",
+      "Barbs need vegetable content as well as protein; a betta will ignore it.",
+      "Two feeds a day, each cleared in two minutes — leftover food in 20 gallons is a nitrate problem within a week."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Stocking Math for This Pair",
+   "blocks": [
+    {
+     "p": "Fifteen adult inches — six cherry barbs at 2 inches plus one betta at 3 inches — in 20 gallons is 1.3 gallons per inch. The barbs' group size is what sets the floor: fewer than six and the school is nervous and nippy."
+    },
+    {
+     "ul": [
+      "Volume: 20 gallons is the minimum; 30 gallons transforms this pairing by giving the betta a territory of its own.",
+      "Filtration: 100 gallons per hour, gentle. Bettas in strong current become lethargic and prone to fin rot.",
+      "Ceiling: the six barbs and one betta. No second centrepiece fish in 20 gallons."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Introduction Plan",
+   "blocks": [
+    {
+     "p": "Introduce the barbs first, as a complete school, and the betta a week later. A betta added to an established school is one fish among many; a betta added first treats the whole tank as its territory."
+    },
+    {
+     "ul": [
+      "Quarantine both for 14 days; barbs commonly carry ich.",
+      "Acclimatise to 78°F and pH 7.0 over 45 minutes.",
+      "Release the betta last, with the lights off and the tank already planted.",
+      "Watch the first 72 hours for chasing; a betta that corners one barb will keep doing it."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "What Goes Wrong First",
+   "blocks": [
+    {
+     "p": "Chasing, then fin damage, then a barb that stops schooling. Cherry barbs are peaceful and will not fight back; a betta that decides they are intruders has no opposition."
+    },
+    {
+     "ul": [
+      "Days 1–7: the betta flares at the school or chases one fish consistently.",
+      "Weeks 2–4: torn fins on the barbs, or barbs hiding in the plants at feeding time.",
+      "Any time: a barb separated from the school is being bullied — the school is its defence, and it has stopped working."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Tank Layout for Betta Fish and Cherry Barb",
+   "blocks": [
+    {
+     "p": "In 20 gallons, layout is the difference between a pairing that works and one that does not. The tank needs two distinct territories, not one open space with plants at the back."
+    },
+    {
+     "ul": [
+      "Plant densely at both ends, leaving the middle open — the betta claims one end, the school uses the other.",
+      "Floating plants give the betta surface cover, which reduces the flaring that starts most chases.",
+      "Flow: 100 gallons per hour, diffused; a spray bar rather than a jet.",
+      "A cave or two at substrate level for the barbs, which use cover more than bettas do."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Weekly Maintenance",
+   "blocks": [
+    {
+     "p": "A 20-gallon tank with seven small fish is a weekly routine, not a monthly one; the volume is too small to absorb a skipped change."
+    },
+    {
+     "ul": [
+      "Water change: 25%, about 5 gallons, temperature-matched to 78°F.",
+      "Vacuum the planted edges where food collects out of the current.",
+      "Test nitrate weekly; over 20 ppm, increase the change to 40%.",
+      "A 50W heater with a thermostat holds 78°F in 20 gallons; check it monthly."
+     ]
+    }
+   ]
+  }
+ ]
+}

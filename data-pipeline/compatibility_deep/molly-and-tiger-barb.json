@@ -1,0 +1,119 @@
+{
+ "pair": "molly-and-tiger-barb",
+ "generated_at": "2026-11-30",
+ "author": "deepseek",
+ "sections": [
+  {
+   "h2": "Water Chemistry for Molly and Tiger Barb",
+   "blocks": [
+    {
+     "p": "The two species agree on 72–79°F and on pH 7.5–8.0, which is the alkaline, hard water both actually want. That is unusual: most pairings on this site compromise on pH, and this one does not. Set 76°F and pH 7.7 and both fish are inside their preferred range."
+    },
+    {
+     "p": "The parameter to watch is not pH but hardness, and for opposite reasons. Mollies need hard water with minerals to stay healthy; tiger barbs tolerate a wide range but come from softer, more acidic water in the wild. Moderately hard water at 8–12 dGH is the compromise that keeps the mollies thriving and the barbs unaffected."
+    },
+    {
+     "ul": [
+      "Temperature: 72–79°F shared, target 76°F.",
+      "pH: 7.5–8.0 shared, target 7.7 — no compromise needed.",
+      "Hardness: moderately hard (8–12 dGH). Soft water is the usual reason mollies fade and clamp.",
+      "Water changes: 25% weekly, about 14 gallons in a 55-gallon tank."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Feeding Both Species",
+   "blocks": [
+    {
+     "p": "Both are omnivores and both are fast, which makes feeding easy and overfeeding likely. Tiger barbs are the quicker of the two and will take food from the surface before a molly has reacted."
+    },
+    {
+     "ul": [
+      "Feed a mix of flake, micro-pellets and vegetable matter; mollies graze algae and need plant content, barbs need protein.",
+      "Scatter food across the surface so the slower molly is not competing at one point.",
+      "Two feeds a day, cleared in two minutes. At 1.9 gallons per adult inch there is margin, but not licence to overfeed."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Stocking Math for This Pair",
+   "blocks": [
+    {
+     "p": "Twenty-eight and a half adult inches — three mollies at 4 inches plus six tiger barbs at 2.75 inches — in 55 gallons is 1.9 gallons per inch. That is comfortable on volume, and the group sizes matter more than the gallons: six barbs is the minimum that spreads their aggression."
+    },
+    {
+     "ul": [
+      "Volume: 55 gallons gives the barb school room to move and the mollies space to graze.",
+      "Filtration: 275 gallons per hour, with a powerhead or spray bar to create some flow — both species tolerate it.",
+      "Ceiling: the six-barb school plus three mollies is the right load; a bigger barb group needs a bigger tank, not more fish in this one."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Introduction Plan",
+   "blocks": [
+    {
+     "p": "Add the barbs last if you can, and add all six at once. A tiger barb school introduced a fish at a time spends a week establishing a pecking order on whoever is available, and that is usually a molly's fins."
+    },
+    {
+     "ul": [
+      "Quarantine 14 days; barbs commonly arrive with ich, mollies with columnaris.",
+      "Acclimatise to 76°F and pH 7.7 over 45 minutes.",
+      "Release the barb school together with the lights off.",
+      "Watch the mollies' fins for the first week — nipping shows as ragged edges before it shows as behaviour."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "What Goes Wrong First",
+   "blocks": [
+    {
+     "p": "Fin nipping, then stress, then disease. Tiger barbs are not aggressive in the sense of killing tank mates, but they are persistent nippers, and a molly has large, slow-moving fins that invite it."
+    },
+    {
+     "ul": [
+      "Days 1–7: ragged fin edges on the mollies; the barbs look fine and active.",
+      "Weeks 2–4: a molly stops feeding or sits at the surface — the point at which nipping becomes a health problem.",
+      "Any time: if one barb is chasing continuously, remove that fish. The school usually settles once the outlier is gone."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Tank Layout for Molly and Tiger Barb",
+   "blocks": [
+    {
+     "p": "Fifty-five gallons is enough to give the barbs a circuit to swim and the mollies a planted edge to graze. The layout's job is to break up the open water the barbs use as a chase lane."
+    },
+    {
+     "ul": [
+      "Plant the back and one side densely; leave the other side open for the barb school.",
+      "Bogwood and rocks create sight breaks that end a chase in seconds.",
+      "Flow: 275 gallons per hour across the surface; both species are active and tolerate gentle current.",
+      "Keep some open surface for feeding and a lid on the tank — barbs jump when startled."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Weekly Maintenance",
+   "blocks": [
+    {
+     "p": "Fifty-five gallons at 1.9 gallons per adult inch is a straightforward weekly routine, with hardness as the one number worth tracking."
+    },
+    {
+     "ul": [
+      "Water change: 25%, about 14 gallons, temperature-matched to 76°F.",
+      "Test pH and hardness monthly; if the water is too soft the mollies will show it first.",
+      "Vacuum the planted edge where food collects out of the barbs' reach.",
+      "Rinse filter media in tank water; a 275-gallon-per-hour filter clogs faster than a small one."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "pair": "guppy-and-koi",
+ "generated_at": "2026-11-30",
+ "author": "deepseek",
+ "sections": [
+  {
+   "h2": "Water Chemistry for Guppy and Koi",
+   "blocks": [
+    {
+     "p": "The ranges meet over 72–75°F, which is really the top of the koi's tolerance and the bottom of the guppy's. A koi at 75°F is in the warmest water it should ever see; a guppy at 72°F is at the edge of its comfort. Neither number is wrong, and together they describe a tank where both fish are being kept at a limit."
+    },
+    {
+     "p": "The deeper mismatch is scale. A koi is a pond fish that reaches 24 inches and produces waste in proportion; a guppy is a 2.5-inch livebearer that lives a year or two. The chemistry that suits a koi — heavy filtration, large volumes, seasonal temperature swings — is not the chemistry of a 100-gallon indoor tank with guppies in it."
+    },
+    {
+     "ul": [
+      "Temperature: 72–75°F shared, and only by compromise. Koi prefer 50–75°F, guppies 72–82°F.",
+      "pH: 7.0–8.5 shared; both tolerate hard, alkaline water, which is the one thing this pairing gets right.",
+      "Load: a 24-inch koi in 100 gallons is roughly 1.8 gallons per inch for the pair — fine on paper, wrong for a pond fish.",
+      "Water changes: 30% weekly minimum, and realistically more as the koi grows."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Feeding Both Species",
+   "blocks": [
+    {
+     "p": "Koi eat everything, at speed, and they eat a lot. A guppy is a surface picker that takes small food items. In the same tank the guppies get the crumbs and the koi gets the meal — and a koi large enough will treat a guppy as part of the meal."
+    },
+    {
+     "ul": [
+      "Feed koi floating sticks at one end; the guppies will not compete at that size.",
+      "Guppies need micro food — crushed flake, baby brine — which a koi will also eat if it can reach it.",
+      "At 55.5 adult inches for the pair, the koi dominates the food budget entirely; plan the tank around its appetite, not the guppies'."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Stocking Math for This Pair",
+   "blocks": [
+    {
+     "p": "Fifty-five and a half adult inches — a 24-inch koi plus a group of guppies — in 100 gallons works out to 1.8 gallons per inch. That is the most misleading number on this page: koi stocking is measured in hundreds of gallons per fish, not inches per gallon."
+    },
+    {
+     "ul": [
+      "A single koi needs a pond of 1,000 gallons or more at adult size; 100 gallons is a quarantine or grow-out volume, not a home.",
+      "Filtration for a koi is 2–4× the tank volume per hour with heavy mechanical stages; that flow is hostile to guppies.",
+      "Guppies breed. The population grows while the koi grows faster, and the koi solves the guppy population problem by eating it."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Introduction Plan",
+   "blocks": [
+    {
+     "p": "There is no good introduction plan for a koi and a guppy in 100 gallons. If they are already together, the plan is to separate them before the koi's mouth is wider than the guppy."
+    },
+    {
+     "ul": [
+      "Move guppies to a 20–40 gallon tropical tank at 76–78°F, which is where they belong.",
+      "Keep the koi in a pond or a tank sized for its eventual length, with filtration built for waste rather than for inches.",
+      "If a shared tank is unavoidable short-term, hold 74°F and feed at opposite ends — this buys weeks, not months.",
+      "Never add guppy fry to a koi tank as 'food'; it is a population you will not control."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "What Goes Wrong First",
+   "blocks": [
+    {
+     "p": "Guppies disappear. Not all at once, and rarely in front of you — a koi takes a guppy the way it takes any small moving object, and the shoal thins over days until only adults are left."
+    },
+    {
+     "ul": [
+      "Days 1–14: guppy numbers drop; the remaining fish hide at the surface or behind the filter.",
+      "Weeks 2–6: nitrate climbs beyond what 100 gallons handles, because the koi's waste load is outgrowing the filter.",
+      "Any time: a koi that stops feeding or gasps at the surface is a water-quality emergency, not a compatibility one."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Tank Layout for Guppy and Koi",
+   "blocks": [
+    {
+     "p": "A 100-gallon tank can hold a juvenile koi and look adequate for a season. Layout cannot change that; it can only reduce the damage while you build the pond."
+    },
+    {
+     "ul": [
+      "Open swimming space for the koi, with no sharp décor it can injure itself on.",
+      "Floating plants at one end give guppies surface cover the koi will not push through.",
+      "Strong surface agitation — koi need oxygen, and warm water holds less of it.",
+      "No gravel the koi can swallow; bare-bottom or large smooth stones."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Weekly Maintenance",
+   "blocks": [
+    {
+     "p": "At 100 gallons a growing koi makes weekly maintenance a race against its own waste output. This is the section where the pairing's real cost shows up."
+    },
+    {
+     "ul": [
+      "Water change: 30–50% weekly depending on nitrate, which will trend upward as the koi grows.",
+      "Test ammonia and nitrite twice weekly; a koi's load can crash a filter in days.",
+      "Clean mechanical media weekly, biological media monthly in tank water only.",
+      "Plan the pond now: the koi will outgrow this tank within a year or two regardless of what the guppies do."
+     ]
+    }
+   ]
+  }
+ ]
+}

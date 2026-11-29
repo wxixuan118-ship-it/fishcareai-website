@@ -1,0 +1,119 @@
+{
+ "pair": "chili-rasbora-and-neon-tetra",
+ "generated_at": "2026-11-30",
+ "author": "deepseek",
+ "sections": [
+  {
+   "h2": "Water Chemistry for Chili Rasbora and Neon Tetra",
+   "blocks": [
+    {
+     "p": "Both fish come from soft, acidic blackwater, and their ranges meet over 72–80°F and pH 6.0–7.0. That shared band is narrower than either species' full range, because the chili rasbora tolerates pH down to 4.0 and the neon tetra up to 7.5 — the compromise is the middle, not the extreme of either."
+    },
+    {
+     "p": "The parameter that decides this tank is not temperature or pH but hardness. Chili rasboras are small enough that hard, alkaline water stresses them within weeks; neon tetras are more forgiving but still prefer soft water. Run the tank at 77°F, pH 6.5 and low general hardness, and both species are inside their comfort zone."
+    },
+    {
+     "ul": [
+      "Temperature: 72–80°F shared; 77°F leaves two degrees of margin at each end.",
+      "pH: 6.0–7.0 shared, target 6.5. Do not chase the chili rasbora's 4.0 — the neon will not follow it.",
+      "Nitrogen: ammonia and nitrite at 0 ppm, nitrate under 20 ppm. At 1.3 gallons per adult inch the load is light; the risk is an immature filter, not overstocking.",
+      "Water changes: 25% weekly, about 5 gallons, using soft water rather than hard tap water."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Feeding Both Species",
+   "blocks": [
+    {
+     "p": "Both are omnivores, and both have small mouths. Chili rasboras are 0.8 inches long — a standard flake is too big for them — so the food has to be small enough for the smallest fish, which means the neon tetras get the same tiny food and simply eat more of it."
+    },
+    {
+     "ul": [
+      "Crush flake between your fingers, or use micro-pellets and baby brine shrimp; a 0.8-inch fish cannot take a whole flake.",
+      "Feed two or three very small portions rather than one, so the slower chili rasboras get a share.",
+      "Include frozen daphnia and cyclops; both species colour up on live or frozen food in a way flake alone does not produce."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Stocking Math for This Pair",
+   "blocks": [
+    {
+     "p": "Fifteen adult inches — eight chili rasboras at 0.8 inches plus six neon tetras at 1.5 inches — in 20 gallons is 1.3 gallons per adult inch. That is a light load by any measure, and it is the point: this tank is about school size, not volume."
+    },
+    {
+     "ul": [
+      "Groups matter more than gallons: eight chili rasboras and six neon tetras is the minimum for natural behaviour in both species.",
+      "Filtration: 80–100 gallons per hour, gentle. A strong filter in a 20-gallon nano tank is worse than a sponge filter.",
+      "Ceiling: the 20-gallon tank holds both schools comfortably; adding a centrepiece fish would break the scale this pairing depends on."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Introduction Plan",
+   "blocks": [
+    {
+     "p": "Add both schools at the same time if possible, and only to a tank that has been running for at least six weeks. Both species graze biofilm, and a brand-new filter has none."
+    },
+    {
+     "ul": [
+      "Quarantine 14 days; neon tetras are the classic carrier of neon tetra disease, which is incurable and spreads.",
+      "Drip-acclimatise for 45 minutes to 77°F and pH 6.5 — these are small fish and handle osmotic shock badly.",
+      "Release with the lights off into a tank with floating plants already established.",
+      "Watch the first week for a neon tetra that separates from the school: isolation is the first symptom of NTD."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "What Goes Wrong First",
+   "blocks": [
+    {
+     "p": "Not aggression — both are peaceful. What fails is the filter, or the water hardness, and both show up first in the smallest fish: the chili rasboras."
+    },
+    {
+     "ul": [
+      "Weeks 1–2: a new filter cycles slowly with this light load. Test ammonia daily; a 20-gallon nano tank has no buffer.",
+      "Weeks 3–8: chili rasboras lose colour and stay near the substrate — usually hardness or an unstable pH, not disease.",
+      "Any time: a neon tetra with a faded red stripe and a bent spine is a sick fish, not a shy one. Remove it."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Tank Layout for Chili Rasbora and Neon Tetra",
+   "blocks": [
+    {
+     "p": "A 20-gallon tank with 14 tiny fish is mostly aquascape. Both species want cover above and open water in the middle, and both colour up against a dark background with floating plants overhead."
+    },
+    {
+     "ul": [
+      "Floating plants over half the surface; both species settle faster under them.",
+      "Dark substrate and a black background, which is what makes the neon's blue stripe and the chili's red read properly.",
+      "Flow: 80–100 gallons per hour, diffused. These fish are weak swimmers and avoid current.",
+      "Leave the middle third open; a tank packed with plants hides the schooling behaviour you are keeping them for."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Weekly Maintenance",
+   "blocks": [
+    {
+     "p": "Twenty gallons of soft water with 14 small fish needs care with the water chemistry, not heavy filtration. The routine is short and the mistakes are all about hardness."
+    },
+    {
+     "ul": [
+      "Water change: 25%, about 5 gallons, using RO or soft water rather than hard tap water.",
+      "Top off with the same soft water; evaporation concentrates hardness and pushes pH up over weeks.",
+      "Rinse the sponge in tank water monthly; a nano filter that is cleaned too well loses the biofilm these fish graze.",
+      "A 50W heater with a thermostat holds 77°F in 20 gallons, and a controller is worth more here than in a large tank."
+     ]
+    }
+   ]
+  }
+ ]
+}

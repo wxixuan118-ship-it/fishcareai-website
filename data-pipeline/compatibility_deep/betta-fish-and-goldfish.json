@@ -1,0 +1,119 @@
+{
+ "pair": "betta-fish-and-goldfish",
+ "generated_at": "2026-11-29",
+ "author": "deepseek",
+ "sections": [
+  {
+   "h2": "Water Chemistry for Betta Fish and Goldfish",
+   "blocks": [
+    {
+     "p": "There is no shared temperature. The betta needs 76–82°F; the goldfish needs 50–74°F. The gap between the two ranges is two degrees, and it is a gap, not an overlap — no single setting puts both species inside its own range at the same time."
+    },
+    {
+     "p": "This is not a matter of preference. A goldfish held at 78°F lives in warm water with low dissolved oxygen, burns energy faster than it should and is permanently stressed; a betta held at 72°F sits below its range, stops feeding properly and becomes susceptible to the fin rot and columnaris that thrive in cool water. Whichever temperature you choose, one fish is being kept wrong."
+    },
+    {
+     "ul": [
+      "Temperature: no overlap. 76°F is the betta's floor and 74°F is the goldfish's ceiling.",
+      "pH: 6.5–7.5 is shared, and irrelevant — the temperature conflict decides this pairing before pH matters.",
+      "Nitrogen: goldfish waste makes nitrate control hard in any tank; ammonia and nitrite must stay at 0 ppm.",
+      "Water changes: 30% weekly whatever else you do, because the goldfish alone demands it."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Feeding Both Species",
+   "blocks": [
+    {
+     "p": "The betta is a carnivore and the goldfish is an omnivore that eats continuously. Put them together and the goldfish takes the betta's food, then keeps grazing; the betta, which is a deliberate surface feeder, gets what is left."
+    },
+    {
+     "ul": [
+      "A goldfish will eat a betta's pellets and then search the substrate for more; the betta cannot compete on volume.",
+      "Bettas eat insects and crustaceans; goldfish eat plant matter, pellets and anything edible. One diet cannot serve both.",
+      "A 12-inch goldfish will also eat a 3-inch betta if it can get it into its mouth — and it can."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Stocking Math for This Pair",
+   "blocks": [
+    {
+     "p": "Fifteen adult inches in 100 gallons is 6.7 gallons per inch, which on paper looks like the most comfortable pairing on the site. It is also the clearest example of why gallons per inch is not a compatibility test: the number says there is room, and the temperature says there is no tank."
+    },
+    {
+     "ul": [
+      "A single adult goldfish needs 50 gallons on its own; the 100-gallon floor here is set by the goldfish, not by the pair.",
+      "Filtration would need to be 500 gallons per hour to keep up with goldfish waste — and that flow is itself hard on a betta.",
+      "No tank size resolves a temperature conflict. Buying a bigger tank makes this pairing more expensive, not possible."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Introduction Plan",
+   "blocks": [
+    {
+     "p": "There is no introduction plan that makes this work, but if the two fish already share a tank, the priority is separating them rather than acclimatising them to each other."
+    },
+    {
+     "ul": [
+      "Move the betta to its own 5–10 gallon heated tank at 78–80°F; that is the correct permanent home.",
+      "Keep the goldfish at room temperature or cooler, 50–74°F, in a tank sized for its adult length.",
+      "If a temporary shared tank is unavoidable, hold it at 74°F, add an air stone, and test daily — a compromise that keeps both alive for days, not months.",
+      "Never introduce a new betta into a goldfish tank as a 'test'. The outcome is predictable."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "What Goes Wrong First",
+   "blocks": [
+    {
+     "p": "The first symptom is usually the betta's behaviour: it stops patrolling, sits near the heater, and eats less. That is a fish being kept two to four degrees below its range, and it is easy to mistake for old age or shyness."
+    },
+    {
+     "ul": [
+      "Days 1–7: the betta hides, clamps its fins, or has a reduced appetite. The goldfish appears unaffected, which convinces owners the problem is the betta.",
+      "Weeks 2–4: fin rot or a white mouth fungus appears on the betta — the classic secondary infection of chronic cold stress.",
+      "Any time: the goldfish outgrows the arrangement, or eats the betta outright once the size gap is large enough."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Tank Layout for Betta Fish and Goldfish",
+   "blocks": [
+    {
+     "p": "Layout cannot fix a temperature conflict, but it can reduce the damage while you set up the second tank. The goal is to give the betta a warm, slow, planted corner the goldfish cannot bulldoze."
+    },
+    {
+     "ul": [
+      "Put the betta's corner near the heater and behind a barrier of wood or rock the goldfish will not push over.",
+      "Use floating plants for cover at the surface, where the betta spends most of its time.",
+      "Keep flow low at that end; 500 gallons per hour is right for the goldfish and wrong for the betta.",
+      "Keep the substrate open elsewhere so the goldfish sifts there instead of through the betta's corner."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Weekly Maintenance",
+   "blocks": [
+    {
+     "p": "A shared tank means maintaining for the goldfish's waste while trying not to stress the betta — more work than either species needs on its own."
+    },
+    {
+     "ul": [
+      "Water change: 30% weekly, about 30 gallons, temperature-matched to the compromise setting.",
+      "Test ammonia and nitrite twice weekly; a goldfish in 100 gallons can move both within days.",
+      "Watch the betta's fins at every change. Fin rot starts at the edges and is easy to miss until it is advanced.",
+      "Keep a spare 10-gallon tank, heater and filter ready; separation is the treatment, not a last resort."
+     ]
+    }
+   ]
+  }
+ ]
+}

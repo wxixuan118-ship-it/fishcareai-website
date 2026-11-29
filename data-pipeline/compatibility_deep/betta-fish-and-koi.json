@@ -1,0 +1,119 @@
+{
+ "pair": "betta-fish-and-koi",
+ "generated_at": "2026-11-30",
+ "author": "deepseek",
+ "sections": [
+  {
+   "h2": "Water Chemistry for Betta Fish and Koi",
+   "blocks": [
+    {
+     "p": "The temperature ranges do not meet. The betta needs 76–82°F, the koi 50–75°F, and the one-degree gap between 75 and 76 is the whole argument: there is no setting at which both fish is inside its own range. One of them is always being kept wrong."
+    },
+    {
+     "p": "At 78°F a koi lives in water far warmer than it evolved for — its oxygen demand rises while dissolved oxygen falls, and it becomes prone to bacterial infections. At 74°F a betta sits below its range, stops feeding properly and develops the fin rot and columnaris that cool water encourages. The pH overlaps at 7.0–7.5, and it is the only parameter that does."
+    },
+    {
+     "ul": [
+      "Temperature: no overlap. 76°F is the betta's floor, 75°F the koi's ceiling.",
+      "pH: 7.0–7.5 shared, and irrelevant next to the temperature conflict.",
+      "Load: a 24-inch koi in 100 gallons is a pond fish in a temporary tank, whatever the gallons-per-inch arithmetic says.",
+      "Water changes: 30% weekly minimum, driven entirely by the koi's waste output."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Feeding Both Species",
+   "blocks": [
+    {
+     "p": "A koi eats everything on the surface and then searches the bottom; a betta is a deliberate carnivore that takes one item at a time. Put them together and the betta eats what the koi misses, which is very little."
+    },
+    {
+     "ul": [
+      "Koi need floating sticks and large pellets; a betta cannot eat food that size, and a koi will eat the betta's pellets.",
+      "Bettas take carnivore pellets, frozen bloodworm and daphnia — all of which a koi will also take.",
+      "A 24-inch koi will eat a 3-inch betta. This is not aggression; it is the koi's normal feeding behaviour."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Stocking Math for This Pair",
+   "blocks": [
+    {
+     "p": "Fifty-one adult inches in 100 gallons is 2.0 gallons per inch, which looks reasonable and is a fiction: a single koi needs a pond of 1,000 gallons or more at adult size, and a betta needs 5 gallons of still, warm water. The two requirements do not scale into the same tank at any volume."
+    },
+    {
+     "ul": [
+      "A koi at 24 inches produces waste that a 100-gallon filter cannot process long-term.",
+      "The flow a koi needs — several times the tank volume per hour — is exhausting for a betta.",
+      "No tank size fixes a temperature conflict. 500 gallons would still be kept at one temperature."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Introduction Plan",
+   "blocks": [
+    {
+     "p": "Do not introduce these two. If they already share water, the plan is separation, not acclimatisation — the betta goes to a heated 5–10 gallon tank and the koi goes to a pond or a tank built for its eventual size."
+    },
+    {
+     "ul": [
+      "Move the betta first; it is the fish at risk and the one that needs 78–80°F.",
+      "Keep the koi at 50–75°F in a volume sized for its adult length.",
+      "If a temporary shared tank is unavoidable, hold 75°F, add surface agitation, and test daily — this buys days, not months.",
+      "Never use a betta as a 'test fish' in a koi tank. The result is predictable."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "What Goes Wrong First",
+   "blocks": [
+    {
+     "p": "The betta vanishes, or the betta stops eating and sits at the surface. Both are the same story: a tropical fish in cool water, sharing a tank with something eight times its length."
+    },
+    {
+     "ul": [
+      "Days 1–7: the betta hides near the heater, clamps its fins, refuses food — cold stress, before any aggression.",
+      "Weeks 2–4: fin rot or a white mouth fungus appears. These are the secondary infections of chronic cold.",
+      "Any time: the koi investigates the betta once, and the pairing ends. There is no second warning."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Tank Layout for Betta Fish and Koi",
+   "blocks": [
+    {
+     "p": "Layout cannot reconcile a pond fish and a tropical labyrinth fish. What it can do is keep the betta alive while the second tank is set up."
+    },
+    {
+     "ul": [
+      "Give the betta a warm, still corner near the heater, behind a barrier the koi will not push through.",
+      "Floating plants at the surface, where the betta spends its time and the koi rarely goes.",
+      "Strong surface agitation at the other end for the koi's oxygen demand.",
+      "Bare bottom or large smooth stones — a koi sifting gravel will cloud the water and uproot everything."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Weekly Maintenance",
+   "blocks": [
+    {
+     "p": "A 100-gallon tank holding a koi needs pond-level maintenance, and the betta in the same water needs it done gently. The two routines do not fit together."
+    },
+    {
+     "ul": [
+      "Water change: 30–50% weekly depending on nitrate, temperature-matched.",
+      "Test ammonia and nitrite twice weekly; a koi's load can overwhelm a filter in days.",
+      "Keep a spare 10-gallon tank, heater and sponge filter ready — separation is the treatment.",
+      "Plan the pond. The koi will outgrow 100 gallons regardless of what happens to the betta."
+     ]
+    }
+   ]
+  }
+ ]
+}

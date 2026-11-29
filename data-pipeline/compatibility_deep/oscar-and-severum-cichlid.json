@@ -1,0 +1,120 @@
+{
+ "pair": "oscar-and-severum-cichlid",
+ "generated_at": "2026-11-30",
+ "author": "deepseek",
+ "sections": [
+  {
+   "h2": "Water Chemistry for Oscar and Severum Cichlid",
+   "blocks": [
+    {
+     "p": "Two large South American cichlids, one temperature range: 74–81°F covers the oscar (74–81) and the severum (72–84) entirely. pH is the compromise, at 6.0–7.0 shared — the oscar tolerates up to 8.0, the severum stops at 7.0, so the band is set by the severum."
+    },
+    {
+     "p": "Both species are big waste producers, and in 100 gallons the water chemistry is driven by their appetite rather than by their length. Nitrate is the number that will move first, and it will move faster than the 3.9 gallons per adult inch suggests."
+    },
+    {
+     "ul": [
+      "Temperature: 74–81°F shared, target 78°F.",
+      "pH: 6.0–7.0 shared, target 6.5. Do not chase the oscar's tolerance for 8.0.",
+      "Nitrogen: ammonia and nitrite 0 ppm, nitrate under 20 ppm — test twice weekly, not weekly.",
+      "Water changes: 30–40% weekly, about 35 gallons, because two 12-inch cichlids produce more than their inches imply."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Feeding Both Species",
+   "blocks": [
+    {
+     "p": "Both are carnivore-leaning omnivores, and both are greedy. An oscar will eat until it is distended and then beg for more; a severum grazes vegetable matter between meals. Feeding them together means the oscar takes the protein and the severum gets what is left."
+    },
+    {
+     "ul": [
+      "Feed cichlid pellets as the base, with frozen prawn, mussel or earthworm two or three times a week.",
+      "Give the severum vegetable matter — blanched courgette, spirulina — which the oscar will ignore.",
+      "One feed a day at adult size. Two feeds a day is how oscars get fat and then get swim-bladder problems.",
+      "Never feed live fish. Both species are prone to internal parasites and the oscar will learn to hunt."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Stocking Math for This Pair",
+   "blocks": [
+    {
+     "p": "Twenty-five and a half adult inches — a 14-inch oscar and an 11.8-inch severum — in 100 gallons is 3.9 gallons per inch. That is the honest number, and it is tight: a single oscar is usually given 75 gallons on its own."
+    },
+    {
+     "ul": [
+      "Volume: 100 gallons is the floor for this pair; 125–180 gallons is where it becomes comfortable.",
+      "Filtration: 500 gallons per hour minimum, with two large canisters rather than one.",
+      "Ceiling: the pair, and nothing else. Both species eat anything that fits in their mouths, so dither fish become food."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Introduction Plan",
+   "blocks": [
+    {
+     "p": "Introduce both fish as juveniles, at the same time, into a tank that has already been decorated. Two adult cichlids meeting for the first time in a bare tank fight; two juveniles growing up together establish a hierarchy and keep it."
+    },
+    {
+     "ul": [
+      "Quarantine 21 days; both species carry internal parasites and HLLE is often nutritional or water-quality related.",
+      "Acclimatise to 78°F and pH 6.5 over 45 minutes.",
+      "Add both together with the lights off, and rearrange the décor at the same time.",
+      "Watch the first week's feeding: a severum that will not come to the food is already being intimidated."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "What Goes Wrong First",
+   "blocks": [
+    {
+     "p": "Chasing, then a cornered fish, then damage. An oscar is genuinely aggressive; a severum is only semi-aggressive and will lose a sustained contest in a 100-gallon tank where there is nowhere to retreat."
+    },
+    {
+     "ul": [
+      "Days 1–7: lip-locking, tail-slapping, one fish pinned behind the filter — normal hierarchy behaviour for a day, a problem if it continues.",
+      "Weeks 2–6: torn fins, missing scales, or a severum that stops feeding and hides.",
+      "Any time: HLLE (hole-in-the-head) on the oscar is a water-quality and diet signal, not an infection."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Tank Layout for Oscar and Severum Cichlid",
+   "blocks": [
+    {
+     "p": "A 100-gallon tank for two 12-inch cichlids needs structure that divides territory without trapping the loser. Both fish are strong enough to rearrange light décor, so anything placed must be heavy or fixed."
+    },
+    {
+     "ul": [
+      "Two distinct territories — one at each end — with a sight break in the middle.",
+      "Large bogwood and rounded rocks, heavy enough that a 14-inch oscar cannot push them over.",
+      "Open sand or bare bottom: both species dig, and plants will be uprooted.",
+      "Strong flow across the surface for oxygen, but calm water at the bottom where they sleep."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Weekly Maintenance",
+   "blocks": [
+    {
+     "p": "One hundred gallons with two big cichlids is a high-load routine. The tank is not overstocked by inches; it is overstocked by appetite, and maintenance has to match that."
+    },
+    {
+     "ul": [
+      "Water change: 30–40% weekly, about 35 gallons, temperature-matched to 78°F.",
+      "Vacuum the entire open floor; two cichlids produce waste in visible quantity.",
+      "Rinse mechanical media weekly — it will be clogged — and biological media monthly in tank water.",
+      "Two 300W heaters, or one 300W plus a controller; a failed heater at 78°F is a fast crash in this volume."
+     ]
+    }
+   ]
+  }
+ ]
+}

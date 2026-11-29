@@ -619,6 +619,43 @@ def ph_verdict(a, b):
         return "❌ No overlap", "er"
 
 
+def pair_math(a, b, min_tank):
+    """Derived numbers for this exact pair; the prose quotes these instead of adjectives."""
+    t_lo, t_hi = max(a["temp_min"], b["temp_min"]), min(a["temp_max"], b["temp_max"])
+    p_lo, p_hi = max(a["ph_min"], b["ph_min"]), min(a["ph_max"], b["ph_max"])
+    inches = a["size"] * max(1, a["min_group"]) + b["size"] * max(1, b["min_group"])
+    ratio = (max(a["size"], b["size"]) / min(a["size"], b["size"])) if min(a["size"], b["size"]) else 1
+    return {
+        "t_lo": t_lo, "t_hi": t_hi, "band_t": t_hi - t_lo,
+        "p_lo": p_lo, "p_hi": p_hi, "band_p": p_hi - p_lo,
+        "inches": inches, "gpi": (min_tank / inches) if inches else 0, "ratio": ratio,
+    }
+
+
+def profile_note(x, y, m, min_tank):
+    """One pair-specific sentence per species, so the profile block is not the
+    same catalogue blurb pasted onto ~90 pages."""
+    big, small = (x, y) if x["size"] >= y["size"] else (y, x)
+    ratio = (big["size"] / small["size"]) if small["size"] else 1
+    if y.get("eats_small") and ratio >= 1.8:
+        return (f"{y['name']} is the larger fish here ({big['size']} in against {small['size']} in), "
+                f"so {x['name']} sits inside its prey range rather than beside it.")
+    if x["temperament"] == "aggressive" and y["temperament"] != "aggressive":
+        return (f"{x['name']}'s aggression has a specific target: {y['name']} is {y['temperament']} "
+                f"and has no fin-nipping or territorial answer to it.")
+    if x["temperament"] == y["temperament"] == "peaceful":
+        return (f"Neither species is aggressive, so the constraint here is load, not behaviour: "
+                f"{m['gpi']:.1f} gallons per adult inch at the {min_tank}-gallon floor.")
+    if ratio >= 2:
+        return (f"At {ratio:.1f}× the length of {small['name']}, size is the practical limit on this pairing.")
+    return (f"{x['name']} and {y['name']} are within {ratio:.1f}× of each other, "
+            f"so territory and feeding overlap matter more than size.")
+
+
+def pick(options, seed):
+    return options[seed % len(options)]
+
+
 def make_page(slug_a, slug_b):
     a, b = SPECIES[slug_a], SPECIES[slug_b]
     compat = compute_compat(slug_a, slug_b)
@@ -668,36 +705,64 @@ def make_page(slug_a, slug_b):
             "which is the part of this pairing to plan around."
         )
 
-    # Verdict paragraph
+    # Verdict paragraph. Every sentence carries a number computed from this
+    # pair (shared temperature band, pH band, adult inches, gallons per inch),
+    # and the opener rotates so 3,000 pages do not share one frame.
+    m = pair_math(a, b, min_tank)
+    seed = sum(ord(c) for c in slug_a + slug_b)
+    note_a = profile_note(a, b, m, min_tank)
+    note_b = profile_note(b, a, m, min_tank)
+
+    band_sentence = pick([
+        f"Their overlap is {m['band_t']}°F wide ({m['t_lo']}–{m['t_hi']}°F) at pH {m['p_lo']:.1f}–{m['p_hi']:.1f}.",
+        f"One water setting serves both: {m['t_lo']}–{m['t_hi']}°F and pH {m['p_lo']:.1f}–{m['p_hi']:.1f}, a {m['band_p']:.1f} pH band.",
+        f"Shared water window: {m['band_t']}°F of temperature ({m['t_lo']}–{m['t_hi']}°F) and {m['band_p']:.1f} pH points.",
+    ], seed)
+
+    load_sentence = pick([
+        f"{min_tank} gallons carries {m['inches']:.1f} adult inches, about {m['gpi']:.1f} gallons per inch.",
+        f"At the {min_tank}-gallon floor the pair has {m['gpi']:.1f} gallons per adult inch ({m['inches']:.1f} inches of fish).",
+        f"Budget {min_tank} gallons for {m['inches']:.1f} inches of adult fish — {m['gpi']:.1f} gallons each inch.",
+    ], seed // 3)
+
     if verdict == "compatible":
-        verdict_para = (
-            f"{a['name']} and {b['name']} can generally share an aquarium with appropriate planning. "
-            f"Both species prefer overlapping temperature and pH ranges. {behaviour_line} "
-            f"A minimum {min_tank}-gallon tank is recommended to provide adequate territory and water volume for both species."
-        )
+        opener = pick([
+            f"{a['name']} and {b['name']} work together on paper and in practice, provided the tank is planned around both.",
+            f"Nothing in the numbers rules this pairing out: {a['name']} and {b['name']} line up on water and temperament.",
+            f"{a['name']} and {b['name']} are a workable pair, and the margin is wide enough to tolerate normal mistakes.",
+        ], seed)
+        verdict_para = f"{opener} {band_sentence} {behaviour_line} {load_sentence}"
     elif verdict == "caution":
-        # "Some combination of water parameter differences, size mismatch, or
-        # temperament issues" told the reader nothing. State the findings.
         detail = " ".join(compat["issues"][:2]) or behaviour_line
-        verdict_para = (
-            f"{a['name']} and {b['name']} can potentially coexist, but the combination requires careful attention. "
-            f"{detail} "
-            f"A larger tank (minimum {min_tank} gallons), dense planting, and close monitoring are essential."
-        )
+        opener = pick([
+            f"{a['name']} and {b['name']} can share water, but not carelessly.",
+            f"This pairing is possible rather than comfortable: {a['name']} and {b['name']} overlap, with caveats.",
+            f"{a['name']} and {b['name']} are borderline — the overlap exists but leaves little room for error.",
+        ], seed)
+        verdict_para = f"{opener} {detail} {band_sentence} {load_sentence}"
     else:
         detail = " ".join(compat["issues"][:2]) or behaviour_line
-        verdict_para = (
-            f"{a['name']} and {b['name']} are generally not recommended to be housed together. "
-            f"{detail} "
-            f"Review the behavior and water details before deciding whether to attempt the pairing."
-        )
+        opener = pick([
+            f"{a['name']} and {b['name']} should not be planned into the same tank.",
+            f"This is a pairing to avoid: the two species pull the setup in different directions.",
+            f"{a['name']} and {b['name']} conflict on more than one axis, and no tank size fixes all of them at once.",
+        ], seed)
+        verdict_para = f"{opener} {detail} {load_sentence}"
 
     # FAQs
     faqs = [
         (f"Can {a['name']} live with {b['name']}?",
-         f"{'Yes, in a well-planned setup.' if verdict=='compatible' else ('With significant caution and a larger tank.' if verdict=='caution' else 'Generally not recommended.')} {verdict_para}"),
+         pick([
+             f"{'Yes, with the setup below.' if verdict=='compatible' else ('Only with the caveats below and a bigger tank than you planned.' if verdict=='caution' else 'No — the requirements conflict.')} {verdict_para}",
+             f"{'Yes.' if verdict=='compatible' else ('On paper, barely.' if verdict=='caution' else 'Not reliably.')} {verdict_para}",
+             f"{'In a tank built for both, yes.' if verdict=='compatible' else ('Risky, and only if you can meet both sets of needs.' if verdict=='caution' else 'Avoid it.')} {verdict_para}",
+         ], seed + 1)),
         (f"What tank size do I need for {a['name']} and {b['name']} together?",
-         f"A minimum of {min_tank} gallons is recommended for keeping {a['name']} and {b['name']} together. A larger tank improves water stability and reduces territorial conflict."),
+         pick([
+             f"{min_tank} gallons at minimum. That is {m['inches']:.1f} adult inches of fish, or {m['gpi']:.1f} gallons per inch before substrate and plants displace water.",
+             f"Aim for {min_tank} gallons or more. The pair reaches about {m['inches']:.1f} inches as adults, which leaves {m['gpi']:.1f} gallons of water per inch at that size.",
+             f"Start at {min_tank} gallons — {m['gpi']:.1f} gallons per adult inch for the {m['inches']:.1f} inches this pair will reach — and go larger if you stock the full group.",
+         ], seed + 2)),
         # "No overlap" on its own answered nothing; give the two ranges.
         (f"What temperature suits both {a['name']} and {b['name']}?",
          f"There is no safe shared range: {a['name']} needs {a['temp_min']}–{a['temp_max']}°F "
@@ -751,7 +816,7 @@ def make_page(slug_a, slug_b):
         "@context":"https://schema.org","@type":"Article",
         "headline":title,"description":meta_desc,
         "datePublished":"2026-08-15","dateModified":UPDATED,
-        "author":{"@type":"Organization","name":"FishCare AI Editorial Team"},
+        "author":{"@type":"Person","name":"Viki WU","url":"https://www.fishcareai.com/about/"},
         "publisher":{"@type":"Organization","name":"FishCare AI","url":"https://www.fishcareai.com","logo":{"@type":"ImageObject","url":"https://www.fishcareai.com/assets/fishcare-logo.svg"}},
         "image":"https://www.fishcareai.com/assets/freshwater-fish-care-hero-optimized.jpg",
         "mainEntityOfPage":{"@type":"WebPage","@id":canon}
@@ -816,7 +881,7 @@ def make_page(slug_a, slug_b):
     </div>
     <div class="tag">🐠 Fish Compatibility Guide</div>
     <h1>Can {a['name']} Live With {b['name']}?</h1>
-    <p class="updated" style="color:rgba(255,255,255,.7);font-size:.82rem">Updated {UPDATED_HUMAN} · FishCare AI Editorial Team</p>
+    <p class="updated" style="color:rgba(255,255,255,.7);font-size:.82rem">Updated {UPDATED_HUMAN} · Viki WU</p>
     <div class="verdict-chip" style="background:{color}">{v_emoji} {v_text} — Compatibility Score: {score}/100</div>
     <div class="score-row">
       <div class="score-bar-wrap">
@@ -857,9 +922,11 @@ def make_page(slug_a, slug_b):
       <h2>Species Profiles</h2>
       <h3>{a['name']} — <em>{a['sci']}</em></h3>
       <p>{a['desc']}</p>
+      <p><strong>In this pairing:</strong> {note_a}</p>
       <p><a href="{a['wiki']}">→ Full {a['name']} care guide</a></p>
       <h3 style="margin-top:18px">{b['name']} — <em>{b['sci']}</em></h3>
       <p>{b['desc']}</p>
+      <p><strong>In this pairing:</strong> {note_b}</p>
       <p><a href="{b['wiki']}">→ Full {b['name']} care guide</a></p>
     </div>
 

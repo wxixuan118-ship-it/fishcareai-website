@@ -525,16 +525,200 @@ def seo_priority(sa, sb, result):
     return round(min(100, demand * .68 + useful * .32))
 
 
+DIET_FOOD = {
+    "carnivore": "sinking pellets, frozen bloodworm and daphnia",
+    "herbivore": "algae wafers, blanched courgette and spirulina",
+    "omnivore": "flakes plus frozen food and vegetable matter",
+}
+
+
+def deep_sections(sa, sb, a, b, result, min_tank):
+    """Six computed cards that take the page from ~600 to ~1,500 words.
+    Every sentence quotes a number derived from this pair, so the text cannot
+    be lifted onto another pairing unchanged."""
+    m = v1.pair_math(a, b, min_tank)
+    seed = sum(ord(c) for c in sa + sb)
+    mid_t = round((m["t_lo"] + m["t_hi"]) / 2)
+    mid_p = (m["p_lo"] + m["p_hi"]) / 2
+    wc = 30 if m["gpi"] < 2 else (25 if m["gpi"] < 4 else 20)
+    gph = min_tank * 5
+    safe_inches = min_tank / 2
+    max_adults = max(1, int(safe_inches // max(a["size"], b["size"])))
+
+    # 1 water
+    w_open = v1.pick([
+        f"Run the tank at {mid_t}°F, the centre of the {m['t_lo']}–{m['t_hi']}°F window both species share.",
+        f"The only temperature that serves both is {m['t_lo']}–{m['t_hi']}°F; set the heater to {mid_t}°F and leave it there.",
+        f"{m['band_t']}°F is all the thermal headroom this pair gives you, so pick {mid_t}°F and avoid swings.",
+    ], seed)
+    p_open = v1.pick([
+        f"pH {m['p_lo']:.1f}–{m['p_hi']:.1f} is the shared band ({m['band_p']:.1f} points wide); target {mid_p:.1f}.",
+        f"Hold pH between {m['p_lo']:.1f} and {m['p_hi']:.1f} — {m['band_p']:.1f} points of overlap — and stabilise at {mid_p:.1f}.",
+        f"Only {m['band_p']:.1f} pH points ({m['p_lo']:.1f}–{m['p_hi']:.1f}) suit both fish, so buffer to {mid_p:.1f} rather than chasing a number.",
+    ], seed + 1)
+    water = f'''<section class="card"><h2>Water Chemistry for {a['name']} and {b['name']}</h2>
+<p>{w_open} {p_open}</p>
+<ul>
+<li><strong>Temperature:</strong> {m['t_lo']}–{m['t_hi']}°F shared; {a['name']} alone tolerates {a['temp_min']}–{a['temp_max']}°F and {b['name']} {b['temp_min']}–{b['temp_max']}°F. A controller that holds ±1°F matters more than the exact setpoint.</li>
+<li><strong>pH:</strong> {m['p_lo']:.1f}–{m['p_hi']:.1f}. Test at the same hour each week; a drift of more than 0.2 in a day means the buffer or the substrate is wrong for this pair.</li>
+<li><strong>Nitrogen:</strong> ammonia and nitrite at 0 ppm, nitrate under 20 ppm. At {m['gpi']:.1f} gallons per adult inch this tank has little dilution margin, so test before the weekly change, not after.</li>
+<li><strong>Water changes:</strong> {wc}% weekly. That is the volume needed to keep nitrate falling at this stocking density; a smaller change only holds it level.</li>
+</ul></section>'''
+
+    # 2 feeding
+    same_diet = a["diet"] == b["diet"]
+    feed_open = (
+        f"Both are {a['diet']}s, so they compete for the same food and the faster feeder will take more of it."
+        if same_diet else
+        f"{a['name']} is a {a['diet']} and {b['name']} is a {b['diet']}, so their feeding niches separate: food that suits one is largely ignored by the other."
+    )
+    pred = ""
+    small, big = (a, b) if a["size"] <= b["size"] else (b, a)
+    if big.get("eats_small"):
+        pred = f" {big['name']} reaches {big['size']} in and will eat anything under roughly {big['size'] * 0.5:.1f} in, which puts juvenile {small['name']} in range."
+    feeding = f'''<section class="card"><h2>Feeding Both Species</h2>
+<p>{feed_open}{pred}</p>
+<ul>
+<li><strong>{a['name']}:</strong> {DIET_FOOD.get(a['diet'], 'a mixed diet')}. Offer its share first, at the end of the tank away from {b['name']}.</li>
+<li><strong>{b['name']}:</strong> {DIET_FOOD.get(b['diet'], 'a mixed diet')}. Feed in two small portions rather than one large one so nothing sinks uneaten.</li>
+<li><strong>Schedule:</strong> two feeds a day, each finished within two minutes. Uneaten food in a {min_tank}-gallon tank is the fastest route to a nitrate problem.</li>
+</ul></section>'''
+
+    # 3 stocking math
+    stocking = f'''<section class="card"><h2>Stocking Math for This Pair</h2>
+<p>{m['inches']:.1f} adult inches is what this pair reaches at full size — {a['name']} at {a['size']} in and {b['name']} at {b['size']} in, times the minimum group of {max(1, a['min_group'])} and {max(1, b['min_group'])}.</p>
+<ul>
+<li><strong>Volume:</strong> {min_tank} gallons gives {m['gpi']:.1f} gallons per adult inch. Below 2 gallons per inch the margin for error disappears and a missed water change shows up within days.</li>
+<li><strong>Filtration:</strong> aim for {gph:,} gallons per hour of real turnover, about 5× the tank volume, split across two filters so one failure does not crash the pair.</li>
+<li><strong>Ceiling:</strong> at the usual 2 gallons per inch, {min_tank} gallons supports about {max_adults} adults of this size — one {a['name']} plus one {b['name']}, not a breeding colony.</li>
+</ul></section>'''
+
+    # 4 introduction
+    intro_plan = f'''<section class="card"><h2>Introduction Plan</h2>
+<ol>
+<li><strong>Quarantine:</strong> hold the newcomer for 14 days. {a['name']} is {a['temperament']} and {b['name']} is {b['temperament']}; a latent infection introduced now is far harder to treat in the {min_tank}-gallon display than in a bare tank.</li>
+<li><strong>Acclimation:</strong> drip for 45 minutes so temperature and pH land on {mid_t}°F and {mid_p:.1f}. A float-and-release skips the pH step, which is the part that matters when the band is only {m['band_p']:.1f} points wide.</li>
+<li><strong>Introduction:</strong> add the newcomer with the lights off and rearrange one rock or plant. That resets territory in a {min_tank}-gallon footprint instead of letting the resident defend it.</li>
+<li><strong>First 72 hours:</strong> feed lightly, watch for chasing, torn fins or a fish that stops eating. Two days of normal behaviour is the earliest signal that the pairing holds.</li>
+</ol></section>'''
+
+    # 5 troubleshooting
+    first_issue = (result.get("issues") or ["no single dominant risk"])[0]
+    trouble = f'''<section class="card"><h2>What Goes Wrong First</h2>
+<p>The failure mode to expect here is not a sudden crash but a slow one: {first_issue}</p>
+<ul>
+<li><strong>Days 1–3:</strong> chasing, hiding or a fish pinned in one corner. Remove the aggressor for 24 hours rather than rearranging the tank twice.</li>
+<li><strong>Weeks 2–4:</strong> nitrate climbing past 20 ppm at {m['gpi']:.1f} gallons per inch. Increase the weekly change to {wc + 10}% until it holds, then step back down.</li>
+<li><strong>Any time:</strong> a fish that feeds last and stays thin is losing the competition, not just shy. That is the signal to separate, whatever the compatibility score says.</li>
+</ul></section>'''
+
+    # 7 layout
+    layout = f'''<section class="card"><h2>Tank Layout for {a['name']} and {b['name']}</h2>
+<p>In a {min_tank}-gallon footprint the layout has one job: break line of sight so a chase ends in seconds rather than a circuit of the tank. {a['name']} is {a['temperament']} and {b['name']} is {b['temperament']}, so the amount of cover matters more than the style of the aquascape.</p>
+<ul>
+<li><strong>Sight breaks:</strong> two or three separate plant or wood clusters, not one wall of green. A single barrier is solved by swimming around it; three forces a retreat.</li>
+<li><strong>Flow:</strong> {gph:,} gallons per hour total, returned across the surface rather than aimed at one corner. Dead spots below {int(gph * 0.1)} gph collect the waste this pair produces.</li>
+<li><strong>Cover:</strong> a cave or overhang for the bottom fish and open water above it for the mid-water swimmer, so the two territories overlap as little as possible.</li>
+<li><strong>Lighting:</strong> a {min_tank}-gallon tank at 8 hours a day; more light grows the algae that pushes nitrate up at {m['gpi']:.1f} gallons per inch.</li>
+</ul></section>'''
+
+    # 8 maintenance
+    litres = round(min_tank * 3.785)
+    watts = max(50, int(round(min_tank * 2.5 / 25.0)) * 25)
+    change_gal = round(min_tank * wc / 100)
+    upkeep = f'''<section class="card"><h2>Weekly Maintenance for This Pair</h2>
+<p>At {m['gpi']:.1f} gallons per adult inch the routine is fixed by volume, not by how the fish look: {min_tank} US gallons ({litres:,} litres) needs the same work every week whether or not anything seems wrong.</p>
+<ul>
+<li><strong>Water change:</strong> {wc}% — about {change_gal} gallons — matched to temperature within 1°F and dechlorinated before it goes in.</li>
+<li><strong>Gravel vacuum:</strong> the full open area once a week. At this stocking density, uneaten food in the substrate is what pushes nitrate past 20 ppm.</li>
+<li><strong>Testing:</strong> ammonia and nitrite weekly for the first month, nitrate before each change after that. Record it; the trend is the warning, not the single reading.</li>
+<li><strong>Equipment:</strong> a {watts}W heater holds {mid_t}°F in a {min_tank}-gallon tank at room temperature, and filter media is rinsed in tank water, never under the tap.</li>
+</ul></section>'''
+
+    return water + feeding + stocking + intro_plan + trouble + layout + upkeep
+
+
+def better_card(sa, sb, a, result):
+    alts = []
+    for other in v1.SPECIES:
+        if other in (sa, sb):
+            continue
+        pair_slug = (sa + "-and-" + other) if sa < other else (other + "-and-" + sa)
+        if pair_slug in REMOVED_PAIRS:
+            continue
+        r = enhanced_compat(sa, other)
+        if r["verdict"] == "incompatible":
+            continue
+        alts.append((r["score"], other, r))
+    alts.sort(key=lambda x: -x[0])
+    cards = "".join(
+        f'<li><a href="/compatibility/{sa if sa < other else other}-and-{other if sa < other else sa}/">{v1.SPECIES[other]["name"]}</a> — {score}/100, {v1.VERDICT_TEXT[verd]}, {v1.SPECIES[other]["temp_min"]}–{v1.SPECIES[other]["temp_max"]}°F.</li>'
+        for score, other, verd in [(s, o, r["verdict"]) for s, o, r in alts[:3]]
+    )
+    return f'''<section class="card"><h2>Better Matches for {a['name']}</h2>
+<p>If the {result['score']}/100 score above is too thin a margin, these scored higher against {a['name']} in the same catalogue.</p>
+<ul>{cards}</ul></section>'''
+
+
+DEEP = Path(__file__).resolve().parent / "compatibility_deep"
+TOP_MANIFEST = DEEP / "_top_pairs.json"
+
+
+def top_pairs():
+    if not TOP_MANIFEST.exists():
+        return set()
+    try:
+        return set(json.loads(TOP_MANIFEST.read_text(encoding="utf-8")))
+    except Exception:
+        return set()
+
+
+def render_deep_json(sa, sb):
+    f = DEEP / (sa + "-and-" + sb + ".json")
+    if not f.exists():
+        return None
+    data = json.loads(f.read_text(encoding="utf-8"))
+    cards = []
+    for sec in data.get("sections", []):
+        body = []
+        for blk in sec.get("blocks", []):
+            if "p" in blk:
+                body.append(f'<p>{blk["p"]}</p>')
+            elif "ul" in blk:
+                body.append("<ul>" + "".join(f"<li>{x}</li>" for x in blk["ul"]) + "</ul>")
+        cards.append(f'<section class="card"><h2>{html.escape(sec["h2"])}</h2>' + "".join(body) + "</section>")
+    return "".join(cards)
+
+
+def deep_html(sa, sb, a, b, result, min_tank):
+    custom = render_deep_json(sa, sb)
+    better = better_card(sa, sb, a, result)
+    if custom:
+        return custom + better
+    # Only the top-N pairs get the long templated body while their AI copy is pending;
+    # everything else keeps the short page so 3,000 pages do not become one article.
+    if (sa + "-and-" + sb) in top_pairs():
+        return deep_sections(sa, sb, a, b, result, min_tank) + better
+    return better
+
+
 def inject_v2(html_text, sa, sb, result):
     a, b = v1.SPECIES[sa], v1.SPECIES[sb]
     scenarios = "".join(f"<tr><td><strong>{html.escape(label)}</strong></td><td>{gallons} gal</td><td>{html.escape(note)}</td></tr>" for label, gallons, note in tank_scenarios(a, b))
     related = "".join(f'<a href="/compatibility/{pair}/">🔗 {html.escape(label)}</a>' for pair, label in related_guides(sa, sb))
-    section = f'''<section class="card"><h2>Tank size scenarios</h2><p>Use the scenario that matches the actual group sizes and temperament you plan to keep.</p>
+    first_gal = tank_scenarios(a, b)[0][1]
+    intro = v1.pick([
+        f"Three stocking levels for this pair, starting at {first_gal} gallons for a single specimen of each.",
+        f"Pick the row that matches how many fish you will actually keep; the floor is {first_gal} gallons.",
+        f"All three rows assume the pair only — the {first_gal}-gallon row is the minimum viable setup.",
+    ], sum(ord(c) for c in sa + sb))
+    section = f'''<section class="card"><h2>Tank size scenarios</h2><p>{intro}</p>
 <table class="cmp-table"><thead><tr><th>Scenario</th><th>Tank</th><th>When it applies</th></tr></thead><tbody>{scenarios}</tbody></table></section>'''
     marker = '<div class="guide-links">'
     related_block = f'<div class="related-pairs"><h3>More pair guides</h3><div class="guide-links">{related}</div></div>'
+    deep = deep_html(sa, sb, a, b, result, v1.min_tank_size(a, b))
     pos = html_text.find(marker)
-    return html_text[:pos] + section + related_block + html_text[pos:] if pos >= 0 else html_text.replace("</main>", section + related_block + "</main>")
+    return html_text[:pos] + deep + section + related_block + html_text[pos:] if pos >= 0 else html_text.replace("</main>", deep + section + related_block + "</main>")
 
 
 def species_hub(slug, ranked):

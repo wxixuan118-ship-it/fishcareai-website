@@ -1,0 +1,119 @@
+{
+ "pair": "guppy-and-honey-gourami",
+ "generated_at": "2026-11-30",
+ "author": "deepseek",
+ "sections": [
+  {
+   "h2": "Water Chemistry for Guppy and Honey Gourami",
+   "blocks": [
+    {
+     "p": "This is the rare pairing where both species sit inside their own comfort zone: 72–82°F covers the guppy (72–82) and the honey gourami (71–82) completely, with no compromise at either end. Set the heater to 77°F and the two ranges coincide rather than merely overlap."
+    },
+    {
+     "p": "pH is the one place they diverge. Guppies tolerate 6.8–8.5 and are happiest slightly alkaline; honey gouramis come from soft, acidic water at 6.0–7.5. The usable band is 6.8–7.5, less than one pH point, so aim for 7.2 and keep it there."
+    },
+    {
+     "ul": [
+      "Temperature: 72–82°F shared, target 77°F. A 20-gallon tank swings faster than a large one, so use a controller.",
+      "pH: 6.8–7.5 shared, target 7.2. Guppies bred locally often tolerate the low end; wild-caught gouramis do not tolerate the high end.",
+      "Nitrogen: ammonia and nitrite at 0 ppm, nitrate under 20 ppm. At 2.1 gallons per adult inch there is margin, but not much.",
+      "Water changes: 25% weekly, about 5 gallons, temperature-matched."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Feeding Both Species",
+   "blocks": [
+    {
+     "p": "Both are omnivores, and both feed at the surface, which is exactly why this pairing needs a plan rather than two pinches of flake. Guppies are fast, greedy and will eat until they are distended; honey gouramis are slower, more deliberate, and will browse the surface film for hours."
+    },
+    {
+     "ul": [
+      "Feed a mix: small flake or micro-pellets for the guppies, plus occasional frozen daphnia or bloodworm that the gourami can pick at.",
+      "Scatter food across the surface rather than dropping it in one spot, or the guppies will take all of it before the gourami arrives.",
+      "Two small feeds a day. Guppies are prone to swim-bladder problems from overfeeding, and a 20-gallon tank has no room for wasted food."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Stocking Math for This Pair",
+   "blocks": [
+    {
+     "p": "Nine and a half adult inches — three guppies at 2.5 inches plus one honey gourami at 2 inches — in 20 gallons is 2.1 gallons per adult inch. That is right at the conventional limit, which is fine for this pair and wrong for this pair plus a pleco."
+    },
+    {
+     "ul": [
+      "Volume: 20 gallons is the floor; 30 gallons makes the same stock far more stable.",
+      "Filtration: 100 gallons per hour, ideally a sponge filter plus a small internal, because gouramis dislike strong current.",
+      "Ceiling: the 20-gallon tank holds the trio of guppies and one gourami comfortably, but guppies breed, and a population explosion breaks the maths within two months."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Introduction Plan",
+   "blocks": [
+    {
+     "p": "Add the gourami first and the guppies a week later. Honey gouramis are timid on arrival and spend the first days under cover; guppies, added first, would own the whole tank by the time it emerges."
+    },
+    {
+     "ul": [
+      "Quarantine both for 14 days — guppies commonly arrive with columnaris and internal parasites.",
+      "Drip-acclimatise for 45 minutes to 77°F and pH 7.2.",
+      "Release with the lights off and floating plants already in place for the gourami to retreat under.",
+      "Watch the first 72 hours for the gourami hiding at the surface behind the filter; that is stress, not shyness."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "What Goes Wrong First",
+   "blocks": [
+    {
+     "p": "Nothing dramatic. This pairing fails through overpopulation and pH drift, not aggression — both species are peaceful and neither has the equipment to hurt the other."
+    },
+    {
+     "ul": [
+      "Weeks 2–6: guppy fry appear. Two females can turn three fish into thirty, and the 2.1 gallons per inch becomes 0.5.",
+      "Weeks 4–8: pH creeps up as hard water evaporates and top-offs use tap water. The gourami shows it first, with clamped fins and a faded colour.",
+      "Any time: the gourami stops coming to the surface at feeding — check pH before assuming illness."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Tank Layout for Guppy and Honey Gourami",
+   "blocks": [
+    {
+     "p": "Twenty gallons is small, so the layout has to do two jobs: give the gourami somewhere to hide and give the guppies open water to swim. Floating plants do both."
+    },
+    {
+     "ul": [
+      "Floating cover over one third of the surface, leaving open water for feeding and for the guppies' display behaviour.",
+      "Flow: 100 gallons per hour, diffused. A filter that turns a 20-gallon tank into a whirlpool is the most common reason a honey gourami never settles.",
+      "Plant the back and sides rather than the middle; the middle is where this pair is watched.",
+      "Keep the lid on. Both species jump when startled, and a 20-gallon tank gives them little warning."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Weekly Maintenance",
+   "blocks": [
+    {
+     "p": "Twenty gallons at 2.1 gallons per adult inch needs weekly work, not monthly. The smaller the volume, the faster a missed change shows up as nitrate."
+    },
+    {
+     "ul": [
+      "Water change: 25%, about 5 gallons, dechlorinated and matched to 77°F.",
+      "Test nitrate before the change. If it reads over 20 ppm, increase to 40% until it settles.",
+      "Rinse the sponge filter in tank water monthly, never under the tap.",
+      "A 50W heater is enough for 20 gallons at 77°F in a normal room, but buy one with a thermostat, not a preset."
+     ]
+    }
+   ]
+  }
+ ]
+}

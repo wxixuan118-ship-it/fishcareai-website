@@ -1,0 +1,119 @@
+{
+ "pair": "angelfish-and-goldfish",
+ "generated_at": "2026-11-29",
+ "author": "deepseek",
+ "sections": [
+  {
+   "h2": "Water Chemistry for Angelfish and Goldfish",
+   "blocks": [
+    {
+     "p": "This pairing fails on a single number. The angelfish wants 74–84°F, the goldfish 50–74°F, and the ranges touch at exactly 74°F — a one-degree point, not a band. There is no temperature at which both species is merely comfortable; one is always at the edge of its tolerance."
+    },
+    {
+     "p": "That edge is where problems start. At 74°F the angelfish sits at the bottom of its range, where its immune response and digestion are slowest. The goldfish sits at the top of its range, where oxygen demand is highest and dissolved oxygen is lowest. A heater that drifts two degrees either way pushes one of them out of range entirely."
+    },
+    {
+     "ul": [
+      "Temperature: 74°F only. No margin for a warm room in summer or a failing heater in winter.",
+      "pH: 6.5–7.5 shared, target 7.0 — the one parameter where this pair genuinely agrees.",
+      "Nitrogen: goldfish are heavy waste producers; ammonia and nitrite 0 ppm, nitrate under 20 ppm is optimistic in 100 gallons.",
+      "Water changes: 30% weekly, about 30 gallons, and test nitrate before the change rather than after."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Feeding Both Species",
+   "blocks": [
+    {
+     "p": "Both are omnivores, which makes feeding easy and overfeeding likely. A goldfish eats whatever is offered, keeps grazing the substrate afterwards, and converts most of it into waste; an angelfish eats at the surface and stops when it is full."
+    },
+    {
+     "ul": [
+      "Feed sinking pellets for the goldfish and floating food for the angelfish, so neither has to compete at the other's level.",
+      "Goldfish will eat angelfish eggs and fry. If the angelfish pair spawns, the spawn is gone within a day.",
+      "Two feeds a day, each cleared in two minutes; anything on the substrate after five minutes is overfeeding, not shyness."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Stocking Math for This Pair",
+   "blocks": [
+    {
+     "p": "Eighteen adult inches — a 12-inch goldfish and a 6-inch angelfish — in 100 gallons is 5.6 gallons per inch. That looks comfortable on paper, but the goldfish alone is a 50-gallon fish, and the angelfish needs height that a standard 100-gallon does not always provide."
+    },
+    {
+     "ul": [
+      "Volume: 100 gallons is a floor for one goldfish plus one angelfish, not a target for a group.",
+      "Filtration: 500 gallons per hour across two filters. Goldfish waste is the limiting factor in this tank, not the angelfish.",
+      "Ceiling: two adult goldfish plus an angelfish is already past what 100 gallons handles without daily maintenance."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Introduction Plan",
+   "blocks": [
+    {
+     "p": "Introduce the angelfish first and the goldfish second, and only after both have been quarantined. Goldfish carry parasites and bacterial infections that angelfish handle poorly, and the reverse is also true."
+    },
+    {
+     "ul": [
+      "Quarantine 21 days, not 14. Goldfish are notorious carriers of costia and flukes.",
+      "Acclimatise to 74°F exactly, and hold it for a week before adding the second species.",
+      "Add the goldfish at the far end with the lights off; it will investigate the whole tank within an hour regardless.",
+      "Watch feeding for the first week: an angelfish that stops rising for food is being outcompeted."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "What Goes Wrong First",
+   "blocks": [
+    {
+     "p": "Not aggression — the goldfish is peaceful and the angelfish is only semi-aggressive. What fails first is water quality, then the angelfish's condition, then the temperature compromise itself."
+    },
+    {
+     "ul": [
+      "Weeks 1–2: nitrate climbs faster than expected. At 100 gallons and two heavy feeders, 30% weekly is a starting point, not a guarantee.",
+      "Weeks 3–6: the angelfish turns pale, clamps its fins or stops feeding — the classic sign of being kept too cool.",
+      "Any time: the goldfish uproots plants and clouds the water while sifting substrate, which undoes the angelfish's cover."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Tank Layout for Angelfish and Goldfish",
+   "blocks": [
+    {
+     "p": "The layout has to survive a fish that digs. Anything planted in gravel will be excavated; anything floating will be eaten. Build for the goldfish and the angelfish will use whatever cover is left."
+    },
+    {
+     "ul": [
+      "Substrate: large smooth gravel or bare bottom; fine sand is sifted into the water column.",
+      "Plants: potted or attached to wood rather than planted, or accept that they are temporary.",
+      "Flow: 500 gallons per hour, but returned across the surface — goldfish want oxygen, angelfish want calm water below.",
+      "Height: 24 inches or more, because the angelfish's body depth needs vertical room the goldfish never uses."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Weekly Maintenance",
+   "blocks": [
+    {
+     "p": "One hundred gallons at 5.6 gallons per adult inch is maintenance-heavy: the goldfish alone produces more waste than the entire angelfish share of the tank."
+    },
+    {
+     "ul": [
+      "Water change: 30% weekly, about 30 gallons. Drop to 25% only if nitrate stays under 20 ppm on the day before the change.",
+      "Vacuum the whole open floor; goldfish waste collects in the same two or three spots every week.",
+      "Rinse mechanical media weekly, biological media monthly and only in tank water.",
+      "A 250W heater is the minimum for 100 gallons at 74°F in a cool room; keep a spare."
+     ]
+    }
+   ]
+  }
+ ]
+}
