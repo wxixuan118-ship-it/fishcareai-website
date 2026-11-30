@@ -1,0 +1,119 @@
+{
+ "pair": "neon-tetra-and-swordtail",
+ "generated_at": "2026-11-30",
+ "author": "deepseek",
+ "sections": [
+  {
+   "h2": "Water Chemistry for Neon Tetra and Swordtail",
+   "blocks": [
+    {
+     "p": "Both are peaceful community fish, but they come from different water. The neon tetra wants soft, acidic water at pH 6.0–7.5; the swordtail is a livebearer from hard, alkaline water at 7.0–8.3. The shared band is 7.0–7.5, which is the top of the neon's range and the bottom of the swordtail's."
+    },
+    {
+     "p": "Temperature is easier: 72–80°F covers both, and 76°F suits each. The compromise is pH and hardness, and it explains why this pairing is rated caution rather than compatible — not because the fish fight, but because the water is a permanent compromise for both."
+    },
+    {
+     "ul": [
+      "Temperature: 72–80°F shared, target 76°F.",
+      "pH: 7.0–7.5 shared, target 7.2 — narrow, and the number that decides this tank.",
+      "Load: 24 adult inches in 75 gallons is 3.1 gallons per inch, with the swordtails contributing most of it.",
+      "Water changes: 25% weekly, about 19 gallons."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Feeding Both Species",
+   "blocks": [
+    {
+     "p": "Both are omnivores, but the size gap decides the feeding plan: a 5-inch swordtail takes food an 1.5-inch neon cannot, and swordtails are vigorous surface feeders."
+    },
+    {
+     "ul": [
+      "Feed micro-pellets or crushed flake for the neons, plus larger pellets for the swordtails at the same time.",
+      "Swordtails need vegetable content; neons take micro-crustaceans and fine flake.",
+      "Two feeds a day. A swordtail that eats the neons' share is the usual reason neons look thin in this pairing."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Stocking Math for This Pair",
+   "blocks": [
+    {
+     "p": "Twenty-four adult inches — three swordtails at 5 inches plus six neons at 1.5 inches — in 75 gallons is 3.1 gallons per inch. The swordtails set the load; the neons contribute almost nothing to it."
+    },
+    {
+     "ul": [
+      "Volume: 75 gallons gives the swordtails room to swim and the neons a planted edge to school along.",
+      "Filtration: 300 gallons per hour, with surface movement — swordtails like flow, neons less so.",
+      "Ceiling: the swordtails will breed. A 75-gallon tank absorbs a few fry; it does not absorb a population."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Introduction Plan",
+   "blocks": [
+    {
+     "p": "Add the neons first, as a full school, and the swordtails two weeks later. Swordtails are bold and food-driven; introduced first, they claim the open water the neons need to feel safe."
+    },
+    {
+     "ul": [
+      "Quarantine 14 days; neons are the classic carrier of neon tetra disease.",
+      "Acclimatise to 76°F and pH 7.2 over 45 minutes.",
+      "Release the swordtails last, with the lights off and plants already established.",
+      "Watch the first week for neons that stop schooling and hang at the back of the tank."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "What Goes Wrong First",
+   "blocks": [
+    {
+     "p": "The neons fade. Not from aggression — swordtails are peaceful — but from a pH and hardness that sits at the top of the neon's tolerance while suiting the swordtails perfectly."
+    },
+    {
+     "ul": [
+      "Weeks 2–6: neons lose colour, clamp fins or stop schooling — check pH and hardness before treating for disease.",
+      "Weeks 4–8: a neon with a bent spine and a faded stripe is likely NTD; remove it, there is no cure.",
+      "Any time: swordtail fry appear. The neons will not eat them, and the population grows faster than the tank's capacity."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Tank Layout for Neon Tetra and Swordtail",
+   "blocks": [
+    {
+     "p": "A 75-gallon tank lets you give each species what it wants: open, moving water for the swordtails and a shaded, planted edge for the neons."
+    },
+    {
+     "ul": [
+      "Plant one end densely and leave the other open — the neons use the plants, the swordtails use the open water.",
+      "Floating plants shade part of the surface and reduce the brightness neons dislike.",
+      "Flow: 300 gallons per hour, with the return aimed along the surface rather than into the planted corner.",
+      "A dark background and substrate make both species colour up."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Weekly Maintenance",
+   "blocks": [
+    {
+     "p": "A 75-gallon tank with swordtails and neons is a moderate routine, with hardness as the number to hold steady rather than chase."
+    },
+    {
+     "ul": [
+      "Water change: 25%, about 19 gallons, temperature-matched to 76°F.",
+      "Test pH and hardness monthly; if the water is soft, the swordtails will show it first.",
+      "Vacuum the open area weekly — swordtails are messy eaters.",
+      "Two 150W heaters or one 300W; a 75-gallon tank loses heat slowly but unevenly."
+     ]
+    }
+   ]
+  }
+ ]
+}

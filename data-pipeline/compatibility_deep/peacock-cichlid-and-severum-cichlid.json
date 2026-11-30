@@ -1,0 +1,119 @@
+{
+ "pair": "peacock-cichlid-and-severum-cichlid",
+ "generated_at": "2026-11-30",
+ "author": "deepseek",
+ "sections": [
+  {
+   "h2": "Water Chemistry for Peacock Cichlid and Severum Cichlid",
+   "blocks": [
+    {
+     "p": "Temperature is not the problem: 73–84°F covers both. pH is, and it is not a narrow overlap — there is no overlap at all. The peacock cichlid needs 7.5–9.0, the severum 5.5–7.0, and the two ranges pass each other without touching."
+    },
+    {
+     "p": "That is a map of where the fish come from. Aulonocara is a Lake Malawi cichlid from hard, alkaline water; Heros efasciatus is an Amazon basin fish from soft, acidic water. Holding both means choosing which one lives outside its chemistry, and the fish that is outside its range will show it within weeks — clamped fins, faded colour, then disease."
+    },
+    {
+     "ul": [
+      "Temperature: 73–84°F shared, target 78°F — the one parameter that genuinely agrees.",
+      "pH: no overlap. 7.0 is the severum's ceiling and 7.5 the peacock's floor.",
+      "Hardness: the peacock needs hard, mineral-rich water; the severum needs soft water. This is the conflict behind the pH numbers.",
+      "Water changes: 30% weekly, about 30 gallons, with the replacement water matched to whichever chemistry you choose."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Feeding Both Species",
+   "blocks": [
+    {
+     "p": "Both are omnivores and both are large enough to be greedy. A 12-inch severum grazes vegetable matter steadily; a 5-inch peacock is a sifter that picks food from the substrate and from the water column."
+    },
+    {
+     "ul": [
+      "Feed cichlid pellets as the base, with vegetable matter for the severum and a protein component for the peacock.",
+      "The severum will outcompete the peacock at every meal by size alone — feed at both ends of the tank.",
+      "One feed a day at adult size; two 12-inch-plus cichlids in 100 gallons do not need extra food, they need clean water."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Stocking Math for This Pair",
+   "blocks": [
+    {
+     "p": "Thirty-two adult inches in 100 gallons is 3.1 gallons per inch. That arithmetic is why this pairing looks possible: the volume is there. The chemistry is not, and no amount of water volume fixes a pH range that does not overlap."
+    },
+    {
+     "ul": [
+      "Volume: 100 gallons is a floor for the severum alone; a 12-inch cichlid wants 75 gallons of its own.",
+      "Filtration: 500 gallons per hour, with heavy biological media — both fish are large waste producers.",
+      "Ceiling: the pair, and nothing small enough to be eaten. Both species take anything that fits."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Introduction Plan",
+   "blocks": [
+    {
+     "p": "If you are attempting this despite the chemistry, introduce both as juveniles into a decorated tank and accept that you are running one of them outside its range. The alternative — and the better plan — is separate tanks."
+    },
+    {
+     "ul": [
+      "Quarantine 21 days; large cichlids carry internal parasites and arrive stressed.",
+      "Acclimatise to 78°F and pH 7.2 — the midpoint of a gap, which suits neither fish perfectly.",
+      "Add both together with the lights off and the décor already arranged.",
+      "Watch for colour loss in week one: that is the fish on the wrong side of the pH talking."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "What Goes Wrong First",
+   "blocks": [
+    {
+     "p": "The fish on the wrong side of the pH fades first. Which one that is depends on the water you chose, and the decline is slow enough to be mistaken for shyness."
+    },
+    {
+     "ul": [
+      "Weeks 1–4: one fish loses colour and appetite — the classic sign of chronic pH mismatch.",
+      "Weeks 4–8: fin clamping, then whitespot or a bacterial infection in the stressed fish.",
+      "Any time: the severum outgrows the arrangement and becomes the dominant fish in a tank that cannot hold two adults comfortably."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Tank Layout for Peacock Cichlid and Severum Cichlid",
+   "blocks": [
+    {
+     "p": "A 100-gallon tank laid out for two cichlids needs two territories and a lot of rock. It cannot provide two water chemistries, which is the real limitation."
+    },
+    {
+     "ul": [
+      "Rockwork for the peacock, which uses caves and crevices; open sand for the severum's grazing.",
+      "Two territories, one at each end, with a sight break in the middle.",
+      "Strong flow and surface agitation for oxygen, calm water at the bottom.",
+      "No plants unless they are potted — a 12-inch severum will eat or uproot them."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Weekly Maintenance",
+   "blocks": [
+    {
+     "p": "A 100-gallon tank with two large cichlids is a heavy routine, and the water chemistry makes it heavier: you are choosing which fish's parameters to maintain."
+    },
+    {
+     "ul": [
+      "Water change: 30% weekly, about 30 gallons, matched to the chosen pH and temperature.",
+      "Test pH weekly — with no shared band, a drift in either direction hurts one fish.",
+      "Vacuum the open sand where the severum grazes and the peacock sifts.",
+      "Keep two 300W heaters or one plus a controller; a failure at 78°F is a fast crash at this volume."
+     ]
+    }
+   ]
+  }
+ ]
+}
