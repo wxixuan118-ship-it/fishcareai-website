@@ -42,6 +42,10 @@ CATEGORIES = {
     'mesh-lid': ('Mesh lid covers', 'aquarium mesh lid cover'),
     'air-stone': ('Air stones', 'aquarium air stone'),
     'sponge-filter': ('Sponge filters', 'aquarium sponge filter'),
+    'water-conditioner': ('Water conditioners', 'aquarium water conditioner'),
+    'heater': ('Aquarium heaters', 'aquarium heater'),
+    'filter': ('Aquarium filters', 'aquarium filter'),
+    'tank-kit': ('Aquarium starter kits', 'aquarium starter kit'),
     'oscar-food': ('Oscar food', 'oscar fish food'),
     'guppy-food': ('Guppy food', 'guppy fish food'),
     'betta-food': ('Betta food', 'betta fish food'),
@@ -93,12 +97,16 @@ PAGES = {
         ('betta-tank', 'Results include tanks that are too small. Choose at least 5 gallons with a lid, and allow for a heater and a gentle filter.'),
     ]),
     'guides/how-to-set-up-a-fish-tank': ('Shop for setup supplies', '<h2 id="maintenance">', [
+        ('filter', 'Choose one rated for your tank size, with a flow your fish can handle.'),
+        ('heater', 'For tropical fish. Choose a thermostatic heater rated for your tank and room.'),
+        ('water-conditioner', 'Check that it treats both chlorine and chloramine, and follow the label dose.'),
         ('stand', 'Make sure it fits the tank\'s base and can hold the full weight of the filled tank.'),
         ('thermometer', 'Check the water temperature separately from the heater setting.'),
         ('gravel-vacuum', 'For water changes after setup. Match it to your tank size.'),
         ('fish-net', 'Pick soft mesh, large enough for your fish.'),
     ]),
-    'tools/water-change-schedule': ('Shop for water change tools', '<h2 id="related">', [
+    'tools/water-change-schedule': ('Shop for water change supplies', '<h2 id="related">', [
+        ('water-conditioner', 'Check that it treats both chlorine and chloramine, and follow the label dose.'),
         ('gravel-vacuum', 'Match the tube and hose to your tank size so you can control how much water you drain.'),
         ('thermometer', 'Use it to match the new water to the tank temperature.'),
     ]),
@@ -142,6 +150,19 @@ PAGES = {
     ]),
     'guides/guppy-fish-care': ('Shop for guppy food', '<section class="card" id="feeding">', [
         ('guppy-food', 'Look for a complete micro-pellet or flake for small tropical fish.'),
+    ]),
+    'guides/betta-fish-care/temperature': ('Shop for a betta tank heater', '<h2 id="parameters">', [
+        ('heater', 'Look for an adjustable submersible heater. Match the watts to your tank: 25W for 5 gallons, 50W for 10 or 100W for 20.'),
+    ]),
+    'guides/how-to-choose-an-aquarium': ('Shop for aquarium kits', '<h2 id="buy-checklist">', [
+        ('tank-kit', 'Choose the size for your fish first. Then check what\'s included and whether the filter and light suit them.'),
+    ]),
+    'calculators/guppy-tank-size': ('Shop for guppy tank equipment', '    <div class="card">\n      <h2>Frequently asked questions</h2>', [
+        ('sponge-filter', 'Match it to your tank size. It needs an air pump and airline.'),
+        ('heater', 'Choose one rated for your tank that can hold 76–78°F.'),
+    ]),
+    'calculators/oscar-fish-tank-size': ('Shop for an oscar tank filter', '    <div class="card">\n      <h2>Frequently asked questions</h2>', [
+        ('filter', 'Results include small filters. Look for a canister filter rated for at least twice your tank volume.'),
     ]),
 }
 
