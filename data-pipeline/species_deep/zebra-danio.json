@@ -1,0 +1,380 @@
+{
+  "slug": "zebra-danio",
+  "keyword": "zebra danio",
+  "common_name": "Zebrafish",
+  "scientific": "Danio rerio — Cyprinidae",
+  "date_published": "2026-08-05T14:07:27.442Z",
+  "date_modified": "2026-11-29",
+  "date_modified_human": "November 29, 2026",
+  "facts": [
+    [
+      "Scientific name",
+      "<em>Danio rerio</em>"
+    ],
+    [
+      "Family",
+      "Danionidae (formerly Cyprinidae)"
+    ],
+    [
+      "Size",
+      "3.8–5.0 cm (1.5–2.0 in)"
+    ],
+    [
+      "Lifespan",
+      "3–5 years"
+    ],
+    [
+      "Care level",
+      "Beginner"
+    ],
+    [
+      "Temperament",
+      "Peaceful, active shoaling fish"
+    ],
+    [
+      "Diet",
+      "Omnivorous micropredator"
+    ],
+    [
+      "Water temperature",
+      "18–24 °C (64–75 °F)"
+    ],
+    [
+      "pH range",
+      "6.5–7.5"
+    ],
+    [
+      "Minimum tank",
+      "60 L (approx. 16 US gal; 60 cm length)"
+    ],
+    [
+      "Origin",
+      "South Asia (India, Bangladesh, Nepal)"
+    ]
+  ],
+  "short_answer": "Zebrafish (<em>Danio rerio</em>) are exceptionally hardy, active shoaling cyprinids that thrive in established aquariums of at least 60 liters (16 gallons) with ample horizontal swimming space [1][2]. They prefer cooler, well-oxygenated water between 18 and 24 °C with a neutral pH of 6.5 to 7.5 [2][3]. To prevent stress and curb mild fin-nipping behavior, keep them in groups of at least eight individuals alongside peaceful tank mates [2][4].",
+  "intro": [
+    "The zebrafish, commonly known to aquarists as the zebra danio, is one of the most resilient and widely recognized freshwater fish in the hobby [1][2]. Renowned for its distinctive horizontal blue-and-gold stripes and perpetual motion, this species has spent decades as a staple for beginners while simultaneously serving as an indispensable model organism in modern biomedical science [3][4].",
+    "Originating throughout the floodplains, slow-moving tributaries, and rice paddies of northern South Asia, these fish have evolved to tolerate substantial fluctuations in seasonal weather patterns [3][4]. Their adaptable physiology makes them tolerant of slight environmental deviations, though providing stable, well-filtered conditions is essential to support their full 3-to-5-year lifespan [1][5].",
+    "While often labeled as uncomplicated community additions, their energetic nature demands specialized tank considerations [2][3]. Zebra danios are rapid surface and midwater sprinters that need linear room to exercise their schooling instincts, meaning tank length is just as important as total water volume when designing their habitat [2]."
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "toc": "Zebrafish Overview",
+      "h2": "Zebrafish Overview",
+      "blocks": [
+        {
+          "p": "Zebrafish (<em>Danio rerio</em>) are small, slender freshwater fish native to the Indian subcontinent [1][4]. Over the last century, they have transitioned from prized ornamental additions to foundational laboratory animals for scientific inquiry into genetics, developmental biology, and toxicology [3][5]. Their transparent embryos, rapid generation cycles, and genomic similarities to humans have placed them alongside mice as premier model vertebrates [3]."
+        },
+        {
+          "p": "In home aquaria, their bullet-shaped bodies and unflagging stamina make them standout occupants in community setups [2]. Rather than resting or hovering like many characins, zebrafish spend daytime hours navigating currents, foraging at the surface, and coordinating micro-maneuvers within their shoal [3][4]. This vitality enlivens the upper third of an aquarium, making them ideal companions for bottom-dwelling species like loaches and corydoras [2]."
+        },
+        {
+          "callout": "Due to their rapid bursts of speed and surface-oriented orientation, zebrafish require an aquarium with a tightly fitting lid; startled specimens can easily launch through minor openings in tank covers [2].",
+          "variant": "warn"
+        }
+      ]
+    },
+    {
+      "id": "classification",
+      "toc": "Zebrafish Scientific Classification",
+      "h2": "Zebrafish Scientific Classification",
+      "blocks": [
+        {
+          "p": "Originally described by Scottish physician Francis Buchanan-Hamilton in 1822 as <em>Cyprinus rerio</em> from the Kosi River in northern India, the species underwent several taxonomic revisions before settling under the genus <em>Danio</em> [1][4]. In recent systematic arrangements based on molecular phylogenetics, the sub-family Danioninae was elevated to full family status as Danionidae, placing the zebrafish under order Cypriniformes alongside minnows and rasboras [1][2]."
+        },
+        {
+          "table": {
+            "head": [
+              "Taxonomic Rank",
+              "Scientific Designation"
+            ],
+            "rows": [
+              [
+                "Kingdom",
+                "Animalia"
+              ],
+              [
+                "Phylum",
+                "Chordata"
+              ],
+              [
+                "Class",
+                "Actinopterygii (Ray-finned fishes)"
+              ],
+              [
+                "Order",
+                "Cypriniformes"
+              ],
+              [
+                "Family",
+                "Danionidae (traditionally Cyprinidae)"
+              ],
+              [
+                "Genus",
+                "Danio"
+              ],
+              [
+                "Species",
+                "Danio rerio (Hamilton, 1822)"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Selective commercial breeding has yielded several captive variations, including long-finned phenotypes, albino and golden strains, and fluorescent varieties commercially marketed under the registered trademark GloFish [2][5]. Genetically, wild and domestic stocks remain compatible, exhibiting the same core biological adaptations and environmental tolerances [3][5]."
+        }
+      ]
+    },
+    {
+      "id": "habitat",
+      "toc": "Zebrafish Natural Habitat",
+      "h2": "Zebrafish Natural Habitat",
+      "blocks": [
+        {
+          "p": "The geographic distribution of <em>Danio rerio</em> spans South Asia, concentrating across the Ganges and Brahmaputra river drainages throughout northern India, Bangladesh, southern Nepal, and adjacent pockets of Pakistan and Myanmar [1][4]. Wild populations inhabit clear to turbid waters, including silted drainage ditches, seasonal agricultural floodplains, sluggish streams, and calm backwaters [3][4]."
+        },
+        {
+          "p": "Field surveys demonstrate that wild zebrafish frequent shallow margins—often less than 30 cm deep—shaded by terrestrial foliage and dense stands of submerged marginal vegetation [4]. Substrates in these waterways alternate between fine silt, mud, and smooth alluvial gravel [4]. These habitats undergo dramatic hydrological changes throughout the monsoon cycle, exposing wild populations to substantial shifts in turbidity, current velocity, and water temperature throughout the year [3][4]."
+        },
+        {
+          "p": "Replicating their natural biotope in an aquarium requires an open central swimming zone paired with vegetated perimeters [2]. Cultivated stems such as <em>Vallisneria</em>, <em>Ludwigia</em>, or broadleaf <em>Cryptocoryne</em> species recreate the sheltered shorelines they use in nature for feeding and egg dispersal [2][3]."
+        }
+      ]
+    },
+    {
+      "id": "appearance",
+      "toc": "Zebrafish Appearance & Size",
+      "h2": "Zebrafish Appearance & Size",
+      "blocks": [
+        {
+          "p": "Adult zebrafish attain a standard length of approximately 3.8 cm, with well-conditioned captive adults reaching total lengths between 4.5 and 5.0 cm [1][2]. They possess a horizontally elongated, laterally compressed, torpedo-like body profile optimized for continuous swimming against variable flow [1][3]."
+        },
+        {
+          "p": "The common name derives from five uniform, metallic dark blue to steel-grey horizontal stripes that run continuously along the body flanks, extending straight through the caudal fin and onto the anal fin [1][2]. The interstitial base color alternates between iridescent silver, soft gold, and pearlescent white [2]. A pair of minute rostral and maxillary barbels is situated near the terminal, upward-angled mouth, aiding in surface detection of prey items [1][4]."
+        },
+        {
+          "h3": "Sexual Dimorphism"
+        },
+        {
+          "p": "Distinguishing sex in mature zebrafish is straightforward upon close inspection [2][5]:"
+        },
+        {
+          "ul": [
+            "<strong>Females:</strong> Display a noticeably rounder, deeper belly profile, especially when gravid with ova [2][5]. The paler stripes between the dark blue bands lean silvery-white [2].",
+            "<strong>Males:</strong> Feature a slimmer, streamlined build and tend to develop a more vibrant, golden-yellow hue between their horizontal stripes during spawning bouts [2][5].",
+            "<strong>Fin Variations:</strong> Longfin strains exhibit elongated caudal, dorsal, and pectoral fins in both sexes, though males remain noticeably narrower across the abdominal cavity [2]."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "behavior",
+      "toc": "Zebrafish Behavior & Temperament",
+      "h2": "Zebrafish Behavior & Temperament",
+      "blocks": [
+        {
+          "p": "Zebrafish are gregarious shoaling fishes that establish complex social hierarchies [3][4]. While inherently non-aggressive toward other species, isolated individuals or pairs can exhibit neurotic behaviors, hiding continuously or harassing docile tank mates [2][3]. A cohesive shoal disperses territorial squabbling safely within their own species [2][3]."
+        },
+        {
+          "callout": "Maintain a minimum group of 8 to 10 zebrafish. Keeping fewer than six individuals frequently leads to dominant fish chasing conspecifics and nipping long-finned companions [2].",
+          "variant": "ok"
+        },
+        {
+          "h3": "Community Dynamics & Tank Mates"
+        },
+        {
+          "p": "Due to their speed and feeding voracity, zebrafish can unintentionally intimidate slow, timid fish like slow-moving gouramis or discus [2]. Avoid housing them with long-finned varieties such as show bettas or long-finned guppies, as the rapid darting motions of danios often trigger opportunistic fin-nipping [2]."
+        },
+        {
+          "p": "Excellent tank mates include active, short-finned community species that tolerate cool to warm water [2]:"
+        },
+        {
+          "ul": [
+            "Benthic species: Bronze corydoras, peppered corydoras, and kuhli loaches [2].",
+            "Midwater schooling fish: Cherry barbs, neon tetras, and white cloud mountain minnows [2].",
+            "Algae grazers: Bristlenose plecos and nerite snails [2]."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "toc": "Zebrafish Water Requirements",
+      "h2": "Zebrafish Water Requirements",
+      "blocks": [
+        {
+          "p": "Although frequently maintained at tropical temperatures, <em>Danio rerio</em> is technically a sub-tropical fish [2][3]. Prolonged maintenance at upper thermal limits (above 26 °C / 79 °F) accelerates their metabolic rate, substantially shortening their natural lifespan [3][5]. An unheated room-temperature aquarium running between 18 and 24 °C (64–75 °F) is optimal for long-term health, stamina, and fertility [2][3]."
+        },
+        {
+          "p": "Zebrafish thrive across a wide range of mineral hardness levels, adapting comfortably to soft acidic or moderately hard alkaline tap water provided sudden swings are avoided [2][5]. Regular 20% to 25% biweekly water changes keep nitrates well below toxic thresholds and replenish vital trace minerals [2][5]."
+        },
+        {
+          "table": {
+            "head": [
+              "Parameter",
+              "Recommended Range",
+              "Critical Threshold"
+            ],
+            "rows": [
+              [
+                "Water Temperature",
+                "18–24 °C (64–75 °F)",
+                "< 15 °C or > 28 °C [2][3]"
+              ],
+              [
+                "pH Value",
+                "6.5–7.5",
+                "< 6.0 or > 8.0 [2][5]"
+              ],
+              [
+                "General Hardness (GH)",
+                "5–20 dGH (90–350 ppm)",
+                "Sudden shifts > 5 dGH [2]"
+              ],
+              [
+                "Carbonate Hardness (KH)",
+                "3–10 dKH (50–180 ppm)",
+                "< 2 dKH (risk of pH crash) [5]"
+              ],
+              [
+                "Ammonia (NH3)",
+                "0.0 ppm",
+                "> 0.25 ppm toxic [5]"
+              ],
+              [
+                "Nitrite (NO2)",
+                "0.0 ppm",
+                "> 0.25 ppm toxic [5]"
+              ],
+              [
+                "Nitrate (NO3)",
+                "< 20 ppm",
+                "> 40 ppm chronic stress [5]"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "In terms of equipment, select a filter that generates modest horizontal flow and substantial gas exchange [2][5]. Zebrafish have evolved in well-aerated river systems, and a hang-on-back or internal power filter supplemented by a spray bar recreates the invigorating surface agitation they favor [2][4]."
+        }
+      ]
+    },
+    {
+      "id": "facts",
+      "toc": "Interesting Facts About Zebrafish",
+      "h2": "Interesting Facts About Zebrafish",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Heart Regeneration:</strong> Zebrafish can fully regenerate severed heart muscle within two months of ventricular injury without scar tissue, a biological feat under active study for human cardiovascular therapies [3].",
+            "<strong>First Orbital Spawners:</strong> Zebrafish were launched into orbit on the Russian space station Salyut 5 and space shuttle flights to observe the effects of microgravity on embryonic teleost development [5].",
+            "<strong>Transparent Development:</strong> Their eggs fertilize externally and maintain optical transparency during embryogenesis, allowing researchers to observe internal organ development in real time under a basic light microscope [3][5].",
+            "<strong>Circadian Sleepers:</strong> Zebrafish display consolidated periods of rest similar to mammalian sleep, showing posture changes, drooping caudal fins, and elevated arousal thresholds during darkness [3].",
+            "<strong>Genome Homology:</strong> Approximately 70% of human genes have an identifiable ortholog in the zebrafish genome, and over 80% of genes known to cause human disease are present in <em>Danio rerio</em> [3]."
+          ]
+        }
+      ]
+    }
+  ],
+  "faq_h2": "Frequently Asked Questions About Zebrafish",
+  "faq": [
+    {
+      "q": "Do zebrafish need a heater in the aquarium?",
+      "a": "In most homes kept between 18 and 24 °C (64–75 °F), zebrafish do not require an aquarium heater [2][3]. If the room experiences dramatic drops below 16 °C during winter, an adjustable submersible heater set to 20–22 °C will maintain thermal stability [2]."
+    },
+    {
+      "q": "Can zebrafish live with betta fish?",
+      "a": "Keeping zebrafish with long-finned bettas is generally discouraged [2]. The high swimming speed and occasional nipping tendencies of danios can stress slow-moving bettas, while the betta's long fins provide an irresistible target [2]."
+    },
+    {
+      "q": "What is the best diet for zebra danios?",
+      "a": "Zebrafish are micro-carnivorous omnivores that flourish on high-protein micro-granules or flakes paired with regular offerings of small live or frozen invertebrates such as daphnia, baby brine shrimp, and cyclops [2][5]."
+    },
+    {
+      "q": "Why are my zebrafish chasing each other aggressively?",
+      "a": "Chasing is standard shoaling behavior used to establish dominance hierarchies within the group [2][3]. However, if the chasing results in tattered fins or exhaustion, it usually indicates the shoal is too small (fewer than six fish) or the tank lacks sufficient horizontal swimming length [2]."
+    },
+    {
+      "q": "How often do zebrafish breed in an aquarium?",
+      "a": "Under warm morning lighting and conditioned with live foods, a healthy female zebrafish can spawn batches of 100 to 400 eggs every 2 to 3 days [3][5]. Because adults are notorious egg-scatterers that consume their own clutch, separating breeders or using marble substrates is necessary to rear fry [2][5]."
+    }
+  ],
+  "related_h2": "Related Species & Tank Mates",
+  "related": [
+    {
+      "href": "/species/pearl-danio",
+      "label": "🐟 Pearl Danio"
+    },
+    {
+      "href": "/species/celestial-pearl-danio",
+      "label": "✨ Celestial Pearl Danio"
+    },
+    {
+      "href": "/species/giant-danio",
+      "label": "🌊 Giant Danio"
+    },
+    {
+      "href": "/species/white-cloud-mountain-minnow",
+      "label": "🏔️ White Cloud Mountain Minnow"
+    },
+    {
+      "href": "/species/neon-tetra",
+      "label": "⚡ Neon Tetra"
+    },
+    {
+      "href": "/species/cherry-barb",
+      "label": "🍒 Cherry Barb"
+    }
+  ],
+  "editorial_note": "Legacy values listed an upper temperature recommendation of up to 26 °C; based on field distribution and physiological data from Spence et al. (2008) and Seriously Fish, optimal long-term captive temperatures are lower (18–24 °C) to prevent accelerated metabolic exhaustion. Additionally, taxonomic notes were added regarding the modern elevation of the family Danionidae from Cyprinidae.",
+  "references": [
+    {
+      "authors": "Froese, R., & Pauly, D. (Eds.)",
+      "title": "Danio rerio (Hamilton, 1822) Zebrafish",
+      "source": "FishBase",
+      "url": "https://www.fishbase.se/summary/Danio-rerio.html",
+      "label": "FishBase: Danio rerio"
+    },
+    {
+      "authors": "Seriously Fish",
+      "title": "Danio rerio (Zebra Danio) Species Profile",
+      "source": "Seriously Fish Knowledge Base",
+      "url": "https://www.seriouslyfish.com/species/danio-rerio/",
+      "label": "Seriously Fish: Danio rerio"
+    },
+    {
+      "authors": "Spence, R., Gerlach, G., Lawrence, C., & Smith, C.",
+      "title": "The behaviour and ecology of the zebrafish, Danio rerio",
+      "source": "Biological Reviews, 83(1), 13–34",
+      "url": "https://doi.org/10.1111/j.1469-185X.2007.00030.x",
+      "label": "Spence et al. (2008)"
+    },
+    {
+      "authors": "Engeszer, R. E., Patterson, L. B., Rao, A. A., & Parichy, D. M.",
+      "title": "Zebrafish in the wild: a review of natural history and new field observations",
+      "source": "Zebrafish, 4(1), 21–40",
+      "url": "https://doi.org/10.1089/zeb.2006.9997",
+      "label": "Engeszer et al. (2007)"
+    },
+    {
+      "authors": "Lawrence, C.",
+      "title": "The husbandry of zebrafish (Danio rerio): A review",
+      "source": "Aquaculture, 269(1–4), 1–20",
+      "url": "https://doi.org/10.1016/j.aquaculture.2007.04.077",
+      "label": "Lawrence (2007)"
+    }
+  ],
+  "title": "Zebrafish Care Guide: Tank Size, Diet, and Lifespan",
+  "description": "Learn how to care for Zebrafish (Danio rerio) with practical guidance on tank size, water parameters, diet, lifespan, and peaceful shoaling compatibility.",
+  "h1": "Zebrafish",
+  "tag": "🌿 Freshwater · South Asia",
+  "photo": {
+    "src": "/assets/encyclopedia/real/zebra-danio-wikimedia-real.jpg",
+    "alt": "Zebrafish (Danio rerio) in aquarium",
+    "width": 1280,
+    "height": 340,
+    "caption": ""
+  }
+}

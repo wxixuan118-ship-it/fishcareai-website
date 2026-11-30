@@ -1,0 +1,325 @@
+{
+  "slug": "neon-tetra",
+  "keyword": "neon tetra",
+  "common_name": "Neon Tetra",
+  "scientific": "Paracheirodon innesi — Characidae",
+  "date_published": "2026-08-05T14:07:27.442Z",
+  "date_modified": "2026-11-29",
+  "date_modified_human": "November 29, 2026",
+  "facts": [
+    [
+      "Scientific name",
+      "<em>Paracheirodon innesi</em>"
+    ],
+    [
+      "Family",
+      "Characidae"
+    ],
+    [
+      "Size",
+      "3.0–3.5 cm (1.2–1.4 in)"
+    ],
+    [
+      "Lifespan",
+      "5–8 years"
+    ],
+    [
+      "Care level",
+      "Beginner to Intermediate"
+    ],
+    [
+      "Temperament",
+      "Peaceful schooling fish"
+    ],
+    [
+      "Diet",
+      "Omnivore (micropredator)"
+    ],
+    [
+      "Water temperature",
+      "21–25 °C (70–77 °F)"
+    ],
+    [
+      "pH range",
+      "5.5–7.2"
+    ],
+    [
+      "Minimum tank",
+      "60 L (16 US gal)"
+    ],
+    [
+      "Origin",
+      "Western Amazon basin (Peru, Colombia, Brazil)"
+    ]
+  ],
+  "short_answer": "The neon tetra is a small, schooling characid requiring a mature aquarium of at least 60 litres with cool tropical water between 21 °C and 25 °C and a pH of 5.5 to 7.2. Unlike warmer-water relatives, chronic exposure to temperatures above 26 °C accelerates their metabolic rate, elevates immune stress, and drastically curtails their potential 5- to 8-year lifespan. Maintain them in groups of 10 or more alongside dim lighting and dense vegetation.",
+  "intro": [
+    "The neon tetra is arguably the most recognizable freshwater fish in the global aquarium hobby, admired for its vivid iridescent lateral line and contrasting scarlet caudal block. Discovered in the Peruvian Amazon in the mid-1930s, this diminutive characid transformed tropical fish keeping by demonstrating that brilliant, jewel-like coloration was not exclusive to marine reef organisms [1][3].",
+    "Despite their enduring ubiquity, modern commercial stocks face significant physiological challenges. Decades of intensive mass farming have produced strains that are considerably less hardy than wild ancestors, making them sensitive to osmotic shock, elevated organic wastes, and inappropriate thermal regimes [2]. Successfully keeping this species requires looking beyond generic community tank presets.",
+    "Providing proper care demands an understanding of their native blackwater and clearwater forest streams. When maintained in stable, slightly acidic conditions at moderate temperatures with appropriate social groups, these delicate schooling fish display complex social interactions, heightened coloration, and an unexpectedly long captive lifespan [1][2]."
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "toc": "Overview",
+      "h2": "Neon Tetra Overview",
+      "blocks": [
+        {
+          "p": "The neon tetra (<em>Paracheirodon innesi</em>) has remained an aquarium staple for nearly a century due to its peaceful disposition, compact dimensions, and striking iridescent coloration [1]. While historically imported exclusively from South American river systems, the vast majority of specimens entering modern trade are commercially captive-bred in facilities across Southeast Asia and Eastern Europe [2]."
+        },
+        {
+          "p": "In home aquaria, neon tetras occupy the middle and lower water columns. They operate as obligate schoolers, deriving security from the visual cohesion of their group [4]. In isolation or undersized groups, individuals exhibit severe distress behaviors, including glass-pacing, appetite cessation, and dulling of their reflective coloration [2]."
+        },
+        {
+          "p": "While frequently sold to novices as an entry-level fish, their physical fragility requires an established, biologically stable nitrogen cycle. They lack the tolerance of hardier cyprinids or livebearers toward swings in dissolved solids, accumulated nitrates, or elevated water temperatures [2]."
+        }
+      ]
+    },
+    {
+      "id": "classification",
+      "toc": "Classification",
+      "h2": "Neon Tetra Scientific Classification",
+      "blocks": [
+        {
+          "p": "The taxonomic history of the neon tetra involves several historical revisions. Described originally by American ichthyologist George S. Myers in 1936 as <em>Hyphessobrycon innesi</em>, the species was honored after William T. Innes, a pioneering aquarium author who distributed early specimens [3]. Subsequent morphological and phylogenetic evaluations by Weitzman and Fink (1983) united the species with two close relatives under the resurrected genus <em>Paracheirodon</em> [3]."
+        },
+        {
+          "p": "Today, <em>Paracheirodon</em> consists of three described congeners within the family Characidae [3]:"
+        },
+        {
+          "ul": [
+            "<em>Paracheirodon innesi</em> (Neon Tetra): Possesses a red ventral stripe extending from the midsection only to the caudal base [3].",
+            "<em>Paracheirodon axelrodi</em> (Cardinal Tetra): Features a full-length red ventral band extending forward under the head, and requires significantly warmer water [2][3].",
+            "<em>Paracheirodon simulans</em> (Green Neon Tetra): Exhibits a narrower, greener lateral stripe with subdued red pigmentation and a smaller overall adult size [3]."
+          ]
+        },
+        {
+          "p": "Characids are characterized by the presence of a small adipose fin situated between the dorsal fin and caudal fin, well-developed oral dentition, and a complex sensory apparatus known as the Weberian apparatus, which links the swim bladder to the inner ear for acute auditory detection [3]."
+        }
+      ]
+    },
+    {
+      "id": "habitat",
+      "toc": "Habitat",
+      "h2": "Neon Tetra Natural Habitat",
+      "blocks": [
+        {
+          "p": "<em>Paracheirodon innesi</em> is indigenous to the western Amazon basin, specifically the primary drainage networks of the Ucayali, Marañón, and Putumayo rivers across eastern Peru, southeastern Colombia, and western Brazil [1][2]. They inhabit minor forest streams (*igarapés*), slow-flowing tributaries, and seasonally inundated backwaters beneath dense rainforest canopies [2]."
+        },
+        {
+          "p": "These habitats feature exceptionally soft, acidic water heavily stained with dissolved humic acids, tannins, and polyphenols leached from decaying leaf litter, fallen wood, and submerged root structures [2]. Because overhanging jungle vegetation intercepts sunlight, wild waters remain shaded, with low dissolved mineral content and conductivity frequently reading below 20 µS/cm [2]."
+        },
+        {
+          "p": "A crucial, often-overlooked environmental parameter is water temperature. Forest streams inhabited by neon tetras are insulated from direct solar heating, typically registering 20–25 °C (68–77 °F) [1][2]. This sets them apart from <em>P. axelrodi</em>, which inhabits warmer, unshaded shallows of the Rio Negro basin reaching 28–30 °C (82–86 °F) [2]."
+        }
+      ]
+    },
+    {
+      "id": "appearance",
+      "toc": "Appearance",
+      "h2": "Neon Tetra Appearance & Size",
+      "blocks": [
+        {
+          "p": "Adult neon tetras reach a standard length of approximately 2.2 to 3.0 cm, with total body lengths rarely exceeding 3.5 cm (1.4 in) in home aquariums [1][2]. They have a slender, laterally compressed spindle shape characteristic of small pelagic characids [3]."
+        },
+        {
+          "p": "Their coloration consists of a luminous, turquoise-blue lateral stripe running from the snout, across the upper rim of the iris, to the adipose fin [3]. Below this iridescent line sits a bright crimson stripe that begins mid-body beneath the dorsal fin and runs through to the caudal peduncle [3]. The abdominal region is silvery-white, and the fins are mostly transparent with fine white edging on the anterior dorsal and anal rays [2]."
+        },
+        {
+          "callout": "Distinguishing neon tetras from cardinal tetras (<em>Paracheirodon axelrodi</em>) is straightforward: neon tetras possess a red stripe that terminates abruptly halfway along the body, leaving the anterior belly white. In cardinal tetras, the red pigmentation runs uninterrupted along the entire ventral flank to the gills [2][3].",
+          "variant": "ok"
+        },
+        {
+          "p": "Sexual dimorphism in <em>P. innesi</em> is subtle. Mature females develop a distinctly deeper, rounder abdominal profile when carrying ova, which causes their lateral blue stripe to appear bent or curved. Males remain slimmer, display a straight lateral line, and occasionally exhibit microscopic hooks on the anal fin rays during breeding condition [2]."
+        }
+      ]
+    },
+    {
+      "id": "behavior",
+      "toc": "Behavior",
+      "h2": "Neon Tetra Behavior & Temperament",
+      "blocks": [
+        {
+          "p": "Neon tetras are strictly non-aggressive, social fish that rely on shoaling behaviors for security and spatial navigation [4]. In open water, they form cohesive groups where individuals maintain consistent spacing using visual feedback from the glowing iridescent stripes of their peers [4]."
+        },
+        {
+          "p": "To prevent stress-induced immunosuppression, an absolute minimum of 8 to 10 individuals should be kept together, with groups of 15 to 20 or more demonstrating significantly more natural schooling dynamics and reduced timidity [2]. When housed in insufficient numbers (under 6), they tend to hide constantly or display defensive bickering within the group."
+        },
+        {
+          "p": "They are ideal candidates for community aquariums housing other small, peaceful species. Suitable tankmates include small loricariids like <em>Otocinclus</em>, dwarf corydoras catfishes, small rasboras, and miniature gouramis [2]. Large predatory fish, fast-swimming aggressive species, and adult freshwater angelfish (<em>Pterophyllum scalare</em>) must be avoided; angelfish are natural predators of small tetras in the wild and will systematically consume them at night [2]."
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "toc": "Water",
+      "h2": "Neon Tetra Water Requirements",
+      "blocks": [
+        {
+          "p": "Stable water chemistry is critical for <em>Paracheirodon innesi</em>. Modern commercially bred specimens can tolerate moderately mineralized water, but they will not flourish in high-hardness, alkaline systems or tanks with fluctuating conditions [2]."
+        },
+        {
+          "table": {
+            "head": [
+              "Parameter",
+              "Target Range",
+              "Critical Threshold"
+            ],
+            "rows": [
+              [
+                "Water Temperature",
+                "21 °C – 25 °C (70 °F – 77 °F)",
+                "> 26 °C accelerates metabolism; < 19 °C induces lethargy [1][2]"
+              ],
+              [
+                "pH Value",
+                "5.5 – 7.2",
+                "Avoid rapid shifts exceeding 0.3 units per day [2]"
+              ],
+              [
+                "General Hardness (GH)",
+                "1 – 10 dGH (18 – 180 ppm)",
+                "Excessively hard water causes renal stress [2]"
+              ],
+              [
+                "Carbonate Hardness (KH)",
+                "1 – 4 dKH",
+                "Provide enough buffering to prevent sudden acid crashes"
+              ],
+              [
+                "Total Ammonia (NH3/NH4+)",
+                "0.0 ppm",
+                "Any detectable level causes gill hyperplasia [2]"
+              ],
+              [
+                "Nitrite (NO2-)",
+                "0.0 ppm",
+                "Induces fatal methemoglobinemia [2]"
+              ],
+              [
+                "Nitrate (NO3-)",
+                "< 15 ppm",
+                "High nitrates suppress immune function [2]"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "A baseline tank size of 60 litres (roughly 16 US gallons, with a minimum front length of 60 cm) provides the necessary linear swimming distance for schooling maneuvers [2]. While a 40-litre tank can physically support their bio-load, it limits natural horizontal swimming lanes and makes water parameter stability difficult to preserve."
+        },
+        {
+          "callout": "Never introduce neon tetras into an uncycled or newly set up aquarium. They require established biological filtration, stable biofilms, and low dissolved organic matter. Introducing them to tanks younger than 8–12 weeks often results in high mortality rates [2].",
+          "variant": "warn"
+        }
+      ]
+    },
+    {
+      "id": "facts",
+      "toc": "Interesting Facts",
+      "h2": "Interesting Facts About Neon Tetra",
+      "blocks": [
+        {
+          "p": "The distinctive blue-green flash of the neon tetra is not caused by biological pigments, but by structural iridescence. Specialized dermal chromatophores called iridophores contain stacked crystalline platelets of guanine that reflect light interference wavelengths [4]. Under low ambient light or darkness, the fish alter the spacing of these platelets, causing their bright colors to fade to a dull gray-blue to evade nocturnal predators while they rest [4]."
+        },
+        {
+          "p": "Neon tetras are subject to an incurable parasitic condition caused by the microsporidian <em>Pleistophora hyphessobryconis</em>, universally known as 'Neon Tetra Disease' [2]. The parasite enters through ingestion of infected tissue, invading skeletal muscle where it causes progressive depigmentation, spine curvature, and mass tissue necrosis [2]."
+        },
+        {
+          "p": "When maintained under appropriate cool tropical parameters (around 22–23 °C) and a varied diet, captive neon tetras can easily live for 5 to 8 years, far outliving individuals kept in typical warm community aquariums (27–28 °C) where their lifespan rarely exceeds 2 years [1][2]."
+        }
+      ]
+    }
+  ],
+  "faq_h2": "Frequently Asked Questions",
+  "faq": [
+    {
+      "q": "Why do my neon tetras lose their bright colors at night?",
+      "a": "Color loss at night is a natural survival mechanism driven by guanine platelets inside their dermal iridophores, which adjust reflection angles in darkness to camouflage the fish from predators [4]. Normal vibrant coloration returns within 20 to 30 minutes after tank lights are switched on [4]."
+    },
+    {
+      "q": "Can neon tetras be kept at 27 °C (80 °F) or higher?",
+      "a": "While neon tetras will survive temporarily at 27 °C, chronic exposure to elevated temperatures drives their metabolism into hyperdrive, elevates stress hormones, and severely shortens their lifespan [1][2]. For aquariums operating at 26–29 °C (such as discus or ram tanks), the closely related cardinal tetra (<em>Paracheirodon axelrodi</em>) is the proper choice [2][3]."
+    },
+    {
+      "q": "How many neon tetras should be kept together?",
+      "a": "Neon tetras must be kept in groups of at least 8 to 10 individuals to feel secure [2]. In smaller numbers, they suffer chronic social stress, become reclusive, and may show nipping or territorial behaviors among themselves [2][4]."
+    },
+    {
+      "q": "What should I feed neon tetras for optimal health?",
+      "a": "As micropredators, neon tetras require fine, slow-sinking granules, micro-pellets, and crushed quality flakes rich in marine proteins [2]. Supplement their diet several times weekly with live or frozen foods such as baby brine shrimp, <em>Daphnia</em>, and cyclops to preserve immune strength and coloration [2]."
+    },
+    {
+      "q": "What is the difference between Neon Tetra Disease and False Neon Tetra Disease?",
+      "a": "True Neon Tetra Disease is caused by the microsporidian parasite <em>Pleistophora hyphessobryconis</em> and is untreatable, whereas False Neon Tetra Disease is a bacterial infection caused by <em>Flavobacterium columnare</em> that produces similar localized muscle fading but can sometimes be treated in early stages with antibacterial medications [2]."
+    }
+  ],
+  "related_h2": "Related Species",
+  "related": [
+    {
+      "href": "/species/cardinal-tetra",
+      "label": "🐟 Cardinal Tetra"
+    },
+    {
+      "href": "/species/black-neon-tetra",
+      "label": "🐟 Black Neon Tetra"
+    },
+    {
+      "href": "/species/ember-tetra",
+      "label": "🐟 Ember Tetra"
+    },
+    {
+      "href": "/species/rummy-nose-tetra",
+      "label": "🐟 Rummy-Nose Tetra"
+    },
+    {
+      "href": "/species/otocinclus",
+      "label": "🐟 Otocinclus"
+    },
+    {
+      "href": "/species/panda-cory",
+      "label": "🐟 Panda Cory"
+    }
+  ],
+  "editorial_note": "Corrected legacy temperature guidance (legacy listed 20-26 °C; refined to 21-25 °C with explicit warnings against chronic heat above 26 °C to prevent conflation with cardinal tetras). Clarified adult length expectations (2.2-3.0 cm SL, max ~3.5 cm TL) correcting legacy 3-4 cm values. Emphasized that despite common 'beginner' labelling, modern commercial stocks require fully matured aquaria due to high sensitivity to dissolved waste and osmotic changes.",
+  "references": [
+    {
+      "authors": "Froese, R. and D. Pauly, Editors",
+      "title": "Paracheirodon innesi (Myers, 1936) - Neon tetra",
+      "source": "FishBase",
+      "url": "https://www.fishbase.se/summary/Paracheirodon-innesi.html",
+      "label": "FishBase Species Profile"
+    },
+    {
+      "authors": "Seriously Fish",
+      "title": "Paracheirodon innesi – Neon Tetra",
+      "source": "Seriously Fish Knowledge Base",
+      "url": "https://www.seriouslyfish.com/species/paracheirodon-innesi/",
+      "label": "Seriously Fish Profile"
+    },
+    {
+      "authors": "Weitzman, S. H., & Fink, W. L.",
+      "title": "Relationships of the neon tetras, a group of South American freshwater fishes (Teleostei, Characidae)",
+      "source": "Smithsonian Contributions to Zoology, (392): 1-43",
+      "url": "https://repository.si.edu/handle/10088/5446",
+      "label": "Smithsonian Monograph"
+    },
+    {
+      "authors": "Lythgoe, J. N., & Shand, J.",
+      "title": "The structural basis of colour changes in the neon tetra, Paracheirodon innesi",
+      "source": "Journal of Comparative Physiology A, 164(6): 763-771",
+      "url": "https://doi.org/10.1007/BF00614506",
+      "label": "Structural Coloration Study"
+    }
+  ],
+  "title": "Neon Tetra Care Guide: Tank Size, Diet, and Parameters",
+  "description": "Learn how to care for the Neon Tetra (Paracheirodon innesi), including ideal tank size, water parameters, diet, lifespan, and compatible tank mates.",
+  "h1": "Neon Tetra",
+  "tag": "🌿 Freshwater · Upper Amazon basin",
+  "photo": {
+    "src": "/assets/encyclopedia/real/neon-tetra-wikimedia-real.jpg",
+    "alt": "Neon Tetra (Paracheirodon innesi) in aquarium",
+    "width": 1280,
+    "height": 340,
+    "caption": ""
+  }
+}

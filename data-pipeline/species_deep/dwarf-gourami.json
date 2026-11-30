@@ -1,0 +1,382 @@
+{
+  "slug": "dwarf-gourami",
+  "keyword": "dwarf gourami",
+  "common_name": "Dwarf Gourami",
+  "scientific": "Trichogaster lalius — Osphronemidae",
+  "date_published": "2026-08-05T14:07:27.442Z",
+  "date_modified": "2026-11-29",
+  "date_modified_human": "November 29, 2026",
+  "facts": [
+    [
+      "Scientific name",
+      "<em>Trichogaster lalius</em>"
+    ],
+    [
+      "Family",
+      "Osphronemidae"
+    ],
+    [
+      "Size",
+      "5.0–7.5 cm (2.0–3.0 in)"
+    ],
+    [
+      "Lifespan",
+      "3–5 years"
+    ],
+    [
+      "Care level",
+      "Moderate"
+    ],
+    [
+      "Temperament",
+      "Peaceful; territorial conspecific males"
+    ],
+    [
+      "Diet",
+      "Omnivore"
+    ],
+    [
+      "Water temperature",
+      "22–27 °C (72–81 °F)"
+    ],
+    [
+      "pH range",
+      "6.0–7.5"
+    ],
+    [
+      "Minimum tank",
+      "60 L (15–20 gal)"
+    ],
+    [
+      "Origin",
+      "Pakistan, India, Bangladesh"
+    ]
+  ],
+  "short_answer": "Dwarf gouramis require well-filtered, mature aquariums with low surface water agitation, dense live vegetation, and stable parameters between 22–27 °C (72–81 °F) with a pH of 6.0–7.5 [1][2]. While historically labelled an entry-level fish, widespread susceptibility to Dwarf Gourami Iridovirus (DGIV) and sensitivity to organic waste elevate their practical care level to moderate [4]. Feed a varied omnivorous diet and keep either a single specimen, a confirmed bonded pair, or one male with multiple females.",
+  "intro": [
+    "The dwarf gourami (<em>Trichogaster lalius</em>) is one of the most recognizable labyrinth fishes in the home aquarium hobby, admired for its compact oval body, iridescent turquoise banding, and tactile pelvic fins [1][2]. First described by Francis Buchanan-Hamilton in 1822 from the Ganges River basin, this species has illuminated community tanks for over a century [1][3].",
+    "Belonging to the family Osphronemidae, these fish possess an auxiliary labyrinth organ that allows them to extract gaseous oxygen directly from atmospheric air [2]. This physiological adaptation enables them to colonize sluggish, oxygen-depleted backwaters, rice paddies, and weed-choked ponds across South Asia [1][3].",
+    "Although traditional literature frequently categorizes them as effortless beginner species, modern commercial breeding has made them vulnerable to systemic health disorders, particularly Dwarf Gourami Iridovirus [4]. Thriving specimens require meticulously clean water, low surface flow, dim lighting, and ample floating cover [2]."
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "toc": "Overview",
+      "h2": "Dwarf Gourami Overview",
+      "blocks": [
+        {
+          "p": "The dwarf gourami is a diurnal, benthopelagic anabantoid that occupies the upper and middle strata of freshwater biotopes [1][2]. In domestic setups, it serves as an ornamental focal point due to its deliberate swimming style, inquisitive demeanor, and vivid coloration [2]."
+        },
+        {
+          "p": "While wild specimens exhibit alternate vertical bands of scarlet and metallic cyan, commercial selective breeding has yielded striking color strains, including Powder Blue, Flame, and Neon variants [2]. Unlike larger gouramis, this species rarely exceeds 7.5 cm in total length, making it suitable for moderate desktop and mid-sized community aquariums [1][2]."
+        },
+        {
+          "callout": "Due to pervasive viral vulnerabilities in farm-raised livestock—notably Dwarf Gourami Iridovirus (DGIV)—purchasing only active, unblemished specimens from reputable sources and quarantining them for at least 4 weeks is strongly recommended [4].",
+          "variant": "warn"
+        }
+      ]
+    },
+    {
+      "id": "classification",
+      "toc": "Classification",
+      "h2": "Dwarf Gourami Scientific Classification",
+      "blocks": [
+        {
+          "p": "The dwarf gourami has undergone significant taxonomic reassessment over the past two centuries [1][2]. Originally designated <em>Trichopodus lalius</em> by Francis Buchanan-Hamilton in 1822, it was subsequently moved to the genus <em>Colisa</em> Cuvier, 1831, where it remained in popular aquarium literature for decades as <em>Colisa lalia</em> [1][2]."
+        },
+        {
+          "p": "Following comprehensive phylogenetic reviews of the family Osphronemidae by ichthyologists Jörg Töpfer and Ingo Schindler in 2009, the genus <em>Colisa</em> was formally synonymized with <em>Trichogaster</em> Bloch & Schneider, 1801 [2]. As a result, <em>Trichogaster lalius</em> is now the recognized valid scientific binomen, while larger species like the Pearl Gourami were transferred to <em>Trichopodus</em> [1][2]."
+        },
+        {
+          "table": {
+            "head": [
+              "Taxonomic Rank",
+              "Scientific Designation"
+            ],
+            "rows": [
+              [
+                "Kingdom",
+                "Animalia"
+              ],
+              [
+                "Phylum",
+                "Chordata"
+              ],
+              [
+                "Class",
+                "Actinopterygii (Ray-finned fishes)"
+              ],
+              [
+                "Order",
+                "Anabantiformes"
+              ],
+              [
+                "Family",
+                "Osphronemidae"
+              ],
+              [
+                "Subfamily",
+                "Luciocephalinae"
+              ],
+              [
+                "Genus",
+                "<em>Trichogaster</em>"
+              ],
+              [
+                "Species",
+                "<em>Trichogaster lalius</em> (Hamilton, 1822)"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "habitat",
+      "toc": "Natural Habitat",
+      "h2": "Dwarf Gourami Natural Habitat",
+      "blocks": [
+        {
+          "p": "<em>Trichogaster lalius</em> is indigenous to South Asia, with verified distributions throughout the lowland river drainages of Pakistan, northern India, Bangladesh, and southern Nepal [1][3]. It is most prevalent throughout the Indus, Ganges, and Brahmaputra river basins [1][3]."
+        },
+        {
+          "p": "The wild habitats of the dwarf gourami are characterized by shallow, slow-moving or completely lentic water bodies, including oxbow lakes, floodplain pools, marshes, sluggish irrigation ditches, and agricultural rice paddies [1][2][3]. These waterways typically feature thick canopies of emergent and submerged vegetation alongside heavy surface mats of duckweed (<em>Lemna</em>), water hyacinth (<em>Eichhornia</em>), and ferns [2][3]."
+        },
+        {
+          "p": "Such biotopes often undergo seasonal temperature fluctuations and marked changes in water volume between the dry winter months and the summer monsoon [3]. Under intense summer heat, submerged plant decay depletes dissolved oxygen levels; here, the gourami's labyrinth organ provides a critical survival advantage by allowing the fish to gulp atmospheric air [1][2]."
+        }
+      ]
+    },
+    {
+      "id": "appearance",
+      "toc": "Appearance & Size",
+      "h2": "Dwarf Gourami Appearance & Size",
+      "blocks": [
+        {
+          "p": "The dwarf gourami possesses a laterally compressed, compact, oval body with long dorsal and anal fins extending close to the rounded caudal fin [1][2]. The modified pelvic fins are reduced to slender, elongate, thread-like filaments packed with sensory cells that the fish uses to touch and taste its physical surroundings [2]."
+        },
+        {
+          "h3": "Sexual Dimorphism"
+        },
+        {
+          "p": "Sexual dimorphism in wild-type <em>Trichogaster lalius</em> is conspicuous [2]. Adult males feature brilliant diagonal stripes of bright scarlet-red alternating with iridescent sky-blue across the flank, accented by turquoise unpaired fins spotted with red [2]. The rear edge of the male's dorsal fin is sharply pointed [2]."
+        },
+        {
+          "p": "Females are comparatively subdued, displaying a silvery-olive ground coloration with faint, dusky greyish-blue barring and a rounded dorsal fin terminus [2]. Females also remain somewhat smaller and develop a plumper abdominal profile when conditioned with eggs [2]."
+        },
+        {
+          "h3": "Common Captive Color Morphs"
+        },
+        {
+          "ul": [
+            "<strong>Flame Gourami:</strong> Bred to exhibit a solid, brilliant fiery-red body with turquoise coloring restricted primarily to the dorsal fin [2].",
+            "<strong>Powder Blue Gourami:</strong> Exhibits solid sky-blue or neon-cyan flanks with minimal red vertical striations [2].",
+            "<strong>Cobalt / Neon Blue Gourami:</strong> Features hyper-reflective, intense cyan coloration with faint darker banding [2]."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "behavior",
+      "toc": "Behavior & Temperament",
+      "h2": "Dwarf Gourami Behavior & Temperament",
+      "blocks": [
+        {
+          "p": "Dwarf gouramis are typically gentle and deliberate community inhabitants, but their peaceful reputation has caveats [2]. While indifferent toward unrelated species, males display pronounced territorial aggression toward other males of their own kind and fishes with similar silhouettes or vibrant hues [2]."
+        },
+        {
+          "h3": "Social Dynamics & Stocking"
+        },
+        {
+          "p": "In tanks smaller than 120 cm (4 ft) in length, housing multiple males almost inevitably results in chronic harassment, fin-nipping, and exhaustion of the subordinate fish [2]. Best stocking practices involve keeping a solitary male, a confirmed compatible male-female pair, or a single male alongside two or three females in heavily planted layouts [2]."
+        },
+        {
+          "h3": "Compatible Tank Mates"
+        },
+        {
+          "p": "Ideal companions include calm, non-fin-nipping schoolers that prefer soft to moderate water [2]. Avoid boisterous barbs, fin-nippers, or aggressive cichlids that stress gouramis or tear their delicate pelvic filaments [2]."
+        },
+        {
+          "ul": [
+            "<strong>Peaceful Cyprinids:</strong> <a href=\"/species/harlequin-rasbora\">Harlequin Rasbora</a>, Lambchop Rasbora, and small danios [2].",
+            "<strong>Gentle Tetras:</strong> <a href=\"/species/neon-tetra\">Neon Tetra</a>, Cardinal Tetra, and Ember Tetra [2].",
+            "<strong>Benthic Dwellers:</strong> <a href=\"/species/kuhli-loach\">Kuhli Loach</a>, Otocinclus, and peaceful Corydoras catfish [2].",
+            "<strong>Incompatible Species:</strong> Tiger Barbs, Serpae Tetras, Betta splendens, and large cichlids [2]."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "toc": "Water Requirements",
+      "h2": "Dwarf Gourami Water Requirements",
+      "blocks": [
+        {
+          "p": "Providing appropriate environmental conditions is critical to prevent opportunistic bacterial infections and minimize physiological stress [2][4]. Dwarf gouramis suffer in uncycled or turbulent aquariums [2]."
+        },
+        {
+          "table": {
+            "head": [
+              "Parameter",
+              "Target Range",
+              "Monitoring & Management Notes"
+            ],
+            "rows": [
+              [
+                "Water Temperature",
+                "22–27 °C (72–81 °F)",
+                "Maintain steady with an adjustable heater; avoid rapid chilling [2]."
+              ],
+              [
+                "pH Value",
+                "6.0–7.5",
+                "Slightly acidic to neutral conditions support optimal immune health [1][2]."
+              ],
+              [
+                "General Hardness (GH)",
+                "2–15 dGH (36–268 ppm)",
+                "Soft to moderately hard water replicates natural sub-Himalayan plains [2]."
+              ],
+              [
+                "Carbonate Hardness (KH)",
+                "2–8 dKH",
+                "Buffers against sudden acidic pH crashes."
+              ],
+              [
+                "Ammonia (NH3)",
+                "0.0 ppm",
+                "Labyrinth fishes are vulnerable to respiratory tissue damage."
+              ],
+              [
+                "Nitrite (NO2)",
+                "0.0 ppm",
+                "Extremely toxic; impairs hemoglobin and oxygen uptake."
+              ],
+              [
+                "Nitrate (NO3)",
+                "< 15 ppm",
+                "Perform weekly 20–25% partial water changes [2]."
+              ],
+              [
+                "Water Flow",
+                "Gentle / Baffled",
+                "Use spray bars or sponge filters; surface turbulence breaks bubble nests [2]."
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Because these fish frequently breathe from the water surface, maintaining a pocket of warm, humid air between the water's surface and the aquarium lid is essential [2]. Chilled or dry ambient air can induce inflammation or shock to the delicate labyrinth organ [2]."
+        }
+      ]
+    },
+    {
+      "id": "facts",
+      "toc": "Interesting Facts",
+      "h2": "Interesting Facts About Dwarf Gourami",
+      "blocks": [
+        {
+          "ol": [
+            "<strong>Atmospheric Air Breathers:</strong> Like all anabantoids, the dwarf gourami possesses an intricate vascularized labyrinth organ derived from the first epibranchial bone, enabling it to breathe atmospheric air in oxygen-poor waters [1][2].",
+            "<strong>Master Bubble Nest Builders:</strong> During courtship, the male builds an elaborate floating nest at the surface using bubbles coated with buccal mucus, weaving in bits of live plant debris, riccia, or algae to stabilize the construction [1][2].",
+            "<strong>Precision Water Jet Hunters:</strong> Observations in both wild and laboratory settings indicate that dwarf gouramis can squirt drops of water at terrestrial insects perched on overhanging leaves to knock them into the water, a hunting strategy akin to archerfish [1][2].",
+            "<strong>Pelvic 'Feelers' as Taste Organs:</strong> The specialized filiform pelvic fins are loaded with chemical and tactile receptors, allowing the fish to forage through muddy substrate and navigate murky, vegetation-choked waters with ease [2].",
+            "<strong>Dwarf Gourami Iridovirus Threat:</strong> Commercial intensive aquaculture in Southeast Asia has led to an international outbreak of DGIV (an infectious megalocytivirus), which causes lethargy, abdominal distention, and mortality in up to 20% or more of commercially exported dwarf gouramis [4]."
+          ]
+        }
+      ]
+    }
+  ],
+  "faq_h2": "Frequently Asked Questions",
+  "faq": [
+    {
+      "q": "What tank size is required for a single dwarf gourami?",
+      "a": "A single dwarf gourami can be housed in a mature 45–60 liter (10–15 gallon) aquarium, but a 75-liter (20-gallon) tank measuring 60 cm long is strongly recommended to maintain stable parameters and provide adequate swimming territory [1][2]."
+    },
+    {
+      "q": "Can two male dwarf gouramis be kept together?",
+      "a": "Keeping multiple males together in tanks under 150 liters (40 gallons) is not recommended, as dominant males aggressively harass weaker conspecifics over feeding and nesting territories [2]."
+    },
+    {
+      "q": "What is Dwarf Gourami Disease (DGIV)?",
+      "a": "Dwarf Gourami Disease is caused by Dwarf Gourami Iridovirus (DGIV), a lethal megalocytivirus widespread in mass-bred livestock that causes lethargy, color loss, ascites (dropsy), and internal organ necrosis, with no known cure [4]."
+    },
+    {
+      "q": "What should I feed dwarf gouramis?",
+      "a": "They are omnivores that thrive on high-grade micro-pellets and flakes balanced with live or frozen daphnia, cyclops, artemia, and mosquito larvae, along with vegetable-based spirulina foods [1][2]."
+    },
+    {
+      "q": "Do dwarf gouramis need an air pump or bubbler?",
+      "a": "No; in fact, heavy surface bubbling and strong currents should be avoided because dwarf gouramis prefer calm water and must reach the surface easily to breathe atmospheric air [2]."
+    }
+  ],
+  "related_h2": "Related Species",
+  "related": [
+    {
+      "href": "/species/honey-gourami",
+      "label": "🍯 Honey Gourami"
+    },
+    {
+      "href": "/species/pearl-gourami",
+      "label": "✨ Pearl Gourami"
+    },
+    {
+      "href": "/species/sparkling-gourami",
+      "label": "❇️ Sparkling Gourami"
+    },
+    {
+      "href": "/species/harlequin-rasbora",
+      "label": "🐟 Harlequin Rasbora"
+    },
+    {
+      "href": "/species/neon-tetra",
+      "label": "🔹 Neon Tetra"
+    },
+    {
+      "href": "/species/kuhli-loach",
+      "label": "🐍 Kuhli Loach"
+    }
+  ],
+  "editorial_note": "Legacy values listed the care level as 'Beginner' and temperature up to 28 °C with broad generalities. Modern literature reflects that while basic husbandry is straightforward, high vulnerability to Dwarf Gourami Iridovirus (DGIV) and sensitivity to deteriorating water quality elevate this fish to 'Moderate' care. Temperature range has been adjusted to 22–27 °C (72–81 °F) in line with native sub-Himalayan seasonal ranges and standard reference data from Seriously Fish and FishBase.",
+  "references": [
+    {
+      "authors": "Froese, R. and D. Pauly. Editors.",
+      "title": "Trichogaster lalius (Hamilton, 1822) Dwarf gourami",
+      "source": "FishBase",
+      "url": "https://www.fishbase.se/summary/Trichogaster-lalius.html",
+      "label": "FishBase Profile"
+    },
+    {
+      "authors": "Seriously Fish",
+      "title": "Trichogaster lalius – Dwarf Gourami (Colisa lalia)",
+      "source": "Seriously Fish Species Database",
+      "url": "https://www.seriouslyfish.com/species/trichogaster-lalius/",
+      "label": "Seriously Fish"
+    },
+    {
+      "authors": "Vishwanath, W.",
+      "title": "Trichogaster lalius: The IUCN Red List of Threatened Species 2010",
+      "source": "IUCN Red List of Threatened Species",
+      "url": "https://www.iucnredlist.org/species/166445/60588661",
+      "label": "IUCN Red List"
+    },
+    {
+      "authors": "Go, J., Lancaster, M., Deece, K., Dhungyel, O., & Whittington, R.",
+      "title": "The epidemic of iridovirus in dwarf gourami (Colisa lalia) from Australian ornamental fish farms",
+      "source": "Journal of Fish Diseases, 29(12), 701-709",
+      "url": "https://doi.org/10.1111/j.1365-2761.2006.00768.x",
+      "label": "Journal of Fish Diseases (DGIV Study)"
+    }
+  ],
+  "title": "Dwarf Gourami Care Guide: Tank Size, Diet, and Lifespan",
+  "description": "Learn how to care for the Dwarf Gourami (Trichogaster lalius). Discover ideal tank conditions, diet, lifespan, and compatibility for this peaceful fish.",
+  "h1": "Dwarf Gourami",
+  "tag": "🌿 Freshwater · South Asia",
+  "photo": {
+    "src": "/assets/encyclopedia/real/dwarf-gourami-wikimedia-real.jpg",
+    "alt": "Dwarf Gourami (Trichogaster lalius) in aquarium",
+    "width": 1280,
+    "height": 340,
+    "caption": ""
+  }
+}

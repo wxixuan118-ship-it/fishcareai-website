@@ -1,0 +1,364 @@
+{
+  "slug": "achilles-tang",
+  "keyword": "achilles tang",
+  "common_name": "Achilles Tang",
+  "scientific": "Acanthurus achilles — Acanthuridae",
+  "date_published": "2026-08-06T01:33:26.336Z",
+  "date_modified": "2026-11-29",
+  "date_modified_human": "November 29, 2026",
+  "facts": [
+    [
+      "Scientific name",
+      "<em>Acanthurus achilles</em>"
+    ],
+    [
+      "Family",
+      "Acanthuridae"
+    ],
+    [
+      "Size",
+      "20 &ndash; 24 cm (8 &ndash; 9.5 in) [1]"
+    ],
+    [
+      "Lifespan",
+      "10 &ndash; 15+ years [1][4]"
+    ],
+    [
+      "Care level",
+      "Expert [4]"
+    ],
+    [
+      "Temperament",
+      "Aggressive / Highly territorial [1][4]"
+    ],
+    [
+      "Diet",
+      "Herbivore (grazing benthic algae) [1][3]"
+    ],
+    [
+      "Water temperature",
+      "24 &ndash; 27 &deg;C (75 &ndash; 81 &deg;F) [1]"
+    ],
+    [
+      "pH range",
+      "8.1 &ndash; 8.4 [4]"
+    ],
+    [
+      "Minimum tank",
+      "680 L (180 US gal) / 180 cm length [4]"
+    ],
+    [
+      "Origin",
+      "Central &amp; Western Pacific Ocean (Oceania) [1][2]"
+    ]
+  ],
+  "short_answer": "The Achilles Tang is an expert-level marine surgeonfish demanding pristine water chemistry, vigorous water movement, and a high-dissolved-oxygen environment [1][4]. Due to extreme territorial aggression and extraordinary susceptibility to marine ich (<em>Cryptocaryon irritans</em>), it requires a mature tank of at least 180 gallons (680 liters) with a 6-foot swimming length, specialized macroalgal nutrition, and strict prophylactic quarantine protocols [2][4].",
+  "intro": [
+    "Prized for its stark velvet-black body and vibrant tear-shaped caudal patch, the achilles tang (<em>Acanthurus achilles</em>) ranks among the most striking yet demanding marine species in the saltwater aquarium hobby [1][4]. Native to the high-energy, wave-swept surge zones of the tropical Pacific Ocean, this species has evolved physiological traits tailored to torrential water movement and oxygen-saturated reef margins [1][2].",
+    "In home aquaria, maintaining an Achilles Tang presents significant biological and husbandry challenges [4]. The species possesses exceptionally thin epithelial mucus layers compared to other reef fishes, rendering it acutely vulnerable to ectoparasites such as <em>Cryptocaryon irritans</em> and <em>Amyloodinium ocellatum</em> [4]. Consequently, successful long-term husbandry necessitates strict biosecurity, including thorough prophylactic quarantine and dedicated aquatic life-support engineering [4].",
+    "Prospective keepers must be prepared to provide massive open swimming channels, relentless laminar water flow, and a continuous supply of macroalgal forage [1][3]. The Achilles Tang is fundamentally unsuited for beginners or standard-sized community tanks, demanding advanced aquarium hardware and meticulous parameter management from experienced reefkeepers [4]."
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "toc": "Achilles Tang Overview",
+      "h2": "Achilles Tang Overview & Captive Profile",
+      "blocks": [
+        {
+          "p": "The Achilles Tang (<em>Acanthurus achilles</em>) represents both the pinnacle of ornamental reef aesthetics and one of captive marine husbandry's greatest tests [4]. First scientifically cataloged by George Shaw in 1803, the species belongs to the surgeonfish family Acanthuridae [1]. Like its relatives, it possesses modified, razor-sharp caudal spines that serve as formidable defensive weapons against predators and rival grazers [1][3]."
+        },
+        {
+          "p": "In nature, the Achilles Tang occupies shallow reef crests where crashing ocean swells maintain continuous turbulence and saturation of dissolved oxygen [1][2]. In captivity, failing to replicate these extreme hydrodynamics leads to acute environmental stress, systemic immunosuppression, and rapid pathogen onset [4]. It is widely recognized among marine biologists and aquarists as an 'ich magnet,' frequently contracting parasitic infestations if water quality or quarantine measures lapse [4]."
+        },
+        {
+          "callout": "The Achilles Tang should never be introduced into a newly cycled or unstable aquarium. It requires an established, mature system with substantial natural microalgae growth, strong protein skimming, and dedicated quarantine protocols prior to introduction [4].",
+          "variant": "warn"
+        }
+      ]
+    },
+    {
+      "id": "classification",
+      "toc": "Achilles Tang Scientific Classification",
+      "h2": "Achilles Tang Scientific Classification & Taxonomy",
+      "blocks": [
+        {
+          "p": "Taxonomically placed within the order Acanthuriformes and the family Acanthuridae, <em>Acanthurus achilles</em> is a member of the largest surgeonfish genus, <em>Acanthurus</em> [1][3]. The genus includes more than 35 recognized species, characterized by deep, laterally compressed bodies and a single folding spine on each side of the caudal peduncle [1][3]."
+        },
+        {
+          "table": {
+            "head": [
+              "Taxonomic Rank",
+              "Classification"
+            ],
+            "rows": [
+              [
+                "Kingdom",
+                "Animalia"
+              ],
+              [
+                "Phylum",
+                "Chordata"
+              ],
+              [
+                "Class",
+                "Actinopterygii (Ray-finned fishes)"
+              ],
+              [
+                "Order",
+                "Acanthuriformes [1]"
+              ],
+              [
+                "Family",
+                "Acanthuridae (Surgeonfishes, Tangs) [1]"
+              ],
+              [
+                "Genus",
+                "<em>Acanthurus</em> [1][3]"
+              ],
+              [
+                "Species",
+                "<em>Acanthurus achilles</em> Shaw, 1803 [1]"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Within the genus <em>Acanthurus</em>, the Achilles Tang is closely aligned morphologically and genetically with <em>Acanthurus nigricans</em> (Whitecheek Tang) and <em>Acanthurus japonicus</em> (Powder Brown Tang) [3]. In regions of the Central Pacific where geographical ranges overlap, natural hybridization occurs between <em>A. achilles</em> and <em>A. nigricans</em>, yielding fertile hybrid morphs previously described erroneously in historical literature as distinct species [1][3]."
+        }
+      ]
+    },
+    {
+      "id": "habitat",
+      "toc": "Achilles Tang Natural Habitat",
+      "h2": "Achilles Tang Natural Habitat & Biogeography",
+      "blocks": [
+        {
+          "p": "<em>Acanthurus achilles</em> is endemic to the oceanic islands of the tropical Western and Central Pacific Ocean [1][2]. Its distribution spans from the Mariana, Caroline, and Marshall Islands eastward through Wake Island, the Hawaiian Islands, Samoa, and the Tuamotu Archipelago [1][2]. The species is notably absent from major continental landmasses and sheltered coastal waters, favoring remote oceanic atolls surrounded by high water exchange [1][2]."
+        },
+        {
+          "p": "Ecologically, the Achilles Tang is restricted to the clear, shallow surge zone and reef crests, typically occurring at depths between 0.5 and 4 meters (1.6 to 13.1 feet), rarely descending below 10 meters (33 feet) [1][2]. In this dynamic surf habitat, waves break directly onto the hard coral reef, creating hyper-oxygenated water with intense currents [1][2]. The fish utilizes its powerful pectoral and caudal fins to navigate breaker zones where fewer competing herbivores can maintain position [1][3]."
+        },
+        {
+          "p": "The International Union for Conservation of Nature (IUCN) lists <em>Acanthurus achilles</em> as Least Concern (LC) globally due to its wide distribution across oceanic atolls [2]. However, localized sub-populations in Hawaii and Micronesia face fishing pressure from commercial marine aquarium collectors and subsistence reef gleaners [2]."
+        }
+      ]
+    },
+    {
+      "id": "appearance",
+      "toc": "Achilles Tang Appearance & Size",
+      "h2": "Achilles Tang Appearance, Morphology & Size",
+      "blocks": [
+        {
+          "p": "The Achilles Tang exhibits an unmistakable color pattern that makes it iconic among reef fish [1][4]. The body is dark purplish-brown to deep velvet black, providing contrast for bright ornamental markings [1][3]. A prominent, bright orange-red teardrop-shaped patch encloses the defensive caudal spine on the rear flanks of mature adults [1][3]. Juveniles lack this teardrop patch entirely, developing only a thin orange band along the tail base that expands as they mature into adulthood [1][3]."
+        },
+        {
+          "p": "Fin coloration is equally striking: the dorsal and anal fins are rimmed in black with a brilliant white margin, underlaid by a vivid orange submarginal band along the posterior rays [1][3]. The caudal fin is truncate to slightly emarginate, featuring a stark white outer edge, an inner black bar, and an intense orange central crescent [1][3]. The opercular margin also bears a distinctive pale blue or white line [1]."
+        },
+        {
+          "p": "Adults commonly attain a standard length of 20 to 24 cm (8 to 9.5 inches) in the wild and captive aquaria [1][4]. While smaller than giant acanthurids such as the Sohal or Clown Tang, the Achilles Tang's thick, muscular build and constant active swimming demand far more open space than their physical length suggests [1][4]."
+        }
+      ]
+    },
+    {
+      "id": "behavior",
+      "toc": "Achilles Tang Behavior & Temperament",
+      "h2": "Achilles Tang Behavior, Compatibility & Social Dynamics",
+      "blocks": [
+        {
+          "p": "In both wild reefs and captive environments, <em>Acanthurus achilles</em> displays strong territorial behavior [1][4]. Wild specimens patrol feeding territories along the surf line, aggressively driving away competing herbivorous fishes to safeguard patches of filamentous and calcareous algae [1][3]. In an aquarium, this territoriality intensifies dramatically if space or grazing surface area is limited [4]."
+        },
+        {
+          "p": "The Achilles Tang is generally intolerant of conspecifics and other Acanthurids of similar body profile or coloration [4]. Co-housing with other members of the genus <em>Acanthurus</em> (such as the Powder Blue Tang or Whitecheek Tang) frequently results in violent combat, with fish circling and attempting to slash one another with their scalpel-like caudal spines [3][4]. It should generally be kept as the sole tang in all but the largest public or multi-hundred-gallon private aquariums [4]."
+        },
+        {
+          "h3": "Suitable Tankmates"
+        },
+        {
+          "ul": [
+            "Reef-safe wrasses (<em>Halichoeres</em>, <em>Cirrhilabrus</em>, and <em>Paracheilinus</em> species) [4]",
+            "Peaceful benthic gobies, blennies, and dartfishes [4]",
+            "Clownfishes (<em>Amphiprion</em> species) and Cardinalfishes (<em>Pterapogon</em>, <em>Sphaeramia</em>) [4]",
+            "Dwarf Angelfishes (<em>Centropyge</em> spp.), provided the tank exceeds 180 gallons [4]",
+            "Sessile invertebrates, SPS, LPS, and soft corals (the Achilles Tang is 100% reef-safe) [4]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "toc": "Achilles Tang Water Requirements",
+      "h2": "Achilles Tang Water Requirements & Aquarium Setup",
+      "blocks": [
+        {
+          "p": "Providing an environment capable of sustaining an Achilles Tang requires rigorous engineering [4]. Standard community reef filtration is inadequate; systems housing this species must incorporate oversized protein skimming, supplementary aeration, and high-volume circulation pumps to mimic shallow surge zones [1][4]."
+        },
+        {
+          "table": {
+            "head": [
+              "Parameter",
+              "Target Value",
+              "Operational Significance"
+            ],
+            "rows": [
+              [
+                "Water Temperature",
+                "24 &ndash; 27 &deg;C (75 &ndash; 81 &deg;F)",
+                "Stable thermal range; avoid rapid swings [1]"
+              ],
+              [
+                "Specific Gravity / Salinity",
+                "1.024 &ndash; 1.026 SG (34 &ndash; 35 ppt)",
+                "Natural reef salinity promotes osmotic stability [4]"
+              ],
+              [
+                "pH",
+                "8.1 &ndash; 8.4",
+                "Maintains calcification and biochemical homeostasis [4]"
+              ],
+              [
+                "Alkalinity (dKH)",
+                "8.0 &ndash; 11.0 dKH",
+                "Buffers against diurnal pH depression [4]"
+              ],
+              [
+                "Dissolved Oxygen (DO)",
+                "> 6.5 &ndash; 7.0 mg/L (near 100% saturation)",
+                "Critical for high-metabolism surge species [1][4]"
+              ],
+              [
+                "Ammonia & Nitrite",
+                "0.0 ppm",
+                "Surgeonfishes exhibit zero tolerance for nitrogenous toxins [4]"
+              ],
+              [
+                "Nitrate",
+                "< 10 ppm",
+                "Low nutrient levels prevent chronic stress and disease [4]"
+              ],
+              [
+                "Minimum Aquarium Size",
+                "680 L (180 US gal) / 180 cm length",
+                "Mandatory minimum footprint for adult swimming [4]"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Water turnover within the display should exceed 40 to 60 times the aquarium volume per hour, generated using controllable wavemakers and gyre generators that create alternating, turbulent current [4]. Open swimming lanes along the front and top of the rock structure are vital; excessive live rock aquascaping that restricts horizontal swimming paths causes significant psychological stress [4]."
+        },
+        {
+          "callout": "Due to its acute susceptibility to parasitic infestations, strict prophylactic quarantine using copper (chelated copper or copper sulfate), chloroquine phosphate, or tank-transfer methods must be completed before introduction to the display [4].",
+          "variant": "ok"
+        }
+      ]
+    },
+    {
+      "id": "facts",
+      "toc": "Interesting Facts About Achilles Tang",
+      "h2": "Interesting Facts About the Achilles Tang",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Surge Zone Specialist:</strong> The Achilles Tang spends its life navigating oceanic breaker zones where waves crash onto reef crests, utilizing powerful pectoral propulsion that few other reef fishes can match [1][2].",
+            "<strong>Morphological Transformation:</strong> Juvenile Achilles Tangs look strikingly different from adults; they lack the vibrant orange teardrop flank marking entirely, possessing only a slender orange ring around the base of the tail [1][3].",
+            "<strong>Acanthurid Scalpel:</strong> Like all surgeonfish, the Achilles Tang possesses an erectile, knife-like spine on each side of the caudal peduncle, which folds into a groove and flips outward during combat to inflict deep lacerations on competitors [1][3].",
+            "<strong>Natural Hybrids:</strong> Where the Achilles Tang overlaps with the Whitecheek Tang (<em>Acanthurus nigricans</em>), natural hybrids occur, producing unique intermediate specimens historically designated as 'Acanthurus rackliffei' [1][3].",
+            "<strong>Gastrointestinal Herbivory:</strong> In the wild, their diet consists primarily of filamentous turf algae and calcareous microalgae scraped from coral surfaces using specialized, serrated spatulate teeth [1][3]."
+          ]
+        }
+      ]
+    }
+  ],
+  "faq_h2": "Frequently Asked Questions About the Achilles Tang",
+  "faq": [
+    {
+      "q": "Why is the Achilles Tang considered an expert-only species?",
+      "a": "The Achilles Tang has a delicate, thin slime coat that makes it exceptionally susceptible to marine ich and velvet [4]. Additionally, it demands immense swimming space, pristine water parameters, and high-velocity water movement with near-total oxygen saturation [1][4]."
+    },
+    {
+      "q": "What size aquarium is required for an adult Achilles Tang?",
+      "a": "An adult Achilles Tang requires a minimum tank volume of 180 US gallons (680 liters) with a horizontal length of at least 6 feet (180 cm) [4]. Smaller systems restrict its natural cruising behavior and lead to severe stress and aggressive outbursts [4]."
+    },
+    {
+      "q": "What do Achilles Tangs eat in captivity?",
+      "a": "They require a diet rich in marine vegetable matter, including dried nori, spirulina, and macroalgae, supplemented with vitamin-enriched mysis and brine shrimp [1][4]. Daily feedings of vegetable sheets are essential to prevent Head and Lateral Line Erosion (HLLE) [4]."
+    },
+    {
+      "q": "Can you keep an Achilles Tang with other tangs?",
+      "a": "Keeping an Achilles Tang with other tangs—especially other <em>Acanthurus</em> species with similar body profiles—is extremely risky and generally discouraged [3][4]. In massive tanks over 250 gallons, they may coexist with tangs of distinct genera (such as <em>Zebrasoma</em> or <em>Ctenochaetus</em>) if introduced simultaneously [4]."
+    },
+    {
+      "q": "Is the Achilles Tang reef safe?",
+      "a": "Yes, the Achilles Tang is entirely safe for reef aquariums with SPS, LPS, and soft corals [4]. It does not feed on coral polyps or mobile invertebrates, focusing its grazing strictly on microalgae and macroalgae [1][3]."
+    }
+  ],
+  "related_h2": "Related Marine Species & Surgeonfishes",
+  "related": [
+    {
+      "href": "/species/powder-blue-tang",
+      "label": "🐟 Powder Blue Tang"
+    },
+    {
+      "href": "/species/yellow-tang",
+      "label": "🐠 Yellow Tang"
+    },
+    {
+      "href": "/species/kole-tang",
+      "label": "🐟 Kole Tang"
+    },
+    {
+      "href": "/species/naso-tang",
+      "label": "🐠 Naso Tang"
+    },
+    {
+      "href": "/species/pacific-blue-tang",
+      "label": "🐟 Pacific Blue Tang"
+    },
+    {
+      "href": "/species/foxface-rabbitfish",
+      "label": "🐠 Foxface Rabbitfish"
+    }
+  ],
+  "editorial_note": "Corrected multiple critical factual errors from the legacy page. The care level has been corrected from 'Beginner' to 'Expert', as the Achilles Tang is notoriously fragile in captivity and susceptible to ectoparasites. Minimum tank size was revised from an impossible 100 L (26 gal) to 680 L (180 US gal) based on adult size, active swimming habits, and oxygen demands. Temperament was updated from 'Peaceful community fish' to 'Aggressive / Highly territorial' consistent with surgeonfish biology. Hardness (GH) has been replaced with marine specific gravity (1.024-1.026) and alkalinity (dKH).",
+  "references": [
+    {
+      "authors": "Froese, R. and D. Pauly. Editors.",
+      "title": "Acanthurus achilles Shaw, 1803: Achilles surgeonfish",
+      "source": "FishBase",
+      "url": "https://www.fishbase.se/summary/Acanthurus-achilles.html",
+      "label": "FishBase: Acanthurus achilles"
+    },
+    {
+      "authors": "Abesamis, R., Clements, K.D., McIlwain, J., Myers, R., Nanami, A., Rocha, L.A., Russell, B. & Stockwell, B.",
+      "title": "Acanthurus achilles. The IUCN Red List of Threatened Species 2012",
+      "source": "IUCN Red List",
+      "url": "https://www.iucnredlist.org/species/178000/1516773",
+      "label": "IUCN Red List: Acanthurus achilles"
+    },
+    {
+      "authors": "Randall, J. E.",
+      "title": "A revision of the surgeon fish genus Acanthurus",
+      "source": "Pacific Science, 10(2), 159-235",
+      "url": "https://scholarspace.manoa.hawaii.edu/handle/10125/8924",
+      "label": "Randall (1956): Surgeonfish Genus Acanthurus"
+    },
+    {
+      "authors": "Michael, S. W.",
+      "title": "Marine Fishes: 500+ Essential-To-Know Aquarium Species",
+      "source": "Microcosm Ltd, Charlotte, VT",
+      "url": "https://www.worldcat.org/title/marine-fishes-500-essential-to-know-aquarium-species/oclc/46785360",
+      "label": "Michael (2001): Marine Fishes"
+    }
+  ],
+  "title": "Expert Care Guide for the Achilles Tang",
+  "description": "Learn how to care for the Achilles Tang in a saltwater aquarium, including expert requirements for this aggressive and territorial marine species.",
+  "h1": "Achilles Tang",
+  "tag": "🌿 Saltwater · Tropical",
+  "photo": {
+    "src": "/assets/encyclopedia/real/achilles-tang-wikimedia-real.jpg",
+    "alt": "Achilles Tang (Acanthurus achilles) in aquarium",
+    "width": 1280,
+    "height": 340,
+    "caption": ""
+  }
+}

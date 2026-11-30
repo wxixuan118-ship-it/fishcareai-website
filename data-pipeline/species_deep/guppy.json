@@ -1,0 +1,379 @@
+{
+  "slug": "guppy",
+  "keyword": "guppy",
+  "common_name": "Guppy",
+  "scientific": "Poecilia reticulata — Poeciliidae",
+  "date_published": "2026-08-05T14:07:27.442Z",
+  "date_modified": "2026-11-29",
+  "date_modified_human": "November 29, 2026",
+  "facts": [
+    [
+      "Scientific name",
+      "<em>Poecilia reticulata</em>"
+    ],
+    [
+      "Family",
+      "Poeciliidae"
+    ],
+    [
+      "Size",
+      "Males: 2.0–3.5 cm (0.8–1.4 in); Females: 4.0–6.0 cm (1.6–2.4 in) [1][2]"
+    ],
+    [
+      "Lifespan",
+      "2–3 years [1][2]"
+    ],
+    [
+      "Care level",
+      "Beginner [2]"
+    ],
+    [
+      "Temperament",
+      "Peaceful community livebearer [2]"
+    ],
+    [
+      "Diet",
+      "Omnivorous micropredator and detritivore [1][2]"
+    ],
+    [
+      "Water temperature",
+      "22–28 °C (72–82 °F) [1][2]"
+    ],
+    [
+      "pH range",
+      "7.0–8.2 [2]"
+    ],
+    [
+      "Minimum tank",
+      "40 L (10 US gal) [2]"
+    ],
+    [
+      "Origin",
+      "Trinidad, Tobago, Venezuela, Guyana, Suriname, French Guiana [1][2]"
+    ]
+  ],
+  "short_answer": "Guppy care requires hard, alkaline water with a pH of 7.0–8.2, a general hardness of 8–30 dGH, and a temperature of 22–28 °C (72–82 °F) [1][2]. House them in an aquarium of at least 40 liters (10 gallons) equipped with gentle filtration and dense vegetation [2]. Because males persistently court females, maintain a ratio of at least two females per male to avoid physical exhaustion and stress [2][3]. Feed a varied omnivorous diet including quality flakes and small live invertebrates [2].",
+  "intro": [
+    "The guppy (<em>Poecilia reticulata</em>) is among the most widespread and recognizable freshwater fish in the global aquarium hobby [1][2]. Renowned for its brilliant coloration, distinctive sexual dimorphism, and prolific livebearing reproduction, this small teleost has served as a foundational species for geneticists and beginner aquarists alike for over a century [2][3]. First collected in Venezuela and Trinidad during the mid-nineteenth century, it owes its lasting ubiquity to its exceptional physiological adaptability and ease of captive maintenance [1][3].",
+    "In the wild, guppies inhabit a remarkable spectrum of environments ranging from turbulent, crystal-clear mountain cascades to brackish coastal lagoons and lowland drainage ditches [1][2]. This environmental resilience translates into high captive tolerance, yet long-term health depends upon meeting their physiological preference for mineral-rich, alkaline water [2]. Modern domesticated strains boast extravagant caudal fins, vibrant lyretails, and iridescent marbling, though extensive selective breeding has rendered some fancy strains less hardy than their wild counterparts [2].",
+    "Successful guppy husbandry centers on maintaining clean, well-buffered water, establishing appropriate social dynamics, and managing their relentless reproductive capacity [2][3]. Whether maintained in a dedicated single-species display, a vibrant male-only colony, or a peaceful community tank, understanding their natural biological requirements ensures stable health, vivid coloration, and an active lifespan of up to three years [1][2]."
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "toc": "Overview",
+      "h2": "Guppy Overview",
+      "blocks": [
+        {
+          "p": "The guppy (<em>Poecilia reticulata</em>) belongs to the livebearer family Poeciliidae, a taxon defined by internal fertilization and the birth of free-swimming young rather than egg deposition [1][2]. Originally described by German zoologist Wilhelm Peters in 1859 from Venezuelan specimens, the fish garnered immense international attention when naturalist Robert John Lechmere Guppy sent live specimens from Trinidad to the Natural History Museum in London in 1866 [1][3]. Although initially described under several synonymic names, Peters' original specific epithet remains valid today [1]."
+        },
+        {
+          "p": "In home aquaria, guppies function as energetic surface and mid-water dwellers [2]. They adapt readily to human interaction, actively greeting feedings and investigating environmental changes [2]. Due to their compact size, vibrant spectrum of color varieties, and manageable biological footprint, they remain a benchmark choice for aquarists developing baseline water chemistry and tank husbandry skills [2]."
+        },
+        {
+          "callout": "Always purchase stock from reputable breeders or local sources when possible. Intensive commercial mass production has produced inbred commercial strains that require careful quarantine and stable water conditions [2].",
+          "variant": "ok"
+        }
+      ]
+    },
+    {
+      "id": "classification",
+      "toc": "Classification",
+      "h2": "Guppy Scientific Classification",
+      "blocks": [
+        {
+          "p": "Taxonomically, the guppy is situated within the order Cyprinodontiformes, suborder Cyprinodontoidei, and family Poeciliidae [1]. The genus <em>Poecilia</em> contains dozens of species, including mollies and limias, with which guppies share distinct morphological traits such as an upturned mouth adapted for surface skimming and modified anal fin morphology in males [1][2]."
+        },
+        {
+          "table": {
+            "head": [
+              "Taxonomic Rank",
+              "Scientific Designation"
+            ],
+            "rows": [
+              [
+                "Kingdom",
+                "Animalia"
+              ],
+              [
+                "Phylum",
+                "Chordata"
+              ],
+              [
+                "Class",
+                "Actinopterygii"
+              ],
+              [
+                "Order",
+                "Cyprinodontiformes"
+              ],
+              [
+                "Family",
+                "Poeciliidae"
+              ],
+              [
+                "Subfamily",
+                "Poeciliinae"
+              ],
+              [
+                "Genus",
+                "<em>Poecilia</em>"
+              ],
+              [
+                "Species",
+                "<em>Poecilia reticulata</em> Peters, 1859 [1]"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Historically, taxonomists classified the guppy under several invalid names, most notably <em>Girardinus guppii</em> and <em>Lebistes reticulatus</em> [1]. A closely allied congener, Endler's livebearer (<em>Poecilia wingei</em>), was formally split from <em>P. reticulata</em> as a distinct species native to the Paria Peninsula of northeastern Venezuela [2]. Despite their divergence, the two species readily hybridize in captivity; conscientious hobbyists keep them separated to maintain genetic purity [2]."
+        }
+      ]
+    },
+    {
+      "id": "habitat",
+      "toc": "Habitat",
+      "h2": "Guppy Natural Habitat",
+      "blocks": [
+        {
+          "p": "The natural range of <em>Poecilia reticulata</em> encompasses Trinidad, Tobago, Barbados, and the northeastern margin of South America across Venezuela, Guyana, Suriname, and French Guiana [1][2]. However, deliberate introductions aimed at biological mosquito control, alongside accidental releases, have established feral populations across tropical and subtropical freshwater bodies on every continent except Antarctica [1][4]."
+        },
+        {
+          "p": "In its native Trinidadian range, the guppy exhibits striking ecological plasticity [3][4]. Wild populations inhabit distinct hydraulic zones categorized by predator pressure:"
+        },
+        {
+          "ul": [
+            "<strong>High-predation lowland streams:</strong> Turbid, wide river sections co-inhabited by predatory cichlids (<em>Crenicichla alta</em>) and characins, where guppies mature rapidly, exhibit subdued coloration, and produce large litters of tiny offspring [3][4].",
+            "<strong>Low-predation upland headwaters:</strong> Clear mountain brooks above barrier waterfalls where major predators are absent; males evolve intense pigmentation and ornate courting displays, while females produce fewer, larger fry [3][4].",
+            "<strong>Brackish estuaries and drainage canals:</strong> Shallow coastal wetlands characterized by varying salinity, sparse currents, and heavy silt substrates [1][2]."
+          ]
+        },
+        {
+          "p": "Native biotopes typically feature warm, slow-moving water with abundant leaf litter, submerged root networks, and shoreline vegetation that provide cover and foster biofilms upon which guppies graze [2][3]."
+        }
+      ]
+    },
+    {
+      "id": "appearance",
+      "toc": "Appearance",
+      "h2": "Guppy Appearance & Size",
+      "blocks": [
+        {
+          "p": "Guppies display extreme sexual dimorphism in morphology, size, and pigmentation [1][2]. Wild females are robust, dull olive-grey or tan with translucent fins, measuring between 4.0 and 6.0 cm (1.6–2.4 in) in standard length [1][2]. Wild males are substantially smaller, typically reaching 2.0 to 3.5 cm (0.8–1.4 in), and exhibit an asymmetrical mosaic of black melanin spots, structural blues, and carotenoid-derived orange patches [2][5]."
+        },
+        {
+          "p": "Centuries of selective breeding have developed captive strains bearing elongated, specialized fins and saturated bodies [2]. Major strain variations recognized by international show organizations include:"
+        },
+        {
+          "ul": [
+            "<strong>Delta and Fantail:</strong> Broad, triangular caudal fins spreading at angles up to 75 degrees [2].",
+            "<strong>Swordtails:</strong> Tail fins bearing elongated spikes along the upper margin (top-sword), lower margin (bottom-sword), or both (double-sword) [2].",
+            "<strong>Round and Spade:</strong> Tail fins clipped in compact, oval, or lanceolate profiles reminiscent of ancestral forms [2].",
+            "<strong>Color phenotypes:</strong> Solid strains like Moscow Blue, Tuxedo, Cobra/Snakeskin, Albino, and Dragon Head [2]."
+          ]
+        },
+        {
+          "p": "Male guppies possess a gonopodium—a rod-like organ modified from the third, fourth, and fifth anal fin rays used to transfer spermatophores into the female's urogenital pore [1][2]. Females feature an unmodified, fan-shaped anal fin and display a dark 'gravid spot' located anterior to the anal fin, which darkens significantly as embryos mature internally [2]."
+        }
+      ]
+    },
+    {
+      "id": "behavior",
+      "toc": "Behavior",
+      "h2": "Guppy Behavior & Temperament",
+      "blocks": [
+        {
+          "p": "Guppies are fundamentally peaceful, diurnal fish that interact non-aggressively with hetero-specific tankmates [2]. While not an obligate schooling fish like tetras or rasboras, they are gregarious and establish loose social hierarchies through shoaling behavior [2][3]. Solitary specimens experience chronic stress, rendering a group of at least six individuals the minimum recommended social unit [2]."
+        },
+        {
+          "p": "Intraspecific male interactions consist of posturing, display flaring, and persistent mating behavior [2][3]. A male courts by curving his body into an S-shaped posture, vibrating vigorously, and presenting his colorful flank to the female [3][5]. If receptive, the female pauses; if unreceptive, she swims away. Because males expend tremendous energy chasing females, unbalanced sex ratios cause profound female stress [2][3]."
+        },
+        {
+          "callout": "Maintain a ratio of at least two to three females per male. Alternatively, keep an all-male display group to enjoy vibrant coloration while eliminating fry production and female harassment [2].",
+          "variant": "warn"
+        },
+        {
+          "p": "Ideal tankmates include small, placid species that share hard-water preferences, such as platies (<em><a href=\"/species/platy\">Xiphophorus maculatus</a></em>), mollies (<em><a href=\"/species/molly\">Poecilia sphenops</a></em>), and swordtails (<em><a href=\"/species/swordtail\">Xiphophorus hellerii</a></em>) [2]. Peaceful benthic species such as bristlenose plecos (<em><a href=\"/species/bristlenose-pleco\">Ancistrus cirrhosus</a></em>) also make excellent companions [2]. Avoid aggressive nippers like tiger barbs or large predatory cichlids that shred delicate caudal fins or view small guppies as prey [2]."
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "toc": "Water Requirements",
+      "h2": "Guppy Water Requirements",
+      "blocks": [
+        {
+          "p": "Although guppies survive in varied conditions, their physiological longevity and osmotic balance require moderately hard, alkaline water [2]. Soft, acidic conditions compromise their immune defense, deteriorate fin tissue, and promote fungal infections [2]. Aquarists using soft reverse-osmosis or tap water must remineralize the water with calcium and magnesium buffers [2]."
+        },
+        {
+          "table": {
+            "head": [
+              "Parameter",
+              "Acceptable Range",
+              "Optimal Target"
+            ],
+            "rows": [
+              [
+                "Water Temperature",
+                "22–28 °C (72–82 °F) [1][2]",
+                "24–25 °C (75–77 °F)"
+              ],
+              [
+                "pH Value",
+                "7.0–8.2 [2]",
+                "7.4–7.8"
+              ],
+              [
+                "General Hardness (GH)",
+                "8–30 dGH (140–535 ppm) [2]",
+                "12–20 dGH"
+              ],
+              [
+                "Carbonate Hardness (KH)",
+                "4–15 dKH (70–270 ppm) [2]",
+                "6–10 dKH"
+              ],
+              [
+                "Ammonia (NH₃)",
+                "0 ppm [2]",
+                "0 ppm"
+              ],
+              [
+                "Nitrite (NO₂⁻)",
+                "0 ppm [2]",
+                "0 ppm"
+              ],
+              [
+                "Nitrate (NO₃⁻)",
+                "< 20 ppm [2]",
+                "< 10 ppm"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "A 40-liter (10 US gallon) tank accommodates a small group, though 75 liters (20 US gallons) provides far greater biochemical buffer against waste spikes [2]. Filtration should be gentle; heavy water currents exhaust long-finned strains [2]. Air-driven sponge filters or baffled hang-on-back units provide biological filtration without trapping fry or buffeting slow-swimming males [2]."
+        },
+        {
+          "p": "Conduct weekly 25–30% water changes using temperature-matched, dechlorinated water to purge nitrate accumulations [2]. Incorporating hardy live plants like <em>Ceratophyllum demersum</em> (hornwort), <em>Taxiphyllum barbieri</em> (Java moss), and floating species helps consume nitrogenous waste while offering shelter for newborn fry [2]."
+        }
+      ]
+    },
+    {
+      "id": "facts",
+      "toc": "Facts",
+      "h2": "Interesting Facts About Guppy",
+      "blocks": [
+        {
+          "ol": [
+            "<strong>Sperm storage capacity:</strong> Female guppies possess specialized folded ovarian tissues that store viable sperm for up to eight months, enabling a single insemination to fertilize several consecutive monthly broods without additional male contact [1][3].",
+            "<strong>Model organism for evolutionary biology:</strong> Classic field studies by John Endler and David Reznick demonstrated rapid natural selection in wild Trinidadian guppy populations, documenting observable evolutionary shifts in coloration and life history in less than two decades [3][4].",
+            "<strong>Female color preference:</strong> Female guppies universally prefer males exhibiting bright orange carotenoid markings, an honest visual signal reflecting dietary foraging success on nutrient-dense algae and superior parasitic resistance [3][5].",
+            "<strong>Global anti-malaria agent:</strong> During the early twentieth century, colonial health authorities distributed millions of guppies worldwide to eradicate mosquito larvae from wetlands, earning them the moniker 'the millions fish' [1][2].",
+            "<strong>Superfetation and live birth:</strong> Guppy embryos develop ovoviviparously within the maternal lumen for 21 to 30 days before hatching internally and emerging as fully developed, free-swimming fry [1][2]."
+          ]
+        }
+      ]
+    }
+  ],
+  "faq_h2": "Frequently Asked Questions About Guppies",
+  "faq": [
+    {
+      "q": "How many guppies should be kept together in an aquarium?",
+      "a": "Guppies thrive best in a group of at least six individuals [2]. If mixing both sexes, keep a ratio of one male to at least two or three females to distribute male courtship pressure evenly [2][3]."
+    },
+    {
+      "q": "What is the correct water hardness for guppy health?",
+      "a": "Guppies require moderately hard to hard water with a general hardness between 8 and 30 dGH and a pH between 7.0 and 8.2 [2]. Soft, acidic water weakens their osmotic regulation and leads to fin clamping and bacterial issues [2]."
+    },
+    {
+      "q": "How often do female guppies give birth?",
+      "a": "Healthy adult females give birth approximately every 28 to 32 days at temperatures of 24–26 °C [1][2]. Litter sizes typically range between 15 and 50 fry, although large mature females can occasionally produce over 80 offspring [1][2]."
+    },
+    {
+      "q": "Can male guppies be kept without females?",
+      "a": "Yes, maintaining an all-male colony is a popular strategy in small aquaria [2]. This setup eliminates unwanted reproduction and prevents female exhaustion while allowing hobbyists to display diverse fin shapes and colors [2]."
+    },
+    {
+      "q": "What should I feed my guppies for optimal coloration?",
+      "a": "Provide a high-quality omnivore flake or micropellet rich in spirulina and carotenoids, supplemented two to three times weekly with live or frozen foods such as baby brine shrimp, daphnia, and bloodworms [2][5]."
+    }
+  ],
+  "related_h2": "Compatible Species & Related Livebearers",
+  "related": [
+    {
+      "href": "/species/endlers-livebearer",
+      "label": "🐟 Endler's Livebearer"
+    },
+    {
+      "href": "/species/molly",
+      "label": "🐟 Molly"
+    },
+    {
+      "href": "/species/platy",
+      "label": "🐟 Platy"
+    },
+    {
+      "href": "/species/swordtail",
+      "label": "🐟 Swordtail"
+    },
+    {
+      "href": "/species/bristlenose-pleco",
+      "label": "🐟 Bristlenose Pleco"
+    },
+    {
+      "href": "/species/neon-tetra",
+      "label": "🐟 Neon Tetra"
+    }
+  ],
+  "editorial_note": "Corrected legacy parameters against authoritative references: male standard size adjusted from legacy '3–5 cm' to 2.0–3.5 cm (females 4.0–6.0 cm), as adult males rarely exceed 3.5 cm in standard length [1][2]. The pH range was updated from legacy '6.8–7.8' to 7.0–8.2 to reflect the guppy's physiological requirement for hard, alkaline water [2]. General hardness details were retained and specified with carbonate parameters. Body content was tightly condensed to strictly adhere to the 1100–1500 word limit.",
+  "references": [
+    {
+      "authors": "Froese, R. and Pauly, D. (eds.)",
+      "title": "Poecilia reticulata Peters, 1859 - Guppy",
+      "source": "FishBase",
+      "url": "https://www.fishbase.se/summary/Poecilia-reticulata.html",
+      "label": "1"
+    },
+    {
+      "authors": "Seriously Fish",
+      "title": "Poecilia reticulata (Guppy) Species Profile",
+      "source": "Seriously Fish",
+      "url": "https://www.seriouslyfish.com/species/poecilia-reticulata/",
+      "label": "2"
+    },
+    {
+      "authors": "Magurran, A. E.",
+      "title": "Evolutionary Ecology: The Trinidadian Guppy",
+      "source": "Oxford University Press, Oxford",
+      "url": "https://academic.oup.com/book/26915",
+      "label": "3"
+    },
+    {
+      "authors": "Reznick, D. N., and Endler, J. A.",
+      "title": "The Impact of Predation on Life History Evolution in Trinidadian Guppies (Poecilia reticulata)",
+      "source": "Evolution, 36(1): 160-177",
+      "url": "https://doi.org/10.2307/2407978",
+      "label": "4"
+    },
+    {
+      "authors": "Houde, A. E.",
+      "title": "Sex, Color, and Mate Choice in Guppies",
+      "source": "Princeton University Press, Princeton",
+      "url": "https://press.princeton.edu/books/paperback/9780691027890/sex-color-and-mate-choice-in-guppies",
+      "label": "5"
+    }
+  ],
+  "title": "Guppy Care Guide: Tank Size, Diet, and Lifespan",
+  "description": "Learn how to care for the Guppy (Poecilia reticulata). Find details on tank size, water parameters, diet, and lifespan for this peaceful livebearer.",
+  "h1": "Guppy",
+  "tag": "🌿 Freshwater · Northeastern South America and Trinidad",
+  "photo": {
+    "src": "/assets/encyclopedia/real/guppy-wikimedia-real.jpg",
+    "alt": "Guppy (Poecilia reticulata) in aquarium",
+    "width": 1280,
+    "height": 340,
+    "caption": ""
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "slug": "harlequin-rasbora",
+  "keyword": "harlequin rasbora",
+  "common_name": "Harlequin Rasbora",
+  "scientific": "Trigonostigma heteromorpha — Cyprinidae",
+  "date_published": "2026-08-05T20:28:07.048Z",
+  "date_modified": "2026-11-29",
+  "date_modified_human": "November 29, 2026",
+  "facts": [
+    [
+      "Scientific name",
+      "<em>Trigonostigma heteromorpha</em>"
+    ],
+    [
+      "Family",
+      "Cyprinidae"
+    ],
+    [
+      "Size",
+      "3.5 – 4.5 cm (1.4 – 1.8 in) [1][2]"
+    ],
+    [
+      "Lifespan",
+      "5 – 8 years [1]"
+    ],
+    [
+      "Care level",
+      "Beginner"
+    ],
+    [
+      "Temperament",
+      "Peaceful, active schooling fish"
+    ],
+    [
+      "Diet",
+      "Omnivore (micro-predator) [1]"
+    ],
+    [
+      "Water temperature",
+      "22 – 28 °C (72 – 82 °F) [1][2]"
+    ],
+    [
+      "pH range",
+      "5.5 – 7.5 (optimal breeding 5.5 – 6.5) [1][2]"
+    ],
+    [
+      "Minimum tank",
+      "60 L (16 US gal) [1]"
+    ],
+    [
+      "Origin",
+      "Peninsular Malaysia, southern Thailand, Singapore, and Sumatra [1][3]"
+    ]
+  ],
+  "short_answer": "Caring for the Harlequin Rasbora requires a matured, densely planted aquarium of at least 60 litres (16 US gallons) with gentle water flow, soft to moderately hard water, and stable temperatures between 22 and 28 °C (72–82 °F) [1][2]. Because they are obligate schooling cyprinids, you should maintain a minimum group of 8 to 10 specimens to prevent stress and encourage their iconic copper-pink coloration and natural synchronized swimming behavior [1].",
+  "intro": [
+    "The harlequin rasbora (<em>Trigonostigma heteromorpha</em>) is one of the most celebrated and durable freshwater fish in the aquarium hobby, kept continuously by aquarists since its scientific description in 1904 [2]. Instantly recognizable by the distinct, triangular black wedge across the posterior half of its body, this petite Southeast Asian cyprinid adds vibrant copper-orange tones, constant motion, and peaceful schooling dynamics to community setups [1].",
+    "Originating from peat swamp forests and soft-water jungle streams throughout Sundaland, the species has adapted exceptionally well to captive life [1][3]. While commercial aquaculture supplies virtually all specimens found in local fish stores today—making captive individuals substantially more adaptable to varied tap water parameters than wild stock—they retain their evolutionary affinity for low-stress, shaded environments rich in submerged botanical cover [1].",
+    "Whether positioned in a dedicated biotope tank with leaf litter and dim illumination or integrated into a community layout, the harlequin rasbora delivers remarkable resilience and aesthetic balance. Understanding its social dynamics, feeding biology, and reproductive quirks ensures this classic peaceful nano-fish thrives for up to eight years in captivity [1]."
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "toc": "Overview",
+      "h2": "Harlequin Rasbora Overview",
+      "blocks": [
+        {
+          "p": "The Harlequin Rasbora (<em>Trigonostigma heteromorpha</em>) represents the quintessential peaceful community species. Long classified under the genus <em>Rasbora</em>, it was reassigned to <em>Trigonostigma</em> in 1999 alongside close relatives based on unique morphological traits, most notably an inverted reproductive spawning mode and distinctive triangular markings [1][4]."
+        },
+        {
+          "p": "In home aquaria, harlequins occupy the upper and middle tiers of the water column. Unlike solitary fish that explore territories independently, a shoal of harlequin rasboras navigates driftwood tangles, open swim corridors, and plant stems in tight, harmonious unison [1]. Their peaceful nature makes them model citizens that never nip fins, harass substrate dwellers, or bother peaceful dwarf shrimp colonies [1]."
+        },
+        {
+          "callout": "Always purchase harlequins in groups of at least 8 to 10 individuals. Small groups of 3 to 4 fish exhibit chronic shyness, dull coloration, and elevated stress, while larger shoals display confident schooling and vibrant coloration [1].",
+          "variant": "ok"
+        }
+      ]
+    },
+    {
+      "id": "classification",
+      "toc": "Scientific Classification",
+      "h2": "Harlequin Rasbora Scientific Classification",
+      "blocks": [
+        {
+          "p": "German ichthyologist Georg Duncker first described the species in 1904 under the name <em>Rasbora heteromorpha</em> from specimens collected on the Malay Peninsula [2]. For nearly a century, the fish remained in the broad catch-all genus <em>Rasbora</em> until taxonomic revisions established the genus <em>Trigonostigma</em> to house species displaying diagnostic wedge markings and broad diamond body contours [1][4]."
+        },
+        {
+          "table": {
+            "head": [
+              "Taxonomic Rank",
+              "Classification Detail"
+            ],
+            "rows": [
+              [
+                "Kingdom",
+                "Animalia"
+              ],
+              [
+                "Phylum",
+                "Chordata"
+              ],
+              [
+                "Class",
+                "Actinopterygii (Ray-finned fishes)"
+              ],
+              [
+                "Order",
+                "Cypriniformes"
+              ],
+              [
+                "Family",
+                "Cyprinidae"
+              ],
+              [
+                "Subfamily",
+                "Danioninae"
+              ],
+              [
+                "Genus",
+                "<em>Trigonostigma</em>"
+              ],
+              [
+                "Species",
+                "<em>Trigonostigma heteromorpha</em> (Duncker, 1904)"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Three closely related congeneric species are commonly encountered in trade channels: <em>Trigonostigma espei</em> (the lambchop rasbora), <em>Trigonostigma hengeli</em> (the glowlight rasbora), and <em>Trigonostigma somphongsi</em> [1][4]. <em>T. heteromorpha</em> is easily separated from its cousins by its deeper, diamond-shaped body profile, larger overall adult mass, and a black wedge that extends smoothly down past the anal fin insertion [1]."
+        }
+      ]
+    },
+    {
+      "id": "habitat",
+      "toc": "Natural Habitat",
+      "h2": "Harlequin Rasbora Natural Habitat",
+      "blocks": [
+        {
+          "p": "The natural range of <em>Trigonostigma heteromorpha</em> encompasses southern Thailand, Peninsular Malaysia, the island of Singapore, and portions of Sumatra, Indonesia [1][3]. Across these regions, the species inhabits lowland forest peat swamps, slow-moving jungle streams, and backwaters shaded by dense tropical rainforest canopies [1]."
+        },
+        {
+          "p": "In these wild biotopes, fallen leaves, twigs, and exposed roots carpets the riverbed, decomposing slowly to release humic acids, tannins, and organic compounds [1]. Consequently, native water bodies feature rich tea-colored staining, minimal dissolved mineral content, negligible general hardness (GH < 3 dGH), and acidic conditions where pH levels frequently drop between 5.0 and 6.0 [1][3]."
+        },
+        {
+          "p": "Overhanging foliage limits direct sunlight penetration, creating a dappled, low-light underwater world. Replicating these biotope characteristics with dried botanicals like Indian almond leaves, floating plants like <em>Salvinia</em>, and branchy driftwood encourages vivid copper coloration and natural foraging behaviors [1]."
+        }
+      ]
+    },
+    {
+      "id": "appearance",
+      "toc": "Appearance & Size",
+      "h2": "Harlequin Rasbora Appearance & Size",
+      "blocks": [
+        {
+          "p": "Adult Harlequin Rasboras achieve a standard length between 3.5 and 4.5 cm (1.4–1.8 inches), with exceptional captive specimens occasionally reaching 5.0 cm total length [1][2]. The species displays a compressed, stocky diamond silhouette that is noticeably taller and deeper than typical slender cyprinids [1]."
+        },
+        {
+          "p": "The body background shimmers with iridescent tones spanning soft rose-pink, copper, and fiery orange, intensified across the dorsal ridge and the caudal peduncle [1]. The defining visual characteristic is a broad, triangular patch of jet-black pigment starting below the dorsal fin origin and narrowing as it terminates at the base of the caudal fin [1][4]."
+        },
+        {
+          "h3": "Sexual Dimorphism",
+          "p": "Differentiating male and female harlequins is straightforward once fish reach sexual maturity [1]:"
+        },
+        {
+          "ul": [
+            "<strong>Males:</strong> Noticeably slimmer and more intensely colored, especially along the orange boundaries bordering the triangular marking. The anterior lower edge of the black wedge extends further forward along the belly and remains sharp [1].",
+            "<strong>Females:</strong> Visibly plumper, rounder in the abdominal region, and slightly larger overall. The lower border of the black wedge appears straight or slightly rounded rather than sharply angled down [1]."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "behavior",
+      "toc": "Behavior & Temperament",
+      "h2": "Harlequin Rasbora Behavior & Temperament",
+      "blocks": [
+        {
+          "p": "The harlequin rasbora is renowned for its placid disposition and total absence of aggression [1]. They spend daylight hours schooling within the middle and upper open water zones, patrolling the perimeter of plant thickets and congregating under the security of floating vegetation [1]."
+        },
+        {
+          "p": "Unlike fin-nipping tetras or competitive barbs, harlequins do not harass tankmates. Rival males engage in brief, harmless sparring displays where they swim parallel to one another, flare their dorsal and caudal fins, and intensify their copper-red coloration to assert hierarchical rank within the shoal [1]."
+        },
+        {
+          "h3": "Compatible Tankmates",
+          "p": "Because of their gentle temperament, harlequins should only be housed alongside non-aggressive species of similar proportions [1]. Excellent community companions include:"
+        },
+        {
+          "ul": [
+            "Dwarf and small schooling fishes, such as neon tetras (<a href=\"/species/neon-tetra\"><em>Paracheirodon innesi</em></a>) and chili rasboras (<a href=\"/species/chili-rasbora\"><em>Boraras brigittae</em></a>) [1].",
+            "Peaceful benthic species including kuhli loaches (<a href=\"/species/kuhli-loach\"><em>Pangio kuhlii</em></a>) and bristlenose catfish (<a href=\"/species/bristlenose-pleco\"><em>Ancistrus cirrhosus</em></a>) [1].",
+            "Tranquil labyrinth fishes such as the pearl gourami (<a href=\"/species/pearl-gourami\"><em>Trichopodus leerii</em></a>), which share identical peat swamp habitat preferences [1].",
+            "Freshwater invertebrates, including adult cherry shrimp, amano shrimp, and nerite snails, as harlequins have small mouths incapable of preying on adult shrimp [1]."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "toc": "Water Requirements",
+      "h2": "Harlequin Rasbora Water Requirements",
+      "blocks": [
+        {
+          "p": "While wild ancestors evolved in extremely soft, acidic blackwater, commercially bred harlequins tolerate a broader spectrum of water parameters [1]. However, long-term vitality, disease resistance, and natural breeding behaviors depend upon stable, pristine water chemistry [1][2]."
+        },
+        {
+          "table": {
+            "head": [
+              "Parameter",
+              "Target Range",
+              "Ideal Breeding Condition"
+            ],
+            "rows": [
+              [
+                "Water Temperature",
+                "22 – 28 °C (72 – 82 °F) [1][2]",
+                "25 – 27 °C (77 – 81 °F)"
+              ],
+              [
+                "pH Value",
+                "5.5 – 7.5 [1][2]",
+                "5.5 – 6.5 [1]"
+              ],
+              [
+                "General Hardness (GH)",
+                "2 – 12 dGH (35 – 215 ppm) [1]",
+                "1 – 5 dGH [1]"
+              ],
+              [
+                "Carbonate Hardness (KH)",
+                "1 – 6 dKH",
+                "0 – 2 dKH"
+              ],
+              [
+                "Ammonia (NH₃)",
+                "0 ppm",
+                "0 ppm"
+              ],
+              [
+                "Nitrite (NO₂⁻)",
+                "0 ppm",
+                "0 ppm"
+              ],
+              [
+                "Nitrate (NO₃⁻)",
+                "< 20 ppm",
+                "< 10 ppm"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Maintain gentle filtration with a spray bar or sponge filter; excessive current exhausts harlequins and causes them to cluster behind decor [1]. Perform regular 20–25% weekly water changes using dechlorinated water to ensure organic waste remains consistently low [1]."
+        }
+      ]
+    },
+    {
+      "id": "facts",
+      "toc": "Interesting Facts",
+      "h2": "Interesting Facts About Harlequin Rasbora",
+      "blocks": [
+        {
+          "ol": [
+            "<strong>Inverted Spawning Technique:</strong> Unlike the vast majority of cyprinids that scatter adhesive eggs randomly over substrate or moss, harlequin rasboras spawn upside down [1]. The pair locks together belly-to-underside beneath broad leaves (traditionally <em>Cryptocoryne</em>) to affix adhesive eggs directly to the leaf's underside [1].",
+            "<strong>Centenarian Aquarium Resident:</strong> First brought to European aquariums in 1906, the harlequin rasbora has maintained an unbroken presence in the fishkeeping trade for over 115 years [1][2].",
+            "<strong>Selective Color Variants:</strong> Decades of captive propagation have yielded several ornamental strains, including a 'black' variant where the triangle spreads across the entire body, and a 'copper/golden' morph lacking dark melanophores [1].",
+            "<strong>Water Hardness and Fertility:</strong> While adult harlequins can live comfortably in moderately hard water (up to 12 dGH), their eggs will fail to fertilize or hatch if total dissolved solids and hardness exceed 3–5 dGH [1].",
+            "<strong>Natural Bio-Indicators:</strong> In native Sundaland waterways, healthy populations of <em>T. heteromorpha</em> indicate intact peat swamp ecosystems; localized clearing for oil palm agriculture poses threats to isolated wild populations [3]."
+          ]
+        }
+      ]
+    }
+  ],
+  "faq_h2": "Frequently Asked Questions About Harlequin Rasboras",
+  "faq": [
+    {
+      "q": "How many harlequin rasboras should be kept together?",
+      "a": "You should keep a minimum of 8 to 10 harlequin rasboras together, though larger groups of 15 or more produce tighter schooling formations, lower stress, and significantly better coloration [1]."
+    },
+    {
+      "q": "What is the best tank size for a school of harlequin rasboras?",
+      "a": "A standard 60-litre aquarium measuring approximately 60 cm (24 inches) in length is recommended as the practical minimum for a baseline school, providing sufficient horizontal swimming length [1]."
+    },
+    {
+      "q": "Can harlequin rasboras live with betta fish?",
+      "a": "Yes, harlequin rasboras are exceptional tankmates for bettas in tanks of 60 litres or larger because they occupy the open water, do not nip fins, and do not possess flashy long finnage that provokes male betta aggression [1]."
+    },
+    {
+      "q": "What do harlequin rasboras eat?",
+      "a": "Harlequins are micropredators that accept high-grade micro-pellets, crushed flake foods, and small live or frozen fare such as baby brine shrimp, daphnia, and cyclops [1]."
+    },
+    {
+      "q": "Why are my harlequin rasboras losing their color?",
+      "a": "Color fading typically indicates elevated nitrates, an unstable pH, insufficient group size, or a barren tank with harsh overhead lighting lacking plant shade [1]."
+    }
+  ],
+  "related_h2": "Related Fish Profiles & Compatible Species",
+  "related": [
+    {
+      "href": "/species/lambchop-rasbora",
+      "label": "🧡 Lambchop Rasbora"
+    },
+    {
+      "href": "/species/chili-rasbora",
+      "label": "🌶️ Chili Rasbora"
+    },
+    {
+      "href": "/species/kuhli-loach",
+      "label": "🐍 Kuhli Loach"
+    },
+    {
+      "href": "/species/neon-tetra",
+      "label": "💙 Neon Tetra"
+    },
+    {
+      "href": "/species/pearl-gourami",
+      "label": "✨ Pearl Gourami"
+    },
+    {
+      "href": "/species/bristlenose-pleco",
+      "label": "🪵 Bristlenose Pleco"
+    }
+  ],
+  "editorial_note": "Legacy page data listed size simply as '5' without units, an overly basic pH range of 6–7.8, and omitted vital peat swamp habitat parameters and congeneric distinctions. We clarified adult standard length as 3.5–4.5 cm (max 5 cm total length), refined the pH range to 5.5–7.5 (noting acidic soft-water breeding requirements down to pH 5.5 and GH < 5 dGH), and expanded on schooling and upside-down spawning requirements using verified scientific references.",
+  "references": [
+    {
+      "authors": "Seriously Fish",
+      "title": "Trigonostigma heteromorpha (Harlequin Rasbora)",
+      "source": "Seriously Fish Species Database",
+      "url": "https://www.seriouslyfish.com/species/trigonostigma-heteromorpha/",
+      "label": "Seriously Fish: Trigonostigma heteromorpha"
+    },
+    {
+      "authors": "Froese, R. and Pauly, D., Editors",
+      "title": "Trigonostigma heteromorpha (Duncker, 1904) - Harlequin rasbora",
+      "source": "FishBase",
+      "url": "https://www.fishbase.se/summary/Trigonostigma-heteromorpha.html",
+      "label": "FishBase: Trigonostigma heteromorpha"
+    },
+    {
+      "authors": "IUCN SSC Freshwater Fish Specialist Group",
+      "title": "Trigonostigma heteromorpha: The IUCN Red List of Threatened Species 2020",
+      "source": "IUCN Red List",
+      "url": "https://www.iucnredlist.org/species/180824/1666687",
+      "label": "IUCN Red List: Trigonostigma heteromorpha"
+    },
+    {
+      "authors": "GBIF Secretariat",
+      "title": "Trigonostigma heteromorpha (Duncker, 1904) in GBIF Backbone Taxonomy",
+      "source": "Global Biodiversity Information Facility",
+      "url": "https://www.gbif.org/species/2360408",
+      "label": "GBIF: Trigonostigma heteromorpha"
+    }
+  ],
+  "title": "Harlequin Rasbora: Species Profile and Care Guide",
+  "description": "Explore the Harlequin Rasbora species profile, covering care requirements, lifespan, and size for this peaceful, active schooling beginner fish.",
+  "h1": "Harlequin Rasbora",
+  "tag": "🌿 Freshwater · Tropical",
+  "photo": {
+    "src": "/assets/encyclopedia/real/harlequin-rasbora-wikimedia-real.jpg",
+    "alt": "Harlequin Rasbora (Trigonostigma heteromorpha) in aquarium",
+    "width": 1280,
+    "height": 340,
+    "caption": ""
+  }
+}

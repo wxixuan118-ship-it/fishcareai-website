@@ -1,0 +1,374 @@
+{
+  "slug": "bronze-cory",
+  "keyword": "bronze cory",
+  "common_name": "Bronze Cory",
+  "scientific": "Corydoras aeneus — Callichthyidae",
+  "date_published": "2026-08-05T14:07:27.442Z",
+  "date_modified": "2026-11-29",
+  "date_modified_human": "November 29, 2026",
+  "facts": [
+    [
+      "Scientific name",
+      "<em>Corydoras aeneus</em>"
+    ],
+    [
+      "Family",
+      "Callichthyidae"
+    ],
+    [
+      "Size",
+      "6.0–7.5 cm (2.4–3.0 in)"
+    ],
+    [
+      "Lifespan",
+      "5–10 years"
+    ],
+    [
+      "Care level",
+      "Beginner"
+    ],
+    [
+      "Temperament",
+      "Peaceful, social schooling fish"
+    ],
+    [
+      "Diet",
+      "Omnivorous bottom-feeder"
+    ],
+    [
+      "Water temperature",
+      "21–27 °C (70–81 °F)"
+    ],
+    [
+      "pH range",
+      "6.0–7.8"
+    ],
+    [
+      "Minimum tank",
+      "75 L (20 US gal)"
+    ],
+    [
+      "Origin",
+      "Northern South America and Trinidad"
+    ]
+  ],
+  "short_answer": "The bronze cory is a hardy, peaceful bottom dweller well-suited for beginners. It thrives in established aquariums of at least 75 liters fitted with fine sand substrate to protect its delicate sensory barbels. To exhibit natural foraging behaviors and avoid chronic stress, maintain them in conspecific groups of six or more individuals with stable, clean water, modest water flow, and a varied diet of sinking pellets, micro-wafers, and occasional live or frozen invertebrates.",
+  "intro": [
+    "The bronze cory (*Corydoras aeneus*) is widely celebrated as one of the hardiest and most accommodating bottom-dwelling catfish in the freshwater aquarium hobby [1]. Native to freshwater river basins throughout northern South America and Trinidad, this species has been captive-bred for decades, yielding exceptionally robust fish that readily acclimate to a wide spectrum of home aquarium conditions [1][2].",
+    "Belonging to the armored catfish family Callichthyidae, the species relies on two overlapping rows of dermal bone plates rather than traditional scales for defense against predators [3]. Its distinctive metallic green-bronze sheen, active schooling behavior, and industrious substrate-sifting habits make it an enduring staple of peaceful community setups [2].",
+    "Despite their legendary resilience, bronze corys require thoughtful environmental planning. In particular, their sensory barbels demand a soft, non-abrasive substrate, and their social nature dictates keeping them in cohesive shoals rather than isolated pairs [1][4]. Meeting these core requirements ensures an engaging display of collective foraging and longevity exceeding five to ten years in captivity [1]."
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "toc": "Overview",
+      "h2": "Bronze Cory Overview & Natural History",
+      "blocks": [
+        {
+          "p": "The bronze cory (*Corydoras aeneus*) was formally described by Gill in 1858 from specimens collected on the island of Trinidad [1]. Across its natural range, it inhabits slow-moving rivers, sluggish tributaries, oxbows, and swampy standing waters rich in organic debris [1][2]. Decades of commercial aquaculture have established captive-bred strains as standard fixtures in tropical freshwater husbandry, displaying remarkable tolerance across varied water profiles [2]."
+        },
+        {
+          "p": "In nature, *C. aeneus* navigates fluctuating water conditions through a specialized adaptation known as aerial respiration [3]. By gulping air at the water surface, atmospheric oxygen is absorbed across the vascularized lining of the posterior intestine, allowing the fish to survive transient hypoxic conditions in drying pools or stagnant side channels [3][5]. In home aquaria, this manifests as swift, energetic vertical dashes to break the surface before immediately returning to the lower strata [2]."
+        },
+        {
+          "callout": "Surface darting is completely normal physiological behavior for Callichthyid catfish. However, continuous or frantic gasping at the surface by the entire shoal signals compromised dissolved oxygen or acute water toxicity.",
+          "variant": "ok"
+        }
+      ]
+    },
+    {
+      "id": "classification",
+      "toc": "Scientific Classification",
+      "h2": "Bronze Cory Scientific Classification & Taxonomy",
+      "blocks": [
+        {
+          "p": "Belonging to the order Siluriformes and the family Callichthyidae, *Corydoras aeneus* represents the archetype of Lineage 7 (the 'aeneus clade') within the subfamily Corydoradinae [3][4]. The genus name *Corydoras* derives from the Greek <em>kory</em> (helmet) and <em>doras</em> (skin or armor), referencing the bony scutes covering the head and flanks [1]. The specific epithet <em>aeneus</em> translates to 'bronze' or 'coppery', describing the species' characteristic iridescence [1]."
+        },
+        {
+          "p": "Modern ichthyological revisions have demonstrated that *Corydoras aeneus* as traditionally defined represents a broad species complex comprising multiple distinct geographic lineages [4]. While commercial trade specimens trace predominantly to domestic farm lineages, wild populations collected from distinct South American drainages often exhibit subtle morphological, physiological, and chromosomal variations [1][4]."
+        },
+        {
+          "table": {
+            "head": [
+              "Taxonomic Rank",
+              "Scientific Designation"
+            ],
+            "rows": [
+              [
+                "Kingdom",
+                "Animalia"
+              ],
+              [
+                "Phylum",
+                "Chordata"
+              ],
+              [
+                "Class",
+                "Actinopterygii (Ray-finned fishes)"
+              ],
+              [
+                "Order",
+                "Siluriformes (Catfishes)"
+              ],
+              [
+                "Family",
+                "Callichthyidae (Armored catfishes)"
+              ],
+              [
+                "Subfamily",
+                "Corydoradinae"
+              ],
+              [
+                "Genus",
+                "<em>Corydoras</em> (Lineage 7 / <em>Osteogaster</em>)"
+              ],
+              [
+                "Species",
+                "<em>Corydoras aeneus</em> (Gill, 1858)"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "habitat",
+      "toc": "Natural Habitat",
+      "h2": "Bronze Cory Natural Habitat & Wild Ecosystems",
+      "blocks": [
+        {
+          "p": "The native range of *C. aeneus* extends across Trinidad and Tobago, Colombia, Venezuela, Guyana, Suriname, and the Amazon and Orinoco river basins [1][2]. The species demonstrates remarkable ecological plasticity, settling in diverse habitats ranging from clear, shallow mountain streams to turbid, muddy forest pools blanketed by fallen leaves and submerged terrestrial vegetation [1][3]."
+        },
+        {
+          "p": "These wild biotopes typically feature beds of very fine quartz sand or soft organic silt, overlaid by decomposing leaf litter, tree roots, and decaying branches [1]. In these calm waters, temperatures typically cycle between 21 °C and 27 °C (70–81 °F), with neutral to slightly acidic pH and low dissolved mineral content, though seasonal flooding creates dramatic shifts in turbidity, current, and water chemistry [1][2]."
+        },
+        {
+          "p": "Wild bronze corys congregate in extensive aggregations numbering from several dozen to hundreds of individuals [2][5]. Foraging together across sandy flats allows them to uncover subterranean worms, insect larvae, and detritus while deterring aquatic and avian predators through collective vigilance [3][5]."
+        }
+      ]
+    },
+    {
+      "id": "appearance",
+      "toc": "Appearance & Size",
+      "h2": "Bronze Cory Appearance, Sexual Dimorphism & Varieties",
+      "blocks": [
+        {
+          "p": "A mature bronze cory typically reaches an adult standard length of 6.0 to 7.5 cm (2.4 to 3.0 in), with females attaining noticeably greater bulk and body depth than males [1][2]. The body is compact, laterally compressed, and protected by two alternating longitudinal rows of overlapping bony scutes instead of traditional scales [3]. A pair of rictal barbels flanks the ventral mouth, packed with chemosensory receptors adapted to locating buried prey in loose sediment [2][3]."
+        },
+        {
+          "p": "The wild-type coloration consists of a yellowish-pink to light brown base overlaid by a lustrous, metallic blue-green sheen running along the dorsal ridge and lateral flanks [1][2]. Under appropriate illumination, the operculum and upper flanks display intense reflective highlights. The fins are translucent with light brownish or amber tinges [1]."
+        },
+        {
+          "p": "Captive selective breeding has established several popular domestic variants [2]:"
+        },
+        {
+          "ul": [
+            "<strong>Albino Bronze Cory:</strong> The most prevalent commercial variant, displaying a pale pinkish-white body with bright red eyes, retaining identical care tolerances.",
+            "<strong>Black Venezuela Cory:</strong> A melanistic form displaying deep chocolate-to-black flank coloration with contrasting reddish-orange fins, often marketed under this complex.",
+            "<strong>Longfin Bronze Cory:</strong> Features artificially elongated dorsal, pectoral, and caudal fins, which demand calm water flow and non-nipping tankmates."
+          ]
+        },
+        {
+          "p": "Sexual dimorphism becomes prominent as specimens mature past 10–12 months. Viewed from above, adult females are noticeably broader through the midsection to accommodate egg development and display rounded pelvic fins, whereas males remain smaller, sleeker, and develop pointed pelvic fins used during the specialized spawning clutch [1][2]."
+        }
+      ]
+    },
+    {
+      "id": "behavior",
+      "toc": "Behavior & Temperament",
+      "h2": "Bronze Cory Behavior, Shoaling & Tankmate Compatibility",
+      "blocks": [
+        {
+          "p": "The bronze cory exhibits an exceptionally peaceful and gregarious temperament [1][2]. It spends daylight hours sifting substrate, exploring lower decor, and swimming synchronously alongside conspecifics. When maintained in numbers below six, individuals frequently turn reclusive, display faded coloration, and experience elevated baseline stress that suppresses immunity [2][5]."
+        },
+        {
+          "callout": "Never keep bronze corys on sharp gravel or volcanic substrate. Rough edges continually abrade their delicate sensory barbels, leading to secondary bacterial infections (barbel erosion) and compromised foraging ability.",
+          "variant": "warn"
+        },
+        {
+          "p": "Their non-aggressive demeanor makes them ideal inhabitants for mixed community aquariums. They do not possess territorial drives, do not compete aggressively with midwater species, and coexist harmoniously with virtually all non-predatory freshwater fauna [2]. Suitable tankmates include small to medium characins (such as neon tetras and rummy-nose tetras), docile rasboras, peaceful dwarf cichlids, small livebearers, and gentle labyrinth fishes [1][2]."
+        },
+        {
+          "p": "Aggressive, boisterous, or predatory tankmates must be strictly avoided. Large cichlids, aggressive crayfish, or fast-nipping territorial species will stress or attack corydoras. Furthermore, *Corydoras* species possess rigid, locking pectoral and dorsal fin spines that can lodge in the throats of predatory fish, frequently resulting in the death of both predator and catfish [3]."
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "toc": "Water Requirements",
+      "h2": "Bronze Cory Water Requirements & Tank Setup",
+      "blocks": [
+        {
+          "p": "A foundational tank volume of at least 75 liters (approximately 20 US gallons), ideally in a long configuration (e.g., standard 20-gallon long), is strongly recommended [2]. Floor area is far more critical than vertical depth because bronze corys spend the vast majority of their lives on the bottom plane [1][2]."
+        },
+        {
+          "p": "Substrate selection is paramount: rounded, inert aquatic sand (such as silica sand or cosmetic river sand) enables unhindered foraging without risking mechanical trauma to their barbels [2]. Aquascapes should incorporate smooth driftwood, river stones, and hardy live plants such as *Cryptocoryne*, *Anubias*, and *Vallisneria* to provide shaded resting sanctuaries [1]."
+        },
+        {
+          "table": {
+            "head": [
+              "Parameter",
+              "Target Value",
+              "Recommended Range"
+            ],
+            "rows": [
+              [
+                "Water Temperature",
+                "23 °C (73 °F)",
+                "21–27 °C (70–81 °F) [1][2]"
+              ],
+              [
+                "pH",
+                "6.8–7.2",
+                "6.0–7.8 [1][2]"
+              ],
+              [
+                "General Hardness (GH)",
+                "4–12 dGH",
+                "2–18 dGH [1]"
+              ],
+              [
+                "Carbonate Hardness (KH)",
+                "3–8 dKH",
+                "2–10 dKH [2]"
+              ],
+              [
+                "Ammonia",
+                "0 ppm",
+                "0 ppm (strictly undetectable)"
+              ],
+              [
+                "Nitrite",
+                "0 ppm",
+                "0 ppm (strictly undetectable)"
+              ],
+              [
+                "Nitrate",
+                "< 15 ppm",
+                "< 20 ppm [2]"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Filtration must provide adequate biological purification and moderate turnover without generating excessive substrate currents that impede bottom navigation [1]. Regular weekly partial water changes of 20–25% sustain low nitrate levels, preventing the bacterial buildup on the substrate floor that commonly underlies barbel infections [2]."
+        }
+      ]
+    },
+    {
+      "id": "facts",
+      "toc": "Interesting Facts",
+      "h2": "Interesting Facts About Bronze Cory",
+      "blocks": [
+        {
+          "ol": [
+            "<strong>Aerial Intestinal Respiration:</strong> *Corydoras aeneus* can breathe atmospheric air using an extensively vascularized portion of its posterior intestine, an adaptation permitting survival in deoxygenated waters during severe dry seasons [3][5].",
+            "<strong>The T-Position Spawning Ritual:</strong> During courtship, the female presses her mouth against the male's genital region in a perpendicular 'T-position', holding released sperm in her mouth or guiding it across her pelvic fins to fertilize eggs held in her pelvic-fin basket [2][4].",
+            "<strong>Locking Spines with Mild Toxin:</strong> The leading rays of the dorsal and pectoral fins are hardened into serrated, lockable spines equipped with axillary glandular tissue capable of secreting mild irritants to deter predatory mouthbrooders [3].",
+            "<strong>Independent Eye Movement:</strong> Bronze corys can tilt their eyes downward independently of body orientation, producing a distinctive 'winking' gesture when scanning the substrate for food [2].",
+            "<strong>Multiple Cryptic Species:</strong> Comprehensive genetic analyses indicate that wild populations historically labeled *Corydoras aeneus* actually encompass multiple morphologically similar, evolutionary distinct species spanning distinct river drainages [4]."
+          ]
+        }
+      ]
+    }
+  ],
+  "faq_h2": "Frequently Asked Questions About Bronze Cory Care",
+  "faq": [
+    {
+      "q": "How many bronze corys should be kept together?",
+      "a": "Bronze corys should be kept in a minimum group of 6 individuals, though shoals of 8 to 12 are preferable [2]. In smaller numbers, they become skittish, spend prolonged periods hiding, and experience chronic stress that weakens their immune system [2][5]."
+    },
+    {
+      "q": "Can bronze corys live on aquarium gravel?",
+      "a": "Coarse, sharp gravel is detrimental as it wears down their sensitive rictal barbels, leaving open micro-wounds susceptible to bacterial rot [1][2]. Soft, rounded sand is the best substrate because it allows them to plunge their snouts and sift naturally without injury [2]."
+    },
+    {
+      "q": "Why do bronze corys dart to the water surface?",
+      "a": "They dart to the surface to swallow a mouthful of atmospheric air, absorbing oxygen across their specialized vascularized intestine [3][5]. While occasional surface darting is completely normal, frantic or continuous gasping indicates deficient dissolved oxygen or elevated ammonia/nitrite in the water [2]."
+    },
+    {
+      "q": "What is the best diet for bronze corys?",
+      "a": "Bronze corys require sinking omnivore pellets, high-protein bottom-feeder wafers, and regular supplementary feedings of live or frozen bloodworms, *Tubifex*, brine shrimp, and daphnia [1][2]. They cannot survive on surface flake leftovers or tank algae alone [2]."
+    },
+    {
+      "q": "How long do bronze corys live in a home aquarium?",
+      "a": "With high water quality, a sand substrate, and a balanced diet, bronze corys typically live between 5 and 10 years, with some well-documented specimens surpassing 12 to 15 years in captivity [1][2]."
+    }
+  ],
+  "related_h2": "Related Catfish & Community Species",
+  "related": [
+    {
+      "href": "/species/panda-cory",
+      "label": "🐼 Panda Cory"
+    },
+    {
+      "href": "/species/sterbai-cory",
+      "label": "✨ Sterbai Cory"
+    },
+    {
+      "href": "/species/pygmy-cory",
+      "label": "🌿 Pygmy Cory"
+    },
+    {
+      "href": "/species/peppered-cory",
+      "label": "🔘 Peppered Cory"
+    },
+    {
+      "href": "/species/adolfo-cory",
+      "label": "🔶 Adolfo Cory"
+    },
+    {
+      "href": "/species/julii-cory",
+      "label": "🐆 Julii Cory"
+    }
+  ],
+  "editorial_note": "Legacy values listed the origin vaguely as 'South America east of the Andes' and cited extreme water hardness tolerances up to 25 dGH without qualifying physiological optimums. We refined the geographic distribution to northern South America and Trinidad (the type locality), aligned water parameters to peer-reviewed and authoritative reference ranges (21–27 °C, pH 6.0–7.8, GH 2–18 dGH), and expanded on the taxonomic revisions of Lineage 7 / Osteogaster.",
+  "references": [
+    {
+      "authors": "Froese, R. & Pauly, D. (Eds.)",
+      "title": "Corydoras aeneus (Gill, 1858) - Bronze Corydoras",
+      "source": "FishBase",
+      "url": "https://www.fishbase.se/summary/Corydoras-aeneus.html",
+      "label": "FishBase: Corydoras aeneus"
+    },
+    {
+      "authors": "Seriously Fish",
+      "title": "Corydoras aeneus (Gill, 1858) Species Profile",
+      "source": "Seriously Fish",
+      "url": "https://www.seriouslyfish.com/species/corydoras-aeneus/",
+      "label": "Seriously Fish: Corydoras aeneus"
+    },
+    {
+      "authors": "Reis, R. E.",
+      "title": "Callichthyidae (Armored catfishes)",
+      "source": "Checklist of the Freshwater Fishes of South and Central America (EDIPUCRS), pp. 291-309",
+      "url": "https://www.fishbase.se/summary/FamilySummary.php?ID=144",
+      "label": "Reis: Callichthyidae Family Review"
+    },
+    {
+      "authors": "Dias, A. C. et al.",
+      "title": "Phylogenomic analyses reveal widespread unrecognized diversity in the armored catfish genus Corydoras",
+      "source": "Zoological Journal of the Linnean Society",
+      "url": "https://academic.oup.com/zoolinnean",
+      "label": "Dias et al.: Corydoras Lineage Diversity"
+    },
+    {
+      "authors": "Podkowa, D. & Goniakowska-Witalińska, L.",
+      "title": "Adaptations to air breathing in the posterior intestine of the catfish Corydoras aeneus",
+      "source": "Folia Biologica (Kraków), 50(1-2), 109-115",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12166635/",
+      "label": "Podkowa & Goniakowska-Witalińska: Aerial Respiration in C. aeneus"
+    }
+  ],
+  "title": "Bronze Cory Care Guide: Tank Size, Diet, and Parameters",
+  "description": "Read our complete Bronze Cory (Corydoras aeneus) care guide covering tank size, water parameters, diet, lifespan, and peaceful schooling compatibility.",
+  "h1": "Bronze Cory",
+  "tag": "🌿 Freshwater · South America east of the Andes",
+  "photo": {
+    "src": "/assets/encyclopedia/real/bronze-cory-wikimedia-real.jpg",
+    "alt": "Bronze Cory (Corydoras aeneus) in aquarium",
+    "width": 1280,
+    "height": 340,
+    "caption": ""
+  }
+}

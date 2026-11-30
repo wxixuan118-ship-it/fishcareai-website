@@ -1,0 +1,368 @@
+{
+  "slug": "platy",
+  "keyword": "platy",
+  "common_name": "Platy",
+  "scientific": "Xiphophorus maculatus — Poeciliidae",
+  "date_published": "2026-08-05T14:07:27.442Z",
+  "date_modified": "2026-11-29",
+  "date_modified_human": "November 29, 2026",
+  "facts": [
+    [
+      "Scientific name",
+      "<em>Xiphophorus maculatus</em>"
+    ],
+    [
+      "Family",
+      "Poeciliidae"
+    ],
+    [
+      "Size",
+      "4.0–6.0 cm (1.6–2.4 in)"
+    ],
+    [
+      "Lifespan",
+      "2–4 years"
+    ],
+    [
+      "Care level",
+      "Beginner"
+    ],
+    [
+      "Temperament",
+      "Peaceful community livebearer"
+    ],
+    [
+      "Diet",
+      "Omnivorous (grazer, micro-predator)"
+    ],
+    [
+      "Water temperature",
+      "20–26 °C (68–79 °F)"
+    ],
+    [
+      "pH range",
+      "7.0–8.2"
+    ],
+    [
+      "Minimum tank",
+      "60 L (16 US gal)"
+    ],
+    [
+      "Origin",
+      "Atlantic slope of Mexico, Belize, and Guatemala"
+    ]
+  ],
+  "short_answer": "The platy is an exceptionally hardy, peaceful freshwater livebearer ideally suited for beginner aquarists maintaining moderate to hard, alkaline water. They thrive in planted tanks of 60 litres or more at 20–26 °C (68–79 °F) with a pH between 7.0 and 8.2. Because males continually pursue females, platies should always be kept in sex ratios of at least two to three females per male to prevent chronic stress.",
+  "intro": [
+    "The platy (<em>Xiphophorus maculatus</em>) has remained a cornerstone of freshwater fishkeeping for more than a century, prized for its calm demeanor, prolific breeding, and vast catalog of domesticated color varieties [1][2]. Originally collected from sluggish freshwater biotopes along the Central American Atlantic slope, this compact livebearer exhibits an adaptable physiology that accommodates the minor fluctuations common to newly established aquaria [1].",
+    "Belonging to the family Poeciliidae, wild platies display subtle olive, gray, and brown mottling that provides camouflage against predators [2][3]. Decades of selective captive breeding and hybridization—principally with the green swordtail (<em>Xiphophorus hellerii</em>) and the variable platy (<em>Xiphophorus variatus</em>)—have replaced cryptic wild patterning with vibrant reds, golds, blues, and distinct melanic patterns such as Tuxedo, Calico, and Mickey Mouse designs [2][4].",
+    "Despite their tolerant nature, platies require specific physical and chemical parameters to thrive over their complete lifespan of two to four years [1][2]. They depend on mineral-rich, alkaline water to support proper osmoregulation and sustained immune competence [2]. Housing them in appropriately sized, planted enclosures with properly balanced sex ratios ensures dynamic social interaction while minimizing reproductive harassment [2][5]."
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "toc": "Platy Overview",
+      "h2": "Platy Overview & Captive Profile",
+      "blocks": [
+        {
+          "p": "The southern platyfish, universally known simply as the platy, serves as an archetypal community species for both novice and advanced aquarists [1][2]. First described scientifically in the mid-nineteenth century, platies were among the earliest tropical species successfully propagated in home aquaria due to their ovoviviparous reproduction, in which females give birth to fully formed, free-swimming fry [1][3]."
+        },
+        {
+          "p": "While contemporary commercial stock differs noticeably in color and body depth from wild ancestral populations, their underlying physiological requirements remain fundamentally unchanged [2]. Platies are active diurnal grazers that spend daylight hours investigating substrates, picking at periphyton and biofilm, and engaging in loose social interactions [2][3]."
+        },
+        {
+          "callout": "Commercial platies sold in retail stores are almost universally domesticated hybrids carrying genomic contributions from both <em>Xiphophorus maculatus</em> and <em>Xiphophorus hellerii</em>, selectively bred to fix specific pigment genes and fin shapes [2][4].",
+          "variant": "ok"
+        }
+      ]
+    },
+    {
+      "id": "classification",
+      "toc": "Scientific Classification",
+      "h2": "Platy Scientific Classification & Taxonomy",
+      "blocks": [
+        {
+          "p": "Albert Günther first described the species in 1866 under the binomial name <em>Platypoecilus maculatus</em>, utilizing preserved specimens collected in Mexico [1]. The genus name <em>Platypoecilus</em> referred to its broad, compressed profile compared to other poeciliids; however, subsequent anatomical and genetic analyses conducted by modern ichthyologists demonstrated profound homology with swordtails, prompting the collapse of <em>Platypoecilus</em> into synonymy with <em>Xiphophorus</em> [1][4]."
+        },
+        {
+          "p": "The genus name <em>Xiphophorus</em> derives from the Greek <em>xiphos</em> (sword) and <em>pherein</em> (to carry), a moniker initially applied to sword-bearing congeners [1]. The species epithet <em>maculatus</em> translates to 'spotted', commemorating the irregular black melanophore flecks characteristic of wild specimens [1][3]."
+        },
+        {
+          "table": {
+            "head": [
+              "Taxonomic Rank",
+              "Scientific Designation"
+            ],
+            "rows": [
+              [
+                "Kingdom",
+                "Animalia"
+              ],
+              [
+                "Phylum",
+                "Chordata"
+              ],
+              [
+                "Class",
+                "Actinopterygii (Ray-finned fishes)"
+              ],
+              [
+                "Order",
+                "Cyprinodontiformes"
+              ],
+              [
+                "Family",
+                "Poeciliidae"
+              ],
+              [
+                "Genus",
+                "<em>Xiphophorus</em>"
+              ],
+              [
+                "Species",
+                "<em>Xiphophorus maculatus</em> (Günther, 1866)"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "habitat",
+      "toc": "Natural Habitat",
+      "h2": "Platy Natural Habitat & Wild Distribution",
+      "blocks": [
+        {
+          "p": "Wild populations of <em>Xiphophorus maculatus</em> occupy the Atlantic coastal drainages of Central America, spanning southeastern Mexico (from the Rio Papaloapan basin in Veracruz), through Belize and eastern Guatemala, down to northern Honduras [1][2]. Across this range, platies do not typically inhabit fast-flowing river rapids; instead, they colonize low-gradient, slow-moving or standing waters [1][2]."
+        },
+        {
+          "p": "Typical native biotopes include coastal swamps, lagoons, drainage ditches, shallow vegetated riverbanks, and stagnant oxbows [1][2]. These bodies of water are characterized by dense banks of emergent and submerged aquatic macrophytes, muddy or silty detritus beds, and thick mats of filamentous algae [1][2]. Such vegetation provides wild platies with dual protection against piscivorous wading birds and cichlids, as well as an abundant foraging base of micro-invertebrates and epiphytic algae [1][3]."
+        },
+        {
+          "p": "The native waterways run across limestone-rich sedimentary geology, naturally endowing the habitat with elevated concentrations of dissolved calcium and magnesium ions [2]. Wild platies consistently occupy warm, alkaline, moderately hard waters rather than soft, acidic rainforest streams [1][2]."
+        }
+      ]
+    },
+    {
+      "id": "appearance",
+      "toc": "Appearance & Size",
+      "h2": "Platy Appearance, Size & Sexual Dimorphism",
+      "blocks": [
+        {
+          "p": "Domestic platies possess a laterally compressed, moderately deep, stocky body with an upturned, superior mouth adapted for surface feeding [1][2]. In captivity, mature males generally reach 3.5 to 4.5 cm (1.4 to 1.8 inches) in total length, whereas mature females attain a significantly larger, deeper-bodied adult size of 5.0 to 6.0 cm (2.0 to 2.4 inches) [1][2]."
+        },
+        {
+          "p": "Distinguishing sex in <em>Xiphophorus maculatus</em> is straightforward once specimens reach sexual maturity at approximately 3 to 4 months of age [2][3]:"
+        },
+        {
+          "ul": [
+            "<strong>Gonopodium:</strong> The anal fin of the male is modified into an elongated, rigid, intromittent organ used to transfer encapsulated sperm bundles (spermatophores) directly into the female genital tract [1][3].",
+            "<strong>Anal Fin Geometry:</strong> Females possess an unmodified, fan-shaped, triangular anal fin [2][3].",
+            "<strong>Gravid Spot:</strong> Mature females display a darkened internal patch near the base of the anal fin, representing the lining of the expanded brood pouch or developing embryonic eyes [2][3].",
+            "<strong>Size and Girth:</strong> Adult females develop a substantially deeper abdomen and broader abdominal girth than the sleeker, more streamlined males [1][2]."
+          ]
+        },
+        {
+          "p": "Unlike their close relative the green swordtail (<em>X. hellerii</em>), male platies do not develop a prolonged lower caudal sword, presenting instead a rounded, symmetrical caudal fin [1][2]. Selective breeding has fixed a vast spectrum of domestic color morphs, including Red Wagtail (solid red body with jet-black fins), Tuxedo (dark melanic dorsal flanks), Sunset (yellow-to-red gradient), Sunburst, Marigold, and Blue Coral varieties [2][4]."
+        }
+      ]
+    },
+    {
+      "id": "behavior",
+      "toc": "Behavior & Temperament",
+      "h2": "Platy Behavior & Community Dynamics",
+      "blocks": [
+        {
+          "p": "Platies are celebrated for their non-aggressive, peaceful temperament, making them exemplary candidates for community aquariums [1][2]. They do not form tight, coordinated schools like open-water characins; instead, they exhibit loose shoaling behavior, scattering to explore different micro-habitats and aggregating during feeding or periods of perceived threat [2]."
+        },
+        {
+          "p": "Intraspecific interaction is dominated by reproductive behavior. Male platies are relentlessly persistent suitors, repeatedly displaying their fins and attempting copulation with any female within their visual range [2][3]. If an aquarium contains an equal ratio of males to females, individual females quickly suffer exhaustion and immunosuppressive stress from unceasing courtship pursuit [2]."
+        },
+        {
+          "callout": "Maintain a strict sex ratio of at least two, and preferably three, females for every single male (e.g., 1 male with 2–3 females, or 2 males with 5–6 females) to distribute male courtship pressure evenly across the group [2].",
+          "variant": "warn"
+        },
+        {
+          "p": "Platies do not exhibit parental care. Adults will actively predate on their own newborn fry if given the opportunity [2][3]. In community settings, platies peacefully coexist with other small, non-predatory species that tolerate alkaline water conditions, such as swordtails, mollies, guppies, zebra danios, and corydoras catfish [2]."
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "toc": "Water Requirements",
+      "h2": "Platy Water Requirements & Aquarium Maintenance",
+      "blocks": [
+        {
+          "p": "While platies can survive a wide thermal spectrum ranging from 18 to 28 °C (64 to 82 °F), long-term vigor, reproductive health, and disease resistance peak within a stable range of 20 to 26 °C (68 to 79 °F) [1][2]. Sub-tropical temperatures near 22–24 °C (72–75 °F) often yield longer lifespans by mitigating the accelerated metabolic burnout associated with sustained high temperatures [2]."
+        },
+        {
+          "p": "Water chemistry is the single most critical factor in successful platy husbandry. As hard-water livebearers, platies require dissolved mineral ions—specifically calcium and magnesium—for proper osmoregulation and renal integrity [2]. Soft, acidic water causes systemic osmoregulatory distress, leading to lethargy, clamped fins, emaciation, and high vulnerability to opportunistic fungal and bacterial pathogens [2]."
+        },
+        {
+          "table": {
+            "head": [
+              "Parameter",
+              "Target Range",
+              "Critical Safety Limit"
+            ],
+            "rows": [
+              [
+                "Water Temperature",
+                "20–26 °C (68–79 °F)",
+                "Avoid prolonged extremes < 18 °C or > 28 °C [1][2]"
+              ],
+              [
+                "pH Value",
+                "7.0–8.2",
+                "Fatal chronic acidosis occurs below pH 6.8 [2]"
+              ],
+              [
+                "General Hardness (GH)",
+                "10–25 dGH (178–445 ppm)",
+                "Osmoregulatory collapse occurs below 8 dGH [2]"
+              ],
+              [
+                "Carbonate Hardness (KH)",
+                "5–14 dKH (89–250 ppm)",
+                "Requires buffer stability to prevent pH crashes [2]"
+              ],
+              [
+                "Ammonia (NH₃)",
+                "0.0 ppm",
+                "> 0.25 ppm causes gill and systemic damage [2]"
+              ],
+              [
+                "Nitrite (NO₂⁻)",
+                "0.0 ppm",
+                "> 0.25 ppm causes methemoglobinemia [2]"
+              ],
+              [
+                "Nitrate (NO₃⁻)",
+                "< 20 ppm",
+                "Chronic concentrations > 40 ppm stunt growth and fry survival [2]"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "A minimum tank volume of 60 litres (approximately 16 US gallons) is strongly recommended for a stable trio or small harem [2]. The aquarium should feature open swimming lanes alongside dense thickets of live plants such as <em>Vallisneria</em>, <em>Ceratophyllum demersum</em> (hornwort), and Java moss, which furnish shelter for subordinate females and newborn fry [2]."
+        }
+      ]
+    },
+    {
+      "id": "facts",
+      "toc": "Interesting Facts",
+      "h2": "Interesting Facts About Platy",
+      "blocks": [
+        {
+          "ol": [
+            "<strong>Complex Genetic Sex Determination:</strong> Unlike mammals with uniform XX/XY chromosomes, wild <em>Xiphophorus maculatus</em> populations utilize an unusual three-chromosome sex-determining system involving W, X, and Y heterosomes, producing functional females with WY, WX, or XX genotypes and males with XY or YY genotypes [3][5].",
+            "<strong>Pioneering Cancer Research Models:</strong> Genetic crosses between <em>X. maculatus</em> and <em>X. hellerii</em> established the Gordon-Kosswig melanoma model in the 1920s, demonstrating for the first time that specific oncogenes (such as the <em>Xmrk</em> receptor tyrosine kinase) can trigger hereditary malignant melanoma when deregulated by backcrossing [3][5].",
+            "<strong>Sperm Retention Capability:</strong> Female platies can store viable spermatophores inside specialized folds of their oviduct for up to six months, allowing them to fertilize up to five or six consecutive broods following a single mating encounter [2][3].",
+            "<strong>Wild Ancestral Cryptic Coloring:</strong> In native Mexican and Belizean habitats, wild platies lack the vivid reds and yellows of store-bought specimens, sporting cryptic grayish-olive bodies designed to blend seamlessly into muddy river bottoms and weed beds [1][2].",
+            "<strong>Fertile Intergeneric Hybridization:</strong> Platies readily interbreed with swordtails (<em>Xiphophorus hellerii</em>), producing fully fertile offspring; almost all modern domestic platies with intense red pigmentation owe their coloration to historic introgressive hybridization with swordtails [2][4]."
+          ]
+        }
+      ]
+    }
+  ],
+  "editorial_note": "Updated care standards based on FishBase and primary livebearer literature: corrected optimal thermal range from 18–28 °C down to a sustained target of 20–26 °C to prevent metabolic burnout, clarified hard-water osmotic requirements (10–25 dGH), increased the minimum recommended volume from ambiguous nano sizes to a stable 60 L (16 gal) community baseline, and documented that retail strains represent domestic hybrids of X. maculatus and X. hellerii.",
+  "faq_h2": "Frequently Asked Questions About Platy Care",
+  "faq": [
+    {
+      "q": "How can I tell if my female platy is pregnant?",
+      "a": "A pregnant platy develops a distinct, swollen, box-shaped abdomen and a darkening 'gravid spot' near the base of her anal fin [2][3]. Gestation typically lasts between 28 and 35 days depending on ambient water temperature [2]."
+    },
+    {
+      "q": "Can platies live in soft, acidic tap water?",
+      "a": "No, platies suffer severe osmoregulatory distress and immune collapse in soft, acidic water [2]. If your source water has a pH below 7.0 or a general hardness under 10 dGH, you must remineralize it using crushed coral, limestone, or commercial mineral buffers [2]."
+    },
+    {
+      "q": "What should I feed platy fry to ensure optimal growth?",
+      "a": "Newborn platy fry can immediately consume baby brine shrimp (<em>Artemia</em> nauplii), micro-worms, high-protein powdered fry foods, and fine spirulina suspensions [2][3]. Feeding small portions 3 to 4 times daily accelerates development and survival [2]."
+    },
+    {
+      "q": "Do platies need an aquarium heater?",
+      "a": "Yes, while platies can tolerate cool temperatures down to 18 °C (64 °F) temporarily, an adjustable aquarium heater is necessary to maintain a stable range of 20–26 °C (68–79 °F) and avoid immune-compromising thermal swings [1][2]."
+    },
+    {
+      "q": "Why do male platies chase females constantly?",
+      "a": "Male platies are driven by powerful reproductive instincts to maximize mating opportunities using their gonopodium [2][3]. Maintaining at least two to three females per male disperses this pursuit and prevents chronic female exhaustion [2]."
+    }
+  ],
+  "related_h2": "Related Livebearer & Community Species",
+  "related": [
+    {
+      "href": "/species/swordtail",
+      "label": "🗡️ Swordtail"
+    },
+    {
+      "href": "/species/variatus-platy",
+      "label": "🎨 Variatus Platy"
+    },
+    {
+      "href": "/species/guppy",
+      "label": "🌈 Guppy"
+    },
+    {
+      "href": "/species/molly",
+      "label": "🖤 Molly"
+    },
+    {
+      "href": "/species/endlers-livebearer",
+      "label": "✨ Endler's Livebearer"
+    },
+    {
+      "href": "/species/sailfin-molly",
+      "label": "⛵ Sailfin Molly"
+    }
+  ],
+  "references": [
+    {
+      "authors": "Froese, R. & Pauly, D. (Eds.)",
+      "title": "Xiphophorus maculatus (Günther, 1866) - Southern platyfish",
+      "source": "FishBase",
+      "url": "https://www.fishbase.se/summary/Xiphophorus-maculatus.html",
+      "label": "FishBase Species Profile"
+    },
+    {
+      "authors": "Seriously Fish",
+      "title": "Xiphophorus maculatus Southern Platyfish",
+      "source": "Seriously Fish Knowledgebase",
+      "url": "https://www.seriouslyfish.com/species/xiphophorus-maculatus/",
+      "label": "Seriously Fish Profile"
+    },
+    {
+      "authors": "Kallman, K. D.",
+      "title": "The Platyfish, Xiphophorus maculatus",
+      "source": "Handbook of Genetics, Springer",
+      "url": "https://link.springer.com/chapter/10.1007/978-1-4615-7145-2_4",
+      "label": "Platyfish Genetics"
+    },
+    {
+      "authors": "Basolo, A. L.",
+      "title": "Female preference for male sword length in the green swordtail, Xiphophorus helleri",
+      "source": "Science, 250(4982), 808-810",
+      "url": "https://www.science.org/doi/10.1126/science.250.4982.808",
+      "label": "Science - Xiphophorus Evolution"
+    },
+    {
+      "authors": "Schartl, M., et al.",
+      "title": "The genome of the platyfish, Xiphophorus maculatus, provides insights into retrotransposon-mediated speciation and melanoma formation",
+      "source": "Nature Genetics, 45(5), 567-572",
+      "url": "https://www.nature.com/articles/ng.2604",
+      "label": "Nature Genetics - Platyfish Genome"
+    }
+  ],
+  "title": "Platy Care Guide: Tank Setup, Diet, and Compatibility",
+  "description": "Learn how to care for the Platy (Xiphophorus maculatus), a peaceful community livebearer. Get key details on tank size, water parameters, and diet.",
+  "h1": "Platy",
+  "tag": "🌿 Freshwater · Atlantic slope of Mexico and Central America",
+  "photo": {
+    "src": "/assets/encyclopedia/real/platy-wikimedia-real.jpg",
+    "alt": "Platy (Xiphophorus maculatus) in aquarium",
+    "width": 1280,
+    "height": 340,
+    "caption": ""
+  }
+}

@@ -1,0 +1,361 @@
+{
+  "slug": "kuhli-loach",
+  "keyword": "kuhli loach",
+  "common_name": "Kuhli Loach",
+  "scientific": "Pangio kuhlii — Cobitidae",
+  "date_published": "2026-08-05T20:28:07.048Z",
+  "date_modified": "2026-11-29",
+  "date_modified_human": "November 29, 2026",
+  "facts": [
+    [
+      "Scientific name",
+      "<em>Pangio kuhlii</em> (often confused in trade with <em>Pangio semicincta</em>) [1][2]"
+    ],
+    [
+      "Family",
+      "Cobitidae [1]"
+    ],
+    [
+      "Size",
+      "8.0–10.5 cm (3.1–4.1 in) [1][2]"
+    ],
+    [
+      "Lifespan",
+      "10–14 years [2][3]"
+    ],
+    [
+      "Care level",
+      "Easy–Intermediate [2]"
+    ],
+    [
+      "Temperament",
+      "Peaceful, gregarious, nocturnal bottom-dweller [2][3]"
+    ],
+    [
+      "Diet",
+      "Omnivorous scavenger / micropredator [1][2]"
+    ],
+    [
+      "Water temperature",
+      "24–28 °C (75–82 °F) [1][2]"
+    ],
+    [
+      "pH range",
+      "5.5–7.0 [2][3]"
+    ],
+    [
+      "Minimum tank",
+      "75 L (20 US gal), long footprint preferred [2]"
+    ],
+    [
+      "Origin",
+      "Southeast Asia (Indonesia: Java, Sumatra; Peninsular Malaysia) [1][2]"
+    ]
+  ],
+  "short_answer": "The kuhli loach is a peaceful, slender bottom-dweller that requires soft sand substrate, dim lighting, and stable, slightly acidic to neutral water. Keep them in social groups of at least six individuals in a tank measuring at least 75 litres (20 gallons) with plenty of leaf litter, wood, and tight rock crevices. While hardy once established, they have delicate barbels and scaleless heads that suffer severe injuries on sharp gravel.",
+  "intro": [
+    "The kuhli loach is among the most unique and enduringly popular freshwater oddball species in the home aquarium hobby. Resembling a diminutive eel with a striking alternating pattern of dark chocolate saddles across a salmon-orange body, this quiet loach brings dynamic subterranean activity to peaceful community tanks. While often hidden beneath drift timbers or burrows during peak daylight hours, a settled group will comb the substrate diligently at dusk and feeding times.",
+    "Originally described from the island of Java, this species belongs to the true loach family Cobitidae. In the aquarium trade, fish sold under the label 'kuhli loach' frequently include closely related taxa within the <em>Pangio kuhlii</em> species complex, particularly the half-banded loach (<em>Pangio semicincta</em>). Despite subtle anatomical variations in vertical barring and ventral pigmentation, husbandry requirements across this entire group remain virtually identical.",
+    "Successful long-term maintenance hinges primarily on providing appropriate environmental floor space rather than water column height. Because these loaches constantly sift fine particles through their gills to extract tiny micro-invertebrates and organic detritus, a non-abrasive sand substrate is mandatory. Given consistent water parameters, high dissolved oxygen, and a low-stress social group, kuhli loaches frequently live well over a decade in captivity."
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "toc": "Overview",
+      "h2": "Kuhli Loach Overview",
+      "blocks": [
+        {
+          "p": "The kuhli loach (<em>Pangio kuhlii</em>) is a nocturnal, benthic teleost native to Southeast Asia [1]. Renowned for its serpentine form and gentle disposition, it occupies a specialized ecological niche as a leaf-litter scavenger and sand-sifter [2]. Because of their slender bodies and burrowing lifestyle, these loaches require specific aquarium accommodations that prioritize floor area and non-abrasive benthic substrates over open swimming space [2][3]."
+        },
+        {
+          "p": "In home aquaria, aquarists often classify the species as an exceptionally durable scavenger, but they are not utilitarian cleaning fish meant to thrive on aquarium neglect [2]. They demand dedicated feedings of sinking micropredatory rations and stable biological conditions [3]. In return, they exhibit engaging social interactions, weaving together in communal hideouts and scouring every tight crevice for uneaten organic matter without harming even the smallest tankmates or live plants [2]."
+        },
+        {
+          "callout": "Never use coarse, sharp-edged gravel or crushed lava substrates with kuhli loaches. Their sensory barbels and scaleless skin are vulnerable to bacterial infections and mechanical abrasion if kept on rough surfaces [2].",
+          "variant": "warn"
+        }
+      ]
+    },
+    {
+      "id": "classification",
+      "toc": "Scientific Classification",
+      "h2": "Kuhli Loach Scientific Classification",
+      "blocks": [
+        {
+          "p": "The kuhli loach belongs to the order Cypriniformes and the family Cobitidae, commonly referred to as true loaches [1]. The genus <em>Pangio</em> contains over thirty recognized species across South and Southeast Asia, characterized by elongate, worm-like bodies, subinferior mouths flanked by sensitive sensory barbels, and a reduced dorsal fin placed far back along the torso [1][4]."
+        },
+        {
+          "table": {
+            "head": [
+              "Taxonomic Rank",
+              "Scientific Name / Designation"
+            ],
+            "rows": [
+              [
+                "Kingdom",
+                "Animalia"
+              ],
+              [
+                "Phylum",
+                "Chordata"
+              ],
+              [
+                "Class",
+                "Actinopterygii (Ray-finned fishes)"
+              ],
+              [
+                "Order",
+                "Cypriniformes"
+              ],
+              [
+                "Family",
+                "Cobitidae (True loaches)"
+              ],
+              [
+                "Genus",
+                "<em>Pangio</em> Blyth, 1860"
+              ],
+              [
+                "Species",
+                "<em>Pangio kuhlii</em> (Valenciennes, 1846)"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Taxonomic revisions have revealed that true <em>Pangio kuhlii</em>, native primarily to Java, is rarely exported compared to its continental and Sundaic relatives [3][4]. The overwhelming majority of striped kuhli loaches entering the international aquarium trade are actually <em>Pangio semicincta</em> or <em>Pangio alternans</em>, collected from Peninsular Malaysia, Borneo, and Sumatra [3][4]. In <em>P. semicincta</em>, the dark transverse bands often taper or split before reaching the ventral midline, whereas true <em>P. kuhlii</em> typically exhibits broader, more uniform bars encircling the upper flanks [2][4]."
+        }
+      ]
+    },
+    {
+      "id": "habitat",
+      "toc": "Natural Habitat",
+      "h2": "Kuhli Loach Natural Habitat",
+      "blocks": [
+        {
+          "p": "Wild kuhli loaches inhabit shallow, slow-moving streams, drainage canals, and flooded peat swamp forests characteristic of the Sundaland biodiversity hotspot [1][2]. These waterways are shaded by dense rainforest canopy cover, preventing bright sunlight from penetrating the water surface [2]. As a result, the fish dwell in dim, dappled shallows littered with deep blankets of submerged leaves, twigs, exposed tree roots, and decaying detritus [2][3]."
+        },
+        {
+          "p": "The water chemistry in these pristine habitats is typically very soft, stained dark amber with dissolved humic tannins, and distinctly acidic, with pH values occasionally dropping below 4.5 in peat forest interiors [2][3]. Flow rates are gentle, allowing fine silt and soft alluvial sands to settle on the riverbed [1]. During the seasonal monsoon cycles, loaches navigate expanding floodplains, sheltering under submerged vegetation where terrestrial insects, micro-crustaceans, and worm larvae congregate [1][2]."
+        }
+      ]
+    },
+    {
+      "id": "appearance",
+      "toc": "Appearance & Size",
+      "h2": "Kuhli Loach Appearance & Size",
+      "blocks": [
+        {
+          "p": "The kuhli loach features an exceptionally elongate, anguilliform body flattened laterally toward the caudal peduncle [1]. Fully mature adults reach lengths between 8.0 and 10.5 cm (3.1 to 4.1 inches) [1][2]. The ground coloration ranges from pale salmon-pink to warm golden-yellow, overlaid with 10 to 17 dark brown or purplish-black vertical bars [2][3]. The belly remains pale cream to silvery-white [2]."
+        },
+        {
+          "p": "Three pairs of sensory barbels surround the small, downward-facing mouth, allowing the fish to locate prey buried beneath sediment layers [1][2]. A tiny, erectile suborbital spine rests in a groove beneath each eye; this spine can be raised as a defense mechanism when the loach is threatened or seized by a predator [1][2]. Unlike many armored or heavily scaled benthic fishes, kuhli loaches have minute, deeply embedded scales on their body and completely unscaled heads, rendering them sensitive to harsh chemical treatments and copper-based medications [2][3]."
+        },
+        {
+          "p": "Sexual dimorphism is subtle in juvenile fish but becomes readily apparent in adult specimens [2]. Mature females are noticeably heavier in girth, particularly when carrying bright greenish-tinted ova visible through their translucent abdominal wall [2][3]. In adult males, the pectoral fins are visibly enlarged, paddle-shaped, and feature thickened second rays used during courtship embraces [2]."
+        }
+      ]
+    },
+    {
+      "id": "behavior",
+      "toc": "Behavior & Temperament",
+      "h2": "Kuhli Loach Behavior & Temperament",
+      "blocks": [
+        {
+          "p": "Kuhli loaches are shy, retiring, and entirely non-aggressive [2]. They possess no territorial instincts toward conspecifics or other benthic species [3]. When maintained in inadequate numbers (such as solo or pairs), they frequently remain invisible, spending days hidden inside filters or deep within hardscape [2]. However, when housed in a robust social group of six or more individuals, their collective confidence increases markedly, leading them to actively forage during daylight hours [2][3]."
+        },
+        {
+          "p": "A signature behavioral trait of the species is communal resting. Known colloquially among aquarists as a 'loach pile', groups routinely squeeze together into the same narrow crevice beneath driftwood, coconut caves, or between smooth river stones [2]. During sudden changes in barometric pressure or following significant water changes, kuhli loaches may exhibit bursts of frenzied swimming, tracing wide loops along the tank glass [2]."
+        },
+        {
+          "h3": "Compatible Tankmates"
+        },
+        {
+          "ul": [
+            "Small schooling characins: neon tetras, ember tetras, and black phantom tetras [2]",
+            "Gentle cyprinids: harlequin rasboras, chili rasboras, and celestial pearl danios [2]",
+            "Peaceful surface and midwater dwellers: honey gouramis and pencilfishes [2][3]",
+            "Peaceful dwarf bottom-dwellers: <em>Corydoras</em> catfish and small otocinclus [2]",
+            "Ornamental snails: nerite snails and mystery snails (adults are completely ignored) [2]"
+          ]
+        },
+        {
+          "callout": "Avoid housing kuhli loaches with large, predatory cichlids, aggressive crayfish, or boisterous bottom-feeders that may outcompete them for food or view their slender bodies as prey [2][3].",
+          "variant": "ok"
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "toc": "Water Requirements",
+      "h2": "Kuhli Loach Water Requirements",
+      "blocks": [
+        {
+          "p": "Maintaining stable, clean water parameters is essential for kuhli loaches [2]. While tolerant of a broader range of chemistries than their wild peat swamp environments suggest, sudden swings in pH, temperature, or nitrogenous waste concentrations can cause severe osmotic and respiratory stress [2][3]."
+        },
+        {
+          "table": {
+            "head": [
+              "Parameter",
+              "Target Range",
+              "Monitoring & Maintenance Notes"
+            ],
+            "rows": [
+              [
+                "Water Temperature",
+                "24–28 °C (75–82 °F)",
+                "Maintain using an adjustable heater with a protective guard [1][2]"
+              ],
+              [
+                "pH Value",
+                "5.5–7.0",
+                "Tolerates up to 7.2; avoid sudden alkaline spikes [2][3]"
+              ],
+              [
+                "General Hardness (GH)",
+                "1–8 dGH (20–140 ppm)",
+                "Soft to moderately soft water preferred [2]"
+              ],
+              [
+                "Carbonate Hardness (KH)",
+                "0–4 dKH (0–70 ppm)",
+                "Low buffering capacity mirrors natural Sundaic streams [2]"
+              ],
+              [
+                "Ammonia (NH3)",
+                "0 ppm",
+                "Unscaled skin makes loaches acutely vulnerable to toxins [2]"
+              ],
+              [
+                "Nitrite (NO2)",
+                "0 ppm",
+                "Must be kept at zero through mature biological filtration [2]"
+              ],
+              [
+                "Nitrate (NO3)",
+                "< 15–20 ppm",
+                "Perform 25% weekly water changes using dechlorinated water [2][3]"
+              ],
+              [
+                "Minimum Aquarium Size",
+                "75 L (20 US gal)",
+                "Long footprint (60–75 cm length) preferred over tall tanks [2]"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Mechanical filtration should feature low to moderate flow [2]. Because kuhli loaches are adept at squeezing through minute openings, intake strainers on hang-on-back or canister filters must be covered with a pre-filter sponge to prevent fish from entering filter impellers [2][3]."
+        }
+      ]
+    },
+    {
+      "id": "facts",
+      "toc": "Interesting Facts",
+      "h2": "Interesting Facts About Kuhli Loach",
+      "blocks": [
+        {
+          "ol": [
+            "<strong>True escape artists:</strong> Due to their serpentine anatomy and muscular flexibility, kuhli loaches can slip through millimeter-wide gaps around aquarium lids and internal powerhead assemblies [2].",
+            "<strong>Suborbital weaponry:</strong> Underneath each eye sits a hidden spine that erects automatically if a predatory fish attempts to swallow the loach tail-first, making them difficult to dislodge from nets [1][2].",
+            "<strong>Emerald eggs:</strong> Female kuhli loaches produce bright emerald-green adhesive eggs, which they deposit near the surface on floating plant roots in wild conditions [2][3].",
+            "<strong>Sediment filtration:</strong> They feed by taking entire mouthfuls of sand, filtering out worms and micro-fauna inside their buccal cavity, and expelling the clean sand out through their gill opercula [2].",
+            "<strong>Exceptional longevity:</strong> In dedicated community aquaria with proper nutrition and sand substrate, kuhli loaches regularly survive beyond 10 to 14 years [2][3]."
+          ]
+        }
+      ]
+    }
+  ],
+  "faq_h2": "Frequently Asked Questions",
+  "faq": [
+    {
+      "q": "How many kuhli loaches should be kept together?",
+      "a": "Kuhli loaches should be kept in groups of at least 5 to 6 individuals [2][3]. In smaller numbers or when kept singly, they become chronically stressed, reclusive, and spend virtually all daylight hours in hiding [2]."
+    },
+    {
+      "q": "Can kuhli loaches live on aquarium gravel?",
+      "a": "Coarse or rough gravel is strongly discouraged because kuhli loaches are avid burrowers with delicate sensory barbels and scaleless head skin [2]. Smooth, fine sand allows them to safely sift for food and bury themselves without risking physical cuts and bacterial infections [2][3]."
+    },
+    {
+      "q": "What do kuhli loaches eat in captivity?",
+      "a": "They are omnivorous bottom scavengers that require sinking micro-wafers, sinking pellets, frozen bloodworms, daphnia, and live blackworms [1][2]. Feedings should be provided just before aquarium lights turn off to ensure these nocturnal foragers secure adequate sustenance [2]."
+    },
+    {
+      "q": "Why do kuhli loaches swim erratically against the glass?",
+      "a": "Brief bouts of glass pacing are common when loaches are newly introduced or when barometric pressure drops before an incoming storm [2]. However, persistent glass surfing can indicate poor water quality, elevated ammonia or nitrite levels, or insufficient hiding spaces [2][3]."
+    },
+    {
+      "q": "Are kuhli loaches safe with dwarf shrimp?",
+      "a": "Adult dwarf shrimp such as cherry shrimp are generally safe, but kuhli loaches are opportunistic micro-carnivores that readily consume newly hatched shrimp shrimplets found in the substrate [2]."
+    }
+  ],
+  "related_h2": "Related Species & Tankmates",
+  "related": [
+    {
+      "href": "/species/clown-loach",
+      "label": "🐟 Clown Loach"
+    },
+    {
+      "href": "/species/dwarf-chain-loach",
+      "label": "🐟 Dwarf Chain Loach"
+    },
+    {
+      "href": "/species/yoyo-loach",
+      "label": "🐟 Yoyo Loach"
+    },
+    {
+      "href": "/species/zebra-loach",
+      "label": "🐟 Zebra Loach"
+    },
+    {
+      "href": "/species/harlequin-rasbora",
+      "label": "🐟 Harlequin Rasbora"
+    },
+    {
+      "href": "/species/neon-tetra",
+      "label": "🐟 Neon Tetra"
+    }
+  ],
+  "editorial_note": "Updated care specifications from authoritative references. Corrected adult size to 8.0–10.5 cm (standard wild and captive length range; the legacy value of 12 was an unverified upper outlier). Adjusted lifespan to 10–14 years to reflect documented captive longevities. Updated minimum tank footprint recommendations to a standard 75 L (20 US gal) long tank, refined pH tolerances to 5.5–7.0, and corrected social classification from rigid 'schooling' to gregarious shoaling. Clarified the taxonomic distinction between Pangio kuhlii and the frequently imported Pangio semicincta.",
+  "references": [
+    {
+      "authors": "Froese, R. & Pauly, D. (Eds.)",
+      "title": "Pangio kuhlii (Valenciennes, 1846): Kuhli loach",
+      "source": "FishBase",
+      "url": "https://www.fishbase.se/summary/Pangio-kuhlii.html",
+      "label": "FishBase Pangio kuhlii"
+    },
+    {
+      "authors": "Seriously Fish",
+      "title": "Pangio kuhlii species profile and captive care requirements",
+      "source": "Seriously Fish",
+      "url": "https://www.seriouslyfish.com/species/pangio-kuhlii/",
+      "label": "Seriously Fish Pangio kuhlii"
+    },
+    {
+      "authors": "Seriously Fish",
+      "title": "Pangio semicincta species profile and taxonomic overview",
+      "source": "Seriously Fish",
+      "url": "https://www.seriouslyfish.com/species/pangio-semicincta/",
+      "label": "Seriously Fish Pangio semicincta"
+    },
+    {
+      "authors": "Froese, R. & Pauly, D. (Eds.)",
+      "title": "Pangio semicincta (Fraser-Brunner, 1940)",
+      "source": "FishBase",
+      "url": "https://www.fishbase.se/summary/Pangio-semicincta.html",
+      "label": "FishBase Pangio semicincta"
+    }
+  ],
+  "title": "Kuhli Loach Species Profile and Care Overview",
+  "description": "Discover the Kuhli Loach (Pangio kuhlii), a peaceful nocturnal bottom-dweller. Review its size, lifespan, natural habitat, and aquarium care requirements.",
+  "h1": "Kuhli Loach",
+  "tag": "🌿 Freshwater · Tropical",
+  "photo": {
+    "src": "/assets/encyclopedia/real/kuhli-loach-wikimedia-real.jpg",
+    "alt": "Kuhli Loach (Pangio kuhlii) in aquarium",
+    "width": 1280,
+    "height": 340,
+    "caption": ""
+  }
+}

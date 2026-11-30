@@ -1,0 +1,355 @@
+{
+  "slug": "angelfish",
+  "keyword": "angelfish",
+  "common_name": "Freshwater Angelfish",
+  "scientific": "Pterophyllum scalare — Cichlidae",
+  "date_published": "2026-08-05T14:07:27.442Z",
+  "date_modified": "2026-11-29",
+  "date_modified_human": "November 29, 2026",
+  "facts": [
+    [
+      "Scientific name",
+      "<em>Pterophyllum scalare</em>"
+    ],
+    [
+      "Family",
+      "Cichlidae"
+    ],
+    [
+      "Size",
+      "15 cm (6 in) standard length; up to 20–25 cm (8–10 in) total height"
+    ],
+    [
+      "Lifespan",
+      "10–12 years"
+    ],
+    [
+      "Care level",
+      "Intermediate"
+    ],
+    [
+      "Temperament",
+      "Semi-aggressive; micropredator"
+    ],
+    [
+      "Diet",
+      "Omnivore / Micropredator"
+    ],
+    [
+      "Water temperature",
+      "24–30 °C (75–86 °F)"
+    ],
+    [
+      "pH range",
+      "6.0–7.5"
+    ],
+    [
+      "Minimum tank",
+      "150 L (40 US gal); minimum 50 cm (20 in) height"
+    ],
+    [
+      "Origin",
+      "Amazon Basin, Essequibo, and Oyapock basins (South America)"
+    ]
+  ],
+  "short_answer": "Freshwater Angelfish (<em>Pterophyllum scalare</em>) thrive in tall aquariums of at least 150 liters (40 US gallons) featuring warm (24–30 °C / 75–86 °F), soft to moderately hard, slightly acidic to neutral water (pH 6.0–7.5). Because their vertical fin span can reach 20–25 cm, water depth of at least 50 cm is critical to prevent fin cramping and spinal deformities. They are opportunistic predators that will consume miniature fish like neon tetras, but coexist peacefully with robust, deep-bodied tankmates.",
+  "intro": [
+    "The freshwater angelfish (<em>Pterophyllum scalare</em>) is arguably the most recognizable and enduringly popular cichlid in the ornamental fish trade [1]. Native to the slow-moving river systems of South America, its laterally compressed, disc-shaped body and elongated dorsal and anal fins make it an architectural centerpiece in spacious planted aquaria [2]. While commercial breeding over several decades has rendered domestic strains considerably hardier than wild specimens, their core behavioral and biological requirements remain tied to their cichlid lineage [1][2].",
+    "Unlike schooling fish that move in tight synchronization, angelfish establish complex social hierarchies through body posturing, lateral displays, and occasional territorial skirmishes [3]. They transition from gregarious juveniles into paired adults that defend specific spawning territories with intense parental zeal [2][3]. Understanding this developmental shift is essential for hobbyists attempting to maintain groups over the long term.",
+    "A frequent pitfall in angelfish husbandry stems from underestimating their adult vertical dimensions and predatory nature [1][2]. While often sold as harmless, coin-sized juveniles for standard community tanks, a mature angelfish easily outgrows shallow aquariums and will systematically consume slender tankmates, making careful tank design and stocking compatibility paramount [1][3]."
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "toc": "Overview",
+      "h2": "Freshwater Angelfish Overview",
+      "blocks": [
+        {
+          "p": "Freshwater angelfish have occupied a central place in the aquarium hobby for over a century [1]. Belonging to the family Cichlidae, <em>Pterophyllum scalare</em> combines the regal posture of pelagic grazers with the sharp intelligence and parental instincts typical of neotropical cichlids [1][3]. While captive breeding has yielded an array of color morphs—such as marble, koi, black, and veil variants—their physiological demands remain grounded in their wild ancestry [2]."
+        },
+        {
+          "p": "In home aquaria, maintaining angelfish successfully requires balancing their need for vertical swimming space with gentle water flow [2]. Their tall, sail-like fins are poorly suited to strong laminar currents, making well-baffled filtration and deep aquariums essential [1][2]. Additionally, keepers must plan for their 10- to 12-year lifespan, during which mature pairs can dominate the lower and midwater strata of smaller tanks [2][3]."
+        }
+      ]
+    },
+    {
+      "id": "classification",
+      "toc": "Classification",
+      "h2": "Freshwater Angelfish Scientific Classification",
+      "blocks": [
+        {
+          "p": "<em>Pterophyllum scalare</em> was originally described as <em>Zeus scalaris</em> by Martin Lichtenstein in 1823, before being assigned to the genus <em>Pterophyllum</em> by Johann Jakob Heckel in 1840 [1][4]. The generic name translates from the Greek <em>pteron</em> (sail or wing) and <em>phyllon</em> (leaf), referencing the leaf-shaped silhouette created by its exaggerated vertical fins [1]."
+        },
+        {
+          "table": {
+            "head": [
+              "Taxonomic Rank",
+              "Classification"
+            ],
+            "rows": [
+              [
+                "Kingdom",
+                "Animalia"
+              ],
+              [
+                "Phylum",
+                "Chordata"
+              ],
+              [
+                "Class",
+                "Actinopterygii (Ray-finned fishes)"
+              ],
+              [
+                "Order",
+                "Cichliformes"
+              ],
+              [
+                "Family",
+                "Cichlidae"
+              ],
+              [
+                "Genus",
+                "<em>Pterophyllum</em>"
+              ],
+              [
+                "Species",
+                "<em>Pterophyllum scalare</em> (Lichtenstein, 1823)"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "The genus <em>Pterophyllum</em> currently contains three recognized species: <em>P. scalare</em>, <em>P. altum</em>, and <em>P. leopoldi</em> [1][4]. <em>P. scalare</em> is the most widespread and ecologically adaptable of the three [1]. It is frequently confused with <em>P. altum</em> (the deep angelfish), which grows substantially larger and possesses a distinctive sharp notch on the snout (supraorbital indentation), and <em>P. leopoldi</em> (the teardrop angelfish), which remains smaller and displays a characteristic dark blotch at the dorsal insertion [1][2]."
+        }
+      ]
+    },
+    {
+      "id": "habitat",
+      "toc": "Natural Habitat",
+      "h2": "Freshwater Angelfish Natural Habitat",
+      "blocks": [
+        {
+          "p": "<em>Pterophyllum scalare</em> enjoys an extensive distribution across the Amazon river basin in Peru, Colombia, and Brazil, as well as the Essequibo River basin in Guyana and the Oyapock River basin in French Guiana [1][2]. Throughout this vast range, the species colonizes calm, low-energy aquatic environments [1]."
+        },
+        {
+          "p": "Their primary wild biotopes include flooded forest margins (igapó), oxbow lakes, swampy lagoons, and slow-moving river bends where fallen trees and dense stands of submerged marginal vegetation provide vertical cover [1][2]. In these habitats, submerged driftwood and vertical reed-like stems mirror the fish's dark vertical barring, providing camouflage against predators such as large catfishes and characins [1][3]."
+        },
+        {
+          "p": "Wild populations inhabit both clearwater and blackwater tributaries, as well as seasonally turbid whitewater floodplains [1][2]. Blackwater environments are characterized by heavy dissolved humic substances, zero measurable carbonate hardness, and acidic conditions (pH 4.5–6.0), whereas clearwater systems often sit closer to neutral [1][2]. The water is almost universally warm, averaging 26–30 °C (79–86 °F) throughout the year [1]."
+        }
+      ]
+    },
+    {
+      "id": "appearance",
+      "toc": "Appearance & Size",
+      "h2": "Freshwater Angelfish Appearance & Size",
+      "blocks": [
+        {
+          "p": "The anatomical hallmark of <em>Pterophyllum scalare</em> is its diamond-shaped, laterally compressed body, framed by elongated, triangular dorsal and anal fins [1][2]. The pelvic fins are modified into extended, thread-like sensory filaments that the fish uses to explore physical obstacles and identify substrate surfaces [2]."
+        },
+        {
+          "p": "Wild-type specimens feature a silvery background crossed by four primary dark vertical bars [1][2]. The first bar passes directly through the eye, providing optical disruption; the second runs from the anterior dorsal fin to the belly; the third extends from the tip of the tall dorsal fin down to the tip of the anal fin; and the fourth marks the base of the caudal peduncle [1]. When stressed or resting at night, angelfish can rapidly fade these bars [2]."
+        },
+        {
+          "p": "In adulthood, standard body length (excluding caudal fin) reaches roughly 15 cm (6 in) [1]. However, their total vertical height—measured from the tip of the erect dorsal fin to the tip of the extended anal fin—routinely reaches 20 to 25 cm (8 to 10 in) [1][2]. In standard aquaria that lack vertical depth, their fin growth is physically restricted, which can result in permanent skeletal deformities [2]."
+        },
+        {
+          "callout": "Aquarium depth is far more critical for angelfish than horizontal footprint alone. A tank depth of at least 50 cm (20 in) is mandatory to accommodate their adult vertical fin span.",
+          "variant": "warn"
+        }
+      ]
+    },
+    {
+      "id": "behavior",
+      "toc": "Behavior & Temperament",
+      "h2": "Freshwater Angelfish Behavior & Temperament",
+      "blocks": [
+        {
+          "p": "Angelfish are classic cichlids: intelligent, inquisitive, and fundamentally territorial [2][3]. As juveniles, they exhibit loose schooling behavior and tolerate group housing well [2]. However, upon reaching sexual maturity at roughly 8 to 12 months of age, their social dynamic shifts toward establishing dominance hierarchies and selecting lifelong monogamous mates [2][3]."
+        },
+        {
+          "p": "Once a pair forms, they claim a distinct vertical surface—such as a broad <em>Echinodorus</em> leaf, a piece of slate, or a filter intake pipe—and aggressively chase away any fish entering their defensive perimeter [2][3]. Outside of breeding events, they are generally peaceful toward non-competitive, medium-sized tankmates [2]."
+        },
+        {
+          "h3": "Dietary Predation & Tankmate Compatibility"
+        },
+        {
+          "p": "In nature, <em>P. scalare</em> is an ambush micropredator feeding on aquatic insects, larvae, small crustaceans, and juvenile fishes [1][2]. Consequently, hobbyists must never house mature angelfish with slender, torpedo-shaped characins [2][3]. The classic community pairing of angelfish and neon tetras (<em>Paracheirodon innesi</em>) almost inevitably results in the tetras being hunted and eaten under cover of darkness [2]."
+        },
+        {
+          "ul": [
+            "<strong>Ideal Tankmates:</strong> Deep-bodied tetras (e.g., Bleeding Heart, Diamond, Lemon, or Columbian Tetras), <em>Corydoras</em> catfishes, peaceful dwarf cichlids (<em>Mikrogeophagus</em>, <em>Apistogramma</em>), and quiet loricariid catfishes [2].",
+            "<strong>Species to Avoid:</strong> Fin-nipping barbs (e.g., Tiger Barbs), fast aggressive surface feeders, and miniature fish under 4 cm (e.g., Neon Tetras, Chili Rasboras, Ember Tetras) [2][3]."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "toc": "Water Requirements",
+      "h2": "Freshwater Angelfish Water Requirements",
+      "blocks": [
+        {
+          "p": "Decades of captive breeding have made commercial strains of <em>Pterophyllum scalare</em> remarkably adaptable to municipal water parameters compared to wild imports [2]. Nonetheless, maintaining optimal water conditions is vital to prevent systemic health problems such as hole-in-the-head disease (<em>Hexamita</em>) and fin erosion [2][3]."
+        },
+        {
+          "table": {
+            "head": [
+              "Parameter",
+              "Target Range",
+              "Notes"
+            ],
+            "rows": [
+              [
+                "Temperature",
+                "24–30 °C (75–86 °F)",
+                "Optimal breeding occurs at 27–28 °C [1][2]"
+              ],
+              [
+                "pH",
+                "6.0–7.5",
+                "Wild fish require 5.0–6.5; domestic tolerate up to 7.8 [1][2]"
+              ],
+              [
+                "General Hardness (GH)",
+                "3–10 dGH",
+                "Soft to moderately hard water preferred [2]"
+              ],
+              [
+                "Carbonate Hardness (KH)",
+                "1–5 dKH",
+                "Low to moderate buffering capacity [2]"
+              ],
+              [
+                "Ammonia (NH₃)",
+                "0 ppm",
+                "Highly sensitive to un-ionized ammonia [2]"
+              ],
+              [
+                "Nitrite (NO₂⁻)",
+                "0 ppm",
+                "Must remain undetectable [2]"
+              ],
+              [
+                "Nitrate (NO₃⁻)",
+                "< 20 ppm",
+                "Chronic nitrate elevation suppresses immune function [2]"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Due to their deep-bodied morphology, a single pair requires an absolute minimum volume of 150 liters (approximately 40 US gallons) [2]. If keeping a group of 5 to 6 individuals to allow natural pair bonding, an aquarium of 250 to 300 liters (65–75 gallons) measuring at least 55–60 cm tall is strongly recommended [2][3]. Filtration must provide thorough biological cycling without generating excessive linear flow; canister filters fitted with spray bars directed against the glass or large sponge filters work best [2]."
+        }
+      ]
+    },
+    {
+      "id": "facts",
+      "toc": "Interesting Facts",
+      "h2": "Interesting Facts About Freshwater Angelfish",
+      "blocks": [
+        {
+          "ol": [
+            "<strong>Vertical Camouflage Adaptation:</strong> The intense vertical banding of wild angelfish is an evolutionary mimicry mechanism designed to blend seamlessly into dense stands of underwater tree roots and <em>Vallisneria</em> blades [1][2].",
+            "<strong>Biparental Substrate Brooders:</strong> Both male and female angelfish participate actively in brood care. They meticulously clean a flat vertical surface before egg deposition, fan the adhesive eggs with their pectoral fins to oxygenate them, and relocate hatched wrigglers using their mouths [2][3].",
+            "<strong>Sensory Fin Filaments:</strong> The elongated, filamentous pelvic fins contain specialized chemosensory and tactile cells, allowing the fish to navigate dark, silt-heavy waters and detect food along riverbeds [1][2].",
+            "<strong>Pronounced Hierarchical Prowess:</strong> When establishing territory, angelfish engage in lip-locking contests and rapid gill-flaring to gauge a rival's strength before resorting to physical chases [3].",
+            "<strong>Nocturnal Ambush Capacity:</strong> Angelfish possess acute low-light vision, which enables them to stalk dormant community fish resting near the substrate during the twilight hours [2]."
+          ]
+        }
+      ]
+    }
+  ],
+  "faq_h2": "Frequently Asked Questions About Angelfish Care",
+  "faq": [
+    {
+      "q": "Can angelfish be kept with neon tetras?",
+      "a": "Generally no. While young angelfish may ignore small fish, adult angelfish naturally prey on small characins, and mature specimens will routinely consume neon tetras (<em>Paracheirodon innesi</em>) as live prey [1][2]."
+    },
+    {
+      "q": "How can you tell the difference between male and female angelfish?",
+      "a": "Sexing angelfish outside of spawning is difficult; however, mature males often develop a slight nuchal hump on the head [2]. During spawning, the female's breeding papilla (ovipositor) is blunt and wide, whereas the male's spermiduct is slender and pointed [2][3]."
+    },
+    {
+      "q": "Why do angelfish eat their own eggs?",
+      "a": "First-time parents frequently consume their broods due to inexperience, stress, excessive lighting, or perceived threats from other aquarium tankmates [2][3]. Once a pair matures and feels secure in their territory, successful parental rearing typically follows [3]."
+    },
+    {
+      "q": "How many angelfish should be kept together?",
+      "a": "Angelfish should either be maintained as a single mated pair or in a group of 5 or more in a spacious aquarium (250+ liters) [2]. Keeping 3 or 4 individuals often leads to severe aggression, as dominant pairs relentlessly bully the odd fish out [2][3]."
+    },
+    {
+      "q": "What is the minimum tank height required for an adult angelfish?",
+      "a": "An aquarium must be at least 50 cm (20 inches) tall to comfortably accommodate an adult angelfish's 20–25 cm vertical fin spread [1][2]."
+    }
+  ],
+  "related_h2": "Related Cichlids & Compatible Species",
+  "related": [
+    {
+      "href": "/species/discus",
+      "label": "🐠 Discus"
+    },
+    {
+      "href": "/species/german-blue-ram",
+      "label": "🐟 German Blue Ram"
+    },
+    {
+      "href": "/species/bolivian-ram",
+      "label": "🐟 Bolivian Ram"
+    },
+    {
+      "href": "/species/cardinal-tetra",
+      "label": "🐠 Cardinal Tetra"
+    },
+    {
+      "href": "/species/rummy-nose-tetra",
+      "label": "🐟 Rummy-Nose Tetra"
+    },
+    {
+      "href": "/species/bristlenose-pleco",
+      "label": "🪵 Bristlenose Pleco"
+    }
+  ],
+  "editorial_note": "Legacy data indicated that angelfish are strictly non-schooling and suggested a general tank volume without addressing water depth. The profile has been updated to emphasize juvenile gregariousness versus adult territoriality, corrected maximum vertical heights to 20–25 cm (reflecting standard ichthyological data), added strict 50 cm vertical tank depth recommendations, clarified dietary predation risks regarding miniature tetras, and extended temperature tolerances to 30 °C based on native Amazonian basin field data.",
+  "references": [
+    {
+      "authors": "Froese, R. and D. Pauly, Editors",
+      "title": "Pterophyllum scalare (Lichtenstein, 1823) Freshwater angelfish",
+      "source": "FishBase",
+      "url": "https://www.fishbase.se/summary/Pterophyllum-scalare.html",
+      "label": "FishBase Species Profile"
+    },
+    {
+      "authors": "Seriously Fish",
+      "title": "Pterophyllum scalare (Freshwater Angelfish)",
+      "source": "Seriously Fish Species Database",
+      "url": "https://www.seriouslyfish.com/species/pterophyllum-scalare/",
+      "label": "Seriously Fish Profile"
+    },
+    {
+      "authors": "Cacho, M. S. R. F., M. Yamamoto, and R. F. Chellappa",
+      "title": "Mating behavior and parental care in the freshwater angelfish, Pterophyllum scalare",
+      "source": "International Journal of Fauna and Biological Studies",
+      "url": "https://www.faunajournal.com",
+      "label": "Cacho et al. Ethology Study"
+    },
+    {
+      "authors": "Kullander, S. O.",
+      "title": "Family Cichlidae (Cichlids). In: Checklist of the Freshwater Fishes of South and Central America",
+      "source": "EDIPUCRS, Porto Alegre",
+      "url": "https://www.fishbase.se",
+      "label": "Kullander Cichlidae Checklist"
+    }
+  ],
+  "title": "Freshwater Angelfish: Species Profile and Care",
+  "description": "Learn about the Freshwater Angelfish (Pterophyllum scalare). Explore wild and captive forms, Amazon habitat, adult size, behavior, and intermediate care.",
+  "h1": "Freshwater Angelfish",
+  "tag": "🌿 Freshwater · Amazon basin",
+  "photo": {
+    "src": "/assets/encyclopedia/real/angelfish-wikimedia-real.jpg",
+    "alt": "Freshwater Angelfish (Pterophyllum scalare) in aquarium",
+    "width": 1280,
+    "height": 340,
+    "caption": ""
+  }
+}

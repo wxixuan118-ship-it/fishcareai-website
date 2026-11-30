@@ -100,6 +100,8 @@ def block(b: dict, page: str, c: dict) -> str:
         rows = "\n".join("<tr>" + "".join(f"<td>{cite(cell, page)}</td>" for cell in r) + "</tr>" for r in t["rows"])
         return f'<table class="ptbl">\n<thead><tr>{head}</tr></thead>\n<tbody>\n{rows}\n</tbody>\n</table>'
     if "chart" in b:
+        if "chart" not in c:
+            return ""
         ch = c["chart"]
         return (f'<figure class="sp-fig">\n  <img src="/assets/species-deep/{c["slug"]}-care-chart.svg" '
                 f'alt="{esc(ch["alt"])}" width="1200" height="600" loading="lazy" decoding="async">\n'
@@ -413,8 +415,9 @@ def render(only: list[str]) -> None:
         rendered.append(slug)
         (OUT / slug).mkdir(parents=True, exist_ok=True)
         (OUT / slug / "index.html").write_text(render_page(c, shell), encoding="utf-8")
-        CHARTS.mkdir(parents=True, exist_ok=True)
-        (CHARTS / f"{slug}-care-chart.svg").write_text(chart_svg(c), encoding="utf-8")
+        if "chart" in c:
+            CHARTS.mkdir(parents=True, exist_ok=True)
+            (CHARTS / f"{slug}-care-chart.svg").write_text(chart_svg(c), encoding="utf-8")
         print(f"✓ {slug} (~{words(c)} words, {len(c['references'])} refs)")
     update_nginx(rendered)
     if failed:

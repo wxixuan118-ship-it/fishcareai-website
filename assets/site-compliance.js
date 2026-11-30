@@ -66,8 +66,9 @@
   window.dataLayer = window.dataLayer || [];
   window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
   window.gtag('consent', 'default', {
-    ad_storage: 'granted', analytics_storage: 'granted',
-    ad_user_data: 'granted', ad_personalization: 'granted'
+    ad_storage: 'denied', analytics_storage: 'denied',
+    ad_user_data: 'denied', ad_personalization: 'denied',
+    wait_for_update: 500
   });
 
   function loadScript(src, id, attrs) {
@@ -96,11 +97,87 @@
   function enableAds() {
     if (document.documentElement.dataset.adsenseContent !== 'true') return;
     if (document.documentElement.dataset.adsenseApproved !== 'true') return;
+    // Content gate: never serve ads on a thin page, whatever the account says.
+    var main = document.querySelector('main') || document.body;
+    var bodyWords = (main.textContent || '').trim().split(/\s+/).filter(Boolean).length;
+    if (bodyWords < 650) return;
     loadScript(
       'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + ADSENSE_CLIENT,
       'fishcare-adsense', { crossorigin: 'anonymous' }
     );
   }
+
+  // ── Consent management ────────────────────────────────────────────────────
+  // Analytics and ad scripts load only after an explicit choice. Nothing is
+  // pre-ticked: the default consent state above is "denied" and stays denied
+  // until the visitor accepts.
+  var CONSENT_KEY = 'fc_consent_v1';
+
+  function readConsent() {
+    try { return localStorage.getItem(CONSENT_KEY); } catch (e) { return null; }
+  }
+
+  function hideConsent() {
+    var el = document.getElementById('fc-consent');
+    if (el && el.parentNode) el.parentNode.removeChild(el);
+  }
+
+  function applyConsent(granted) {
+    if (typeof window.gtag === 'function') {
+      window.gtag('consent', 'update', {
+        ad_storage: granted ? 'granted' : 'denied',
+        analytics_storage: granted ? 'granted' : 'denied',
+        ad_user_data: granted ? 'granted' : 'denied',
+        ad_personalization: granted ? 'granted' : 'denied'
+      });
+    }
+    if (granted) { enableAnalytics(); enableAds(); }
+    hideConsent();
+  }
+
+  function recordConsent(granted) {
+    try { localStorage.setItem(CONSENT_KEY, granted ? 'granted' : 'denied'); } catch (e) {}
+    applyConsent(granted);
+  }
+
+  function showConsent() {
+    if (document.getElementById('fc-consent')) return;
+    var box = document.createElement('div');
+    box.id = 'fc-consent';
+    box.setAttribute('role', 'dialog');
+    box.setAttribute('aria-label', 'Cookie consent');
+    box.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:640px;margin:0 auto;'
+      + 'background:#0f2233;color:#eafbff;border:1px solid rgba(255,255,255,.16);border-radius:14px;'
+      + 'padding:16px 18px;box-shadow:0 18px 40px rgba(0,0,0,.35);font:14px/1.5 system-ui,-apple-system,sans-serif';
+    box.innerHTML = '<p style="margin:0 0 12px">We use cookies for analytics and, if enabled, advertising. '
+      + 'You can accept or decline; declining keeps analytics and ad cookies off. '
+      + 'Read the <a href="/privacy/" style="color:#7fd6e8">privacy policy</a>.</p>'
+      + '<div style="display:flex;gap:10px;flex-wrap:wrap">'
+      + '<button type="button" data-consent="yes" style="flex:1 1 140px;padding:10px 16px;border-radius:10px;border:0;'
+      + 'background:#2bb3c9;color:#04222b;font-weight:700;cursor:pointer">Accept all</button>'
+      + '<button type="button" data-consent="no" style="flex:1 1 140px;padding:10px 16px;border-radius:10px;'
+      + 'border:1px solid rgba(255,255,255,.35);background:transparent;color:#eafbff;font-weight:600;cursor:pointer">Decline</button>'
+      + '</div>';
+    box.addEventListener('click', function (e) {
+      var btn = e.target && e.target.getAttribute && e.target.getAttribute('data-consent');
+      if (btn === 'yes') recordConsent(true);
+      else if (btn === 'no') recordConsent(false);
+    });
+    document.body.appendChild(box);
+  }
+
+  function initConsent() {
+    var choice = readConsent();
+    if (choice === 'granted') { applyConsent(true); return; }
+    if (choice === 'denied') return;
+    showConsent();
+  }
+
+  // Lets the privacy page reopen the banner ("Cookie settings").
+  window.fishcareOpenConsent = function () {
+    try { localStorage.removeItem(CONSENT_KEY); } catch (e) {}
+    showConsent();
+  };
 
   // ── Global chrome opt-out ─────────────────────────────────────────────────
   // Pages that ship their own header/footer and do not load
@@ -678,8 +755,7 @@
       setupGlobalFooter();
     }
     ensureContentSchema();
-    enableAnalytics();
-    enableAds();
+    initConsent();
     setupAppBanner();
     registerServiceWorker();
   }
