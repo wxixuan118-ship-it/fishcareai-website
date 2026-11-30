@@ -1,0 +1,23 @@
+/*
+ * Amazon category links. The HTML comes from data-pipeline/shop_links/build.py.
+ * Colors match buying-box.css. They use !important, and :is(#sl, …) raises the
+ * specificity, because the site theme forces its own text colors with !important.
+ * No element has the id "sl".
+ */
+:is(#sl,.shop-links){margin:24px 0;padding:16px;border:1px solid #2F6685!important;border-radius:12px;background:#08304A!important;color:#D5E8F3!important;text-align:left;font-size:.9rem;line-height:1.5;min-width:0}
+:is(#sl,.shop-links) p{margin:0 0 10px;color:#C3DCEA!important}
+:is(#sl,.shop-links) p.sl-heading{font-size:1rem;font-weight:700;color:#fff!important;margin-bottom:4px}
+:is(#sl,.shop-links) p.sl-note{font-size:.8rem}
+:is(#sl,.shop-links) .sl-note strong{color:#fff!important}
+:is(#sl,.shop-links) .sl-note a{color:#7FDCFF!important;text-decoration:underline}
+:is(#sl,.shop-links) ul{list-style:none;margin:0;padding:0}
+:is(#sl,.shop-links) li{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:0;padding:12px 0;border:0;border-top:1px solid #2F6685;background:none!important;color:#D5E8F3!important}
+:is(#sl,.shop-links) li:last-child{padding-bottom:0}
+:is(#sl,.shop-links) li::before{content:none}
+:is(#sl,.shop-links) li>div{flex:1 1 200px;min-width:0}
+:is(#sl,.shop-links) li strong,:is(#sl,.shop-links) li span{display:block;color:#D5E8F3!important}
+:is(#sl,.shop-links) li strong{color:#fff!important}
+:is(#sl,.shop-links) li>a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:8px;background:#fff!important;color:#0F3D5E!important;font-weight:700;text-decoration:none}
+:is(#sl,.shop-links) li>a:hover{background:#D5E8F3!important}
+:is(#sl,.shop-links) a:focus-visible{outline:3px solid #F5A623;outline-offset:2px}
+@media print{:is(#sl,.shop-links){display:none}}
