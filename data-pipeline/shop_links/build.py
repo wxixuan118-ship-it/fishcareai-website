@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render the Amazon category links (search links, not single products).
+"""Render the Amazon links: category searches, plus single products in PRODUCTS.
 
   build.py render   write the boxes into the pages
   build.py check    fail if a page is out of date
@@ -9,7 +9,9 @@ markers go in front of the page's "insert before" text. The rest of each page is
 hand-edited. To remove a box, set "links" to [] and render.
 
 No medicine links, prices, ratings or Amazon images. Each note has to agree with
-the page it sits on. Single-product cards are a separate component (buying box).
+the page it sits on. A key in PRODUCTS opens that product page instead of a search;
+check the listing on Amazon before adding one, and don't mix both kinds in a box.
+Product cards are a separate component (buying box).
 """
 import html
 import sys
@@ -51,6 +53,11 @@ CATEGORIES = {
     'guppy-food': ('Guppy food', 'guppy fish food'),
     'betta-food': ('Betta food', 'betta fish food'),
     'parrot-food': ('Blood parrot food', 'blood parrot fish food'),
+}
+
+# key: ASIN. The comment gives the listing title and the date it was checked.
+PRODUCTS = {
+    'api-test-kit': 'B000255NCI',  # API Freshwater Master Test Kit 800-Test, 2026-11-30
 }
 
 # page: (heading, text to insert before, [(category, note), ...])
@@ -179,20 +186,33 @@ def render_box(page, heading, links):
     if not links:
         return ''
     intro = 'This link opens' if len(links) == 1 else 'These links open'
+    single = links[0][0] in PRODUCTS
+    if any((key in PRODUCTS) != single for key, _ in links):
+        sys.exit(f'{page}: a box cannot mix product and search links')
+    if single:
+        what = ('a product page on Amazon. We haven\'t tested this product. ' if len(links) == 1
+                else 'product pages on Amazon. We haven\'t tested these products. ')
+    else:
+        what = 'Amazon search results. We haven\'t tested or checked the products listed there. '
     items = []
     for key, note in links:
         label, query = CATEGORIES[key]
-        url = 'https://www.amazon.com/s?' + urlencode({'k': query, 'tag': TAG})
+        if single:
+            url = f'https://www.amazon.com/dp/{PRODUCTS[key]}?' + urlencode({'tag': TAG})
+            action, aria = 'View on Amazon', f'View {label} on Amazon'
+        else:
+            url = 'https://www.amazon.com/s?' + urlencode({'k': query, 'tag': TAG})
+            action, aria = 'Search Amazon', f'Search Amazon for {label}'
         items.append(
             f'<li><div><strong>{esc(label)}</strong><span>{esc(note)}</span></div>'
             f'<a href="{esc(url)}" data-category="{key}" target="_blank" rel="sponsored nofollow noopener" '
-            f'aria-label="Search Amazon for {esc(label)} (paid link, opens in a new tab)">Search Amazon</a></li>')
+            f'aria-label="{esc(aria)} (paid link, opens in a new tab)">{action}</a></li>')
     return '\n'.join([
         f'<link rel="stylesheet" href="/assets/shop-links.css?v={VERSION}">',
         f'<aside class="shop-links" data-shop-links="shop-{esc(page.split("/")[-1])}" aria-label="{esc(heading)}">',
         f'<p class="sl-heading">{esc(heading)}</p>',
         '<p class="sl-note"><strong>Paid links.</strong> As an Amazon Associate I earn from qualifying purchases. '
-        f'{intro} Amazon search results. We haven\'t tested or checked the products listed there. '
+        f'{intro} {what}'
         '<a href="/affiliate-disclosure/">Affiliate disclosure</a></p>',
         '<ul>', *items, '</ul>', '</aside>',
         f'<script defer src="/assets/shop-links.js?v={VERSION}"></script>',
