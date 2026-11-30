@@ -45,7 +45,8 @@ CATEGORIES = {
     'water-conditioner': ('Water conditioners', 'aquarium water conditioner'),
     'heater': ('Aquarium heaters', 'aquarium heater'),
     'filter': ('Aquarium filters', 'aquarium filter'),
-    'tank-kit': ('Aquarium starter kits', 'aquarium starter kit'),
+    'canister-filter': ('Canister filters', 'aquarium canister filter'),
+    'tank-kit': ('20-gallon aquarium starter kits', '20 gallon aquarium starter kit'),
     'oscar-food': ('Oscar food', 'oscar fish food'),
     'guppy-food': ('Guppy food', 'guppy fish food'),
     'betta-food': ('Betta food', 'betta fish food'),
@@ -154,15 +155,15 @@ PAGES = {
     'guides/betta-fish-care/temperature': ('Shop for a betta tank heater', '<h2 id="parameters">', [
         ('heater', 'Look for an adjustable submersible heater. Match the watts to your tank: 25W for 5 gallons, 50W for 10 or 100W for 20.'),
     ]),
-    'guides/how-to-choose-an-aquarium': ('Shop for aquarium kits', '<h2 id="buy-checklist">', [
-        ('tank-kit', 'Choose the size for your fish first. Then check what\'s included and whether the filter and light suit them.'),
+    'guides/how-to-choose-an-aquarium': ('Shop for 20-gallon aquarium kits', '<h2 id="buy-checklist">', [
+        ('tank-kit', 'Choose the size for your fish first. 20 gallons is too small for many species. Then check the tank size, what\'s included, and whether the filter and light suit your fish.'),
     ]),
     'calculators/guppy-tank-size': ('Shop for guppy tank equipment', '    <div class="card">\n      <h2>Frequently asked questions</h2>', [
         ('sponge-filter', 'Match it to your tank size. It needs an air pump and airline.'),
         ('heater', 'Choose one rated for your tank that can hold 76–78°F.'),
     ]),
     'calculators/oscar-fish-tank-size': ('Shop for an oscar tank filter', '    <div class="card">\n      <h2>Frequently asked questions</h2>', [
-        ('filter', 'Results include small filters. Look for a canister filter rated for at least twice your tank volume.'),
+        ('canister-filter', 'Results may include small models. Look for one rated for at least twice your tank volume: 150 gallons or more for a 75-gallon tank.'),
     ]),
 }
 
