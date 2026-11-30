@@ -554,7 +554,8 @@ function goto(p, sub) {
   document.querySelectorAll('.nl[data-page]').forEach(el => {
     el.classList.toggle('act', el.dataset.page === p);
   });
-  document.getElementById('nlinks').classList.remove('open');
+  // The shared navbar uses #fishcare-nlinks, so #nlinks may not exist. Without ?. this throws and the tool never starts.
+  document.getElementById('nlinks')?.classList.remove('open');
   window.scrollTo({top:0, behavior:'smooth'});
   renderPage(p, sub);
 }
