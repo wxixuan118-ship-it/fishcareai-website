@@ -125,6 +125,9 @@ PAGES = {
     'tools/betta-fish-water-parameters': ('Shop for a liquid test kit', '  </div>\n</section>\n\n<!-- ── How It Works ── -->', [
         ('api-test-kit', 'For freshwater ammonia, nitrite, nitrate and pH. GH and KH need a separate kit.'),
     ]),
+    'tools/water-parameter-checker': ('Shop for a freshwater test kit', '  </div>\n</section>\n\n<!-- ── How It Works ── -->', [
+        ('api-test-kit', 'For freshwater ammonia, nitrite, nitrate and pH. Use a thermometer for temperature and a separate kit for GH.'),
+    ]),
     'guides/parrot-fish-care/water-parameters': ('Shop for a liquid test kit', '<h2 id="water-changes">', [
         ('api-test-kit', 'For freshwater ammonia, nitrite, nitrate and pH.'),
     ]),
