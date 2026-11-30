@@ -122,7 +122,7 @@ PAGES = {
     'tools/fish-feeding-calculator': ('Shop for automatic feeders', '  </div>\n</section>\n\n<!-- FAQ SECTION -->', [
         ('auto-feeder', 'Check that it works with your food. Test the portion size for several days before you go away.'),
     ]),
-    'tools/betta-fish-water-parameters': ('Shop for a liquid test kit', '        <p>Test frequency: every 2–3 days while cycling', [
+    'tools/betta-fish-water-parameters': ('Shop for a liquid test kit', '  </div>\n</section>\n\n<!-- ── How It Works ── -->', [
         ('api-test-kit', 'For freshwater ammonia, nitrite, nitrate and pH. GH and KH need a separate kit.'),
     ]),
     'guides/parrot-fish-care/water-parameters': ('Shop for a liquid test kit', '<h2 id="water-changes">', [
@@ -136,7 +136,7 @@ PAGES = {
         ('mesh-lid', 'You can trim mesh to cover cable gaps. A full mesh top lets warm air escape.'),
         ('sponge-filter', 'Match it to your tank size. It needs an air pump and airline.'),
     ]),
-    'guides/zebra-danio-fish-care': ('Shop for a secure lid', '<section id="parameters"><h2>Zebra Danio Water Parameters: pH', [
+    'guides/zebra-danio-fish-care': ('Shop for a secure lid', '<section id="zebra-danio-pages">', [
         ('lid', 'Measure the tank first, and cover filter cutouts and cable gaps.'),
         ('mesh-lid', 'Choose one that fits tightly and leaves no gaps around equipment.'),
     ]),
@@ -158,11 +158,11 @@ PAGES = {
     'guides/how-to-choose-an-aquarium': ('Shop for 20-gallon aquarium kits', '<h2 id="buy-checklist">', [
         ('tank-kit', 'Choose the size for your fish first. 20 gallons is too small for many species. Then check the tank size, what\'s included, and whether the filter and light suit your fish.'),
     ]),
-    'calculators/guppy-tank-size': ('Shop for guppy tank equipment', '    <div class="card">\n      <h2>Frequently asked questions</h2>', [
+    'calculators/guppy-tank-size': ('Shop for guppy tank equipment', '  </div>\n\n  <!-- SPECS SIDEBAR -->', [
         ('sponge-filter', 'Match it to your tank size. It needs an air pump and airline.'),
         ('heater', 'Choose one rated for your tank that can hold 76–78°F.'),
     ]),
-    'calculators/oscar-fish-tank-size': ('Shop for an oscar tank filter', '    <div class="card">\n      <h2>Frequently asked questions</h2>', [
+    'calculators/oscar-fish-tank-size': ('Shop for an oscar tank filter', '  </div>\n\n  <!-- SPECS SIDEBAR -->', [
         ('canister-filter', 'Results may include small models. Look for one rated for at least twice your tank volume: 150 gallons or more for a 75-gallon tank.'),
     ]),
 }
