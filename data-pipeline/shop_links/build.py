@@ -37,6 +37,15 @@ CATEGORIES = {
     'quarantine-tank': ('Quarantine tanks', 'quarantine fish tank'),
     'fish-net': ('Fish nets', 'aquarium fish net'),
     'stand': ('Aquarium stands', 'aquarium stand'),
+    'api-test-kit': ('API Freshwater Master Test Kit', 'API Freshwater Master Test Kit'),
+    'lid': ('Aquarium lids', 'aquarium lid'),
+    'mesh-lid': ('Mesh lid covers', 'aquarium mesh lid cover'),
+    'air-stone': ('Air stones', 'aquarium air stone'),
+    'sponge-filter': ('Sponge filters', 'aquarium sponge filter'),
+    'oscar-food': ('Oscar food', 'oscar fish food'),
+    'guppy-food': ('Guppy food', 'guppy fish food'),
+    'betta-food': ('Betta food', 'betta fish food'),
+    'parrot-food': ('Blood parrot food', 'blood parrot fish food'),
 }
 
 # page: (heading, text to insert before, [(category, note), ...])
@@ -69,6 +78,7 @@ PAGES = {
     ]),
     'guides/new-tank-syndrome': ('Shop for recovery supplies', '<h2 id="old-tank">', [
         ('air-pump', 'Check whether the air stone, airline and check valve are included.'),
+        ('air-stone', 'Needs an air pump and airline. It adds oxygen but doesn\'t remove ammonia or nitrite.'),
         ('bacteria', 'Look for nitrifying bacteria. Keep up the water changes and testing.'),
     ]),
     'guides/how-to-lower-nitrates-in-aquarium': ('Shop for a gravel vacuum', '<h2 id="how-fast">', [
@@ -102,6 +112,36 @@ PAGES = {
     ]),
     'tools/fish-feeding-calculator': ('Shop for automatic feeders', '  </div>\n</section>\n\n<!-- FAQ SECTION -->', [
         ('auto-feeder', 'Check that it works with your food. Test the portion size for several days before you go away.'),
+    ]),
+    'tools/betta-fish-water-parameters': ('Shop for a liquid test kit', '        <p>Test frequency: every 2–3 days while cycling', [
+        ('api-test-kit', 'For freshwater ammonia, nitrite, nitrate and pH. GH and KH need a separate kit.'),
+    ]),
+    'guides/parrot-fish-care/water-parameters': ('Shop for a liquid test kit', '<h2 id="water-changes">', [
+        ('api-test-kit', 'For freshwater ammonia, nitrite, nitrate and pH.'),
+    ]),
+    'guides/oscar-fish-care/water-parameters': ('Shop for a liquid test kit', '<h2 id="troubleshooting">', [
+        ('api-test-kit', 'For freshwater ammonia, nitrite, nitrate and pH. KH needs a separate test.'),
+    ]),
+    'guides/betta-fish-care/tank-setup': ('Shop for betta tank equipment', '<h2 id="cycling">', [
+        ('lid', 'Measure the tank first. Leave about an inch of warm air above the water.'),
+        ('mesh-lid', 'You can trim mesh to cover cable gaps. A full mesh top lets warm air escape.'),
+        ('sponge-filter', 'Match it to your tank size. It needs an air pump and airline.'),
+    ]),
+    'guides/zebra-danio-fish-care': ('Shop for a secure lid', '<section id="parameters"><h2>Zebra Danio Water Parameters: pH', [
+        ('lid', 'Measure the tank first, and cover filter cutouts and cable gaps.'),
+        ('mesh-lid', 'Choose one that fits tightly and leaves no gaps around equipment.'),
+    ]),
+    'guides/oscar-fish-care/food': ('Shop for oscar food', '<h2 id="how-often">', [
+        ('oscar-food', 'Look for sinking or slow-sinking cichlid pellets with whole fish or krill meal first. Match the pellet size to your fish.'),
+    ]),
+    'guides/parrot-fish-care/food': ('Shop for blood parrot food', '<h2 id="color">', [
+        ('parrot-food', 'Results may include floating food. Choose small sinking pellets: 1–3 mm for juveniles, 3–5 mm for adults.'),
+    ]),
+    'guides/betta-fish-care/feeding': ('Shop for betta food', '<h2 id="frozen-live">', [
+        ('betta-food', 'Look for small pellets with fish or insect protein first and at least 40% crude protein.'),
+    ]),
+    'guides/guppy-fish-care': ('Shop for guppy food', '<section class="card" id="feeding">', [
+        ('guppy-food', 'Look for a complete micro-pellet or flake for small tropical fish.'),
     ]),
 }
 
