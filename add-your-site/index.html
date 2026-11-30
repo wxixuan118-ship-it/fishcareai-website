@@ -85,17 +85,17 @@ ul,ol{margin:0 0 12px 22px}
 <nav class="nb fishcare-global-nav" id="fishcare-global-navigation" aria-label="Main navigation"><a class="brand" href="/" aria-label="FishCare AI home"><img class="fishcare-logo-img" src="/assets/fishcare-logo.svg" alt="FishCare AI" width="142" height="36"></a><div class="nlinks" id="fishcare-nlinks"><a class="nl" href="/">Home</a><a class="nl" href="/tools/">Tools</a><a class="nl" href="/guides/">Guides</a><a class="nl" href="/species">Encyclopedia</a><a class="nl" href="/compatibility/">Compatibility</a><a class="nl" href="/fish-health/">Fish Health</a><a class="nl" href="/identify/">Fish ID</a><a class="nl nl-app-btn" href="/app/">App</a><a class="nl" href="/about/">About</a></div><button type="button" class="hbg" aria-label="Open navigation menu" aria-controls="fishcare-nlinks" aria-expanded="false"><span></span><span></span><span></span></button></nav>
 <main class="wrap">
   <div class="tag">Add Your Site</div>
-  <h1>Add Your Aquarium Site to FishCare AI</h1>
-  <p>Thanks for your interest in being listed on FishCare AI. Our <a href="/resources/">Resources page</a> is a hand-picked directory of aquarium, tropical fish, and fish care websites. Listing is free. We do not ask for a link back and we do not check for one — we list sites that are genuinely useful to fish keepers.</p>
+  <h1>Add Your Aquarium Site and Link to FishCare AI</h1>
+  <p>Thanks for your interest in being listed on FishCare AI. Our <a href="/resources/">Resources page</a> is a hand-picked directory of aquarium, tropical fish, and fish care websites. Listing is free. All we ask is that relevant sites add a link back to FishCare AI somewhere reachable from your site's navigation, such as a links, resources, or partners page.</p>
 
   <section class="card" aria-labelledby="how-title">
     <h2 id="how-title">How to get listed</h2>
     <ol class="steps">
       <li><strong>Check your site fits.</strong> We list aquarium and tropical fish related sites only: species databases, fish care blogs, aquarium clubs, breeders, forums, plant and invertebrate sites, local fish stores, aquarium software, and aquarium directories.</li>
-      <li><strong>Optional: link to us.</strong> If you would like to point your visitors our way, the snippets below are there for you. A link back is not required and does not affect whether your site is listed.</li>
-      <li><strong>Send the submission form below.</strong> Tell us your site title, URL and a short description of what your site covers. We review manually and usually reply within a week.</li>
+      <li><strong>Add a link back to us.</strong> Copy one of the text link or badge snippets below and place it on a page that is linked from your navigation. The link should be permanent and not use <code>rel="nofollow"</code>.</li>
+      <li><strong>Send the submission form below.</strong> Tell us your site title, URL, a short description, and the reciprocal URL where our link lives. We review manually and usually reply within a week.</li>
     </ol>
-    <div class="note"><p><strong>Listing policy:</strong> FishCare AI reserves the right to edit descriptions, choose categories, decline sites that are off-topic or low quality, and remove listings that become off-topic or dead. We do not accept paid listings, adult, gambling, or pharmacy sites, or pages that exist only to sell links.</p></div>
+    <div class="note"><p><strong>Listing policy:</strong> FishCare AI reserves the right to edit descriptions, choose categories, decline sites that are off-topic or low quality, and remove listings whose link back to us has been removed. We do not accept paid listings, adult, gambling, or pharmacy sites, or pages that exist only to sell links.</p></div>
   </section>
 
   <section class="card" aria-labelledby="link-title">
@@ -152,7 +152,7 @@ ul,ol{margin:0 0 12px 22px}
         </select>
       </div>
       <div class="form-group"><label for="f-desc">Description of your site *</label><textarea id="f-desc" name="description" required maxlength="400" placeholder="One or two sentences. What does the site cover and who is it for?"></textarea><small>Max 400 characters. We may shorten or edit it.</small></div>
-      
+      <div class="form-group"><label for="f-recip">Reciprocal URL *</label><input id="f-recip" name="reciprocal" type="url" required placeholder="https://yoursite.com/links/"/><small>The page on your site where you placed the FishCare AI link.</small></div>
       <div class="form-group"><label class="check"><input id="f-agree" type="checkbox" required/><span>I confirm the site is aquarium or fish related, the link to FishCare AI is live and permanent, and I agree to the listing policy above.</span></label></div>
       <button class="btn" type="submit">Send submission</button>
       <button class="btn alt" type="button" id="copy-sub">Copy submission</button>
@@ -186,7 +186,7 @@ ul,ol{margin:0 0 12px 22px}
   function buildBody(){
     return ['New site submission for the FishCare AI Resources page','',
       'Name: '+v('f-name'),'Email: '+v('f-email'),'Site title: '+v('f-title'),'Site URL: '+v('f-url'),
-      'Category: '+v('f-cat'),'','Description:',v('f-desc'),'',
+      'Category: '+v('f-cat'),'Reciprocal URL: '+v('f-recip'),'','Description:',v('f-desc'),'',
       'Agreed to listing policy: '+(document.getElementById('f-agree').checked?'yes':'no'),
       'Submitted from: '+location.href].join('\n');
   }
