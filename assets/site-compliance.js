@@ -622,7 +622,21 @@
       });
     }
 
-    setTimeout(show, 3000);
+    // The card used to appear over the hero three seconds in, covering the
+    // homepage search field. Show it only once the visitor has scrolled past
+    // the hero, or immediately on pages too short to have a hero.
+    var shown = false;
+    function maybeShow() {
+      if (shown) return;
+      shown = true;
+      show();
+    }
+    window.addEventListener('scroll', function () {
+      if (window.scrollY > 400) maybeShow();
+    }, { passive: true });
+    if (document.documentElement.scrollHeight <= window.innerHeight + 300) {
+      setTimeout(maybeShow, 4000);
+    }
   }
 
   // ── Floating "Buy me a coffee" + feedback buttons ─────────────────────────
