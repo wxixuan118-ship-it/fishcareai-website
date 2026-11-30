@@ -1,0 +1,120 @@
+{
+ "pair": "corydoras-and-hillstream-loach",
+ "generated_at": "2026-11-30",
+ "author": "deepseek",
+ "sections": [
+  {
+   "h2": "Water Chemistry for Corydoras Catfish and Hillstream Loach",
+   "blocks": [
+    {
+     "p": "Both are peaceful bottom-dwellers and the pH agrees at 6.0–7.5. Temperature is the tighter constraint: the corydoras want 70–79°F, the hillstream loach 68–75°F, so 70–75°F is the shared band — and it is the cool end for the corydoras and the warm end for the loach."
+    },
+    {
+     "p": "The bigger issue is flow and oxygen. Sewellia lineolata comes from fast, cool, oxygen-rich hill streams and grazes algae on rocks in current; corydoras come from slower water. A tank with enough flow for the loach is more current than the corydoras would choose."
+    },
+    {
+     "ul": [
+      "Temperature: 70–75°F shared, target 73°F.",
+      "pH: 6.0–7.5 shared, target 6.8.",
+      "Oxygen: high — the loach needs it and the corydoras tolerate it.",
+      "Water changes: 25% weekly, about 5 gallons, cooler than tank temperature by 1–2°F."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Feeding Both Species",
+   "blocks": [
+    {
+     "p": "Both are omnivores that graze surfaces, and they overlap almost completely: corydoras sift the sand, hillstream loaches rasp algae and biofilm from rocks. In a 20-gallon tank that overlap is the main competition."
+    },
+    {
+     "ul": [
+      "Sinking wafers after lights out for the corydoras; the loach will graze the algae the wafers do not cover.",
+      "Keep rocks and glass algae-covered — a scrubbed tank starves a hillstream loach.",
+      "Vegetable matter and spirulina for the loach; the corydoras need more protein.",
+      "Two or three feeds a week at this stocking level, not daily."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Stocking Math for This Pair",
+   "blocks": [
+    {
+     "p": "Twenty-five and a half adult inches — six corydoras at 2.5 inches plus four loaches at 2.6 inches — in 20 gallons is 0.8 gallons per inch. The arithmetic is comfortable; the constraint is footprint, because both species live on the bottom and share the same few square feet."
+    },
+    {
+     "ul": [
+      "Volume: 20 gallons works for the group, but 29 gallons gives the bottom-dwellers room to spread out.",
+      "Filtration: 150 gallons per hour with strong surface movement for oxygen.",
+      "Ceiling: the two groups. A 20-gallon footprint is already fully occupied by bottom-dwellers."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Introduction Plan",
+   "blocks": [
+    {
+     "p": "Add the corydoras first and the loaches two weeks later, once the tank has grown a film of algae on the rocks. A hillstream loach added to a clean new tank has nothing to eat."
+    },
+    {
+     "ul": [
+      "Quarantine both for 14 days; loaches are wild-caught and often carry parasites.",
+      "Acclimatise to 73°F and pH 6.8 over 45 minutes, dripping slowly.",
+      "Release with the lights off and rocks already algae-covered.",
+      "Watch the loach for the first week: one that stays on the glass and never moves to a rock is starving."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "What Goes Wrong First",
+   "blocks": [
+    {
+     "p": "The loach starves, quietly. Hillstream loaches graze biofilm and algae, and a tank kept clean for the corydoras has none. The corydoras will be fine while the loach declines over weeks."
+    },
+    {
+     "ul": [
+      "Weeks 2–6: the loach stays on the glass, loses weight, stops rasping — not enough algae.",
+      "Weeks 4–8: corydoras show barbel erosion if the substrate is rough or dirty.",
+      "Any time: the loach gasping at the surface means oxygen is too low for the flow it needs."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Tank Layout for Corydoras Catfish and Hillstream Loach",
+   "blocks": [
+    {
+     "p": "A 20-gallon tank for two bottom-dwellers has to serve both a sand-sifter and an algae-rasper: fine sand on the floor, algae-covered rocks above it, and enough flow to keep oxygen high."
+    },
+    {
+     "ul": [
+      "Fine sand for the corydoras; smooth river stones stacked for the loach to graze.",
+      "Do not scrub the rocks — the biofilm on them is the loach's food.",
+      "Flow: 150 gallons per hour with surface agitation, but a calm pocket at one end for the corydoras.",
+      "A lid: loaches climb glass and can leave the tank."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Weekly Maintenance",
+   "blocks": [
+    {
+     "p": "A 20-gallon bottom-dweller tank needs oxygen and algae more than it needs cleaning. The routine is about keeping both available."
+    },
+    {
+     "ul": [
+      "Water change: 25%, about 5 gallons, 1–2°F cooler than the tank to mimic the loach's natural water.",
+      "Vacuum the sand surface gently; do not strip the rocks.",
+      "Keep the filter outlet breaking the surface for oxygen.",
+      "Test nitrate weekly; bottom-dwellers in 20 gallons accumulate waste quickly."
+     ]
+    }
+   ]
+  }
+ ]
+}

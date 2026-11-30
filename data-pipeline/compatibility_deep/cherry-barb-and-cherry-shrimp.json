@@ -1,0 +1,120 @@
+{
+ "pair": "cherry-barb-and-cherry-shrimp",
+ "generated_at": "2026-11-30",
+ "author": "deepseek",
+ "sections": [
+  {
+   "h2": "Water Chemistry for Cherry Barb and Cherry Shrimp",
+   "blocks": [
+    {
+     "p": "Both are small, peaceful and undemanding: 73–80°F shared, pH 6.5–8.0 shared. Set 76°F and pH 7.2 and neither animal is at the edge of its range, which is unusual for a shrimp pairing."
+    },
+    {
+     "p": "The parameter that decides success is not pH or temperature but copper. Neocaridina shrimp are killed by copper at concentrations that fish tolerate, and copper appears in some foods, most parasite medications, and occasionally in tap water. A cherry barb tank can be a shrimp tank only if nothing copper-based goes in."
+    },
+    {
+     "ul": [
+      "Temperature: 73–80°F shared, target 76°F.",
+      "pH: 6.5–8.0 shared, target 7.2.",
+      "Copper: zero tolerance — check food and medication labels.",
+      "Water changes: 25% weekly, about 5 gallons, dripped back in slowly."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Feeding Both Species",
+   "blocks": [
+    {
+     "p": "Both are omnivores grazing biofilm, and in a planted 20-gallon tank they overlap more than they compete: the shrimp clean what the barbs leave, and the barbs eat the micro-crustaceans living in the same film."
+    },
+    {
+     "ul": [
+      "Micro-pellets or crushed flake for the barbs; the shrimp take what sinks.",
+      "A shrimp-specific food with calcium once or twice a week keeps moults clean.",
+      "Blanched spinach gives the shrimp a feeding site and the barbs a grazing surface.",
+      "Do not over-clean the glass or filter sponge — that biofilm is the shrimp's food supply."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Stocking Math for This Pair",
+   "blocks": [
+    {
+     "p": "Twenty adult inches — six cherry barbs at 2 inches plus ten shrimp at 0.8 inches — in 20 gallons is 1.0 gallons per inch. The shrimp contribute almost nothing to the load; the barbs are the fish stock that matters."
+    },
+    {
+     "ul": [
+      "Volume: 20 gallons works; 29 gallons gives the shrimp colony more grazing surface.",
+      "Filtration: 80–100 gallons per hour with a sponge pre-filter — an open intake will draw in shrimplets.",
+      "Ceiling: six barbs plus a breeding shrimp colony. The colony finds its own level."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Introduction Plan",
+   "blocks": [
+    {
+     "p": "Cycle the tank and let it mature for four to six weeks before adding shrimp. Neocaridina feed on biofilm that only exists in an established tank, and shrimp added to a new filter die slowly over a fortnight."
+    },
+    {
+     "ul": [
+      "Add the shrimp first, once the tank is mature; then the barbs two weeks later.",
+      "Drip-acclimatise shrimp for at least an hour — they are more sensitive to parameter change than fish.",
+      "Quarantine barbs 14 days and treat for ich before they go in, not after.",
+      "Watch the first moult: a failed moult means hardness or copper, not disease."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "What Goes Wrong First",
+   "blocks": [
+    {
+     "p": "Shrimp deaths, usually after a moult, and usually one or two at a time so they are easy to dismiss. The barbs are not the cause — a 2-inch barb rarely takes an adult shrimp — but they will eat shrimplets."
+    },
+    {
+     "ul": [
+      "Weeks 1–3: a moulted shrimp dies or turns white — test copper, GH and pH swing first.",
+      "Weeks 3–8: the colony stops breeding; that is the early warning for unstable water.",
+      "Any time: barbs picking at a moulting shrimp — not predation, but stress at the worst moment."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Tank Layout for Cherry Barb and Cherry Shrimp",
+   "blocks": [
+    {
+     "p": "A planted 20-gallon tank is what both animals need: cover for shrimplets and open water for the barb school. Moss is the single best addition for the shrimp."
+    },
+    {
+     "ul": [
+      "Java or Christmas moss gives shrimplets cover and both species a grazing surface.",
+      "Floating plants shade the tank and give the barbs a sense of cover.",
+      "Sponge pre-filter on the intake, or shrimplets disappear into the filter.",
+      "Cholla wood or botanicals add surface area and a slow release of biofilm."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Weekly Maintenance",
+   "blocks": [
+    {
+     "p": "A 20-gallon shrimp-and-barb tank is maintained gently: small, frequent changes, no copper, and a filter that is never stripped clean."
+    },
+    {
+     "ul": [
+      "Water change: 25%, about 5 gallons, dripped back in rather than poured.",
+      "Top off with RO water to avoid concentrating minerals.",
+      "Rinse the sponge in tank water only; never under the tap.",
+      "Test GH and KH monthly — shrimp need both stable, not merely present."
+     ]
+    }
+   ]
+  }
+ ]
+}
