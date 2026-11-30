@@ -1,0 +1,119 @@
+{
+ "pair": "bolivian-ram-and-honey-gourami",
+ "generated_at": "2026-11-30",
+ "author": "deepseek",
+ "sections": [
+  {
+   "h2": "Water Chemistry for Bolivian Ram and Honey Gourami",
+   "blocks": [
+    {
+     "p": "Both species come from soft, warm water and their ranges align almost completely: 75–82°F shared, pH 6.0–7.5 shared. The honey gourami tolerates slightly cooler water (71°F) and the ram slightly warmer, so 78°F sits comfortably in the middle for both."
+    },
+    {
+     "p": "Forty gallons with 8.2 inches of adult fish is 4.9 gallons per inch, a light load for a tank this size. That margin is what makes the pairing forgiving: neither species produces much waste, and the weekly change is about stability rather than damage control."
+    },
+    {
+     "ul": [
+      "Temperature: 75–82°F shared, target 78°F.",
+      "pH: 6.0–7.5 shared, target 6.8.",
+      "Load: 4.9 gallons per adult inch — light, with room for the two territories this pair needs.",
+      "Water changes: 25% weekly, about 10 gallons, soft water."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Feeding Both Species",
+   "blocks": [
+    {
+     "p": "Both are omnivores but they feed at different levels, which is the reason this pairing works: the ram sifts the substrate, the gourami picks at the surface. They are not competing for the same food at the same moment."
+    },
+    {
+     "ul": [
+      "Sinking pellets or wafers for the ram, which feeds from the sand.",
+      "Flake or micro-pellets for the gourami at the surface, plus occasional frozen daphnia.",
+      "Two small feeds a day; a 40-gallon tank with two small fish is easily overfed, and uneaten food settles where the ram cannot reach it."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Stocking Math for This Pair",
+   "blocks": [
+    {
+     "p": "Eight and a half adult inches in 40 gallons is 4.9 gallons per inch. The number is comfortable, and the real constraint is territory: a Bolivian ram claims a patch of substrate, a honey gourami claims the surface layer, and 40 gallons gives each enough room that they rarely meet."
+    },
+    {
+     "ul": [
+      "Volume: 40 gallons is generous; 20 would work but leaves no margin for a pair of rams.",
+      "Filtration: 200 gallons per hour, gentle — both species dislike strong current.",
+      "Ceiling: one ram plus one gourami, or a pair of rams plus one gourami. Two male rams in 40 gallons will argue."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Introduction Plan",
+   "blocks": [
+    {
+     "p": "Add the gourami first and the ram a week later. Honey gouramis are timid and take days to settle; a ram introduced into an established tank is far less likely to be chased, and far less likely to claim the whole footprint."
+    },
+    {
+     "ul": [
+      "Quarantine 14 days; both species arrive stressed and rams are prone to internal parasites.",
+      "Drip-acclimatise to 78°F and pH 6.8 over 45 minutes.",
+      "Release with the lights off, with caves and floating plants already in place.",
+      "Watch the first 72 hours: a gourami that stays at the surface behind the filter is stressed, not shy."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "What Goes Wrong First",
+   "blocks": [
+    {
+     "p": "Very little, and that is the point of this pairing. The failures are usually environmental — an uncycled filter, a pH that drifts, or a ram that turns territorial when it spawns."
+    },
+    {
+     "ul": [
+      "Weeks 1–3: a new filter cycles slowly at this light load. Test ammonia and nitrite weekly.",
+      "Weeks 4–8: a spawning ram becomes territorial and drives the gourami into the floating plants. That is normal, and temporary.",
+      "Any time: the gourami stops feeding at the surface — check pH and temperature before assuming illness."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Tank Layout for Bolivian Ram and Honey Gourami",
+   "blocks": [
+    {
+     "p": "The layout separates the two fish by height: open sand for the ram, floating cover for the gourami. In 40 gallons both territories can exist at once, which is what keeps the pairing calm."
+    },
+    {
+     "ul": [
+      "Fine sand for the ram to sift — it feeds by taking mouthfuls and filtering them.",
+      "Floating plants over a third of the surface, with open water beneath for the gourami's occasional trips down.",
+      "Caves or driftwood for the ram's territory; the gourami rarely uses them.",
+      "Low flow, 200 gallons per hour, diffused across the surface."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Weekly Maintenance",
+   "blocks": [
+    {
+     "p": "Forty gallons with two small fish is a gentle routine; the risk is doing too much rather than too little."
+    },
+    {
+     "ul": [
+      "Water change: 25%, about 10 gallons, soft water matched to 78°F.",
+      "Vacuum the sand surface gently; the ram sifts it, so deep gravel cleaning is unnecessary.",
+      "Test nitrate weekly and pH monthly — stability matters more than the exact numbers.",
+      "A 100W heater with a thermostat holds 78°F in 40 gallons comfortably."
+     ]
+    }
+   ]
+  }
+ ]
+}

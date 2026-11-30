@@ -1,0 +1,119 @@
+{
+ "pair": "denison-barb-and-neon-tetra",
+ "generated_at": "2026-11-30",
+ "author": "deepseek",
+ "sections": [
+  {
+   "h2": "Water Chemistry for Denison Barb and Neon Tetra",
+   "blocks": [
+    {
+     "p": "The overlap is 72–77°F and pH 6.5–7.5 — workable, but narrower than it looks. The Denison barb comes from fast, cool hill streams and is happiest at the bottom of that band; the neon tetra wants the middle. 75°F is the compromise, and it is a real compromise rather than a comfortable middle."
+    },
+    {
+     "p": "The bigger difference is current and space. Denison barbs are 4.3-inch shoaling fish that swim constantly in flowing water; neons are 1.5-inch fish that prefer calm, shaded water. A tank built for one is not a tank built for the other."
+    },
+    {
+     "ul": [
+      "Temperature: 72–77°F shared, target 75°F — warmer than the barb wants, cooler than the neon prefers.",
+      "pH: 6.5–7.5 shared, target 7.0.",
+      "Load: 34.8 adult inches in 55 gallons is 1.6 gallons per inch, and the barbs contribute nearly all of it.",
+      "Water changes: 25% weekly, about 14 gallons."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Feeding Both Species",
+   "blocks": [
+    {
+     "p": "Both are omnivores, but a 4.3-inch barb eats a great deal more than a 1.5-inch tetra. Denison barbs are fast, active surface feeders; neons pick at food in the water column and are easily outcompeted in a tank with a big school."
+    },
+    {
+     "ul": [
+      "Feed micro-pellets for the neons at one end, larger pellets or flake for the barbs at the other.",
+      "Denison barbs need vegetable content and colour up on it; neons take micro-crustaceans.",
+      "Two feeds a day, scattered widely — a school of six barbs will clear a single drop point in seconds."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Stocking Math for This Pair",
+   "blocks": [
+    {
+     "p": "Thirty-four and a half adult inches — six Denison barbs at 4.3 inches plus six neons at 1.5 inches — in 55 gallons is 1.6 gallons per inch. The volume is not the problem; the barbs' swimming length is. Denison barbs want a 4-foot tank."
+    },
+    {
+     "ul": [
+      "Volume: 55 gallons is the minimum, and a 4-foot footprint matters more than the gallon figure.",
+      "Filtration: 275 gallons per hour with strong surface movement — the barbs come from flowing water.",
+      "Ceiling: the two schools. Adding more barbs needs a longer tank, not a taller one."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Introduction Plan",
+   "blocks": [
+    {
+     "p": "Add the neons first and the barb school two weeks later, all six at once. A Denison barb school introduced into an established tank spreads its activity; one introduced alone spends a week racing the glass."
+    },
+    {
+     "ul": [
+      "Quarantine 14 days; barbs arrive thin and stressed after transport.",
+      "Acclimatise to 75°F and pH 7.0 over 45 minutes.",
+      "Release the school together with the lights off.",
+      "Watch the neons for the first week: if they stop schooling and stay in the plants, the current is too strong for them."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "What Goes Wrong First",
+   "blocks": [
+    {
+     "p": "The neons fade rather than the barbs. Denison barbs are peaceful and will not attack them, but they dominate the water column and the food, and a 55-gallon tank leaves the neons little space that is not moving."
+    },
+    {
+     "ul": [
+      "Weeks 1–3: neons hide in the plants and stop schooling in the open — current or competition, not aggression.",
+      "Weeks 3–8: the barbs outgrow the tank's length and start pacing the glass, a sign of insufficient swimming room.",
+      "Any time: a neon with a bent spine and a faded stripe is sick; remove it before it spreads."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Tank Layout for Denison Barb and Neon Tetra",
+   "blocks": [
+    {
+     "p": "A 4-foot tank with two zones: fast open water for the barbs and a calm, planted end for the neons. The layout is what makes this pairing work at all."
+    },
+    {
+     "ul": [
+      "Open swimming length along the front for the barbs, at least 3 feet unobstructed.",
+      "Dense planting and floating cover at one end for the neons.",
+      "Flow: 275 gallons per hour, returned along the surface, with the planted end shielded from the current.",
+      "A dark background; both species show better colour against it."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Weekly Maintenance",
+   "blocks": [
+    {
+     "p": "Fifty-five gallons with an active barb school is a moderate routine. The barbs produce most of the waste and need most of the oxygen."
+    },
+    {
+     "ul": [
+      "Water change: 25%, about 14 gallons, temperature-matched to 75°F.",
+      "Vacuum the open swimming area weekly; the planted end needs only light cleaning.",
+      "Test nitrate weekly; Denison barbs are sensitive to accumulated organics.",
+      "A 200W heater holds 75°F in 55 gallons; keep the surface moving for oxygen."
+     ]
+    }
+   ]
+  }
+ ]
+}

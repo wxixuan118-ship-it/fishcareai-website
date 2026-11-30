@@ -1,0 +1,120 @@
+{
+ "pair": "corydoras-and-mystery-snail",
+ "generated_at": "2026-11-30",
+ "author": "deepseek",
+ "sections": [
+  {
+   "h2": "Water Chemistry for Corydoras Catfish and Mystery Snail",
+   "blocks": [
+    {
+     "p": "This is the highest-scoring pairing on the site for a reason: 70–79°F shared, pH 7.0–8.0 shared, and both animals are peaceful bottom-dwellers that ignore each other. Set 76°F and pH 7.4 and both are comfortably inside range."
+    },
+    {
+     "p": "One parameter matters more for the snail than the fish: carbonate hardness. A mystery snail builds shell from the water, and at low hardness its new shell comes out thin and pitted even when pH reads 7.0. Corydoras tolerate that hardness without complaint, so the snail sets the target."
+    },
+    {
+     "ul": [
+      "Temperature: 70–79°F shared, target 76°F.",
+      "pH: 7.0–8.0 shared, target 7.4.",
+      "Hardness: moderate to hard, for the snail's shell; the corydoras are unaffected.",
+      "Water changes: 25% weekly, about 5 gallons in a 20-gallon tank."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Feeding Both Species",
+   "blocks": [
+    {
+     "p": "Both are bottom-feeders and both eat the same sinking food, which is the one real conflict here. A mystery snail is slow but persistent, and it will reach a wafer before a group of corydoras has finished with it."
+    },
+    {
+     "ul": [
+      "Sinking wafers or pellets for the corydoras, fed after lights out when they are most active.",
+      "Vegetable matter — blanched courgette, spinach — for the snail, placed away from the wafers.",
+      "Calcium supplement or a cuttlebone for the snail's shell, which the corydoras ignore.",
+      "Two or three feeds a week is enough; a 20-gallon tank with this load fouls quickly if overfed."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Stocking Math for This Pair",
+   "blocks": [
+    {
+     "p": "Seventeen adult inches — six corydoras at 2.5 inches plus a 2-inch snail — in 20 gallons is 1.2 gallons per inch. The corydoras' group size sets the floor: fewer than six and they hide instead of foraging."
+    },
+    {
+     "ul": [
+      "Volume: 20 gallons is workable for six corydoras and a snail; 29 gallons is more stable.",
+      "Filtration: 100 gallons per hour with a sponge pre-filter, which the corydoras will not damage.",
+      "Ceiling: the group plus the snail. A second snail means eggs and a much heavier load."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Introduction Plan",
+   "blocks": [
+    {
+     "p": "Add the corydoras first, as a group, and the snail a week later. Corydoras settle faster in a group and a mature filter; a snail added to a new tank starves quietly."
+    },
+    {
+     "ul": [
+      "Quarantine the corydoras 14 days; they are prone to barbel infections from rough substrate.",
+      "Acclimatise to 76°F and pH 7.4 over 45 minutes, dripping slowly.",
+      "Place the snail on the substrate, not the glass, so it can find food immediately.",
+      "Check the snail's shell edge after two weeks: new growth should be smooth and opaque."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "What Goes Wrong First",
+   "blocks": [
+    {
+     "p": "Almost nothing goes wrong between the animals; the failures are husbandry — an overfed tank, a rough substrate, or soft water that erodes the snail's shell."
+    },
+    {
+     "ul": [
+      "Weeks 2–6: the snail's shell edge turns thin or white — hardness is too low.",
+      "Weeks 4–8: corydoras develop barbel erosion on sharp gravel; switch to sand.",
+      "Any time: uneaten wafers rotting under the plants push nitrate up; feed less, not more."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Tank Layout for Corydoras Catfish and Mystery Snail",
+   "blocks": [
+    {
+     "p": "A 20-gallon tank for bottom-dwellers should be built around the substrate, because that is where both animals live. Sand, cover and a calm floor matter more than height."
+    },
+    {
+     "ul": [
+      "Fine sand, not gravel — corydoras sift it and the snail drags its foot across it.",
+      "Caves, driftwood and leaf litter for cover; corydoras forage along edges, not in the open.",
+      "Low flow at the substrate, 100 gallons per hour returned at the surface.",
+      "A lid: corydoras occasionally dash for the surface and can leave the tank."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Weekly Maintenance",
+   "blocks": [
+    {
+     "p": "A 20-gallon bottom-dweller tank needs a gentle routine: vacuum the surface of the sand, keep the water hard enough for the shell, and do not overfeed."
+    },
+    {
+     "ul": [
+      "Water change: 25%, about 5 gallons, temperature-matched to 76°F.",
+      "Vacuum the sand surface without disturbing the depth; corydoras keep it turned over.",
+      "Test GH and KH monthly for the snail, nitrate weekly for the tank.",
+      "Rinse the sponge pre-filter in tank water; a clogged sponge is the usual cause of a nitrate spike here."
+     ]
+    }
+   ]
+  }
+ ]
+}
