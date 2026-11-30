@@ -218,13 +218,19 @@
   </url>
   <url>
     <loc>https://www.fishcareai.com/contact/</loc>
-    <lastmod>2026-07-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.fishcareai.com/editorial-policy/</loc>
-    <lastmod>2026-07-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fishcareai.com/affiliate-disclosure/</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>

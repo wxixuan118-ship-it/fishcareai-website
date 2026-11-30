@@ -52,6 +52,7 @@
     { label: 'Privacy Policy',href: '/privacy/' },
     { label: 'Terms',         href: '/terms/' },
     { label: 'Editorial Policy', href: '/editorial-policy/' },
+    { label: 'Affiliate Disclosure', href: '/affiliate-disclosure/' },
     { label: 'Resources',     href: '/resources/' },
     { label: 'Add Your Site', href: '/add-your-site/' },
     { label: '☕ Buy me a coffee', href: 'https://buymeacoffee.com/vikiyananw6' },
@@ -339,7 +340,7 @@
         '<div class="ftb">© ' + year + ' EverTrend LLC. FishCare AI is a product of EverTrend LLC. All rights reserved.</div>' +
         '<nav class="legal-links" aria-label="Legal and company information">' +
           '<a href="/about/">About</a><a href="/contact/">Contact</a>' +
-          '<a href="/editorial-policy/">Editorial Policy</a><a href="/privacy/">Privacy</a>' +
+          '<a href="/editorial-policy/">Editorial Policy</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/privacy/">Privacy</a>' +
           '<a href="/image-credits/">Image Credits</a>' +
           '<a href="/add-your-site/">Add Your Site</a>' +
         '</nav>' +
@@ -360,7 +361,7 @@
       nav.setAttribute('aria-label', 'Legal and company information');
       nav.innerHTML =
         '<a href="/about/">About</a><a href="/contact/">Contact</a>' +
-        '<a href="/editorial-policy/">Editorial Policy</a><a href="/privacy/">Privacy</a>' +
+        '<a href="/editorial-policy/">Editorial Policy</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/privacy/">Privacy</a>' +
         '<a href="/image-credits/">Image Credits</a>' +
         '<a href="/add-your-site/">Add Your Site</a>';
       footer.appendChild(nav);

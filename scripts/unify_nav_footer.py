@@ -66,12 +66,14 @@ FOOTER_POND_TOOLS = [
 FOOTER_COMPANY = [
     ('About', '/about/'), ('Contact', '/contact/'), ('Privacy Policy', '/privacy/'),
     ('Terms', '/terms/'), ('Editorial Policy', '/editorial-policy/'),
+    ('Affiliate Disclosure', '/affiliate-disclosure/'),
     ('Resources', '/resources/'), ('Add Your Site', '/add-your-site/'),
     ('☕ Buy me a coffee', 'https://buymeacoffee.com/vikiyananw6'),
 ]
 LEGAL_LINKS = [
     ('About', '/about/'), ('Contact', '/contact/'),
-    ('Editorial Policy', '/editorial-policy/'), ('Privacy', '/privacy/'),
+    ('Editorial Policy', '/editorial-policy/'),
+    ('Affiliate Disclosure', '/affiliate-disclosure/'), ('Privacy', '/privacy/'),
     ('Image Credits', '/image-credits/'), ('Add Your Site', '/add-your-site/'),
 ]
 
