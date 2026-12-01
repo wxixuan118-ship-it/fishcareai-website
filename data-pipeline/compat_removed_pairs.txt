@@ -910,3 +910,13 @@ yellow-tang-and-yoyo-loach
 yellow-tang-and-zebra-danio
 yellow-tang-and-zebra-loach
 yellow-tang-and-zebra-pleco
+# 2026-12-01: the last cross-water pairs still live and in the sitemap. Every
+# other marine x freshwater combination was already removed (814 found on disk,
+# 809 of them untracked and therefore never deployed). These five ranked but
+# earned six clicks between them in the export period while telling readers the
+# pairing is impossible.
+blue-tang-and-koi
+flame-angelfish-and-jewel-cichlid
+koi-and-percula-clownfish
+kuhli-loach-and-watchman-goby
+neon-tetra-and-percula-clownfish
