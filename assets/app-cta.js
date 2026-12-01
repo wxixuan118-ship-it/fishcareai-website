@@ -3,11 +3,11 @@
  *
  * What a visitor sees depends on the device:
  *   iPhone/iPad  App Store box
- *   Android      Google Play box once PLAY_LIVE is true; until then, nothing
+ *   Android      Google Play box (PLAY_LIVE; set false to hide it again)
  *   Desktop      the same box with a QR code to /app/ instead of a store button
  *
  * Fish-health pages ship a free water-checker box as plain HTML ([data-app-cta]);
- * on iOS (and Android once Play is live) this script turns it into a store box.
+ * on iOS and Android this script turns it into a store box.
  * Desktop keeps the water checker there. Long fish-health pages also get a second
  * box before the FAQ (not on the 80 deep-rewrite test pages until the 11/23 check).
  * Tool pages load this script with data-tool="<name>"; a box is added after the
@@ -26,8 +26,8 @@
 
   var STORE_URL = 'https://apps.apple.com/app/fishcare-ai/id6793299571';
   var PLAY_URL = 'https://play.google.com/store/apps/details?id=com.fishcareai.app';
-  // Flip to true once the Play listing stops returning 404 (also in site-compliance.js).
-  var PLAY_LIVE = false;
+  // Google Play listing is public (1.0.2 since 2026-11-15). Keep in step with site-compliance.js.
+  var PLAY_LIVE = true;
   // App Store Connect > App Analytics > Campaigns. Installs are only attributed once set.
   var PROVIDER_TOKEN = '128992060';
   var PLUS_PRICE = 'FishCare Plus ($5.99/mo or $39.99/yr)';

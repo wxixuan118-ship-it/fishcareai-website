@@ -4,7 +4,7 @@
     "target": {
       "namespace": "android_app",
       "package_name": "com.fishcareai.app",
-      "sha256_cert_fingerprints": ["REPLACE_WITH_PLAY_APP_SIGNING_SHA256"]
+      "sha256_cert_fingerprints": ["DE:80:6D:F4:39:95:F6:65:CD:9C:68:30:E7:ED:BD:F2:54:DA:3E:C3:0E:E2:04:BE:A7:1D:88:4E:BC:46:4C:49"]
     }
   }
 ]
