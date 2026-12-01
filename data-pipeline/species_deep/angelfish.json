@@ -4,8 +4,8 @@
   "common_name": "Freshwater Angelfish",
   "scientific": "Pterophyllum scalare — Cichlidae",
   "date_published": "2026-08-05T14:07:27.442Z",
-  "date_modified": "2026-11-29",
-  "date_modified_human": "November 29, 2026",
+  "date_modified": "2026-12-01",
+  "date_modified_human": "December 1, 2026",
   "facts": [
     [
       "Scientific name",
@@ -45,14 +45,14 @@
     ],
     [
       "Minimum tank",
-      "150 L (40 US gal); minimum 50 cm (20 in) height"
+      "One pair: 110 L (30 US gal), tall tank, as a practical minimum; 150 L (40 US gal) recommended. Seriously Fish: 200 L (53 US gal)"
     ],
     [
       "Origin",
       "Amazon Basin, Essequibo, and Oyapock basins (South America)"
     ]
   ],
-  "short_answer": "Freshwater Angelfish (<em>Pterophyllum scalare</em>) thrive in tall aquariums of at least 150 liters (40 US gallons) featuring warm (24–30 °C / 75–86 °F), soft to moderately hard, slightly acidic to neutral water (pH 6.0–7.5). Because their vertical fin span can reach 20–25 cm, water depth of at least 50 cm is critical to prevent fin cramping and spinal deformities. They are opportunistic predators that will consume miniature fish like neon tetras, but coexist peacefully with robust, deep-bodied tankmates.",
+  "short_answer": "Freshwater Angelfish (<em>Pterophyllum scalare</em>) do best in tall aquariums. For one pair, 30 US gallons is the practical minimum, 40 gallons (150 liters) is our recommendation, and Seriously Fish suggests about 53 gallons (200 liters). They need warm (24–30 °C / 75–86 °F), soft to moderately hard, slightly acidic to neutral water (pH 6.0–7.5). Because their vertical fin span can reach 20–25 cm, Seriously Fish recommends a tank at least 50 cm (20 in) tall for adults. A standard 18-inch tank is workable for a pair, but a taller tank gives their fins more room. They are opportunistic predators that will consume miniature fish like neon tetras, but coexist peacefully with robust, deep-bodied tankmates.",
   "intro": [
     "The freshwater angelfish (<em>Pterophyllum scalare</em>) is arguably the most recognizable and enduringly popular cichlid in the ornamental fish trade [1]. Native to the slow-moving river systems of South America, its laterally compressed, disc-shaped body and elongated dorsal and anal fins make it an architectural centerpiece in spacious planted aquaria [2]. While commercial breeding over several decades has rendered domestic strains considerably hardier than wild specimens, their core behavioral and biological requirements remain tied to their cichlid lineage [1][2].",
     "Unlike schooling fish that move in tight synchronization, angelfish establish complex social hierarchies through body posturing, lateral displays, and occasional territorial skirmishes [3]. They transition from gregarious juveniles into paired adults that defend specific spawning territories with intense parental zeal [2][3]. Understanding this developmental shift is essential for hobbyists attempting to maintain groups over the long term.",
@@ -151,10 +151,10 @@
           "p": "Wild-type specimens feature a silvery background crossed by four primary dark vertical bars [1][2]. The first bar passes directly through the eye, providing optical disruption; the second runs from the anterior dorsal fin to the belly; the third extends from the tip of the tall dorsal fin down to the tip of the anal fin; and the fourth marks the base of the caudal peduncle [1]. When stressed or resting at night, angelfish can rapidly fade these bars [2]."
         },
         {
-          "p": "In adulthood, standard body length (excluding caudal fin) reaches roughly 15 cm (6 in) [1]. However, their total vertical height—measured from the tip of the erect dorsal fin to the tip of the extended anal fin—routinely reaches 20 to 25 cm (8 to 10 in) [1][2]. In standard aquaria that lack vertical depth, their fin growth is physically restricted, which can result in permanent skeletal deformities [2]."
+          "p": "In adulthood, standard body length (excluding caudal fin) reaches roughly 15 cm (6 in) [1]. However, their total vertical height—measured from the tip of the erect dorsal fin to the tip of the extended anal fin—routinely reaches 20 to 25 cm (8 to 10 in) [1][2]. Choose a tall tank to give these fins enough room [2]."
         },
         {
-          "callout": "Aquarium depth is far more critical for angelfish than horizontal footprint alone. A tank depth of at least 50 cm (20 in) is mandatory to accommodate their adult vertical fin span.",
+          "callout": "Aquarium depth is far more critical for angelfish than horizontal footprint alone. Seriously Fish recommends a tank at least 50 cm (20 in) tall for adults. A standard 18-inch tank is a workable minimum for a pair.",
           "variant": "warn"
         }
       ]
@@ -239,7 +239,7 @@
           }
         },
         {
-          "p": "Due to their deep-bodied morphology, a single pair requires an absolute minimum volume of 150 liters (approximately 40 US gallons) [2]. If keeping a group of 5 to 6 individuals to allow natural pair bonding, an aquarium of 250 to 300 liters (65–75 gallons) measuring at least 55–60 cm tall is strongly recommended [2][3]. Filtration must provide thorough biological cycling without generating excessive linear flow; canister filters fitted with spray bars directed against the glass or large sponge filters work best [2]."
+          "p": "For a single pair, a tall 30-gallon tank is the practical minimum, and we recommend 40 gallons (150 liters). Seriously Fish recommends a larger minimum of 100 × 40 × 50 cm (39 × 16 × 20 in), or about 200 liters (53 US gallons) [2]. If keeping a group of 5 to 6 individuals to allow natural pair bonding, an aquarium of 250 to 300 liters (65–75 gallons) measuring at least 55–60 cm tall is strongly recommended [2][3]. Filtration must provide thorough biological cycling without generating excessive linear flow; canister filters fitted with spray bars directed against the glass or large sponge filters work best [2]."
         }
       ]
     },
@@ -280,7 +280,7 @@
     },
     {
       "q": "What is the minimum tank height required for an adult angelfish?",
-      "a": "An aquarium must be at least 50 cm (20 inches) tall to comfortably accommodate an adult angelfish's 20–25 cm vertical fin spread [1][2]."
+      "a": "Seriously Fish recommends at least 50 cm (20 inches) for adult angelfish [2]. A standard 18-inch tank is a workable minimum for a pair, but a taller tank gives their fins more room."
     }
   ],
   "related_h2": "Related Cichlids & Compatible Species",
@@ -310,7 +310,7 @@
       "label": "🪵 Bristlenose Pleco"
     }
   ],
-  "editorial_note": "Legacy data indicated that angelfish are strictly non-schooling and suggested a general tank volume without addressing water depth. The profile has been updated to emphasize juvenile gregariousness versus adult territoriality, corrected maximum vertical heights to 20–25 cm (reflecting standard ichthyological data), added strict 50 cm vertical tank depth recommendations, clarified dietary predation risks regarding miniature tetras, and extended temperature tolerances to 30 °C based on native Amazonian basin field data.",
+  "editorial_note": "Legacy data indicated that angelfish are strictly non-schooling and suggested a general tank volume without addressing water depth. The profile has been updated to emphasize juvenile gregariousness versus adult territoriality, corrected maximum vertical heights to 20–25 cm (reflecting standard ichthyological data), added the 50 cm tank height recommended by Seriously Fish, clarified dietary predation risks regarding miniature tetras, and extended temperature tolerances to 30 °C based on native Amazonian basin field data.",
   "references": [
     {
       "authors": "Froese, R. and D. Pauly, Editors",

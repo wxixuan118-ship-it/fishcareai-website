@@ -4,8 +4,8 @@
   "common_name": "Betta Fish",
   "scientific": "Betta splendens",
   "date_published": "2026-08-05T09:21:56.516Z",
-  "date_modified": "2026-10-24",
-  "date_modified_human": "October 24, 2026",
+  "date_modified": "2026-12-01",
+  "date_modified_human": "December 1, 2026",
   "title": "Betta Fish Species Profile, Female Bettas and Wild Origin",
   "description": "Betta fish (Betta splendens) species profile: wild origin, tank size, water, diet, female betta behaviour and sorority risks, and what domestication changed.",
   "h1": "Betta Fish Species Profile with Female Bettas and Wild Origins",
@@ -33,14 +33,14 @@
     ["Family", "Osphronemidae"],
     ["Origin", "Central Thailand (Chao Phraya basin and surroundings)"],
     ["Adult size", "6.5–7 cm (≈2.8 in)"],
-    ["Minimum tank", "45 × 30 cm base (18 × 12 in, ≈10 gal)"],
+    ["Minimum tank", "5 gal practical minimum for one betta; ≈10 gal recommended (45 × 30 cm / 18 × 12 in base)"],
     ["Temperature", "22–30 °C (72–86 °F)"],
     ["pH / hardness", "6.0–8.0 (wild fish 5.0–7.0) / 1–15 dGH"],
     ["Breathing", "Labyrinth organ; breathes air"],
     ["Temperament", "Best kept alone"],
     ["IUCN status (wild)", "Vulnerable (2011)"]
   ],
-  "short_answer": "The betta fish is a labyrinth fish from central Thailand, kept almost entirely as ornamental strains. A single betta needs a tank with at least an <strong>18 × 12 in (45 × 30 cm) base</strong>, not a jar, along with warm, still water, a lid and live or frozen foods.[2] Female bettas are also aggressive. Strains bred for fighting produce more aggressive females as well as males, so female \"sorority\" tanks often fail.[3]",
+  "short_answer": "The betta fish is a labyrinth fish from central Thailand, kept almost entirely as ornamental strains. For one betta, 5 gallons is the practical minimum. We recommend about 10 gallons, with the <strong>18 × 12 in (45 × 30 cm) base</strong> suggested by Seriously Fish. Bettas also need warm, still water, a lid and live or frozen foods.[2] Female bettas are also aggressive. Strains bred for fighting produce more aggressive females as well as males, so female \"sorority\" tanks often fail.[3]",
   "intro": [
     "The betta fish (<em>Betta splendens</em>), or Siamese fighting fish, is a small air-breathing betta fish from the still waters of central Thailand.",
     "Wild fish live in rice paddies, swamps, roadside ditches and ponds that are shaded by plants, often low in oxygen, and change quickly during the monsoon.[2] The natural range runs through central Thailand, from Chiang Rai province south to just below the Isthmus of Kra. Records elsewhere refer to related species or to fish that escaped from farms.[2] In the wild the species is listed as Vulnerable, under pressure from habitat loss and from hybridisation with released ornamental fish.[1][2]",
@@ -52,7 +52,7 @@
       "toc": "Tank & setup",
       "h2": "Betta Fish Tank Size and Setup",
       "blocks": [
-        {"p": "Seriously Fish considers a tank with a 45 × 30 cm (18 × 12 in) base, about 40 litres, large enough for a single male or a pair, and explicitly does not support keeping bettas in tiny tanks or jars.[2] A 10-gallon tank or larger, heated and filtered, matches that figure."},
+        {"p": "Seriously Fish considers a tank with a 45 × 30 cm (18 × 12 in) base, about 40 litres, large enough for a single male or a pair, and explicitly does not support keeping bettas in tiny tanks or jars.[2] A heated, filtered 10-gallon tank is close to that size, and it is what we recommend. Our <a href=\"/guides/betta-fish-care/\">betta care guide</a> gives 5 gallons as the practical minimum for one betta."},
         {"ul": [
           "<strong>Plants and cover:</strong> dense planting, floating plants such as <em>Salvinia</em>, Cryptocorynes, and driftwood with Java fern or moss.[2]",
           "<strong>Flow:</strong> gentle. An air-driven sponge filter suits a fish from still water.[2]",
@@ -118,7 +118,7 @@
   "faq_h2": "Betta Fish FAQ",
   "faq": [
     {"q": "Can female betta fish live together?", "a": "Sometimes, but it often fails. Females of strains bred for fighting are also more aggressive, and the standard advice is one betta per tank.[2][3]"},
-    {"q": "What size tank does a betta fish need?", "a": "A base of at least 18 × 12 in (45 × 30 cm), roughly 10 gallons. Jars and tiny bowls are not suitable.[2]"},
+    {"q": "What size tank does a betta fish need?", "a": "We recommend about 10 gallons, based on the 18 × 12 in (45 × 30 cm) base suggested by Seriously Fish. Five gallons is the practical minimum for one betta. Jars and tiny bowls are not suitable.[2]"},
     {"q": "Where do betta fish come from?", "a": "Central Thailand, where wild fish live in rice paddies, swamps and ditches. Wild populations are listed as Vulnerable.[1][2]"},
     {"q": "Do betta fish need a heater?", "a": "Usually yes. They tolerate 72–86 °F, and most homes are cooler than the middle of that range.[2]"}
   ],
