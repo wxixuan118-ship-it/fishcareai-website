@@ -464,7 +464,7 @@ def render(species: str) -> str:
 
 {schemas}
 
-<script src="/assets/site-compliance.js?v=20260824-dark-fix"></script>
+<script src="/assets/site-compliance.js?v=20261201"></script>
 
 </body>
 </html>

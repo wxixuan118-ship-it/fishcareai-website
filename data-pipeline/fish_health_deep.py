@@ -291,7 +291,7 @@ def render_page(c: dict, live: dict, shell: str) -> str:
 {ld(article)}
 {ld(howto)}
 {ld(faq)}
-{tail_script}<script defer src="/assets/app-cta.js?v=20261107"></script></head>
+{tail_script}<script defer src="/assets/app-cta.js?v=20261201"></script></head>
 {nav}<main>
 
 <section class="sp-hero">

@@ -445,13 +445,13 @@
   // off (/fish-health, /identify), so it carries its own CSS.
   //   iPhone/iPad: App Store bar, except in iOS Safari on pages with the
   //                apple-itunes-app meta, where Safari shows its own banner.
-  //   Android:     Google Play bar once PLAY_LIVE is true; nothing before that.
+  //   Android:     Google Play bar (PLAY_LIVE; set false to hide it again).
   //   Desktop:     a small card with a QR code to /app/.
   // Copy must match the live app (hard paywall): no "free" or rating claims.
   var APP_STORE_URL = 'https://apps.apple.com/app/fishcare-ai/id6793299571';
   var PLAY_URL = 'https://play.google.com/store/apps/details?id=com.fishcareai.app';
-  // Flip to true once the Play listing stops returning 404.
-  var PLAY_LIVE = false;
+  // Google Play listing is public (1.0.2 since 2026-11-15). Keep in step with app-cta.js.
+  var PLAY_LIVE = true;
   // App Store Connect > App Analytics > Campaigns. Installs are only attributed once set.
   var APP_PROVIDER_TOKEN = '128992060';
   var APP_BANNER_KEY = 'fishcare-app-banner-v2';
