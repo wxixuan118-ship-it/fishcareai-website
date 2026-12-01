@@ -275,7 +275,17 @@ h1{font-size:clamp(1.8rem,4vw,2.9rem);line-height:1.15;margin:0 0 12px;font-weig
   .calc,.specs{padding:20px}
   .tab{padding:8px 8px;font-size:.8rem}
 }</style>
-<style id="mobile-fit">@media(max-width:860px){.artlay>*,.sp-layout>*,.wrap>*,.content>*,.layout>*,main>*{min-width:0}.artc img,main figure img{max-width:100%;height:auto}.fig-scroll{max-width:100%;overflow-x:auto}.artc table,main .card table,.content table,.cmp-table{display:block;max-width:100%;overflow-x:auto}.artc p,.artc li,.artc td,main .card p{overflow-wrap:anywhere}}</style><link rel="stylesheet" href="/assets/site-chrome.css"></head>
+<style id="mobile-fit">@media(max-width:860px){.artlay>*,.sp-layout>*,.wrap>*,.content>*,.layout>*,main>*{min-width:0}.artc img,main figure img{max-width:100%;height:auto}.fig-scroll{max-width:100%;overflow-x:auto}.artc table,main .card table,.content table,.cmp-table{display:block;max-width:100%;overflow-x:auto}.artc p,.artc li,.artc td,main .card p{overflow-wrap:anywhere}}</style><link rel="stylesheet" href="/assets/site-chrome.css"><style id="tank-table-fit">@media(max-width:860px){.card .tbl-wrap table{display:table;table-layout:auto}.card .tbl-wrap td,.card .tbl-wrap th{overflow-wrap:normal;padding:9px 6px}.card .tbl-wrap th{font-size:.7rem;letter-spacing:0}.card .tbl-wrap td:first-child{white-space:normal}}</style>
+<style>
+.quick-chart{max-width:680px;margin-top:18px}
+.quick-chart h2{font-size:1rem;margin:0 0 8px;color:#fff}
+.quick-chart dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(98px,1fr));gap:8px;margin:0}
+.quick-chart dl>div{background:rgba(12,51,73,.75);border:1px solid var(--line);border-radius:10px;padding:6px 10px;line-height:1.35}
+.quick-chart dt{font-size:.76rem;color:var(--muted)}
+.quick-chart dd{margin:0;font-weight:800;color:#fff}
+.hero .quick-chart p{font-size:.85rem;margin-top:8px}
+</style>
+</head>
 <body>
 
 <!-- NAV -->
@@ -291,6 +301,21 @@ h1{font-size:clamp(1.8rem,4vw,2.9rem);line-height:1.15;margin:0 0 12px;font-weig
   </nav>
   <h1>Guppy Tank Size Calculator</h1>
   <p>Work out the right guppy tank size for your group in seconds — or flip it around and see how many guppies fit in the aquarium you already own.</p>
+  <div class="quick-chart">
+    <h2>How many guppies can you keep?</h2>
+    <dl>
+      <div><dt>3 gal (11 L)</dt><dd>Too small</dd></div>
+      <div><dt>5 gal (19 L)</dt><dd>Too small</dd></div>
+      <div><dt>10 gal (38 L)</dt><dd>5–6</dd></div>
+      <div><dt>20 gal (76 L)</dt><dd>10–12</dd></div>
+      <div><dt>29 gal (110 L)</dt><dd>14–16</dd></div>
+      <div><dt>30 gal (114 L)</dt><dd>15–17</dd></div>
+      <div><dt>40 gal (151 L)</dt><dd>20–23</dd></div>
+      <div><dt>50 gal (189 L)</dt><dd>25–29</dd></div>
+      <div><dt>55 gal (208 L)</dt><dd>27–31</dd></div>
+    </dl>
+    <p>Comfortable–maximum adult guppies with no other fish. The higher number needs strong filtration and frequent water changes.</p>
+  </div>
 </div>
 
 <!-- MAIN -->
@@ -329,7 +354,9 @@ h1{font-size:clamp(1.8rem,4vw,2.9rem);line-height:1.15;margin:0 0 12px;font-weig
 <option value="15">15 gal (57 L)</option>
 <option value="20" selected>20 gal (76 L)</option>
 <option value="29">29 gal (110 L)</option>
+<option value="30">30 gal (114 L)</option>
 <option value="40">40 gal (151 L)</option>
+<option value="50">50 gal (189 L)</option>
 <option value="55">55 gal (208 L)</option>
 <option value="75">75 gal (284 L)</option>
 <option value="100">100 gal (379 L)</option>
@@ -383,14 +410,20 @@ h1{font-size:clamp(1.8rem,4vw,2.9rem);line-height:1.15;margin:0 0 12px;font-weig
       <figure><img src="/assets/guides/guppy/guppy-tank-size-chart.svg" alt="Guppy tank size chart showing how many guppies fit in 10, 20, 29 and 40 gallon tanks" width="1200" height="640" loading="lazy" decoding="async"/><figcaption>How many guppies per tank size at 2 gallons per fish. Upper counts are for all-male groups.</figcaption></figure>
       <div class="tbl-wrap"><table>
         <tr><th>Tank size</th><th>Guppies (comfortable–max)</th><th>Notes</th></tr>
+        <tr><td>3 gal (11 L)</td><td>Not recommended</td><td>Too little water for a group of guppies.</td></tr>
         <tr><td>5 gal (19 L)</td><td>Not recommended</td><td>Too small for a stable group of 5; water quality swings quickly.</td></tr>
         <tr><td>10 gal (38 L)</td><td>5–6</td><td>Starter size. Best as an all-male group; fry from a mixed-sex group will outgrow it within weeks.</td></tr>
         <tr><td>15 gal (57 L)</td><td>7–8</td><td>Comfortable for a small trio-based breeding group (1 male, 2 females) plus fry cover.</td></tr>
         <tr><td>20 gal long (76 L)</td><td>10–12</td><td>Recommended size. Long footprint gives more surface area and swimming length than a 20-gallon high.</td></tr>
         <tr><td>29 gal (110 L)</td><td>14–16</td><td>Room for a mixed-sex colony with plants, or a guppy-plus-corydoras community.</td></tr>
+        <tr><td>30 gal (114 L)</td><td>15–17</td><td>About one more fish than a 29 gallon; use the same filtration and cover.</td></tr>
         <tr><td>40 gal breeder (151 L)</td><td>20–23</td><td>Large breeding colony or a mixed livebearer community with mollies and platies.</td></tr>
+        <tr><td>50 gal (189 L)</td><td>25–29</td><td>Large all-male display group, or a colony with space held back for fry.</td></tr>
         <tr><td>55 gal (208 L)</td><td>27–31</td><td>Display school of all males, or a full community where guppies are one of several species.</td></tr>
       </table></div>
+      <h3>How many guppies by tank size in litres?</h3>
+      <p>These counts use the same rule, with litres converted to US gallons. Tanks under 38 litres (10 gallons) are below the minimum for a group.</p>
+      <div class="tbl-wrap"><table><tr><th>Litres</th><th>US gallons</th><th>Guppies</th></tr><tr><td>20 litres</td><td>5.3 gal</td><td>Not recommended</td></tr><tr><td>25 litres</td><td>6.6 gal</td><td>Not recommended</td></tr><tr><td>30 litres</td><td>7.9 gal</td><td>Not recommended</td></tr><tr><td>40 litres</td><td>10.6 gal</td><td>5–6</td></tr><tr><td>50 litres</td><td>13.2 gal</td><td>6–7</td></tr><tr><td>60 litres</td><td>15.9 gal</td><td>7–8</td></tr><tr><td>100 litres</td><td>26.4 gal</td><td>13–15</td></tr></table></div>
       <p><strong>Sharing the tank with other fish?</strong> Subtract the space your other species need before applying the guppy number. A common approach is to size the tank for the largest or messiest species first, then use the leftover capacity for guppies. Run any pairing through the <a href="/compatibility/guppy/">guppy tank mates hub</a> or the <a href="/tools/fish-compatibility-checker/">fish compatibility checker</a> to confirm temperament and temperature overlap.</p>
       <p><strong>Mixed-sex groups:</strong> keep 2–3 females per male so no single female is chased constantly, and plan for the tank to be at capacity within two to three months. Female guppies can store sperm and produce several broods from a single mating (<a href="https://en.wikipedia.org/wiki/Guppy" rel="noopener" target="_blank">Poecilia reticulata, Wikipedia</a>), so even a tank with one male will keep growing. Dense plants such as hornwort or guppy grass let some fry survive without a separate breeding box; if you do not want fry at all, an all-male group is the simplest solution.</p>
     </div>
@@ -454,7 +487,12 @@ h1{font-size:clamp(1.8rem,4vw,2.9rem);line-height:1.15;margin:0 0 12px;font-weig
       </a>
     </div>
 
-    <p class="meta-line">Updated September 11, 2026 · Reviewed by the FishCare AI editorial team · <a href="/editorial-policy/">Editorial policy</a></p>
+    <div class="card">
+      <h2>All tank size calculators</h2>
+      <p><a href="/calculators/angelfish-tank-size/">Angelfish tank size</a> · <a href="/calculators/betta-fish-tank-size/">Betta fish tank size</a> · <a href="/calculators/discus-fish-tank-size/">Discus tank size</a> · <a href="/calculators/goldfish-tank-size/">Goldfish tank size</a> · <a href="/calculators/grouper-fish-tank-size/">Grouper tank size</a> · <a href="/calculators/koi-fish-tank-size/">Koi pond size</a> · <a href="/calculators/molly-fish-tank-size/">Molly tank size</a> · <a href="/calculators/oscar-fish-tank-size/">Oscar fish tank size</a> · <a href="/calculators/rainbow-fish-tank-size/">Rainbow fish tank size</a> · <a href="/calculators/swordtail-fish-tank-size/">Swordtail tank size</a> · <a href="/calculators/tang-fish-tank-size/">Tang tank size</a> · <a href="/calculators/zebra-danio-tank-size/">Zebra danio tank size</a></p>
+    </div>
+
+    <p class="meta-line">Updated December 1, 2026 · Reviewed by the FishCare AI editorial team · <a href="/editorial-policy/">Editorial policy</a></p>
 
   </div><!-- /content -->
 </div><!-- /wrap -->

@@ -87,8 +87,8 @@ PAGE = {
     "species_calc_intro_html": """<p>The numbers below assume the species is the only fish in the tank and a standard 36 × 18 inch 50. They sit between the 40 breeder and 55 gallon rows of each species calculator; mixing species shares the same budget, as in the plans further down.</p>""",
     "species_calc": [
         ("Betta fish", "/species/betta-fish", "/calculators/betta-fish-tank-size/", "1 male, or 9–10 females", "One male with a community, or a female sorority with dense planting and caves"),
-        ("Guppy", "/species/guppy", "/calculators/guppy-tank-size/", "24–27", "A breeding colony, or an all-male display school"),
-        ("Molly", "/species/molly", "/calculators/molly-fish-tank-size/", "12–13", "Room for a sailfin group or a molly-plus-platy community"),
+        ("Guppy", "/species/guppy", "/calculators/guppy-tank-size/", "25–29", "A breeding colony, or an all-male display school"),
+        ("Molly", "/species/molly", "/calculators/molly-fish-tank-size/", "12–14", "Room for a sailfin group or a molly-plus-platy community"),
         ("Swordtail", "/species/swordtail", "/calculators/swordtail-fish-tank-size/", "10–12", "Two males, each with their own females"),
         ("Zebra danio", "/species/zebra-danio", "/calculators/zebra-danio-tank-size/", "20–25", "The 36-inch run suits a school of 15+; a 4-foot tank shows them off best"),
         ("Angelfish", "/species/angelfish", "/calculators/angelfish-tank-size/", "2–4 (a pair is best)", "The 19-inch height suits adults; groups of four or more prefer a longer tank"),
