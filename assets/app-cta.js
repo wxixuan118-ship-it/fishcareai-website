@@ -26,13 +26,15 @@
  * with a small "What's included" link to /app/. site-compliance.js picks the
  * floating bar's line from the same audiences.
  *
- * Copy here must match the app versions live in BOTH stores (App Store 1.1.0,
- * Google Play 1.0.2 as of 2026-12-02): a free rules-based emergency check, and
- * everything else behind FishCare Plus. Both versions have Pond and
- * Saltwater / reef tank types, strip reading and salinity logging. The 1.2.0
- * features (cycle coach, Ask FishCare, seneye, free first tank) must not be
- * promoted until 1.2.0 is live in both stores. Check ../fishcare-ai-app/src at
- * the live tags before changing what it promises.
+ * Copy here describes app 1.2.0 (App Store and Google Play). Free: the first
+ * tank or pond with its health checks, care plans, reminders, records, cycle
+ * coach, quarantine and tank-mate checks; 3 test reads, 5 Ask FishCare
+ * questions and 1 AI photo look a month; 30 days of water history. FishCare
+ * Plus: more tanks, unlimited reads/questions/photo looks and the full history.
+ * Do not merge this before 1.2.0 is released in BOTH stores; while Android is
+ * in a staged rollout most Android users still get 1.0.2. Check
+ * ../fishcare-ai-app/src (Scan.tsx, StripScan.tsx, Ask.tsx, App.tsx
+ * FREE_HISTORY_DAYS) before changing what it promises.
  */
 (function () {
   'use strict';
@@ -69,56 +71,56 @@
   var AUDIENCES = {
     sick: {
       heading: '🩺 Fish acting strange?',
-      body: 'Tap the symptoms you see in FishCare AI and add your latest water readings. The free check gives the risk level, what to do first and which signs mean you should act now.',
-      plus: 'The full report, care plans and records require FishCare Plus.',
+      body: 'Tap the symptoms you see in FishCare AI and add your latest water readings. You get the risk level, what to do first and which signs mean you should act now, then a follow-up check to see if it is working.',
+      plus: 'Health checks are free for your first tank, with one AI photo look a month. FishCare Plus adds more tanks and unlimited photo looks.',
       anchor: 'for-sick-fish'
     },
     water: {
       heading: '💧 Keep every water test in one place',
-      body: 'Snap a photo of a test strip and FishCare AI reads it, keeps each tank\'s water history and reminds you when the next test is due.',
-      plus: 'Strip reading, water history and reminders require FishCare Plus.',
+      body: 'Snap a test strip or a liquid-kit color card and FishCare AI reads it, charts each value against the safe range and reminds you when the next test is due.',
+      plus: 'Free: 3 test reads a month and 30 days of history for your first tank. FishCare Plus reads every test and keeps the full history.',
       anchor: 'for-water-testing'
     },
     cycle: {
       heading: '🧪 Cycling a new tank?',
-      body: 'Log each day\'s ammonia, nitrite and nitrate in FishCare AI and get a reminder to test again until the tank is ready for fish.',
-      plus: 'Water history and reminders require FishCare Plus.',
+      body: 'The cycle coach in FishCare AI tells you what to test, charts ammonia, nitrite and nitrate through each stage and shows when the tank is cycled and ready for fish.',
+      plus: 'The cycle coach is free for your first tank. FishCare Plus adds more tanks.',
       anchor: 'for-new-tanks'
     },
     stock: {
       heading: '🐟 Planning who goes in your tank?',
-      body: 'FishCare AI checks fish from its species guide against your own tank\'s size, water type and current residents, before you buy.',
-      plus: 'Tank tracking and tank-mate checks require FishCare Plus.',
+      body: 'FishCare AI checks fish from its species guide against your own tank\'s size, water type and current residents before you buy, and a quarantine plan helps new arrivals settle in safely.',
+      plus: 'Tank-mate checks and quarantine are free for your first tank. FishCare Plus adds more tanks.',
       anchor: 'for-stocking'
     },
     feeding: {
       heading: '⏰ Never wonder "did I feed them?"',
-      body: 'FishCare AI reminds you when to feed and when to change the water, and keeps a care record for each tank.',
-      plus: 'Care plans, reminders and records require FishCare Plus.',
+      body: 'FishCare AI reminds you when to feed and when to change the water, and keeps a care record for each tank. Not sure how much to feed? Ask FishCare answers using your tank\'s own details.',
+      plus: 'Care plans, reminders and records are free for your first tank, with 5 Ask FishCare questions a month. FishCare Plus adds more tanks and unlimited questions.',
       anchor: 'for-daily-care'
     },
     plan: {
       heading: '📋 Set it up, then keep it on track',
-      body: 'Add this tank to FishCare AI for a care plan, reminders and water records sized to it.',
-      plus: 'Tank tracking, care plans and reminders require FishCare Plus.',
+      body: 'Add this tank to FishCare AI for a care plan, reminders and water records sized to it, plus 14 built-in calculators for volume, heaters, substrate and more.',
+      plus: 'Free for your first tank. FishCare Plus adds more tanks and the full water history.',
       anchor: 'for-daily-care'
     },
     care: {
       heading: '📅 Keep your tank on schedule',
-      body: 'FishCare AI gives each tank a care plan with feeding and water-change reminders and a water record. If a fish looks unwell, start with the free rules-based check.',
-      plus: 'Care plans, reminders and records require FishCare Plus.',
+      body: 'FishCare AI gives each tank a care plan with feeding and water-change reminders and a water record. If a fish looks unwell, run a health check; if you have a question, Ask FishCare.',
+      plus: 'Care plans, reminders, records and health checks are free for your first tank. FishCare Plus adds more tanks.',
       anchor: 'for-daily-care'
     },
     pond: {
       heading: '🎏 Keeping koi or a pond?',
-      body: 'Set your pond up as a pond in FishCare AI: log its water tests, keep a care record and get feeding and maintenance reminders.',
-      plus: 'Pond tracking, records and reminders require FishCare Plus.',
+      body: 'FishCare AI has a pond home built for koi: feeding guided by water temperature through the seasons, pond salt dosed in safe steps, water tests and maintenance reminders.',
+      plus: 'Free for your first pond. FishCare Plus adds more ponds and tanks.',
       anchor: 'for-ponds'
     },
     salt: {
       heading: '🪸 Running a saltwater or reef tank?',
-      body: 'Choose saltwater/reef when you add your tank to FishCare AI and log salinity alongside your other tests, with water change and test reminders.',
-      plus: 'Water history, care plans and reminders require FishCare Plus.',
+      body: 'FishCare AI has a reef home: log salinity, alkalinity, calcium, magnesium and phosphate, see each one charted against its target range, and get test and water change reminders.',
+      plus: 'Free for your first tank, with 30 days of history. FishCare Plus adds more tanks and the full history.',
       anchor: 'for-saltwater'
     }
   };
