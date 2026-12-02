@@ -272,6 +272,14 @@ legend{font-weight:600;font-size:.86rem;margin-bottom:6px;color:#fff}
 .res-meter[data-band="full"] span{background:linear-gradient(90deg,#F39C12,#F5B041)}
 .res-meter[data-band="heavy"] span{background:linear-gradient(90deg,#E67E22,#E74C3C)}
 .res-meter[data-band="over"] span{background:linear-gradient(90deg,#E74C3C,#C0392B)}
+.res-meter[data-band="size"] span{background:linear-gradient(90deg,#E74C3C,#C0392B)}
+.res-alert{background:rgba(231,76,60,.18);border:1px solid rgba(233,136,126,.65);border-left:4px solid #E74C3C;border-radius:12px;padding:14px 16px;margin-bottom:18px}
+.res-alert .ra-head{font-size:1.05rem;font-weight:800;color:#FFD6D1;margin:0 0 6px;line-height:1.35}
+.res-alert p{font-size:.86rem;color:rgba(255,236,232,.95);margin:0 0 8px;line-height:1.5}
+.res-alert p:last-child{margin-bottom:0}
+.res-alert ul{margin:0 0 8px;padding-left:18px}
+.res-alert li{font-size:.86rem;color:rgba(255,236,232,.95);margin-bottom:4px;line-height:1.5}
+.res-note{font-size:.76rem;color:rgba(234,251,255,.7);margin:8px 0 0;line-height:1.45}
 .res-meter-scale{display:flex;justify-content:space-between;font-size:.7rem;color:rgba(220,246,255,.55);margin-top:4px}
 .res-stats{margin-top:20px;border-top:1px solid rgba(125,235,255,.2);padding-top:14px}
 .res-row{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid rgba(125,235,255,.1);font-size:.87rem}
@@ -537,7 +545,7 @@ legend{font-weight:600;font-size:.86rem;margin-bottom:6px;color:#fff}
       <div class="hw-step">
         <div class="hw-num">4</div>
         <h3>Read the percentage</h3>
-        <p>Under 90 percent leaves room. Over 100 means the tank is full at adult size, whatever the fish look like today.</p>
+        <p>Under 90 percent leaves room, as long as every fish passes its minimum tank size check. Over 100 means the tank is full at adult size, whatever the fish look like today.</p>
       </div>
     </div>
     <figure class="info-fig"><div class="fig-scroll"><img src="/assets/fish-tank-stocking-calculation-diagram.svg" alt="Fish tank stocking calculator principle diagram: two aquariums holding the same six inches of fish — four neon tetras at 4 gallons of load against one fancy goldfish at 12 — beside the four-step calculation worked for a 20 gallon tank: capacity 20 gallons of load, fish load 8 neon tetras plus 6 corydoras equals 17, stocking 85 percent, well stocked, then the minimum tank and group size checks and a stocking meter." width="900" height="560" loading="lazy" decoding="async"/></div><figcaption>How the calculation works. Left: why the tool scores each species by gallons of load rather than inches — the same six inches of fish can be three times the waste. Right: the four steps the calculator runs, worked for a 20 gallon tank with 8 neon tetras and 6 corydoras. <a href="/assets/fish-tank-stocking-calculation-diagram.svg" target="_blank" rel="noopener">Open full-size diagram</a>.</figcaption></figure>
@@ -885,6 +893,10 @@ legend{font-weight:600;font-size:.86rem;margin-bottom:6px;color:#fff}
   if (!els.form || !els.result) return;
 
   var stock = [];
+  // Switching units rounds the number in the box (100 US gal shows as 83 imp gal,
+  // which is 99.7 US gal). Keep the exact volume until the box is edited, so a
+  // unit switch cannot trip a minimum tank size check on its own.
+  var exactUsGal = null;
 
   // ── Helpers ──────────────────────────────────────────────────────────────
   function num(n, dp) {
@@ -934,7 +946,7 @@ legend{font-weight:600;font-size:.86rem;margin-bottom:6px;color:#fff}
     if (errors.length) return { ok: false, errors: errors };
     return {
       ok: true,
-      usGal: UNITS[unitKey].toUsGal(v.value),
+      usGal: exactUsGal !== null ? exactUsGal : UNITS[unitKey].toUsGal(v.value),
       unitKey: unitKey,
       filterKey: els.filter.value,
       plantsKey: els.plants.value
@@ -947,15 +959,19 @@ legend{font-weight:600;font-size:.86rem;margin-bottom:6px;color:#fff}
     var plants = PLANTS[v.plantsKey];
     var capacity = v.usGal * filter.factor * plants.factor;
 
-    var load = 0, inches = 0, fishCount = 0, warnings = [];
+    // tooSmall holds minimum-size failures. They are shown first and turn off the
+    // positive verdicts, because the stocking percentage says nothing about space.
+    var load = 0, inches = 0, fishCount = 0, warnings = [], tooSmall = [], tooSmallNames = [], minNeeded = 0;
     stock.forEach(function (row) {
       var s = BY_KEY[row.key];
       load += s.gal * row.count;
       inches += s.adult * row.count;
       fishCount += row.count;
       if (s.min > v.usGal) {
-        warnings.push(s.name + ' needs a tank of at least ' + s.min + ' US gallons at adult size (' +
-          s.adult + ' in). No filter changes that — this one needs a larger tank.');
+        tooSmall.push(s.name + ' needs a tank of at least ' + s.min + ' US gallons (' + num(s.min * L_PER_USGAL, 0) +
+          ' L) at adult size (' + s.adult + ' in). No filter changes that — this one needs a larger tank.');
+        tooSmallNames.push(s.name);
+        minNeeded = Math.max(minNeeded, s.min);
       }
       if (s.group > 1 && row.count < s.group) {
         warnings.push(s.name + ' is a group fish — keep at least ' + s.group + ' together. ' +
@@ -989,7 +1005,10 @@ legend{font-weight:600;font-size:.86rem;margin-bottom:6px;color:#fff}
       inchRule: inches / v.usGal * 100,
       filterLabel: filter.label,
       plantsLabel: plants.label,
-      warnings: warnings
+      warnings: warnings,
+      tooSmall: tooSmall,
+      tooSmallNames: tooSmallNames,
+      minNeeded: minNeeded
     };
   }
 
@@ -1016,7 +1035,10 @@ legend{font-weight:600;font-size:.86rem;margin-bottom:6px;color:#fff}
     var flow = num(gLo, 0) + (t[1] > t[0] ? '–' + num(gHi, 0) : '') + ' GPH';
     var lph = num(gLo * L_PER_USGAL, 0) + (t[1] > t[0] ? '–' + num(gHi * L_PER_USGAL, 0) : '') + ' L/h';
     var short = FILTER_TURN[v.filterKey] < t[0];
-    var filterText = short
+    var tooSmall = r.tooSmall.length > 0;
+    var filterText = (tooSmall && !short)
+      ? 'A filter rated for ' + flow + ' (' + lph + ') can handle this waste load, but no filter makes the tank big enough. Rinse the media in old tank water every 2 to 4 weeks.'
+      : short
       ? 'At this stocking the filter should turn the tank over ' + t[0] + (t[1] > t[0] ? '–' + t[1] : '') +
         ' times an hour (' + lph + '), and ' + r.filterLabel + ' usually manages about ' + FILTER_TURN[v.filterKey] +
         '. Size up the filter, or rinse its media in tank water every 2 weeks so the flow stays near its rating.'
@@ -1029,9 +1051,12 @@ legend{font-weight:600;font-size:.86rem;margin-bottom:6px;color:#fff}
 
     var neons = Math.floor(r.headroom / BY_KEY.neon.gal);
     var roomHead, roomText;
-    if (r.band.key === 'light' || r.band.key === 'well') {
+    if (tooSmall) {
+      roomHead = 'No — fix the tank size first';
+      roomText = 'At least one fish here needs a larger tank than this one. Move or rehome it before you add anything else.';
+    } else if (r.band.key === 'light' || r.band.key === 'well') {
       roomHead = neons > 0 ? 'About ' + neons + ' small ' + plural(neons, 'fish', 'fish') : 'A few shrimp or snails';
-      roomText = 'That is ' + num(r.headroom, 1) + ' gallons of load left — about ' + neons + ' neon-tetra-sized fish. Add them in batches 2 to 3 weeks apart and test ammonia a few days after each batch.';
+      roomText = 'That is ' + num(r.headroom, 1) + ' gallons of load left — about ' + neons + ' neon-tetra-sized fish. Check each new species against its minimum tank size first, add them in batches 2 to 3 weeks apart, and test ammonia a few days after each batch.';
     } else if (r.band.key === 'full') {
       roomHead = 'None — hold here';
       roomText = 'The tank is at capacity for adult fish. A few cherry shrimp or a nerite snail add almost no load; anything else needs a bigger tank.';
@@ -1041,15 +1066,18 @@ legend{font-weight:600;font-size:.86rem;margin-bottom:6px;color:#fff}
     }
 
     return '<div class="res-next">' +
-      '<h3>After they go in</h3>' +
-      '<p class="rn-sub">What this stocking means for the next few months.</p>' +
+      (tooSmall
+        ? '<h3>If these fish are already in this tank</h3>' +
+          '<p class="rn-sub">These steps limit waste while you arrange a larger tank. They do not make this tank big enough.</p>'
+        : '<h3>After they go in</h3>' +
+          '<p class="rn-sub">What this stocking means for the next few months.</p>') +
       '<div class="rn-card"><div class="rn-q">Is your filter enough?</div><div class="rn-a">' + (short ? 'Probably not' : 'Aim for ' + flow) + '</div>' +
         '<p>' + esc(filterText) + '</p><a class="rn-btn" href="' + appLink('stocking-filter') + '">Set filter reminders in the app</a></div>' +
       '<div class="rn-card"><div class="rn-q">How often to change the water?</div><div class="rn-a">' + esc(r.band.change.charAt(0).toUpperCase() + r.band.change.slice(1)) + '</div>' +
         '<p>' + esc(waterText) + '</p><a class="rn-btn" href="' + appLink('stocking-water') + '">Plan water changes in the app</a></div>' +
       '<div class="rn-card"><div class="rn-q">Can you add more fish?</div><div class="rn-a">' + esc(roomHead) + '</div>' +
         '<p>' + esc(roomText) + '</p><a class="rn-btn" href="' + appLink('stocking-log') + '">Log this tank in the app</a></div>' +
-      '<p class="rn-note">Tank records, water test history and care reminders are in the FishCare AI app for iPhone and iPad, with FishCare Plus. On a computer? Keep seven days of readings free in the <a href="/tools/aquarium-log/">aquarium log</a>.</p>' +
+      '<p class="rn-note">The FishCare AI app for iPhone, iPad and Android keeps tank records, water readings and care reminders. Care reminders and full records are part of FishCare Plus, and features may vary by app version. On a computer? Keep seven days of readings free in the <a href="/tools/aquarium-log/">aquarium log</a>.</p>' +
     '</div>';
   }
 
@@ -1062,20 +1090,35 @@ legend{font-weight:600;font-size:.86rem;margin-bottom:6px;color:#fff}
           '<p class="res-of">' + num(v.usGal, 0) + ' US gal · ' + num(v.usGal * L_PER_USGAL, 0) + ' L · ' + esc(r.filterLabel) + '</p>' +
           '<p class="res-sentence">Add fish to compare against this tank. As a rough guide, a ' + num(v.usGal, 0) +
           ' gallon tank with a correctly rated filter carries about ' + num(r.capacity, 0) +
-          ' gallons of fish load — roughly ' + Math.floor(r.capacity / BY_KEY.neon.gal) + ' neon-tetra-sized fish, or ' +
-          Math.floor(r.capacity / BY_KEY.fancygf.gal) + ' ' + plural(Math.floor(r.capacity / BY_KEY.fancygf.gal), 'fancy goldfish', 'fancy goldfish') + '.</p>' +
+          ' gallons of fish load — roughly ' + Math.floor(r.capacity / BY_KEY.neon.gal) + ' neon-tetra-sized fish' +
+          (v.usGal >= BY_KEY.fancygf.min && r.capacity >= BY_KEY.fancygf.gal
+            ? ', or ' + Math.floor(r.capacity / BY_KEY.fancygf.gal) + ' fancy goldfish' : '') +
+          '. Each species also has a minimum tank size, which the result checks.</p>' +
         '</div>';
       return;
     }
 
+    var tooSmall = r.tooSmall.length > 0;
+    var overCap = Math.round(r.pct) > 100;
+    // Tank size the waste load alone calls for (the overstocked advice has always used this).
+    var loadGal = r.load / (FILTERS[v.filterKey].factor * PLANTS[v.plantsKey].factor) / 0.9;
+
     var advice;
-    switch (r.band.key) {
+    if (tooSmall) {
+      advice = r.band.key === 'over'
+        ? 'This tank is too small for the fish named above, and the waste load is also more than it can carry. Counting both, these fish need about ' +
+          num(Math.max(loadGal, r.minNeeded), 0) + ' US gallons or more, or a shorter list.'
+        : 'Choose a tank of at least ' + r.minNeeded + ' US gallons, or leave out the fish named above. ' +
+          (r.band.key === 'heavy' ? 'The waste load is also heavier than this tank can carry comfortably. '
+            : r.band.key === 'full' ? 'The waste load is also at this tank\'s limit. ' : '');
+      advice += (r.band.key === 'over' ? ' ' : '') + 'Water changes and filtration manage waste, but they do not add space. Do not add more fish.';
+    } else switch (r.band.key) {
       case 'light':
         advice = 'There is room for more. About ' + num(r.headroom, 1) + ' gallons of fish load remain — roughly ' +
-          Math.floor(r.headroom / BY_KEY.neon.gal) + ' more neon-tetra-sized fish, or one fish that needs up to ' + num(r.headroom, 0) + ' gallons on its own.';
+          Math.floor(r.headroom / BY_KEY.neon.gal) + ' more neon-tetra-sized fish, or one fish with up to ' + num(r.headroom, 0) + ' gallons of load, if the tank also meets its minimum size.';
         break;
       case 'well':
-        advice = 'This is the sweet spot: the tank is full enough to look lively and the filter has margin for a missed water change. ' +
+        advice = 'By waste load, this is the sweet spot: the tank is full enough to look lively and the filter has margin for a missed water change. ' +
           'About ' + num(r.headroom, 1) + ' gallons of load remain — enough for a few shrimp or snails, or to round out a school.';
         break;
       case 'full':
@@ -1086,16 +1129,36 @@ legend{font-weight:600;font-size:.86rem;margin-bottom:6px;color:#fff}
         break;
       default:
         advice = 'This stocking is not sustainable in this volume. Water quality will deteriorate faster than any maintenance routine can keep up with. The tank needs to be about ' +
-          num(r.load / (FILTERS[v.filterKey].factor * PLANTS[v.plantsKey].factor) / 0.9, 0) + ' US gallons for these fish, or the list needs to shrink.';
+          num(loadGal, 0) + ' US gallons for these fish, or the list needs to shrink.';
+    }
+
+    // The first thing on the panel: a failed minimum size, or a load over what the tank can carry.
+    var alertHtml = '';
+    if (tooSmall) {
+      var many = r.tooSmallNames.length > 1;
+      alertHtml = '<div class="res-alert" role="alert">' +
+        '<p class="ra-head">Tank too small for ' + esc(r.tooSmallNames.join(', ')) + '</p>' +
+        '<p>This tank holds about ' + (Math.floor(v.usGal * 10) / 10).toLocaleString('en-US', { maximumFractionDigits: 1 }) + ' US gallons (' + num(v.usGal * L_PER_USGAL, 0) + ' L). ' +
+          'That is below the minimum tank size this calculator uses for ' + (many ? 'these fish' : 'this fish') + '.</p>' +
+        '<ul>' + r.tooSmall.map(function (w) { return '<li>' + esc(w) + '</li>'; }).join('') + '</ul>' +
+        '<p>The stocking percentage below only measures waste load against the filter. It does not mean the tank has enough room.</p>' +
+      '</div>';
+    } else if (r.band.key === 'heavy' || r.band.key === 'over') {
+      alertHtml = '<div class="res-alert" role="alert">' +
+        '<p class="ra-head">Over capacity: ' + num(r.pct, 0) + '% of what this tank can carry</p>' +
+        '<p>Every species passes its own minimum tank size check, but that does not make this plan suitable. Together these fish produce more waste than this tank can handle at adult size.</p>' +
+      '</div>';
     }
 
     els.result.innerHTML =
       '<div class="res-panel">' +
-        '<p class="res-eyebrow">This tank is</p>' +
-        '<p class="res-weight"><span class="res-lb">' + num(r.pct, 0) + '%</span><span class="res-kg">stocked</span></p>' +
-        '<p class="res-of">' + esc(r.band.label) + ' · ' + r.fishCount + ' ' + plural(r.fishCount, 'animal', 'animals') + ' · ' + esc(r.filterLabel) + '</p>' +
-        '<div class="res-meter" data-band="' + r.band.key + '" role="img" aria-label="Stocking meter at ' + num(r.pct, 0) + ' percent"><span style="width:' + Math.min(100, r.pct / 1.5) + '%"></span></div>' +
+        alertHtml +
+        '<p class="res-eyebrow">' + (tooSmall ? 'Waste load only' : 'This tank is') + '</p>' +
+        '<p class="res-weight"><span class="res-lb">' + num(r.pct, 0) + '%</span><span class="res-kg">' + (tooSmall ? 'of filter capacity' : 'stocked') + '</span></p>' +
+        '<p class="res-of">' + (tooSmall ? 'tank too small' : esc(r.band.label)) + ' · ' + r.fishCount + ' ' + plural(r.fishCount, 'animal', 'animals') + ' · ' + esc(r.filterLabel) + '</p>' +
+        '<div class="res-meter" data-band="' + (tooSmall ? 'size' : r.band.key) + '" role="img" aria-label="Stocking meter at ' + num(r.pct, 0) + ' percent"><span style="width:' + Math.min(100, r.pct / 1.5) + '%"></span></div>' +
         '<div class="res-meter-scale"><span>0%</span><span>50%</span><span>100%</span><span>150%+</span></div>' +
+        (tooSmall ? '' : '<p class="res-note">The percentage measures waste load against filter capacity. It does not check swimming room or tank shape.</p>') +
         '<dl class="res-stats">' +
           '<div class="res-row"><dt>Tank volume</dt><dd>' + num(v.usGal, 0) + ' US gal · ' + num(v.usGal * L_PER_USGAL, 0) + ' L</dd></div>' +
           '<div class="res-row"><dt>Capacity after filter &amp; plants</dt><dd>' + num(r.capacity, 1) + ' gal of fish load</dd></div>' +
@@ -1110,7 +1173,12 @@ legend{font-weight:600;font-size:.86rem;margin-bottom:6px;color:#fff}
         '</div>' +
         (r.warnings.length
           ? '<ul class="res-warn">' + r.warnings.map(function (w) { return '<li>' + esc(w) + '</li>'; }).join('') + '</ul>'
-          : '<p class="res-sentence">Every species here fits the tank size and its group size. Stock in two or three stages a few weeks apart so the filter can grow into the load, and check the combination in the compatibility checker for temperament and water chemistry.</p>') +
+          : '') +
+        (tooSmall || alertHtml ? ''
+          : overCap
+          ? '<p class="res-sentence">Every species passes its own minimum tank size check, but that does not make this plan suitable. Together these fish come to ' + num(r.pct, 0) + '% of what this tank can carry, so the plan as a whole is over capacity. Reduce the list or choose a larger tank.</p>'
+          : r.warnings.length ? ''
+          : '<p class="res-sentence">Each species passes this calculator\'s minimum tank size and group size checks. Those checks do not confirm that the whole plan suits this tank: tank shape, temperament and water chemistry still matter. Stock in two or three stages a few weeks apart so the filter can grow into the load, and check the combination in the compatibility checker.</p>') +
         renderNext(v, r) +
       '</div>';
   }
@@ -1196,11 +1264,12 @@ legend{font-weight:600;font-size:.86rem;margin-bottom:6px;color:#fff}
     if (next === currentUnit) return;
     var r = read(els.volume);
     if (r.valid) {
-      var usGal = UNITS[currentUnit].toUsGal(r.value);
+      var usGal = exactUsGal !== null ? exactUsGal : UNITS[currentUnit].toUsGal(r.value);
       var out = next === 'usgal'  ? usGal
               : next === 'impgal' ? usGal * L_PER_USGAL / L_PER_IMPGAL
               :                     usGal * L_PER_USGAL;
       els.volume.value = String(Math.round(out));
+      exactUsGal = usGal;
     }
     currentUnit = next;
     clearPresetState();
@@ -1220,6 +1289,7 @@ legend{font-weight:600;font-size:.86rem;margin-bottom:6px;color:#fff}
     if (g === undefined) return;
     els.unit.value = 'usgal';
     currentUnit = 'usgal';
+    exactUsGal = null;
     els.volume.value = String(g);
     Array.prototype.forEach.call(els.presets.querySelectorAll('.preset-btn'), function (b) {
       b.setAttribute('aria-pressed', b.getAttribute('data-preset') === String(i) ? 'true' : 'false');
@@ -1237,6 +1307,7 @@ legend{font-weight:600;font-size:.86rem;margin-bottom:6px;color:#fff}
     els.volume.value = DEFAULTS.volume;
     els.unit.value   = DEFAULTS.unit;
     currentUnit      = DEFAULTS.unit;
+    exactUsGal       = null;
     els.filter.value = DEFAULTS.filter;
     els.plants.value = DEFAULTS.plants;
     els.species.value = 'neon';
@@ -1256,7 +1327,7 @@ legend{font-weight:600;font-size:.86rem;margin-bottom:6px;color:#fff}
     if (btn) applyPreset(Number(btn.getAttribute('data-preset')));
   });
 
-  els.volume.addEventListener('input', function () { clearPresetState(); calculate(); });
+  els.volume.addEventListener('input', function () { exactUsGal = null; clearPresetState(); calculate(); });
   [els.filter, els.plants].forEach(function (el) { el.addEventListener('change', calculate); });
   els.unit.addEventListener('change', function () { switchUnit(els.unit.value); });
 
@@ -1314,7 +1385,13 @@ legend{font-weight:600;font-size:.86rem;margin-bottom:6px;color:#fff}
       commitCount(inp, true, true);
     });
     calculate();
-    els.result.focus();
+    // Land on the top of the result, below the sticky navigation, so a size or
+    // capacity warning is the first thing in view. Plain focus() scrolled a tall
+    // result to its middle on phones.
+    els.result.focus({ preventScroll: true });
+    var nav = document.querySelector('.tool-nav') || document.querySelector('.nb');
+    var navBottom = nav ? Math.max(0, nav.getBoundingClientRect().bottom) : 0;
+    window.scrollTo({ top: Math.max(0, els.result.getBoundingClientRect().top + window.pageYOffset - navBottom - 12) });
   });
 
   $('stock-reset-btn').addEventListener('click', function () {
@@ -1330,7 +1407,7 @@ legend{font-weight:600;font-size:.86rem;margin-bottom:6px;color:#fff}
     if (qg >= 1 && qg <= 2000) {
       var pi = PRESETS.indexOf(qg);
       if (pi > -1) applyPreset(pi);
-      else { els.volume.value = String(qg); calculate(); }
+      else { els.volume.value = String(qg); exactUsGal = null; calculate(); }
     }
   } catch (e) {}
 })();
