@@ -17,6 +17,19 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "FishCare AI app tour in 30 seconds",
+  "description": "Freshwater, reef and koi pond homes, health checks with next steps, water history charts, the new-tank cycle coach, fish identification, Ask FishCare, 14 calculators and care plans in the FishCare AI app, shown with sample data.",
+  "thumbnailUrl": "https://www.fishcareai.com/assets/video/fishcare-main-landscape-v120.webp",
+  "contentUrl": "https://www.fishcareai.com/assets/video/fishcare-main-landscape-v120.mp4",
+  "uploadDate": "2026-12-02",
+  "duration": "PT30S",
+  "embedUrl": "https://www.fishcareai.com/app/#tour"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
   "@type": "MobileApplication",
   "name": "FishCare AI",
   "alternateName": "FishCare AI aquarium app",
@@ -351,6 +364,24 @@ body{
 .ap-audience .ap-feature-card:target{border-color:var(--c-teal);box-shadow:0 0 0 2px rgba(94,232,247,.35)}
 .ap-audience-link{margin-top:auto;padding-top:12px;font-size:.82rem;font-weight:700;color:var(--c-teal)!important;text-decoration:none}
 .ap-audience-link:hover{text-decoration:underline}
+.ap-watch{align-self:flex-start;margin-top:14px;padding:8px 14px;border-radius:999px;border:1px solid rgba(94,232,247,.35);background:rgba(94,232,247,.08);color:#fff;font-family:inherit;font-weight:700;font-size:.8rem;line-height:1;cursor:pointer}
+.ap-watch:hover{background:rgba(94,232,247,.18)}
+.ap-audience .ap-audience-link{margin-top:10px}
+.ap-tour{background:var(--c-navy2);padding:72px 0;border-top:1px solid rgba(94,232,247,.1)}
+.ap-tour .ap-section-label{color:var(--c-teal)}
+.ap-tour .ap-section-title{color:#fff!important}
+.ap-tour .ap-section-desc{color:var(--c-muted)!important;margin-bottom:28px}
+.ap-tour-frame{position:relative;max-width:960px;margin:0 auto;border-radius:18px;overflow:hidden;border:1px solid var(--c-border);box-shadow:0 30px 80px rgba(0,0,0,.45);background:#04111D;aspect-ratio:16/9}
+.ap-tour-video{display:block;width:100%;height:100%;object-fit:cover}
+.ap-tour-sound{position:absolute;right:14px;bottom:14px;padding:8px 14px;border-radius:999px;border:0;background:rgba(4,17,29,.72);color:#fff;font-family:inherit;font-weight:700;font-size:.8rem;line-height:1;cursor:pointer}
+.ap-video-dialog{margin:auto;padding:0;border:0;border-radius:18px;background:#04111D;max-width:min(92vw,960px);overflow:visible}
+.ap-video-dialog::backdrop{background:rgba(2,8,14,.82)}
+.ap-video-dialog video{display:block;width:100%;max-height:86vh;border-radius:18px}
+.ap-video-close{position:absolute;top:-44px;right:0;width:36px;height:36px;border-radius:50%;border:0;background:#fff;color:#04111D;font-size:24px;line-height:36px;cursor:pointer}
+@media (max-width:760px){
+  .ap-tour-frame{aspect-ratio:9/16;max-width:420px}
+  .ap-video-dialog{max-width:min(92vw,420px)}
+}
 .ap-feature-card p{font-size:.845rem;color:var(--c-muted);line-height:1.7}
 .ap-feature-badge{
   display:inline-block;margin-top:10px;
@@ -544,6 +575,20 @@ body{
 </div>
 </section>
 
+<!-- ── VIDEO TOUR ── (1.2.0 films from fishcare-ai-app/marketing/promo-video; script at the end of the page) -->
+<section class="ap-tour" id="tour" aria-labelledby="tour-title">
+<div class="ap-container">
+  <div class="ap-section-label">30-second tour</div>
+  <h2 class="ap-section-title" id="tour-title">See FishCare AI in 30 seconds</h2>
+  <p class="ap-section-desc">Freshwater, reef and koi pond homes, health checks, the cycle coach and more, in the real app with sample data.</p>
+  <div class="ap-tour-frame">
+    <video id="ap-tour-video" class="ap-tour-video" data-video="main" muted loop playsinline preload="none"
+      poster="/assets/video/fishcare-main-landscape-v120.webp" aria-label="FishCare AI app tour, 30 seconds"></video>
+    <button class="ap-tour-sound" id="ap-tour-sound" type="button" aria-pressed="false">Sound on</button>
+  </div>
+</div>
+</section>
+
 <!-- ── SCREENSHOTS ── -->
 <section class="ap-gallery" id="screenshots" aria-labelledby="screens-title">
 <div class="ap-container">
@@ -575,6 +620,7 @@ body{
       <span class="ap-feature-icon">🩺</span>
       <h3>When a fish looks sick</h3>
       <p>Tap the symptoms you see and add your latest water readings. The rules-based check gives the risk level, what to do first and which warning signs mean you should act now, then schedules a follow-up. One AI photo look a month is included free.</p>
+      <button class="ap-watch" type="button" data-video="sick">▶ Watch the 15-second tour</button>
       <a class="ap-audience-link" href="/tools/fish-symptom-checker/">Try the free symptom checker →</a>
     </div>
     <div class="ap-feature-card" id="for-water-testing">
@@ -587,6 +633,7 @@ body{
       <span class="ap-feature-icon">🧪</span>
       <h3>Setting up a new tank</h3>
       <p>The cycle coach tells you what to test, charts ammonia, nitrite and nitrate through each stage of the cycle, and shows when the tank is cycled and ready for fish. A quarantine plan covers new arrivals.</p>
+      <button class="ap-watch" type="button" data-video="newtank">▶ Watch the 15-second tour</button>
       <a class="ap-audience-link" href="/tools/aquarium-cycle-tracker/">Open the cycle tracker →</a>
     </div>
     <div class="ap-feature-card" id="for-stocking">
@@ -605,17 +652,24 @@ body{
       <span class="ap-feature-icon">🎏</span>
       <h3>Koi and pond keepers</h3>
       <p>A pond home built for koi: feeding guided by water temperature through the seasons, pond salt dosed in safe steps, water tests, a care record and maintenance reminders.</p>
+      <button class="ap-watch" type="button" data-video="pond">▶ Watch the 15-second tour</button>
       <a class="ap-audience-link" href="/tools/koi-feeding-calculator/">Work out koi feeding →</a>
     </div>
     <div class="ap-feature-card" id="for-saltwater">
       <span class="ap-feature-icon">🪸</span>
       <h3>Saltwater and reef tanks</h3>
       <p>A reef home with salinity, alkalinity, calcium, magnesium and phosphate charted against target ranges, plus water change and test reminders. seneye monitors and controller CSV exports can feed readings in automatically.</p>
+      <button class="ap-watch" type="button" data-video="reef">▶ Watch the 15-second tour</button>
       <a class="ap-audience-link" href="/guides/reef-tank-salinity/">Read the reef salinity guide →</a>
     </div>
   </div>
 </div>
 </section>
+
+<dialog class="ap-video-dialog" id="ap-video-dialog" aria-label="FishCare AI video">
+  <button class="ap-video-close" type="button" aria-label="Close video">&times;</button>
+  <video id="ap-dialog-video" controls playsinline preload="none"></video>
+</dialog>
 
 <!-- ── FEATURE ROWS ── -->
 <section class="ap-rows">
@@ -941,6 +995,66 @@ body{
       } catch (e) {}
     });
   });
+})();
+</script>
+<script>
+/* Video tour (FishCare AI 1.2.0 films). Phones get the portrait cut, wider screens
+   the landscape one. The tour loads when it nears the viewport and plays muted
+   while visible; the 15-second audience films load only when a card's button is
+   pressed. Events: app_video_play, app_video_complete, app_video_sound_on. */
+(function () {
+  var narrow = window.matchMedia('(max-width: 760px)').matches;
+  var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fmt = narrow ? 'portrait' : 'landscape';
+  var base = function (id) { return '/assets/video/fishcare-' + id + '-' + fmt + '-v120'; };
+  function track(name, video, placement) {
+    try { if (typeof window.gtag === 'function') window.gtag('event', name, { video: video, placement: placement, format: fmt, page_path: location.pathname, campaign: 'website_app_promotion' }); } catch (e) {}
+  }
+
+  var tour = document.getElementById('ap-tour-video');
+  var sound = document.getElementById('ap-tour-sound');
+  if (tour) {
+    tour.poster = base('main') + '.webp';
+    var loaded = false, played = false;
+    function load() { if (!loaded) { loaded = true; tour.src = base('main') + '.mp4'; } }
+    if (still) { tour.controls = true; tour.loop = false; }
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { load(); if (!still && e.intersectionRatio >= 0.5) tour.play().catch(function () {}); }
+          else if (!tour.paused) tour.pause();
+        });
+      }, { rootMargin: '300px 0px', threshold: [0, 0.5] }).observe(tour);
+    } else { load(); tour.controls = true; }
+    tour.addEventListener('play', function () { if (!played) { played = true; track('app_video_play', 'main', 'app-tour'); } });
+    tour.addEventListener('timeupdate', function () { if (tour.currentTime > 29 && !tour.dataset.done) { tour.dataset.done = '1'; track('app_video_complete', 'main', 'app-tour'); } });
+    if (sound) sound.addEventListener('click', function () {
+      tour.muted = !tour.muted;
+      sound.setAttribute('aria-pressed', String(!tour.muted));
+      sound.textContent = tour.muted ? 'Sound on' : 'Sound off';
+      if (!tour.muted) { load(); tour.play().catch(function () {}); track('app_video_sound_on', 'main', 'app-tour'); }
+    });
+  }
+
+  var dialog = document.getElementById('ap-video-dialog');
+  var player = document.getElementById('ap-dialog-video');
+  if (!dialog || !player || typeof dialog.showModal !== 'function') return;
+  var current = '';
+  function close() { player.pause(); player.removeAttribute('src'); player.load(); if (dialog.open) dialog.close(); }
+  Array.prototype.forEach.call(document.querySelectorAll('.ap-watch[data-video]'), function (btn) {
+    btn.addEventListener('click', function () {
+      current = btn.getAttribute('data-video');
+      player.poster = base(current) + '.webp';
+      player.src = base(current) + '.mp4';
+      dialog.showModal();
+      player.play().catch(function () {});
+      track('app_video_play', current, 'app-audience-card');
+    });
+  });
+  player.addEventListener('ended', function () { track('app_video_complete', current, 'app-audience-card'); });
+  dialog.querySelector('.ap-video-close').addEventListener('click', close);
+  dialog.addEventListener('click', function (e) { if (e.target === dialog) close(); });
+  dialog.addEventListener('cancel', function () { player.pause(); player.removeAttribute('src'); player.load(); });
 })();
 </script>
 </body>

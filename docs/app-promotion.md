@@ -68,4 +68,13 @@
 
 ## 7. 推广视频
 
-同一套人群也做了推广视频，项目在 `fishcare-ai-app/marketing/promo-video/`（见那里的 README）。
+视频源项目在 `fishcare-ai-app/marketing/promo-video/`（见那里的 README）。官网上用的是 1.2.0 版的压缩版，在分支 `release/app-1.2.0-video`，**1.2.0 在两个商店都上线后再合并**：
+
+- 文件：`assets/video/fishcare-<片>-<landscape|portrait>-v120.mp4` 和同名 `.webp` 封面；720p、H.264 CRF 27、AAC 96k、faststart，每条 0.6–1.3 MB。片：`main`（30s）、`sick`、`newtank`、`pond`、`reef`（15s）。
+- /app/ `#tour`：总片，接近视口才加载，可见时静音循环播放，有开声音按钮；减少动态效果的用户不自动播放，显示播放控件。
+- /app/ 人群卡片（`#for-sick-fish`、`#for-new-tanks`、`#for-ponds`、`#for-saltwater`）的 "Watch the 15-second tour" 按钮：点开弹窗播放，点之前不加载。
+- 宽度 ≤ 760px 用竖版，其余用横版。
+- GA4：`app_video_play`、`app_video_complete`、`app_video_sound_on`，参数 `video`、`placement`（`app-tour` / `app-audience-card`）、`format`。
+- 页面 `<head>` 有总片的 VideoObject 结构化数据；正式合并时把 `uploadDate` 改成上线日期。
+- 换视频：文件名里的 `v120` 换成新版本号（Cloudflare 会缓存旧文件），同步改 HTML 和结构化数据。
+- 背景音乐来自 HeyGen 曲库，合并前确认商用授权。
