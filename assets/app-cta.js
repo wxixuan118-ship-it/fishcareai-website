@@ -13,8 +13,9 @@
  * Tool pages load this script with data-tool="<name>"; a box is added after the
  * tool's result. Tank-size calculators, and tools whose slug is a key in TOOLS, are
  * matched by path, so they need no data-tool attribute.
- * Compatibility pages, care guides, species profiles and tank-size pages without
- * a static box get a box from placeAutoBox(); long guides get a second one near
+ * Compatibility pages (pairs and species hubs), care guides, aquascaping guides,
+ * species profiles and tank-size pages without a static box get a box from
+ * placeAutoBox(); long guides get a second one near
  * the top.
  *
  * Every box is a soft card written for one audience (audienceOf(): sick fish,
@@ -133,7 +134,7 @@
     if (/(^|[\/-])water|nitrate|ammonia|nitrite|cloudy|-ph(\/|-|$)|aquarium-log|black-beard-algae|rid-of-algae/.test(path)) return 'water';
     if (/^\/(tank-sizes|tanks)\/|tank-size|size-calculator|choose-an-aquarium|how-big/.test(path)) return 'stock';
     if (/feed|-eat(\/|$)|food/.test(path)) return 'feeding';
-    if (/equipment|heater|substrate|weight|planner|filter|hardscape|care-kit/.test(path)) return 'plan';
+    if (/equipment|heater|substrate|weight|planner|filter|hardscape|aquascap|care-kit/.test(path)) return 'plan';
     return 'care';
   }
 
@@ -273,6 +274,40 @@
     });
   }
 
+  // Hand-written link groups ([data-app-links="<placement>"], e.g. the homepage
+  // band): [data-store] becomes the store button on phones and a /app/ link on
+  // desktop, a[data-anchor] go to that card on /app/, [data-qr] shows on desktop
+  // only and [data-free] gets the device line.
+  function initLinkGroups() {
+    var groups = document.querySelectorAll('[data-app-links]');
+    Array.prototype.forEach.call(groups, function (group) {
+      var placement = group.getAttribute('data-app-links');
+      var links = [];
+      var store = group.querySelector('[data-store]');
+      if (store) {
+        if (target === 'app-store' || target === 'play') {
+          store.href = storeLink(placement);
+          store.target = '_blank';
+          store.rel = 'noopener';
+          store.textContent = BUTTON;
+        } else {
+          store.href = appPageLink(placement);
+          store.textContent = 'See the app →';
+        }
+        links.push(store);
+      }
+      Array.prototype.forEach.call(group.querySelectorAll('a[data-anchor]'), function (a) {
+        a.href = appPageLink(placement, a.getAttribute('data-anchor'));
+        links.push(a);
+      });
+      var qr = group.querySelector('[data-qr]');
+      if (qr) qr.hidden = target !== 'qr';
+      var free = group.querySelector('[data-free]');
+      if (free) free.textContent = FREE.trim();
+      instrument(group, links, placement, 'links-' + (target || 'none'));
+    });
+  }
+
   function buildBox(placement, audience) {
     var copy = AUDIENCES[audience] || AUDIENCES.care;
     var box = document.createElement('div');
@@ -380,7 +415,7 @@
     if (!target || toolName || document.querySelector('[data-app-cta]')) return;
     var path = location.pathname;
     var kind = /^\/compatibility\/[^/]+\/?$/.test(path) ? 'compat'
-      : /^\/(guides|species|amphibians|tank-sizes|tanks)\/.+/.test(path) ? 'guide-care' : null;
+      : /^\/(guides|species|amphibians|tank-sizes|tanks)\/.+/.test(path) || /^\/aquascaping\//.test(path) ? 'guide-care' : null;
     if (!kind) return;
     var audience = audienceOf(path);
     // Tank-size pages use <article> for small cards; only take an article that holds the text.
@@ -424,6 +459,7 @@
 
   function init() {
     initStaticBoxes();
+    initLinkGroups();
     if (toolName) initToolBox();
     placeAutoBox();
     placeFishHealthEnd();
