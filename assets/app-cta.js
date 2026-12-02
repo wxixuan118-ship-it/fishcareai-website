@@ -13,13 +13,25 @@
  * Tool pages load this script with data-tool="<name>"; a box is added after the
  * tool's result. Tank-size calculators, and tools whose slug is a key in TOOLS, are
  * matched by path, so they need no data-tool attribute.
- * Compatibility pages and care guides without a static box get a box from
- * placeAutoBox(); long guides get a second one near the top. Koi pond tools are
- * left out: the app has no pond tank type.
+ * Compatibility pages, care guides, species profiles and tank-size pages without
+ * a static box get a box from placeAutoBox(); long guides get a second one near
+ * the top.
  *
- * Copy here must match the live app: a free rules-based emergency preview, and
- * everything else behind FishCare Plus. Check ../fishcare-ai-app/src before
- * changing what it promises.
+ * Every box is a soft card written for one audience (audienceOf(): sick fish,
+ * water testing, new tanks, stocking, feeding, equipment, daily care, ponds,
+ * saltwater). It leads with the reader's problem and the feature that solves it,
+ * then a line of fine print on what needs FishCare Plus. On desktop the button
+ * goes to the matching #for-... card on /app/; on phones it goes to the store,
+ * with a small "What's included" link to /app/. site-compliance.js picks the
+ * floating bar's line from the same audiences.
+ *
+ * Copy here must match the app versions live in BOTH stores (App Store 1.1.0,
+ * Google Play 1.0.2 as of 2026-12-02): a free rules-based emergency check, and
+ * everything else behind FishCare Plus. Both versions have Pond and
+ * Saltwater / reef tank types, strip reading and salinity logging. The 1.2.0
+ * features (cycle coach, Ask FishCare, seneye, free first tank) must not be
+ * promoted until 1.2.0 is live in both stores. Check ../fishcare-ai-app/src at
+ * the live tags before changing what it promises.
  */
 (function () {
   'use strict';
@@ -30,7 +42,6 @@
   var PLAY_LIVE = true;
   // App Store Connect > App Analytics > Campaigns. Installs are only attributed once set.
   var PROVIDER_TOKEN = '128992060';
-  var PLUS_PRICE = 'FishCare Plus ($5.99/mo or $39.99/yr)';
 
   // Deep-rewrite test pages (reports/fish-health-deep-test-2026-09-28.csv): keep
   // their layout unchanged until the 11/23 re-check.
@@ -49,67 +60,114 @@
     : platform === 'android' ? 'The FishCare AI Android app'
     : 'The FishCare AI app for ' + (PLAY_LIVE ? 'iPhone, iPad and Android' : 'iPhone and iPad');
   var BUTTON = target === 'play' ? 'Get it on Google Play →' : 'Get it on the App Store →';
+  // Device line for the fine print, so the card body can stay about the reader.
+  var FREE = 'Free to download for ' + (platform === 'ios' ? 'iPhone and iPad' : platform === 'android' ? 'Android' : (PLAY_LIVE ? 'iPhone, iPad and Android' : 'iPhone and iPad')) + '. ';
 
-  var FISH_HEALTH_COPY = {
-    heading: '🐠 Fish in trouble right now?',
-    body: APP + ' starts with a free rules-based health check that shows the risk level, first steps and warning signs. The full report, care plans and records need ' + PLUS_PRICE + '.'
+  // One soft card per audience. anchor = the card id on /app/ (#who-its-for).
+  // plus = what the fine print says needs FishCare Plus.
+  var AUDIENCES = {
+    sick: {
+      heading: '🩺 Fish acting strange?',
+      body: 'Tap the symptoms you see in FishCare AI and add your latest water readings. The free check gives the risk level, what to do first and which signs mean you should act now.',
+      plus: 'The full report, care plans and records require FishCare Plus.',
+      anchor: 'for-sick-fish'
+    },
+    water: {
+      heading: '💧 Keep every water test in one place',
+      body: 'Snap a photo of a test strip and FishCare AI reads it, keeps each tank\'s water history and reminds you when the next test is due.',
+      plus: 'Strip reading, water history and reminders require FishCare Plus.',
+      anchor: 'for-water-testing'
+    },
+    cycle: {
+      heading: '🧪 Cycling a new tank?',
+      body: 'Log each day\'s ammonia, nitrite and nitrate in FishCare AI and get a reminder to test again until the tank is ready for fish.',
+      plus: 'Water history and reminders require FishCare Plus.',
+      anchor: 'for-new-tanks'
+    },
+    stock: {
+      heading: '🐟 Planning who goes in your tank?',
+      body: 'FishCare AI checks fish from its species guide against your own tank\'s size, water type and current residents, before you buy.',
+      plus: 'Tank tracking and tank-mate checks require FishCare Plus.',
+      anchor: 'for-stocking'
+    },
+    feeding: {
+      heading: '⏰ Never wonder "did I feed them?"',
+      body: 'FishCare AI reminds you when to feed and when to change the water, and keeps a care record for each tank.',
+      plus: 'Care plans, reminders and records require FishCare Plus.',
+      anchor: 'for-daily-care'
+    },
+    plan: {
+      heading: '📋 Set it up, then keep it on track',
+      body: 'Add this tank to FishCare AI for a care plan, reminders and water records sized to it.',
+      plus: 'Tank tracking, care plans and reminders require FishCare Plus.',
+      anchor: 'for-daily-care'
+    },
+    care: {
+      heading: '📅 Keep your tank on schedule',
+      body: 'FishCare AI gives each tank a care plan with feeding and water-change reminders and a water record. If a fish looks unwell, start with the free rules-based check.',
+      plus: 'Care plans, reminders and records require FishCare Plus.',
+      anchor: 'for-daily-care'
+    },
+    pond: {
+      heading: '🎏 Keeping koi or a pond?',
+      body: 'Set your pond up as a pond in FishCare AI: log its water tests, keep a care record and get feeding and maintenance reminders.',
+      plus: 'Pond tracking, records and reminders require FishCare Plus.',
+      anchor: 'for-ponds'
+    },
+    salt: {
+      heading: '🪸 Running a saltwater or reef tank?',
+      body: 'Choose saltwater/reef when you add your tank to FishCare AI and log salinity alongside your other tests, with water change and test reminders.',
+      plus: 'Water history, care plans and reminders require FishCare Plus.',
+      anchor: 'for-saltwater'
+    }
   };
 
-  var WATER_COPY = {
-    heading: '📱 Keep this reading on file',
-    body: APP + ' keeps each tank\'s water history, reads test strips from a photo and reminds you when to retest. These features need ' + PLUS_PRICE + '.'
-  };
-
-  var PLAN_COPY = {
-    heading: '📱 Turn this tank plan into a routine',
-    body: APP + ' tracks your tanks with care plans, reminders and water records. It needs ' + PLUS_PRICE + '.'
-  };
-
-  var COMPAT_COPY = {
-    heading: '📱 Check new fish against your real tank',
-    body: APP + ' checks fish from its species guide against your tank size, water type and current residents. It needs ' + PLUS_PRICE + '.'
-  };
-
-  var GUIDE_COPY = {
-    heading: '📱 Keep your tank on schedule',
-    body: APP + ' tracks your tanks with feeding and water-change reminders, care plans and water records. If a fish looks unwell, it starts with a free rules-based health check. Other features need ' + PLUS_PRICE + '.'
-  };
-
-  var FEEDING_COPY = {
-    heading: '📱 Get feeding reminders',
-    body: APP + ' sets feeding and water-change reminders and keeps care records for each tank. It needs ' + PLUS_PRICE + '.'
-  };
+  // Which audience a page speaks to. Order matters: a koi disease page is a
+  // sick-fish page, a reef salinity guide is a saltwater page.
+  function audienceOf(path) {
+    if (/^\/(fish-health|aquarium-fish-diseases)\//.test(path) || /(symptom|treatment|disease|ich-|fin-rot)/.test(path)) return 'sick';
+    if (/^\/compatibility\//.test(path) || /tank-mates|stocking|compatib/.test(path)) return 'stock';
+    if (/koi|pond/.test(path)) return 'pond';
+    if (/saltwater|reef|marine|tang|clownfish|grouper|firefish|goby|damsel|lionfish|wrasse/.test(path)) return 'salt';
+    if (/cycle|cycling|new-tank|set-up-a-fish-tank/.test(path)) return 'cycle';
+    if (/(^|[\/-])water|nitrate|ammonia|nitrite|cloudy|-ph(\/|-|$)|aquarium-log|black-beard-algae|rid-of-algae/.test(path)) return 'water';
+    if (/^\/(tank-sizes|tanks)\/|tank-size|size-calculator|choose-an-aquarium|how-big/.test(path)) return 'stock';
+    if (/feed|-eat(\/|$)|food/.test(path)) return 'feeding';
+    if (/equipment|heater|substrate|weight|planner|filter|hardscape|care-kit/.test(path)) return 'plan';
+    return 'care';
+  }
 
   // changed: show the box once the result element differs from its initial
   // content and is visible, for tools whose result starts as a placeholder.
   var TOOLS = {
-    'aquarium-equipment-calculator': { ready: '#equip-result:not(:empty)', copy: PLAN_COPY },
-    'aquarium-heater-calculator': { ready: '#h-out', changed: true, copy: PLAN_COPY },
-    'aquarium-size-calculator': { ready: '#vol-result', changed: true, copy: PLAN_COPY },
-    'aquarium-substrate-calculator': { ready: '#sub-result:not(:empty)', copy: PLAN_COPY },
+    'aquarium-equipment-calculator': { ready: '#equip-result:not(:empty)', audience: 'plan' },
+    'aquarium-heater-calculator': { ready: '#h-out', changed: true, audience: 'plan' },
+    'aquarium-size-calculator': { ready: '#vol-result', changed: true, audience: 'plan' },
+    'aquarium-substrate-calculator': { ready: '#sub-result:not(:empty)', audience: 'plan' },
     // /aquascaping/hardscape/ sloped-substrate calculator (script tag carries data-tool)
-    'hardscape-substrate': { ready: '#sub-out[data-analyzed="true"]', copy: PLAN_COPY },
-    'aquarium-weight-calculator': { ready: '#w-out', changed: true, copy: PLAN_COPY },
-    'fish-feeding-calculator': { ready: '#feeding-result:not(:empty)', copy: FEEDING_COPY },
-    'fish-tank-stocking-calculator': { ready: '#stock-result:not(:empty)', copy: COMPAT_COPY },
-    'water-parameter-checker': { ready: '#calc-result[data-analyzed="true"]', copy: WATER_COPY },
-    'betta-fish-water-parameters': { ready: '#betta-result[data-analyzed="true"]', copy: WATER_COPY },
-    'fish-compatibility-checker': {
-      ready: '#compat-results:not(:empty)',
-      copy: COMPAT_COPY
-    },
+    'hardscape-substrate': { ready: '#sub-out[data-analyzed="true"]', audience: 'plan' },
+    'aquarium-weight-calculator': { ready: '#w-out', changed: true, audience: 'plan' },
+    'fish-feeding-calculator': { ready: '#feeding-result:not(:empty)', audience: 'feeding' },
+    'fish-tank-stocking-calculator': { ready: '#stock-result:not(:empty)', audience: 'stock' },
+    'water-parameter-checker': { ready: '#calc-result[data-analyzed="true"]', audience: 'water' },
+    'betta-fish-water-parameters': { ready: '#betta-result[data-analyzed="true"]', audience: 'water' },
+    'aquarium-log': { ready: '#log-out[data-has="true"]', audience: 'water' },
+    'fish-compatibility-checker': { ready: '#compat-results:not(:empty)', audience: 'stock' },
     'tank-size': {
       ready: '#result:not(:empty), #gr-result:not(:empty), #rf-result:not(:empty), #tg-result:not(:empty)',
-      copy: PLAN_COPY
+      audience: 'stock'
     },
-    'aquarium-planner': {
-      ready: '#planner-result .hs',
-      resultRoot: '#planner-result',
-      copy: {
-        heading: '📱 Turn this plan into a routine',
-        body: APP + ' tracks your tanks with care plans, reminders and water records. It needs ' + PLUS_PRICE + '.'
-      }
-    }
+    'aquarium-planner': { ready: '#planner-result .hs', resultRoot: '#planner-result', audience: 'plan' },
+    // Koi pond tools: the result shares a grid with the form, so the box goes
+    // inside the result (inside: true) to stay in the result column.
+    'koi-feeding-calculator': { ready: '#feed-result', changed: true, inside: true, audience: 'pond' },
+    'koi-pond-calculator': { ready: '#pond-result', changed: true, inside: true, audience: 'pond' },
+    'koi-pond-liner-calculator': { ready: '#liner-result', changed: true, inside: true, audience: 'pond' },
+    'koi-pond-pump-calculator': { ready: '#pump-result', changed: true, inside: true, audience: 'pond' },
+    'koi-pond-salt-calculator': { ready: '#salt-result', changed: true, inside: true, audience: 'pond' },
+    'koi-pond-stocking-calculator': { ready: '#stock-result', changed: true, inside: true, audience: 'pond' }
+    // aquarium-cycle-tracker, fish-symptom-checker, fish-treatment-planner and
+    // water-change-schedule ship their own .app-next box (fcAppHook in the page).
   };
 
   var script = document.currentScript;
@@ -119,7 +177,6 @@
     var toolSlug = (location.pathname.match(/^\/tools\/([^/]+)\/?$/) || [])[1];
     if (toolSlug && Object.prototype.hasOwnProperty.call(TOOLS, toolSlug)) toolName = toolSlug;
   }
-  if (/koi/.test(location.pathname)) toolName = null;
 
   // Page category drives the App Store campaign (ct=fc_<category>) and the
   // page_category / page_type event params. Keep in step with pageInfo() in
@@ -153,8 +210,8 @@
     return STORE_URL + '?' + params;
   }
 
-  function appPageLink(placement) {
-    return '/app/?utm_source=web&utm_medium=' + encodeURIComponent(placement) + '&src=fc_' + PAGE.category;
+  function appPageLink(placement, anchor) {
+    return '/app/?utm_source=web&utm_medium=' + encodeURIComponent(placement) + '&src=fc_' + PAGE.category + (anchor ? '#' + anchor : '');
   }
 
   // Where a box's link goes, for the destination param.
@@ -207,8 +264,8 @@
       if (toStore) {
         var heading = box.querySelector('h3, h4');
         var body = box.querySelector('p');
-        if (heading) heading.textContent = FISH_HEALTH_COPY.heading;
-        if (body) body.textContent = FISH_HEALTH_COPY.body;
+        if (heading) heading.textContent = AUDIENCES.sick.heading;
+        if (body) body.textContent = AUDIENCES.sick.body + ' ' + FREE + AUDIENCES.sick.plus;
         link.textContent = BUTTON;
         link.href = storeLink(placement);
       }
@@ -216,10 +273,12 @@
     });
   }
 
-  function buildBox(placement, copy) {
+  function buildBox(placement, audience) {
+    var copy = AUDIENCES[audience] || AUDIENCES.care;
     var box = document.createElement('div');
-    box.className = 'app-cta-tool';
+    box.className = 'app-cta-tool app-cta-soft';
     box.setAttribute('data-app-cta-auto', placement);
+    box.setAttribute('data-audience', audience);
     box.style.cssText = 'margin:16px 0;padding:18px 20px;border-radius:12px;background:linear-gradient(135deg,#0F3D5E,#2E9E7D);color:#fff;text-align:left;' +
       (target === 'qr' ? 'display:flex;flex-wrap:wrap;align-items:center;gap:16px' : '');
     var text = document.createElement('div');
@@ -228,16 +287,17 @@
     heading.style.cssText = 'font-weight:700;font-size:1rem;margin-bottom:6px;color:#fff';
     heading.textContent = copy.heading;
     var body = document.createElement('p');
-    body.style.cssText = 'margin:0 0 12px;font-size:.86rem;line-height:1.5;color:rgba(255,255,255,.88)';
+    body.style.cssText = 'margin:0 0 12px;font-size:.88rem;line-height:1.55;color:rgba(255,255,255,.92)';
     body.textContent = copy.body;
     text.appendChild(heading);
     text.appendChild(body);
     box.appendChild(text);
     var link = document.createElement('a');
     var linkCss = 'display:inline-block;padding:9px 16px;border-radius:8px;background:#fff;color:#0F3D5E;font-weight:700;font-size:.88rem;text-decoration:none';
+    var links = [link];
     if (target === 'qr') {
-      link.href = appPageLink(placement);
-      link.textContent = 'See the app →';
+      link.href = appPageLink(placement, copy.anchor);
+      link.textContent = 'See how it works →';
       link.style.cssText = linkCss;
       text.appendChild(link);
       var qr = document.createElement('div');
@@ -252,22 +312,35 @@
       link.textContent = BUTTON;
       link.style.cssText = linkCss;
       text.appendChild(link);
+      var more = document.createElement('a');
+      more.href = appPageLink(placement, copy.anchor);
+      more.textContent = "What's included";
+      more.style.cssText = 'display:inline-block;margin-left:14px;font-size:.82rem;color:#fff;text-decoration:underline;text-underline-offset:2px';
+      text.appendChild(more);
+      links.push(more);
     }
-    instrument(box, [link], placement, target);
+    // Article styles colour links with !important on some pages; keep the button readable.
+    link.style.setProperty('color', '#0F3D5E', 'important');
+    if (links[1]) links[1].style.setProperty('color', '#fff', 'important');
+    var fine = document.createElement('p');
+    fine.style.cssText = 'margin:10px 0 0;font-size:.74rem;line-height:1.45;color:rgba(255,255,255,.72)';
+    fine.textContent = FREE + copy.plus;
+    text.appendChild(fine);
+    instrument(box, links, placement, 'soft-' + audience + '-' + target);
     return box;
   }
 
   function initToolBox() {
     var tool = TOOLS[toolName];
     if (!tool || !target) return;
-    var box = buildBox('tool-' + toolName, tool.copy);
+    var box = buildBox('tool-' + toolName, tool.audience);
     var initial = tool.changed && document.querySelector(tool.ready);
     var initialHtml = initial ? initial.innerHTML : null;
 
     function sync() {
       var ready = document.querySelector(tool.ready);
       if (ready && tool.changed) {
-        var html = ready.innerHTML;
+        var html = ready.innerHTML.replace(box.outerHTML, '');
         if (!html.trim() || html === initialHtml || ready.offsetParent === null) ready = null;
       }
       if (!ready) {
@@ -275,7 +348,12 @@
         return;
       }
       var root = tool.resultRoot ? document.querySelector(tool.resultRoot) : ready;
-      if (root && root.nextElementSibling !== box) root.insertAdjacentElement('afterend', box);
+      if (!root) return;
+      if (tool.inside) {
+        if (root.lastElementChild !== box) root.appendChild(box);
+      } else if (root.nextElementSibling !== box) {
+        root.insertAdjacentElement('afterend', box);
+      }
     }
 
     new MutationObserver(sync).observe(document.body, {
@@ -302,27 +380,30 @@
     if (!target || toolName || document.querySelector('[data-app-cta]')) return;
     var path = location.pathname;
     var kind = /^\/compatibility\/[^/]+\/?$/.test(path) ? 'compat'
-      : /^\/guides\/.+/.test(path) ? 'guide-care' : null;
+      : /^\/(guides|species|amphibians|tank-sizes|tanks)\/.+/.test(path) ? 'guide-care' : null;
     if (!kind) return;
-    var root = document.querySelector('article') || document.querySelector('main');
+    var audience = audienceOf(path);
+    // Tank-size pages use <article> for small cards; only take an article that holds the text.
+    var art = document.querySelector('article');
+    var root = art && art.querySelectorAll('h2').length >= 2 ? art : document.querySelector('main');
     if (!root) return;
     var headings = root.querySelectorAll('h2');
     if (!headings.length) return;
     if (kind === 'compat') {
       // After the first section, which holds the verdict.
-      topBlock(headings[0], root).insertAdjacentElement('afterend', buildBox('compat', COMPAT_COPY));
+      topBlock(headings[0], root).insertAdjacentElement('afterend', buildBox('compat', audience));
       return;
     }
     var faq = faqHeading(headings);
     var faqBlock = faq && topBlock(faq, root);
-    if (faqBlock) faqBlock.insertAdjacentElement('beforebegin', buildBox('guide-care', GUIDE_COPY));
-    else root.appendChild(buildBox('guide-care', GUIDE_COPY));
+    if (faqBlock) faqBlock.insertAdjacentElement('beforebegin', buildBox('guide-care', audience));
+    else root.appendChild(buildBox('guide-care', audience));
     // Long care guides: a second box after the opening sections, so readers who
     // never reach the FAQ still see one.
     if (headings.length >= 10) {
       var early = topBlock(headings[3], root);
       if (early !== faqBlock && early.previousElementSibling && !early.previousElementSibling.hasAttribute('data-app-cta-auto')) {
-        early.insertAdjacentElement('beforebegin', buildBox('guide-care-top', GUIDE_COPY));
+        early.insertAdjacentElement('beforebegin', buildBox('guide-care-top', audience));
       }
     }
   }
@@ -338,7 +419,7 @@
     if (!root || root.querySelector('[data-app-cta-auto="fish-health-end"]')) return;
     var faq = faqHeading(root.querySelectorAll('h2'));
     if (!faq) return;
-    topBlock(faq, root).insertAdjacentElement('beforebegin', buildBox('fish-health-end', FISH_HEALTH_COPY));
+    topBlock(faq, root).insertAdjacentElement('beforebegin', buildBox('fish-health-end', 'sick'));
   }
 
   function init() {

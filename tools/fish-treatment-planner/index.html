@@ -118,7 +118,7 @@ p{margin-bottom:.85rem;color:var(--mu)}p:last-child{margin-bottom:0}
 </style>
 <link rel="stylesheet" href="/assets/fishcare-glass-redesign.css?v=20260908-artc-contrast"/>
 <meta name="google-adsense-account" content="ca-pub-6697313643773879">
-<script defer src="/assets/site-compliance.js?v=20261201"></script><script defer src="/assets/app-cta.js?v=20261201"></script>
+<script defer src="/assets/site-compliance.js?v=20261202"></script><script defer src="/assets/app-cta.js?v=20261202"></script>
 <style id="mobile-fit">@media(max-width:860px){.artlay>*,.sp-layout>*,.wrap>*,.content>*,.layout>*,main>*{min-width:0}.artc img,main figure img{max-width:100%;height:auto}.fig-scroll{max-width:100%;overflow-x:auto}.artc table,main .card table,.content table,.cmp-table{display:block;max-width:100%;overflow-x:auto}.artc p,.artc li,.artc td,main .card p{overflow-wrap:anywhere}}</style><style>
 <style>
 .st-h{font-size:.95rem;font-weight:700;color:var(--pd);margin:2px 0 10px}
@@ -154,6 +154,7 @@ p{margin-bottom:.85rem;color:var(--mu)}p:last-child{margin-bottom:0}
 .artc .app-next h3{color:#fff;margin:0 0 6px;font-size:1rem}
 .artc .app-next p{color:rgba(255,255,255,.86);font-size:.88rem;margin-bottom:10px}
 .artc .app-next ul{margin:0 0 12px 18px}
+.artc .app-next .app-fine{font-size:.76rem;color:rgba(255,255,255,.7);margin:10px 0 0}
 .artc .app-next li{color:rgba(255,255,255,.9);font-size:.86rem}
 .artc .app-next a{display:inline-block;background:#fff;color:#0F3D5E;padding:9px 18px;border-radius:8px;font-weight:700;font-size:.88rem}
 .disclaim{font-size:.84rem;border:1px dashed var(--bd);border-radius:10px;padding:10px 12px;margin-top:12px;color:var(--mu)}
@@ -208,14 +209,14 @@ p{margin-bottom:.85rem;color:var(--mu)}p:last-child{margin-bottom:0}
       <div class="row-actions" id="tp-actions" hidden><button type="button" id="tp-print">Print schedule</button></div>
       <div class="app-next" id="tp-app" hidden>
         <h3>📱 Get a reminder for every dose</h3>
-        <p>Courses fail when a dose or a recheck gets missed. The FishCare AI app for iPhone and iPad keeps you on track:</p>
+        <p>Courses fail when a dose or a recheck gets missed. The FishCare AI app keeps you on track:</p>
         <ul>
           <li>Log the course as a medicine plan, with a reminder for each dose</li>
           <li>Follow-up check-ins that record how the fish is doing</li>
           <li>Compare a new photo with the first one at each recheck</li>
         </ul>
-        <p>Medicine plans, reminders and check-ins are part of FishCare Plus ($5.99/mo or $39.99/yr).</p>
         <a href="/app/?utm_source=web&amp;utm_medium=treatment-planner">Get the app</a>
+        <p class="app-fine">Free to download for iPhone, iPad and Android. Medicine plans, reminders and check-ins require FishCare Plus.</p>
       </div>
     </div>
 
@@ -290,12 +291,14 @@ p{margin-bottom:.85rem;color:var(--mu)}p:last-child{margin-bottom:0}
   function fcAppHook(box, placement){
     var ua = navigator.userAgent;
     var ios = /iPhone|iPod|iPad/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
-    var variant = ios ? 'app-store' : 'app-page';
+    var android = !ios && /Android/.test(ua);
+    var variant = ios ? 'app-store' : android ? 'play' : 'app-page';
     var a = box.querySelector('a');
-    // ct / params match /assets/app-cta.js (Analytics 2.0): tools category campaign.
+    // ct / referrer params match /assets/app-cta.js (Analytics 2.0): tools category campaign.
     if (ios) a.href = 'https://apps.apple.com/app/fishcare-ai/id6793299571?pt=128992060&ct=fc_tools&mt=8';
+    else if (android) a.href = 'https://play.google.com/store/apps/details?id=com.fishcareai.app&referrer=' + encodeURIComponent('utm_source=fishcareai.com&utm_medium=web&utm_campaign=fc_tools&utm_content=' + placement);
     else a.href += '&src=fc_tools';
-    var dest = ios ? 'app_store' : 'app_page';
+    var dest = ios ? 'app_store' : android ? 'google_play' : 'app_page';
     var tool = location.pathname.replace(/^\/tools\/|\/$/g, '').replace(/-/g, '_');
     function ev(n){ try { if (typeof window.gtag !== 'function') return;
       var p = { placement: placement, button_location: placement, variant: variant, page_path: location.pathname,
@@ -304,6 +307,7 @@ p{margin-bottom:.85rem;color:var(--mu)}p:last-child{margin-bottom:0}
       window.gtag('event', n, p);
       window.gtag('event', n === 'app_cta_view' ? 'app_promo_view' : 'app_promo_click', p);
       if (n === 'app_cta_click' && ios) window.gtag('event', 'app_store_click', p);
+      if (n === 'app_cta_click' && android) window.gtag('event', 'google_play_click', p);
     } catch (e) {} }
     a.addEventListener('click', function(){ ev('app_cta_click'); });
     var seen = false;

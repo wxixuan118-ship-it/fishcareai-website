@@ -170,7 +170,7 @@
 }
 </script>
 <link rel="stylesheet" href="/assets/fishcare-glass-redesign.css?v=20260823-screenshot">
-<script defer src="/assets/site-compliance.js?v=20261201"></script>
+<script defer src="/assets/site-compliance.js?v=20261202"></script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
@@ -318,6 +318,13 @@ body{
 .ap-feature-card:hover{border-color:rgba(94,232,247,.4);transform:translateY(-4px)}
 .ap-feature-icon{font-size:2.1rem;margin-bottom:14px;display:block}
 .ap-feature-card h3{font-size:.97rem;font-weight:800;color:#fff;margin-bottom:8px}
+.ap-audience{border-top:1px solid rgba(94,232,247,.1)}
+.ap-audience .ap-section-desc{color:var(--c-muted)!important}
+.ap-audience .ap-features-grid{margin-top:32px}
+.ap-audience .ap-feature-card{scroll-margin-top:90px;display:flex;flex-direction:column}
+.ap-audience .ap-feature-card:target{border-color:var(--c-teal);box-shadow:0 0 0 2px rgba(94,232,247,.35)}
+.ap-audience-link{margin-top:auto;padding-top:12px;font-size:.82rem;font-weight:700;color:var(--c-teal)!important;text-decoration:none}
+.ap-audience-link:hover{text-decoration:underline}
 .ap-feature-card p{font-size:.845rem;color:var(--c-muted);line-height:1.7}
 .ap-feature-badge{
   display:inline-block;margin-top:10px;
@@ -525,6 +532,59 @@ body{
     <li><figure><div class="ap-device"><img src="/assets/app-screens/aquarium-app-water-history.webp" alt="Aquarium water history chart showing nitrate over eight tests" width="780" height="1688" loading="lazy" decoding="async"></div><figcaption><strong>Water history</strong>Trends for temperature, pH, ammonia, nitrite and nitrate.</figcaption></figure></li>
     <li><figure><div class="ap-device"><img src="/assets/app-screens/aquarium-app-care-plans.webp" alt="Aquarium care plans for feeding, water changes, water tests and filter maintenance" width="780" height="1688" loading="lazy" decoding="async"></div><figcaption><strong>Care plans</strong>Feeding, water tests, water changes and filter care on a schedule.</figcaption></figure></li>
   </ul>
+</div>
+</section>
+
+<!-- ── WHO IT'S FOR ── (anchors are the targets of the soft cards in /assets/app-cta.js) -->
+<section class="ap-features ap-audience" id="who-its-for" aria-labelledby="audience-title">
+<div class="ap-container">
+  <div class="ap-section-label">Who it's for</div>
+  <h2 class="ap-section-title" id="audience-title">Built around the way you keep fish</h2>
+  <p class="ap-section-desc">Start with the part that matters to you today. FishCare AI is free to download; most tracking features need FishCare Plus.</p>
+  <div class="ap-features-grid">
+    <div class="ap-feature-card" id="for-sick-fish">
+      <span class="ap-feature-icon">🩺</span>
+      <h3>When a fish looks sick</h3>
+      <p>Tap the symptoms you see and add your latest water readings. The free rules-based check gives the risk level, what to do first and which warning signs mean you should act now.</p>
+      <a class="ap-audience-link" href="/tools/fish-symptom-checker/">Try the free symptom checker →</a>
+    </div>
+    <div class="ap-feature-card" id="for-water-testing">
+      <span class="ap-feature-icon">💧</span>
+      <h3>If you test your water</h3>
+      <p>Photograph a test strip and the app reads it. Each tank keeps its own water history, and the app reminds you when the next test is due.</p>
+      <a class="ap-audience-link" href="/tools/water-parameter-checker/">Check a reading on the web →</a>
+    </div>
+    <div class="ap-feature-card" id="for-new-tanks">
+      <span class="ap-feature-icon">🧪</span>
+      <h3>Setting up a new tank</h3>
+      <p>Log ammonia, nitrite and nitrate while the tank cycles, and get a reminder to test again until it is safe to add fish.</p>
+      <a class="ap-audience-link" href="/tools/aquarium-cycle-tracker/">Open the cycle tracker →</a>
+    </div>
+    <div class="ap-feature-card" id="for-stocking">
+      <span class="ap-feature-icon">🐟</span>
+      <h3>Choosing new fish</h3>
+      <p>Pick fish from the built-in species guide and the app checks them against your own tank: size, group size, temperament, temperature and pH.</p>
+      <a class="ap-audience-link" href="/tools/fish-compatibility-checker/">Compare two fish now →</a>
+    </div>
+    <div class="ap-feature-card" id="for-daily-care">
+      <span class="ap-feature-icon">📅</span>
+      <h3>Day-to-day care</h3>
+      <p>A care plan for each tank with feeding, water change, water test and filter reminders, and a record of everything you have done.</p>
+      <a class="ap-audience-link" href="/tools/water-change-schedule/">Build a water change schedule →</a>
+    </div>
+    <div class="ap-feature-card" id="for-ponds">
+      <span class="ap-feature-icon">🎏</span>
+      <h3>Koi and pond keepers</h3>
+      <p>Set your pond up as a pond, not a fish tank. Log its water tests, keep a care record and get feeding and maintenance reminders.</p>
+      <a class="ap-audience-link" href="/tools/koi-feeding-calculator/">Work out koi feeding →</a>
+    </div>
+    <div class="ap-feature-card" id="for-saltwater">
+      <span class="ap-feature-icon">🪸</span>
+      <h3>Saltwater and reef tanks</h3>
+      <p>Choose saltwater/reef when you add the tank and log salinity alongside your other tests, with water change and test reminders.</p>
+      <a class="ap-audience-link" href="/guides/reef-tank-salinity/">Read the reef salinity guide →</a>
+    </div>
+  </div>
 </div>
 </section>
 

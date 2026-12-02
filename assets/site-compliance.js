@@ -559,11 +559,22 @@
     document.head.appendChild(css);
   }
 
+  function barLine(path) {
+    if (/^\/(fish-health|aquarium-fish-diseases)\//.test(path) || /(symptom|treatment|disease|ich-|fin-rot)/.test(path)) return 'Check symptoms with your water readings';
+    if (/^\/compatibility\//.test(path) || /tank-mates|stocking|compatib/.test(path)) return 'Check new fish against your own tank';
+    if (/koi|pond/.test(path)) return 'Pond water tests, records &amp; reminders';
+    if (/saltwater|reef|marine|tang|clownfish|grouper|firefish|goby|damsel|lionfish|wrasse/.test(path)) return 'Log salinity &amp; reef water tests';
+    if (/cycle|cycling|new-tank|set-up-a-fish-tank/.test(path)) return 'Log your cycle tests with reminders';
+    if (/(^|[\/-])water|nitrate|ammonia|nitrite|cloudy|-ph(\/|-|$)|aquarium-log|black-beard-algae|rid-of-algae/.test(path)) return 'Track water tests &amp; tank care';
+    if (/^\/(guides|species|tools|calculators|tank-sizes|tanks)\//.test(path)) return 'Plan feeding &amp; water changes';
+    return 'Health checks &amp; reminders';
+  }
+
   function setupAppBanner() {
     var path = window.location.pathname;
-    // /app/ is the download page; koi pages are left out because the app has no pond tank type.
+    // /app/ is the download page. Koi and pond pages are included: both live app
+    // versions have a Pond tank type.
     if (/^\/(?:app\/|admin\/|delete-account\/|__forms\.html$|yandex_[^/]+\.html$)/.test(path)) return;
-    if (/koi/.test(path)) return;
     if (document.getElementById('fishcare-app-bar') || appBannerSnoozed()) return;
 
     var platform = appPlatform();
@@ -577,7 +588,8 @@
     var variant = platform === 'desktop' ? 'desktop-qr' : platform;
     var destination = platform === 'desktop' ? 'app_page' : platform === 'ios' ? 'app_store' : 'google_play';
     var name = 'FishCare AI';
-    var sub = 'Fish health check, reminders and water records';
+    // One line per audience; keep the audiences in step with audienceOf() in /assets/app-cta.js.
+    var sub = barLine(path);
     var html;
     if (platform === 'desktop') {
       var stores = PLAY_LIVE ? 'iPhone, iPad and Android' : 'iPhone and iPad';
@@ -593,7 +605,7 @@
       html =
         '<img class="fcab-icon" src="/assets/pwa/apple-touch-icon.png" alt="" width="42" height="42">' +
         '<div class="fcab-text"><p class="fcab-name">' + name + '</p>' +
-        '<p class="fcab-sub">Health checks &amp; reminders</p></div>' +
+        '<p class="fcab-sub">' + sub + '</p></div>' +
         '<a class="fcab-cta fcab-link" href="' + href + '" target="_blank" rel="noopener">Get the app</a>' +
         '<button class="fcab-close" type="button" aria-label="Dismiss">&times;</button>';
     }
