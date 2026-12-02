@@ -37,7 +37,7 @@ SALTWATER = {
 PAIR_RE = re.compile(
     r'<a class="pair" href="/compatibility/([^"]+)/">'
     r'<span><strong>([^<]+) \+ ([^<]+)</strong>'
-    r'<small>SEO priority (\d+)/100</small></span>'
+    r'(?:<small>SEO priority (\d+)/100</small>)?</span>'
     r'<b style="color:[^"]+">(\d+)/100\s*·\s*([^<]+)</b></a>'
 )
 DESC_COUNT_RE = re.compile(r"Compare .+? with \d+ aquarium species")
@@ -54,11 +54,13 @@ def parse_hub(path: Path) -> dict:
     main_name = h1_match.group(1) if h1_match else slug.replace("-", " ").title()
 
     pairs = []
-    for m in PAIR_RE.finditer(text):
+    for i, m in enumerate(PAIR_RE.finditer(text)):
         pair_slug = m.group(1)          # e.g. "blue-tang-and-coral-beauty" or "coral-beauty-and-blue-tang"
         name_a = m.group(2)             # Always main species display name (from strong tag)
         name_b = m.group(3)             # Always other species display name
-        seo_priority = int(m.group(4))  # e.g. 69
+        # The label was removed from the pages on 2026-12-02; hubs are already
+        # in priority order, so fall back to position.
+        seo_priority = int(m.group(4)) if m.group(4) else 1000 - i
         score = int(m.group(5))         # e.g. 65
         verdict = m.group(6).strip()    # e.g. "Use Caution"
 
@@ -145,7 +147,7 @@ def build_pair_html(main_name: str, pairs: list[dict]) -> str:
         parts.append(
             f'<a class="pair" href="/compatibility/{p["pair_slug"]}/">'
             f'<span><strong>{html.escape(main_name)} + {html.escape(p["other_name"])}</strong>'
-            f'<small>SEO priority {p["seo_priority"]}/100</small></span>'
+            '</span>'
             f'<b style="color:{color}">{p["score"]}/100 · {p["verdict"]}</b></a>'
         )
     return "".join(parts)

@@ -566,6 +566,7 @@
     if (/saltwater|reef|marine|tang|clownfish|grouper|firefish|goby|damsel|lionfish|wrasse/.test(path)) return 'Log salinity &amp; reef water tests';
     if (/cycle|cycling|new-tank|set-up-a-fish-tank/.test(path)) return 'Log your cycle tests with reminders';
     if (/(^|[\/-])water|nitrate|ammonia|nitrite|cloudy|-ph(\/|-|$)|aquarium-log|black-beard-algae|rid-of-algae/.test(path)) return 'Track water tests &amp; tank care';
+    if (/^\/aquascaping\//.test(path)) return 'Care plans &amp; reminders for your tank';
     if (/^\/(guides|species|tools|calculators|tank-sizes|tanks)\//.test(path)) return 'Plan feeding &amp; water changes';
     return 'Health checks &amp; reminders';
   }
