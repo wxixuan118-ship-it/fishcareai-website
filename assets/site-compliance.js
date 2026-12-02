@@ -560,15 +560,15 @@
   }
 
   function barLine(path) {
-    if (/^\/(fish-health|aquarium-fish-diseases)\//.test(path) || /(symptom|treatment|disease|ich-|fin-rot)/.test(path)) return 'Check symptoms with your water readings';
-    if (/^\/compatibility\//.test(path) || /tank-mates|stocking|compatib/.test(path)) return 'Check new fish against your own tank';
-    if (/koi|pond/.test(path)) return 'Pond water tests, records &amp; reminders';
-    if (/saltwater|reef|marine|tang|clownfish|grouper|firefish|goby|damsel|lionfish|wrasse/.test(path)) return 'Log salinity &amp; reef water tests';
-    if (/cycle|cycling|new-tank|set-up-a-fish-tank/.test(path)) return 'Log your cycle tests with reminders';
-    if (/(^|[\/-])water|nitrate|ammonia|nitrite|cloudy|-ph(\/|-|$)|aquarium-log|black-beard-algae|rid-of-algae/.test(path)) return 'Track water tests &amp; tank care';
-    if (/^\/aquascaping\//.test(path)) return 'Care plans &amp; reminders for your tank';
-    if (/^\/(guides|species|tools|calculators|tank-sizes|tanks)\//.test(path)) return 'Plan feeding &amp; water changes';
-    return 'Health checks &amp; reminders';
+    if (/^\/(fish-health|aquarium-fish-diseases)\//.test(path) || /(symptom|treatment|disease|ich-|fin-rot)/.test(path)) return 'Free health check for a sick fish';
+    if (/^\/compatibility\//.test(path) || /tank-mates|stocking|compatib/.test(path)) return 'Check new fish against your own tank, free';
+    if (/koi|pond/.test(path)) return 'Koi feeding by water temperature &amp; pond reminders';
+    if (/saltwater|reef|marine|tang|clownfish|grouper|firefish|goby|damsel|lionfish|wrasse/.test(path)) return 'Chart alkalinity, calcium &amp; salinity';
+    if (/cycle|cycling|new-tank|set-up-a-fish-tank/.test(path)) return 'A free cycle coach for your new tank';
+    if (/(^|[\/-])water|nitrate|ammonia|nitrite|cloudy|-ph(\/|-|$)|aquarium-log|black-beard-algae|rid-of-algae/.test(path)) return 'Snap a test strip, see what it means';
+    if (/^\/aquascaping\//.test(path)) return 'Free care plan for your first tank';
+    if (/^\/(guides|species|tools|calculators|tank-sizes|tanks)\//.test(path)) return 'Free care plan &amp; reminders for your first tank';
+    return 'Free health checks &amp; reminders';
   }
 
   function setupAppBanner() {
