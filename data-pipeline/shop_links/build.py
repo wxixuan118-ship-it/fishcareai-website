@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Render the Amazon links: category searches, plus single products in PRODUCTS.
+"""Render the affiliate link boxes: Amazon (searches, plus products in PRODUCTS)
+and partner stores (PARTNER_PAGES).
 
   build.py render   write the boxes into the pages
   build.py check    fail if a page is out of date
@@ -10,7 +11,9 @@ hand-edited. To remove a box, set "links" to [] and render.
 
 No medicine links, prices, ratings or Amazon images. Each note has to agree with
 the page it sits on. A key in PRODUCTS opens that product page instead of a search;
-check the listing on Amazon before adding one, and don't mix both kinds in a box.
+check the listing on Amazon before adding one. A box can hold both kinds.
+Partner boxes use their own markers (partner-links) and their own notice, because
+the Amazon Associate sentence must not cover another store.
 Product cards are a separate component (buying box).
 """
 import html
@@ -85,15 +88,18 @@ PAGES = {
         ('algae-scraper', 'Acrylic scratches easily, so check that the scraper is safe for your tank.'),
         ('gravel-vacuum', 'Match the tube and hose to your tank so you don\'t drain too much water.'),
     ]),
-    'guides/how-to-cycle-a-fish-tank': ('Shop for bottled bacteria', '<h2 id="stalled">', [
+    'guides/how-to-cycle-a-fish-tank': ('Shop for cycling supplies', '<h2 id="stalled">', [
+        ('api-test-kit', 'Tests ammonia, nitrite, nitrate and pH, the readings you track each day of the cycle.'),
         ('bacteria', 'Look for live nitrifying bacteria and check the expiry date. Keep testing: it doesn\'t replace a full cycle.'),
     ]),
     'guides/new-tank-syndrome': ('Shop for recovery supplies', '<h2 id="old-tank">', [
+        ('api-test-kit', 'Tests ammonia, nitrite, nitrate and pH, so you can see when the readings drop.'),
         ('air-pump', 'Check whether the air stone, airline and check valve are included.'),
         ('air-stone', 'Needs an air pump and airline. It adds oxygen but doesn\'t remove ammonia or nitrite.'),
         ('bacteria', 'Look for nitrifying bacteria. Keep up the water changes and testing.'),
     ]),
-    'guides/how-to-lower-nitrates-in-aquarium': ('Shop for a gravel vacuum', '<h2 id="how-fast">', [
+    'guides/how-to-lower-nitrates-in-aquarium': ('Shop for nitrate supplies', '<h2 id="how-fast">', [
+        ('api-test-kit', 'Includes a nitrate test. Test before and after a water change to see how far it fell.'),
         ('gravel-vacuum', 'Match the tube and hose to your tank size so you can control how much water you drain.'),
     ]),
     'guides/saltwater-fish-quarantine': ('Shop for quarantine supplies', '<h2 id="treat">', [
@@ -168,6 +174,18 @@ PAGES = {
     'guides/how-to-choose-an-aquarium': ('Shop for 20-gallon aquarium kits', '<h2 id="buy-checklist">', [
         ('tank-kit', 'Choose the size for your fish first. 20 gallons is too small for many species. Then check the tank size, what\'s included, and whether the filter and light suit your fish.'),
     ]),
+    'guides/aquarium-water-parameters': ('Shop for a liquid test kit', '<h2 id="testing-frequency">', [
+        ('api-test-kit', 'For freshwater ammonia, nitrite, nitrate and pH. GH, KH and temperature need separate tests.'),
+    ]),
+    'tools/aquarium-cycle-tracker': ('Shop for a liquid test kit', '<h2 id="fishless">', [
+        ('api-test-kit', 'Tests ammonia, nitrite, nitrate and pH, the readings this tracker asks for.'),
+    ]),
+    'guides/goldfish-care/water-parameters': ('Shop for a liquid test kit', '<section id="heater"', [
+        ('api-test-kit', 'For freshwater ammonia, nitrite, nitrate and pH.'),
+    ]),
+    'guides/rainbow-fish-care/water-parameters': ('Shop for a liquid test kit', '<h2 id="faq">', [
+        ('api-test-kit', 'For ammonia, nitrite, nitrate and pH. Rainbow fish want hard water, so add a GH/KH kit.'),
+    ]),
     'calculators/guppy-tank-size': ('Shop for guppy tank equipment', '  </div>\n\n  <!-- SPECS SIDEBAR -->', [
         ('sponge-filter', 'Match it to your tank size. It needs an air pump and airline.'),
         ('heater', 'Choose one rated for your tank that can hold 76–78°F.'),
@@ -186,18 +204,21 @@ def render_box(page, heading, links):
     if not links:
         return ''
     intro = 'This link opens' if len(links) == 1 else 'These links open'
-    single = links[0][0] in PRODUCTS
-    if any((key in PRODUCTS) != single for key, _ in links):
-        sys.exit(f'{page}: a box cannot mix product and search links')
-    if single:
+    products = sum(key in PRODUCTS for key, _ in links)
+    if products == len(links):
         what = ('a product page on Amazon. We haven\'t tested this product. ' if len(links) == 1
                 else 'product pages on Amazon. We haven\'t tested these products. ')
-    else:
+    elif products == 0:
         what = 'Amazon search results. We haven\'t tested or checked the products listed there. '
+    else:
+        what = ('Amazon: the first opens a product page, the others open search results. '
+                'We haven\'t tested or checked these products. ')
+        if links[0][0] not in PRODUCTS or products != 1:
+            sys.exit(f'{page}: put the one product link first in a mixed box')
     items = []
     for key, note in links:
         label, query = CATEGORIES[key]
-        if single:
+        if key in PRODUCTS:
             url = f'https://www.amazon.com/dp/{PRODUCTS[key]}?' + urlencode({'tag': TAG})
             action, aria = 'View on Amazon', f'View {label} on Amazon'
         else:
@@ -219,8 +240,63 @@ def render_box(page, heading, links):
     ])
 
 
-def apply(source, page, heading, before, links):
-    start, end = '<!-- shop-links:start -->', '<!-- shop-links:end -->'
+# Partner stores (not Amazon). key: (store name, affiliate URL, button text)
+PARTNERS = {
+    '2hr-aquarist': ('2Hr Aquarist', 'https://www.2hraquarist.com/vikiwu2', 'Visit 2Hr Aquarist'),
+}
+
+# page: (heading, text to insert before, [(partner, label, note), ...])
+# On pages that also have an Amazon box, use the same "insert before" text so the
+# partner box sits right under it.
+PARTNER_PAGES = {
+    'aquascaping': ('Planted-tank store', '<h2 id="fish">', [
+        ('2hr-aquarist', 'Fertilizers and aquascaping guides',
+         'Match the fertilizer to your light and CO₂. A low-tech tank needs far less than a high-tech one.'),
+    ]),
+    'aquascaping/iwagumi': ('Planted-tank store', '<h2 id="fish">', [
+        ('2hr-aquarist', 'Fertilizers and aquascaping guides',
+         'Carpet plants under CO₂ use more nutrients. Start low and raise the dose slowly.'),
+    ]),
+    'guides/aquarium-plant-care': ('Planted-tank store', '<h2>Water Changes, Circulation and Clean Leaves</h2>', [
+        ('2hr-aquarist', 'Fertilizers and planted-tank guides',
+         'This guide also cites 2Hr Aquarist\'s planting method as a source. Change one thing at a time.'),
+    ]),
+    'guides/how-to-get-rid-of-algae-in-fish-tank': ('Planted-tank store', '<h2 id="by-type">', [
+        ('2hr-aquarist', 'Fertilizers and planted-tank guides',
+         'Fast-growing plants compete with algae. Fix light and cleaning first, and don\'t overdose fertilizer.'),
+    ]),
+    'guides/black-beard-algae': ('Planted-tank store', '<h2 id="faq">', [
+        ('2hr-aquarist', 'Fertilizers and planted-tank guides',
+         'Black beard algae mostly comes from unstable CO₂ and poor flow. Fix those first: fertilizer alone won\'t clear it.'),
+    ]),
+}
+
+
+def render_partner_box(page, heading, links):
+    if not links:
+        return ''
+    names = sorted({PARTNERS[key][0] for key, _, _ in links})
+    items = []
+    for key, label, note in links:
+        store, url, action = PARTNERS[key]
+        items.append(
+            f'<li><div><strong>{esc(label)}</strong><span>{esc(note)}</span></div>'
+            f'<a href="{esc(url)}" data-category="{key}" target="_blank" rel="sponsored nofollow noopener" '
+            f'aria-label="{esc(action)} (paid link, opens in a new tab)">{esc(action)}</a></li>')
+    return '\n'.join([
+        f'<link rel="stylesheet" href="/assets/shop-links.css?v={VERSION}">',
+        f'<aside class="shop-links" data-shop-links="partner-{esc(page.split("/")[-1])}" aria-label="{esc(heading)}">',
+        f'<p class="sl-heading">{esc(heading)}</p>',
+        f'<p class="sl-note"><strong>Paid link.</strong> We earn a commission if you buy from {esc(" or ".join(names))} '
+        'through this link, at no extra cost to you. We haven\'t tested their products. '
+        '<a href="/affiliate-disclosure/">Affiliate disclosure</a></p>',
+        '<ul>', *items, '</ul>', '</aside>',
+        f'<script defer src="/assets/shop-links.js?v={VERSION}"></script>',
+    ])
+
+
+def apply(source, page, heading, before, links, kind='shop-links', render=None):
+    start, end = f'<!-- {kind}:start -->', f'<!-- {kind}:end -->'
     if start not in source:
         if source.count(before) != 1:
             sys.exit(f'{page}: expected one {before!r}, found {source.count(before)}')
@@ -229,7 +305,7 @@ def apply(source, page, heading, before, links):
         sys.exit(f'{page}: expected one pair of markers')
     head, rest = source.split(start)
     tail = rest.split(end)[1]
-    box = render_box(page, heading, links)
+    box = (render or render_box)(page, heading, links)
     return head + start + (f'\n{box}\n' if box else '') + end + tail
 
 
@@ -238,10 +314,14 @@ def main():
     if command not in ('render', 'check'):
         sys.exit(__doc__)
     out, stale = {}, []
-    for page, (heading, before, links) in PAGES.items():
+    for page in dict.fromkeys([*PAGES, *PARTNER_PAGES]):
         path = ROOT / page / 'index.html'
         old = path.read_bytes().decode('utf-8')  # bytes: keep line endings
-        new = apply(old, page, heading, before, links)
+        new = old
+        if page in PAGES:
+            new = apply(new, page, *PAGES[page])
+        if page in PARTNER_PAGES:
+            new = apply(new, page, *PARTNER_PAGES[page], kind='partner-links', render=render_partner_box)
         if new != old:
             out[path] = new
             stale.append(page)
@@ -249,7 +329,8 @@ def main():
         sys.exit('out of date, run render: ' + ', '.join(stale))
     for path, text in out.items():
         path.write_bytes(text.encode('utf-8'))
-    print(f'{command} ok: {len(PAGES)} pages, {len(out)} changed')
+    pages = len(set(PAGES) | set(PARTNER_PAGES))
+    print(f'{command} ok: {pages} pages, {len(out)} changed')
 
 
 if __name__ == '__main__':
