@@ -101,6 +101,12 @@ def treatment_links(species_slug: str, conditions: list[str]) -> str:
             out.append('<p>If the white spots look like grains of salt, follow the <a href="/guides/ich-treatment/">day-by-day ich treatment schedule</a>: what to use, how long it takes and when to stop.</p>')
     if "fin rot" in text and species_slug not in MARINE:
         out.append('<p>For frayed, shrinking or red-edged fins, the <a href="/guides/fin-rot-treatment/">fin rot treatment plan</a> covers water changes, when to use an antibiotic and when to stop.</p>')
+    if "bulging eye" in text:
+        out.append('<p>For bulging eyes, the <a href="/guides/pop-eye-treatment/">pop-eye treatment guide</a> explains why one eye and both eyes mean different things, and when an antibiotic is needed.</p>')
+    if "cloudy eye" in text:
+        out.append('<p>For a grey or white film over the eye, follow the <a href="/guides/cloudy-eye-treatment/">cloudy eye treatment plan</a>, which also shows how to tell it from a cataract.</p>')
+    if "black spot" in text:
+        out.append('<p>Black spots are often harmless: the <a href="/guides/black-spot-disease/">black spot disease guide</a> shows how to tell fluke larvae, healing ammonia burns and natural color apart.</p>')
     out.append('<p>Write your readings down each day in the free <a href="/tools/aquarium-log/">aquarium log</a> so you can see whether they change during treatment.</p>')
     return "".join(out)
 
