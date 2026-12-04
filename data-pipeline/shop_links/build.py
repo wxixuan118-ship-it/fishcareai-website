@@ -243,6 +243,8 @@ def render_box(page, heading, links):
 # Partner stores (not Amazon). key: (store name, affiliate URL, button text)
 PARTNERS = {
     '2hr-aquarist': ('2Hr Aquarist', 'https://www.2hraquarist.com/vikiwu2', 'Visit 2Hr Aquarist'),
+    # Impact link, lands on the Chewy home page (2026-12-04). Notes say so.
+    'chewy': ('Chewy', 'https://chewy.sjv.io/Pz7KjN', 'Visit Chewy'),
 }
 
 # page: (heading, text to insert before, [(partner, label, note), ...])
@@ -268,6 +270,61 @@ PARTNER_PAGES = {
     'guides/black-beard-algae': ('Planted-tank store', '<h2 id="faq">', [
         ('2hr-aquarist', 'Fertilizers and planted-tank guides',
          'Black beard algae mostly comes from unstable CO₂ and poor flow. Fix those first: fertilizer alone won\'t clear it.'),
+    ]),    'guides/how-to-set-up-a-fish-tank': ('Also at Chewy', '<h2 id="maintenance">', [
+        ('chewy', 'Aquarium equipment at Chewy',
+         "Opens Chewy's home page; search there for filters, heaters and water conditioner if you'd rather compare another store."),
+    ]),
+    'guides/betta-fish-care': ('Also at Chewy', '<h2 id="small-tank">', [
+        ('chewy', 'Betta supplies at Chewy',
+         "Opens Chewy's home page; search there for betta tanks of 5 gallons or more, with a filter and heater."),
+    ]),
+    'guides/betta-fish-care/tank-setup': ('Also at Chewy', '<h2 id="cycling">', [
+        ('chewy', 'Betta tank equipment at Chewy',
+         "Opens Chewy's home page; search there for a gentle filter, an adjustable heater and a lid."),
+    ]),
+    'guides/betta-fish-care/feeding': ('Also at Chewy', '<h2 id="frozen-live">', [
+        ('chewy', 'Betta food at Chewy',
+         "Opens Chewy's home page; search there for betta pellets or frozen foods."),
+    ]),
+    'guides/betta-fish-care/temperature': ('Also at Chewy', '<h2 id="parameters">', [
+        ('chewy', 'Aquarium heaters at Chewy',
+         "Opens Chewy's home page; search there for an adjustable heater sized for your tank."),
+    ]),
+    'tools/betta-fish-water-parameters': ('Also at Chewy', '  </div>\n</section>\n\n<!-- ── How It Works ── -->', [
+        ('chewy', 'Test kits at Chewy',
+         "Opens Chewy's home page; search there for a liquid freshwater test kit."),
+    ]),
+    'tools/water-change-schedule': ('Also at Chewy', '<h2 id="related">', [
+        ('chewy', 'Water change supplies at Chewy',
+         "Opens Chewy's home page; search there for a gravel vacuum and water conditioner."),
+    ]),
+    'guides/oscar-fish-care/food': ('Also at Chewy', '<h2 id="how-often">', [
+        ('chewy', 'Oscar food at Chewy',
+         "Opens Chewy's home page; search there for large cichlid pellets."),
+    ]),
+    'guides/parrot-fish-care/food': ('Also at Chewy', '<h2 id="color">', [
+        ('chewy', 'Blood parrot food at Chewy',
+         "Opens Chewy's home page; search there for small cichlid or parrot fish pellets."),
+    ]),
+    'guides/guppy-fish-care': ('Also at Chewy', '<section class="card" id="feeding">', [
+        ('chewy', 'Guppy food at Chewy',
+         "Opens Chewy's home page; search there for small tropical flakes or micro pellets."),
+    ]),
+    'guides/zebra-danio-fish-care': ('Also at Chewy', '<section id="zebra-danio-pages">', [
+        ('chewy', 'Aquarium lids at Chewy',
+         "Opens Chewy's home page; search there for a lid that fits your tank; danios jump."),
+    ]),
+    'guides/how-to-choose-an-aquarium': ('Also at Chewy', '<h2 id="buy-checklist">', [
+        ('chewy', 'Aquarium kits at Chewy',
+         "Opens Chewy's home page; search there for 20-gallon kits and check the filter and heater included."),
+    ]),
+    'calculators/guppy-tank-size': ('Also at Chewy', '  </div>\n\n  <!-- SPECS SIDEBAR -->', [
+        ('chewy', 'Guppy tank equipment at Chewy',
+         "Opens Chewy's home page; search there for a sponge filter and an adjustable heater."),
+    ]),
+    'calculators/oscar-fish-tank-size': ('Also at Chewy', '  </div>\n\n  <!-- SPECS SIDEBAR -->', [
+        ('chewy', 'Oscar tank filters at Chewy',
+         "Opens Chewy's home page; search there for a canister filter rated above your tank size."),
     ]),
 }
 
