@@ -590,7 +590,7 @@ def render_page(p):
 <style>{CSS}</style>
 <link rel="stylesheet" href="/assets/fishcare-glass-redesign.css?v=20260823-screenshot"/>
 <meta name="google-adsense-account" content="ca-pub-6697313643773879">
-<script defer src="/assets/site-compliance.js?v=20261201"></script>
+<script defer src="/assets/site-compliance.js?v=20261204"></script>
 </head>
 <body>
 {NAV_HTML}

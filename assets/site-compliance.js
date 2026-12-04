@@ -72,6 +72,53 @@
     wait_for_update: 500
   });
 
+  // ── Umami (self-hosted, cookieless) ───────────────────────────────────────
+  // Sets no cookies and stores nothing on the device, so it runs for every
+  // visitor without waiting for consent. data-domains keeps local and preview
+  // copies of the site out of the stats.
+  var UMAMI_SRC = 'https://stats.anysites.app/insight.js';
+  var UMAMI_WEBSITE_ID = '065d8d99-a55c-46ea-b244-0783aba7f1a0';
+  var UMAMI_DOMAINS = 'fishcareai.com,www.fishcareai.com';
+  var umamiPending = [];
+
+  function sendUmami(name, data) {
+    try { window.umami.track(name, data); } catch (e) {}
+  }
+
+  function flushUmami() {
+    if (!window.umami) return;
+    umamiPending.splice(0).forEach(function (ev) { sendUmami(ev[0], ev[1]); });
+  }
+
+  function loadUmami() {
+    if (document.getElementById('fishcare-umami')) return;
+    var s = document.createElement('script');
+    s.id = 'fishcare-umami'; s.defer = true; s.src = UMAMI_SRC;
+    s.setAttribute('data-website-id', UMAMI_WEBSITE_ID);
+    s.setAttribute('data-domains', UMAMI_DOMAINS);
+    s.onload = flushUmami;
+    document.head.appendChild(s);
+  }
+
+  // Every gtag('event', name, params) on the site is also sent to Umami under
+  // the same name, so page code keeps calling gtag only. GA itself still
+  // waits for consent.
+  (function () {
+    var baseGtag = window.gtag;
+    if (baseGtag.toUmami) return; // already wrapped (script included twice)
+    window.gtag = function () {
+      if (arguments[0] === 'event' && typeof arguments[1] === 'string') {
+        var data = arguments[2] && typeof arguments[2] === 'object' ? arguments[2] : {};
+        if (window.umami) sendUmami(arguments[1], data);
+        else if (umamiPending.length < 20) umamiPending.push([arguments[1], data]);
+      }
+      return baseGtag.apply(this, arguments);
+    };
+    window.gtag.toUmami = true;
+  })();
+
+  loadUmami();
+
   function loadScript(src, id, attrs) {
     if (document.getElementById(id)) return;
     var s = document.createElement('script');
