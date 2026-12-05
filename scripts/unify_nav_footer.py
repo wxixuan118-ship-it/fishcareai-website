@@ -176,8 +176,8 @@ def process(path, apply):
     if 'fishcare-glass-redesign' not in t and '/assets/site-chrome.css' not in t:
         t = t.replace('</head>', '<link rel="stylesheet" href="/assets/site-chrome.css"></head>', 1)
         extra.append('chrome-css')
-    if 'site-compliance.js?v=20261204' not in t:
-        t = t.replace('</head>', '<script src="/assets/site-compliance.js?v=20261204" defer></script></head>', 1)
+    if 'site-compliance.js?v=20261205b' not in t:
+        t = t.replace('</head>', '<script src="/assets/site-compliance.js?v=20261205b" defer></script></head>', 1)
         extra.append('compliance-js')
 
     if t != orig and apply:
