@@ -65,9 +65,21 @@
   // ── Analytics / Ads ───────────────────────────────────────────────────────
   window.dataLayer = window.dataLayer || [];
   window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+  // Consent Mode defaults. Analytics is denied everywhere until the visitor
+  // accepts. Ad signals are denied by default only in the EEA, UK and
+  // Switzerland, where Google's certified CMP (TCF v2.2) asks first; elsewhere
+  // ads are allowed until the visitor declines in the site banner.
+  var CONSENT_REGIONS = ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR',
+    'HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE',
+    'IS','LI','NO','GB','CH'];
   window.gtag('consent', 'default', {
     ad_storage: 'denied', analytics_storage: 'denied',
     ad_user_data: 'denied', ad_personalization: 'denied',
+    region: CONSENT_REGIONS, wait_for_update: 500
+  });
+  window.gtag('consent', 'default', {
+    ad_storage: 'granted', analytics_storage: 'denied',
+    ad_user_data: 'granted', ad_personalization: 'granted',
     wait_for_update: 500
   });
 
@@ -162,13 +174,24 @@
   }
 
   // ── Consent management ────────────────────────────────────────────────────
-  // The site banner governs analytics (GA4, Clarity): those scripts load only
-  // after an explicit "Accept". Nothing is pre-ticked. Ad consent in the
-  // EEA/UK/Switzerland is handled by Google's certified CMP (see enableAds).
+  // Two sources of consent, never both shown to one visitor:
+  //  * EEA/UK/Switzerland on pages with ads: Google's certified CMP (TCF
+  //    v2.2) asks. Ads follow the TC string; analytics follows TCF purposes
+  //    1 (store information) and 8 (measure content performance). The site
+  //    banner is not shown. Stored as "tcf-granted" / "tcf-denied".
+  //  * Everyone else (and EEA visitors on pages without ads, where Google's
+  //    CMP does not load): the site banner. "granted" turns analytics on;
+  //    "denied" keeps analytics off and asks for non-personalised ads.
+  // Nothing is pre-ticked.
   var CONSENT_KEY = 'fc_consent_v1';
+  var TCF_WAIT_MS = 4000;
 
   function readConsent() {
     try { return localStorage.getItem(CONSENT_KEY); } catch (e) { return null; }
+  }
+
+  function storeConsent(value) {
+    try { localStorage.setItem(CONSENT_KEY, value); } catch (e) {}
   }
 
   function hideConsent() {
@@ -176,6 +199,7 @@
     if (el && el.parentNode) el.parentNode.removeChild(el);
   }
 
+  // Site-banner choice: covers analytics and (outside TCF) ad signals.
   function applyConsent(granted) {
     if (typeof window.gtag === 'function') {
       window.gtag('consent', 'update', {
@@ -190,9 +214,48 @@
     hideConsent();
   }
 
+  // TCF choice: analytics only. Ads read the TC string themselves.
+  var analyticsOn = false;
+  function applyAnalyticsConsent(granted) {
+    if (typeof window.gtag === 'function') {
+      window.gtag('consent', 'update', { analytics_storage: granted ? 'granted' : 'denied' });
+    }
+    if (granted && !analyticsOn) { analyticsOn = true; enableAnalytics(); }
+    hideConsent();
+  }
+
   function recordConsent(granted) {
-    try { localStorage.setItem(CONSENT_KEY, granted ? 'granted' : 'denied'); } catch (e) {}
+    storeConsent(granted ? 'granted' : 'denied');
     applyConsent(granted);
+  }
+
+  // Calls back once with true when Google's CMP is present and GDPR applies
+  // to this visitor, false otherwise (no CMP within TCF_WAIT_MS, or GDPR does
+  // not apply). Keeps listening for later TCF choices.
+  function watchTcf(cb) {
+    var decided = false, waited = 0;
+    function once(v) { if (!decided) { decided = true; cb(v); } }
+    function listen() {
+      try {
+        window.__tcfapi('addEventListener', 2, function (tc, ok) {
+          if (!ok || !tc || tc.gdprApplies === false) { once(false); return; }
+          if (tc.gdprApplies !== true) return;
+          once(true);
+          if (tc.eventStatus === 'tcloaded' || tc.eventStatus === 'useractioncomplete') {
+            var p = (tc.purpose && tc.purpose.consents) || {};
+            var granted = !!(p[1] && p[8]);
+            storeConsent(granted ? 'tcf-granted' : 'tcf-denied');
+            applyAnalyticsConsent(granted);
+          }
+        });
+      } catch (e) { once(false); }
+    }
+    (function poll() {
+      if (typeof window.__tcfapi === 'function') { listen(); return; }
+      if (waited >= TCF_WAIT_MS) { once(false); return; }
+      waited += 250;
+      setTimeout(poll, 250);
+    })();
   }
 
   function showConsent() {
@@ -204,7 +267,7 @@
     box.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:640px;margin:0 auto;'
       + 'background:#0f2233;color:#eafbff;border:1px solid rgba(255,255,255,.16);border-radius:14px;'
       + 'padding:16px 18px;box-shadow:0 18px 40px rgba(0,0,0,.35);font:14px/1.5 system-ui,-apple-system,sans-serif';
-    box.innerHTML = '<p style="margin:0 0 12px">We use optional cookies for analytics. '
+    box.innerHTML = '<p style="margin:0 0 12px">We use optional cookies for analytics and personalised ads. '
       + 'You can accept or decline; declining keeps analytics cookies off and limits ads to non-personalised ones. '
       + 'Read the <a href="/privacy/" style="color:#7fd6e8">privacy policy</a>.</p>'
       + '<div style="display:flex;gap:10px;flex-wrap:wrap">'
@@ -222,14 +285,32 @@
   }
 
   function initConsent() {
+    enableAds();
+    // Google's CMP only loads with the ad script, so only wait for it then.
+    var adsOnPage = !!document.querySelector('script[src*="pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"]');
     var choice = readConsent();
     if (choice === 'granted') applyConsent(true);
-    else if (choice !== 'denied') showConsent();
-    enableAds();
+    else if (choice === 'denied') applyConsent(false);
+    else if (choice === 'tcf-granted' || choice === 'tcf-denied') {
+      // Earlier TCF choice: honour it now; Google's CMP re-reports it (or a
+      // changed one) on pages where it loads.
+      applyAnalyticsConsent(choice === 'tcf-granted');
+      watchTcf(function () {});
+    } else if (adsOnPage) {
+      watchTcf(function (tcfApplies) { if (!tcfApplies && !readConsent()) showConsent(); });
+    } else {
+      showConsent();
+    }
   }
 
-  // Lets the privacy page reopen the banner ("Cookie settings").
+  // Lets the privacy page reopen the consent choice ("Cookie settings").
   window.fishcareOpenConsent = function () {
+    var choice = readConsent() || '';
+    if (choice.indexOf('tcf-') === 0 && window.googlefc) {
+      window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
+      window.googlefc.callbackQueue.push(function () { window.googlefc.showRevocationMessage(); });
+      return;
+    }
     try { localStorage.removeItem(CONSENT_KEY); } catch (e) {}
     showConsent();
   };
