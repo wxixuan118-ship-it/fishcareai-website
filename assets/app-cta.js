@@ -4,11 +4,12 @@
  * What a visitor sees depends on the device:
  *   iPhone/iPad  App Store box
  *   Android      Google Play box (PLAY_LIVE; set false to hide it again)
- *   Desktop      the same box with a QR code to /app/ instead of a store button
+ *   Desktop      the same box with two QR codes (App Store and Google Play) instead
+ *                of a store button; qrPair() builds them for every desktop box
  *
  * Fish-health pages ship a free water-checker box as plain HTML ([data-app-cta]);
  * on iOS and Android this script turns it into a store box.
- * Desktop keeps the water checker there. Long fish-health pages also get a second
+ * Desktop keeps the water checker there and gets the two store QR codes under it. Long fish-health pages also get a second
  * box before the FAQ (not on the 80 deep-rewrite test pages until the 11/23 check).
  * Tool pages load this script with data-tool="<name>"; a box is added after the
  * tool's result. Tank-size calculators, and tools whose slug is a key in TOOLS, are
@@ -45,6 +46,12 @@
   var PLAY_LIVE = true;
   // App Store Connect > App Analytics > Campaigns. Installs are only attributed once set.
   var PROVIDER_TOKEN = '128992060';
+  // Store QR codes for desktop. They encode the store links with ct=fc_qr /
+  // utm_medium=qr (made with segno, error level L). Remake both if a store URL changes.
+  var QR_CODES = [
+    { src: '/assets/app-qr-app-store.svg', label: 'App Store', alt: 'QR code to download FishCare AI on the App Store' },
+    { src: '/assets/app-qr-google-play.svg', label: 'Google Play', alt: 'QR code to get FishCare AI on Google Play', play: true }
+  ];
 
   // Deep-rewrite test pages (reports/fish-health-deep-test-2026-09-28.csv): keep
   // their layout unchanged until the 11/23 re-check.
@@ -217,6 +224,32 @@
     return '/app/?utm_source=web&utm_medium=' + encodeURIComponent(placement) + '&src=fc_' + PAGE.category + (anchor ? '#' + anchor : '');
   }
 
+  // The App Store and Google Play QR codes side by side, for desktop boxes.
+  function qrPair(size, note) {
+    var wrap = document.createElement('div');
+    wrap.className = 'app-qr-pair';
+    wrap.style.cssText = 'flex:0 0 auto;text-align:center;font-size:.72rem;line-height:1.3;color:rgba(255,255,255,.85)';
+    var row = document.createElement('div');
+    row.style.cssText = 'display:flex;gap:12px;justify-content:center';
+    QR_CODES.forEach(function (q) {
+      if (q.play && !PLAY_LIVE) return;
+      var fig = document.createElement('div');
+      fig.style.textAlign = 'center';
+      fig.innerHTML = '<img src="' + q.src + '" alt="' + q.alt + '" width="' + size + '" height="' + size + '" loading="lazy" ' +
+        'style="display:block;width:' + size + 'px;height:' + size + 'px;margin:0 auto 4px;padding:5px;border-radius:8px;background:#fff;box-sizing:content-box">' +
+        '<strong style="font-weight:600;color:#fff">' + q.label + '</strong>';
+      row.appendChild(fig);
+    });
+    wrap.appendChild(row);
+    if (note) {
+      var p = document.createElement('div');
+      p.style.cssText = 'margin-top:6px';
+      p.textContent = note;
+      wrap.appendChild(p);
+    }
+    return wrap;
+  }
+
   // Where a box's link goes, for the destination param.
   function destinationOf(href) {
     if (/apps\.apple\.com/.test(href)) return 'app_store';
@@ -271,6 +304,12 @@
         if (body) body.textContent = AUDIENCES.sick.body + ' ' + FREE + AUDIENCES.sick.plus;
         link.textContent = BUTTON;
         link.href = storeLink(placement);
+      } else if (target === 'qr' && !box.querySelector('.app-qr-pair')) {
+        var qrs = qrPair(84, 'Or get the app: scan with your phone camera');
+        qrs.style.marginTop = '16px';
+        qrs.style.textAlign = 'left';
+        qrs.firstChild.style.justifyContent = 'flex-start';
+        box.appendChild(qrs);
       }
       instrument(box, [link], placement, toStore ? target : 'water-checker');
     });
@@ -303,7 +342,13 @@
         links.push(a);
       });
       var qr = group.querySelector('[data-qr]');
-      if (qr) qr.hidden = target !== 'qr';
+      if (qr) {
+        qr.hidden = target !== 'qr';
+        if (target === 'qr' && !qr.querySelector('.app-qr-pair')) {
+          qr.innerHTML = '';
+          qr.appendChild(qrPair(Number(qr.getAttribute('data-qr')) || 96, 'Scan with your phone camera'));
+        }
+      }
       var free = group.querySelector('[data-free]');
       if (free) free.textContent = FREE.trim();
       instrument(group, links, placement, 'links-' + (target || 'none'));
@@ -337,11 +382,7 @@
       link.textContent = 'See how it works →';
       link.style.cssText = linkCss;
       text.appendChild(link);
-      var qr = document.createElement('div');
-      qr.style.cssText = 'flex:0 0 auto;text-align:center;font-size:.72rem;color:rgba(255,255,255,.8)';
-      qr.innerHTML = '<img src="/assets/app-qr.svg" alt="QR code for the FishCare AI app page" width="104" height="104" loading="lazy" ' +
-        'style="display:block;width:104px;height:104px;margin:0 auto 6px;padding:5px;border-radius:8px;background:#fff">Scan with your phone';
-      box.appendChild(qr);
+      box.appendChild(qrPair(92, 'Scan with your phone camera'));
     } else {
       link.href = storeLink(placement);
       link.target = '_blank';
@@ -459,7 +500,22 @@
     topBlock(faq, root).insertAdjacentElement('beforebegin', buildBox('fish-health-end', 'sick'));
   }
 
+  // Hand-written boxes that only need the QR codes ([data-app-qr], e.g. the
+  // tool pages' "Then what?" box): filled on desktop, left empty elsewhere.
+  function initQrSlots() {
+    if (target !== 'qr') return;
+    Array.prototype.forEach.call(document.querySelectorAll('[data-app-qr]'), function (slot) {
+      if (slot.querySelector('.app-qr-pair')) return;
+      var qrs = qrPair(Number(slot.getAttribute('data-app-qr')) || 84, slot.getAttribute('data-note') || 'Scan with your phone camera');
+      qrs.style.textAlign = 'left';
+      qrs.firstChild.style.justifyContent = 'flex-start';
+      slot.appendChild(qrs);
+      slot.hidden = false;
+    });
+  }
+
   function init() {
+    initQrSlots();
     initStaticBoxes();
     initLinkGroups();
     if (toolName) initToolBox();
