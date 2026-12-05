@@ -1,0 +1,27 @@
+"""Common keeping mistakes: catfish, plecos, loaches, knifefish and bichir."""
+
+MISTAKE = {
+    "adolfo-cory": "Keeping it on sharp gravel in hard tap water. Wild-caught Adolfo corys come from soft blackwater over fine sand, and the combination of rough substrate and hard water is the usual reason barbels erode and fish decline.",
+    "bronze-cory": "Relying on it to eat leftovers instead of feeding it. Corys need their own sinking food every day, and fish living on scraps become thin and more prone to infection.",
+    "panda-cory": "Adding it to a warm discus or ram tank. Pandas come from cool Andean streams and become lethargic and disease-prone when kept above about 78°F for long periods.",
+    "pygmy-cory": "Keeping it with fish large enough to eat it or behind an unguarded filter intake. Both are common causes of pygmy cory losses.",
+    "salt-and-pepper-cory": "Feeding large wafers it cannot eat. Dwarf corys need small, crushed or micro foods, or larger bottom feeders take everything.",
+    "sterbai-cory": "Assuming its warm-water tolerance means it can handle dirty water. Warm tanks breed bacteria faster, so sterbai corys still need clean sand and regular water changes.",
+    "sterbas-cory": "Keeping it in a small group of two or three. Like all Corydoras it needs six or more to forage confidently.",
+    "bristlenose-pleco": "Expecting it to live on algae alone. Bristlenose plecos need vegetables, wafers and driftwood, or they slowly starve.",
+    "clown-pleco": "Leaving out driftwood. Clown plecos eat wood as part of their diet and decline without it.",
+    "common-pleco": "Buying a small juvenile for a small tank. Common plecos reach 18 inches or more and need a very large tank.",
+    "leopard-pleco": "Buying a small juvenile for a small tank. Leopard plecos reach 18 inches and produce a lot of waste.",
+    "royal-pleco": "Leaving out driftwood. Royal plecos rely on wood for a large part of their diet.",
+    "rubber-lip-pleco": "Keeping it in a warm, still tank. Rubber lip plecos need cool, fast-flowing water.",
+    "otocinclus": "Adding them to a new tank with no algae or biofilm. Otos often starve within weeks in clean, immature tanks.",
+    "twig-catfish": "Keeping it with active grazers such as large plecos that take all the food.",
+    "striped-raphael-catfish": "Catching it with a mesh net. Its spines lock into netting.",
+    "dwarf-chain-loach": "Keeping only one or two. Dwarf chain loaches need a group of six or more to feel secure and show natural behavior.",
+    "horseface-loach": "Keeping it on gravel. It needs a deep layer of soft sand to bury in, and gravel damages its skin and snout.",
+    "pakistani-loach": "Keeping it alone or in a pair. Pakistani loaches need a group of five or more, or they become stressed and aggressive.",
+    "skunk-loach": "Keeping it with slow, long-finned fish. Skunk loaches harass them.",
+    "reticulated-hillstream-loach": "Keeping it in a warm, still community tank. It needs cool, fast-flowing, highly oxygenated water.",
+    "black-ghost-knifefish": "Keeping it in bright light without a tube to hide in. Black ghosts are nocturnal and stressed by constant exposure.",
+    "senegal-bichir": "Leaving gaps in the lid. Bichirs climb and escape through surprisingly small openings.",
+}

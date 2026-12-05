@@ -4,8 +4,8 @@
   "common_name": "Otocinclus",
   "scientific": "Otocinclus vittatus — Loricariidae",
   "date_published": "2026-08-05T20:28:07.048Z",
-  "date_modified": "2026-11-29",
-  "date_modified_human": "November 29, 2026",
+  "date_modified": "2026-12-05",
+  "date_modified_human": "December 5, 2026",
   "facts": [
     [
       "Scientific name",
@@ -54,9 +54,9 @@
   ],
   "short_answer": "Caring for the otocinclus requires a mature, well-established aquarium with stable water parameters and an abundance of naturally growing biofilm and green microalgae [2]. These diminutive catfish are social animals that must be housed in groups of at least six individuals in clean, oxygen-rich water with gentle to moderate flow [1][2]. Because wild-caught specimens often arrive malnourished, supplemental feeding with blanched vegetables, spirulina wafers, and bacterially enriched biofilms is critical to long-term survival [2][3].",
   "intro": [
-    "The otocinclus—often affectionately known simply as the 'oto' or dwarf sucker catfish—ranks among the most sought-after freshwater algae grazers in the planted aquarium hobby [1][2]. Despite their ubiquitous presence in commercial pet shops, these tiny members of the armored catfish family Loricariidae require deliberate and careful husbandry [1][3]. Aquarists commonly introduce them as utility livestock to clean diatoms and soft green biofilms from delicate plant leaves and glass, yet their gentle physiology makes them far more fragile than larger loricariid relatives like plecostomus [2].",
-    "Belonging to a complex genus native to South America, <em>Otocinclus vittatus</em> is one of several closely related species frequently imported under the generic trade label 'Otocinclus' [1][3]. In nature, these fish congregate by the hundreds or thousands among submerged aquatic vegetation, floating meadow root systems, and littoral plant margins [3]. Their lifestyle centers around continuous grazing on epilithic biofilms and aufwuchs, relying on an intricate digestive tract and gut microbiota to assimilate micro-organisms, diatoms, and vegetal detritus [2][3].",
-    "Succeeding with these fish requires moving past the misconception that they are disposable tank cleaners [2]. Newly purchased specimens frequently suffer high transit mortality due to starved gut microbiomes, shipping stress, and inappropriate acclimation [2][3]. By establishing stable, planted aquaria, delivering consistent supplemental nutrition, and maintaining pristine, oxygen-saturated water, keepers can enjoy vigorous colonies that display engaging social behavior and live up to five years in captivity [2]."
+    "The otocinclus — often called the oto or dwarf sucking catfish — ranks among the most sought-after freshwater algae grazers in the planted aquarium hobby [1][2]. Despite their frequent presence in pet shops, otocinclus are gentle armored catfishes in the family Loricariidae that need deliberate, mature-tank husbandry to thrive [1][3]. Keepers introduce otocinclus to clear soft brown diatoms and green biofilm from delicate plant leaves and glass without harming foliage, unlike larger plecos [2].",
+    "Belonging to a diverse South American genus, <em>Otocinclus vittatus</em> is one of several closely related species imported under the generic trade name [1][3]. In the wild, these catfishes gather by the hundreds among submerged river-margin plants and floating meadow roots [3]. Wild shoals graze continuously on aufwuchs and epilithic biofilm, relying on specialized gut bacteria to digest microscopic algae and organic detritus [2][3].",
+    "Keeping them alive past the first month means treating them as social herbivores rather than disposable tank cleaners [2]. Newly imported specimens often suffer transit starvation that depletes their gut microbiome [2][3]. In a seasoned planted tank of at least 15 gallons with a school of six or more individuals, oxygen-rich water, and steady supplemental vegetables, a healthy colony routinely lives three to five years [2]."
   ],
   "sections": [
     {
@@ -71,6 +71,9 @@
           "p": "Because of their delicate nature, otocinclus are classified as intermediate care fish [2]. They possess virtually zero tolerance for uncycled environments, shifting nitrogen compounds, or stark fluctuations in dissolved oxygen [1][2]. Hobbyists who introduce them into newly set up aquariums almost invariably experience sudden mortalities, primarily stemming from acute starvation and environmental shock [2]."
         },
         {
+          "chart": true
+        },
+        {
           "callout": "Never introduce otocinclus to an aquarium younger than two to three months. They rely fundamentally on established periphyton, diatoms, and surface biofilms that only mature systems can reliably provide [2].",
           "variant": "warn"
         }
@@ -78,8 +81,8 @@
     },
     {
       "id": "classification",
-      "toc": "Otocinclus Scientific Classification",
-      "h2": "Otocinclus Scientific Classification & Taxonomy",
+      "toc": "Otocinclus Classification",
+      "h2": "Otocinclus Classification",
       "blocks": [
         {
           "p": "The genus <em>Otocinclus</em> was established by Austrian ichthyologist Franz Steindachner in 1877, placing these fishes firmly in the subfamily Hypoptopomatinae within the family Loricariidae (order Siluriformes) [3][4]. The tribe Otothyrini houses multiple dwarf genera, but <em>Otocinclus</em> is distinguished morphologically by an ocular diverticulum (an iris operculum) and distinct cranial bone patterning [3]."
@@ -133,8 +136,8 @@
     },
     {
       "id": "habitat",
-      "toc": "Otocinclus Natural Habitat",
-      "h2": "Otocinclus Natural Habitat & Wild Ecology",
+      "toc": "Otocinclus Habitat",
+      "h2": "Otocinclus Habitat",
       "blocks": [
         {
           "p": "<em>Otocinclus vittatus</em> boasts a vast geographical distribution across the interior river drainages of South America, spanning the Amazon basin, the Orinoco drainage, and the Río de la Plata, Paraná, and Paraguay basins across Brazil, Peru, Bolivia, Colombia, and Paraguay [1][3][4]. Throughout these massive catchment zones, otocinclus do not inhabit deep, fast-surging river channels [3]."
@@ -149,8 +152,8 @@
     },
     {
       "id": "appearance",
-      "toc": "Otocinclus Appearance & Size",
-      "h2": "Otocinclus Appearance, Anatomy & Size",
+      "toc": "Otocinclus Size & Appearance",
+      "h2": "Otocinclus Size & Appearance",
       "blocks": [
         {
           "p": "<em>Otocinclus vittatus</em> features a streamlined, spindle-like morphology adapted for hydrodynamic efficiency in low-velocity currents and resting upon plant foliage [3]. The body is encased in overlapping bony plates known as scutes, typical of the family Loricariidae, providing armor against micro-predators [1][3]. The ventral belly region is flattened, terminating in an oral suckermouth equipped with modified fleshy lips and micro-dentition suited for grazing upon smooth substrates [3]."
@@ -165,8 +168,8 @@
     },
     {
       "id": "behavior",
-      "toc": "Otocinclus Behavior & Temperament",
-      "h2": "Otocinclus Behavior, Social Needs & Tankmates",
+      "toc": "Otocinclus Schooling & Tankmates",
+      "h2": "Otocinclus Schooling & Tankmates",
       "blocks": [
         {
           "p": "In nature, otocinclus are obligate schooling fishes that form aggregations numbering in the dozens, hundreds, or even thousands [3]. In captivity, keeping solitary individuals or pairs results in perpetual stress, chronic immune suppression, and cryptic hiding behavior [2]. A minimum group size of six individuals is mandatory; however, maintaining ten to twelve specimens allows them to exhibit natural shoaling, synchronized resting, and continuous exploratory grazing [2]."
@@ -175,13 +178,13 @@
           "p": "Their temperament is impeccably peaceful [2]. They possess neither the aggressive territorial drives nor the rasping jaws of larger catfishes [2][3]. Otocinclus will never harm or harass other tank occupants, making them completely safe with delicate dwarf freshwater shrimp (such as <em>Neocaridina</em> and <em>Caridina</em> species), fry, and timid schooling species [2]."
         },
         {
-          "h3": "Ideal and Incompatible Tankmates"
+          "h3": "Otocinclus Tankmates"
         },
         {
           "ul": [
-            "<strong>Ideal Small Characins & Cyprinids:</strong> Neon tetras, cardinal tetras, ember tetras, chili rasboras, and harlequin rasboras share their gentle demeanor and water requirements [2].",
-            "<strong>Peaceful Benthic Inhabitants:</strong> Pygmy corydoras (<em>Corydoras pygmaeus</em>) and habrosus corydoras inhabit the substrate without competing destructively for graze surfaces [2].",
-            "<strong>Invertebrates:</strong> Amano shrimp, cherry shrimp, and nerite snails are outstanding companion grazers [2].",
+            "<strong>Ideal Small Characins & Cyprinids:</strong> Neon tetras, cardinal tetras, <a href=\"/species/ember-tetra\">ember tetras</a>, chili rasboras, and <a href=\"/species/harlequin-rasbora\">harlequin rasboras</a> share their gentle demeanor and water requirements [2].",
+            "<strong>Peaceful Benthic Inhabitants:</strong> <a href=\"/species/pygmy-cory\">Pygmy corydoras</a> (<em>Corydoras pygmaeus</em>) and habrosus corydoras inhabit the substrate without competing destructively for graze surfaces [2].",
+            "<strong>Invertebrates:</strong> Amano shrimp, cherry shrimp, and nerite snails are outstanding companion grazers [2]. Compare 80+ pairings on the <a href=\"/compatibility/otocinclus/\">Otocinclus tank mates hub</a>.",
             "<strong>Species to Avoid:</strong> Large cichlids (angelfish, severums, oscars), aggressive barbs, or boisterous bottom-feeders will easily outcompete, harass, or swallow dwarf otocinclus [2]."
           ]
         }
@@ -189,8 +192,8 @@
     },
     {
       "id": "water",
-      "toc": "Otocinclus Water Requirements",
-      "h2": "Otocinclus Water Requirements & Aquarium Management",
+      "toc": "Otocinclus Water & Feeding",
+      "h2": "Otocinclus Water & Feeding",
       "blocks": [
         {
           "p": "Maintaining exemplary, consistent water chemistry is paramount when keeping <em>Otocinclus vittatus</em> [2]. These catfishes have very low tolerance for dissolved organic pollutants, particulate matter, or sudden osmotic shifts [1][2]. The aquarium must be fully cycled with zero measurable ammonia and nitrite, and nitrate kept strictly below 15–20 ppm [2]."
@@ -246,8 +249,8 @@
     },
     {
       "id": "facts",
-      "toc": "Interesting Facts About Otocinclus",
-      "h2": "Interesting Facts About Otocinclus",
+      "toc": "Otocinclus Facts",
+      "h2": "Otocinclus Facts",
       "blocks": [
         {
           "ol": [
@@ -261,7 +264,7 @@
       ]
     }
   ],
-  "faq_h2": "Frequently Asked Questions",
+  "faq_h2": "Otocinclus FAQ",
   "faq": [
     {
       "q": "Why do new Otocinclus frequently die within the first two weeks?",
@@ -284,8 +287,16 @@
       "a": "While a 10-gallon tank can physically house a small group, it rarely produces sufficient natural algae to sustain them without intensive daily supplemental feeding [2]. A mature planted tank of 45 to 60 liters (12 to 16 gallons) or larger is far safer and more stable [2]."
     }
   ],
-  "related_h2": "Related Fish Species",
+  "related_h2": "Related Otocinclus Guides",
   "related": [
+    {
+      "href": "/compatibility/otocinclus/",
+      "label": "🤝 Otocinclus Tank Mates Hub"
+    },
+    {
+      "href": "/fish-health/fish/otocinclus",
+      "label": "🩺 Otocinclus Health Problems"
+    },
     {
       "href": "/species/bristlenose-pleco",
       "label": "🌿 Bristlenose Pleco"
@@ -299,16 +310,8 @@
       "label": "🔥 Ember Tetra"
     },
     {
-      "href": "/species/cardinal-tetra",
-      "label": "🔴 Cardinal Tetra"
-    },
-    {
-      "href": "/species/neon-tetra",
-      "label": "✨ Neon Tetra"
-    },
-    {
-      "href": "/species/chili-rasbora",
-      "label": "🌶️ Chili Rasbora"
+      "href": "/tools/water-parameter-checker/",
+      "label": "💧 Water Parameter Checker"
     }
   ],
   "editorial_note": "Updated legacy data: corrected adult size from an unnuanced 5 cm down to the precise 3.5–4.5 cm (1.4–1.8 in) standard/total length established in taxonomic surveys [1][3]; updated minimum tank guidance to reflect that mature 45–60 L aquariums are needed to support a natural biofilm food web for a proper group of 6+ fish [2]; corrected broken references to verified citations from FishBase, PlanetCatfish, JSTOR (Schaefer 1997), and GBIF [1][2][3][4].",
@@ -342,10 +345,20 @@
       "label": "4"
     }
   ],
-  "title": "Otocinclus Vittatus: Species Profile and Care Guide",
-  "description": "Read an Otocinclus species profile covering classification, natural habitat, intermediate care, size, and peaceful behavior for Otocinclus vittatus.",
-  "h1": "Otocinclus",
+  "title": "Otocinclus Care Guide: Tank Size, Diet, Schooling & Profile",
+  "description": "Otocinclus care guide and species profile (Otocinclus vittatus): 6+ schooling minimum, mature 15+ gal planted tank, algae & biofilm diet, and water ranges.",
+  "h1": "Otocinclus Care & Species Profile",
   "tag": "🌿 Freshwater · Tropical",
+  "chart": {
+    "tank_gal": 15,
+    "temp_f": [70, 79],
+    "ph": [6.0, 7.5],
+    "size_in": 1.8,
+    "group": "School of 6+ (10+ ideal)",
+    "care": "Intermediate — mature tank (2–3+ months) required",
+    "alt": "Otocinclus care chart: 15+ gallon mature tank, 70 to 79 F, pH 6.0 to 7.5, 1.8 inch adult size, school of 6 or more",
+    "caption": "Baseline Otocinclus care parameters from FishBase and PlanetCatfish."
+  },
   "photo": {
     "src": "/assets/encyclopedia/real/otocinclus-wikimedia-real.jpg",
     "alt": "Otocinclus (Otocinclus vittatus) in aquarium",
