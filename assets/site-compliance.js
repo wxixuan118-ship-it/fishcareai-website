@@ -53,6 +53,7 @@
     { label: 'Terms',         href: '/terms/' },
     { label: 'Editorial Policy', href: '/editorial-policy/' },
     { label: 'Affiliate Disclosure', href: '/affiliate-disclosure/' },
+    { label: 'Disclaimer',    href: '/disclaimer/' },
     { label: 'Resources',     href: '/resources/' },
   ];
 
@@ -140,8 +141,15 @@
     loadScript('https://www.clarity.ms/tag/' + encodeURIComponent(CLARITY_PROJECT_ID), 'fishcare-clarity');
   }
 
+  // Ads are not gated on the site's own banner. In the EEA, UK and
+  // Switzerland, Google's certified consent message (AdSense > Privacy &
+  // messaging, IAB TCF v2.2) collects ad consent when adsbygoogle.js loads.
+  // A visitor who declined in the site banner gets non-personalised ads.
   function enableAds() {
     if (document.documentElement.dataset.adsenseContent !== 'true') return;
+    if (readConsent() === 'denied') {
+      (window.adsbygoogle = window.adsbygoogle || []).requestNonPersonalizedAds = 1;
+    }
     // Content gate: never serve ads on a thin page, whatever the account says.
     var main = document.querySelector('main') || document.body;
     var bodyWords = (main.textContent || '').trim().split(/\s+/).filter(Boolean).length;
@@ -154,9 +162,9 @@
   }
 
   // ── Consent management ────────────────────────────────────────────────────
-  // Analytics and ad scripts load only after an explicit choice. Nothing is
-  // pre-ticked: the default consent state above is "denied" and stays denied
-  // until the visitor accepts.
+  // The site banner governs analytics (GA4, Clarity): those scripts load only
+  // after an explicit "Accept". Nothing is pre-ticked. Ad consent in the
+  // EEA/UK/Switzerland is handled by Google's certified CMP (see enableAds).
   var CONSENT_KEY = 'fc_consent_v1';
 
   function readConsent() {
@@ -177,7 +185,8 @@
         ad_personalization: granted ? 'granted' : 'denied'
       });
     }
-    if (granted) { enableAnalytics(); enableAds(); }
+    if (granted) enableAnalytics();
+    else (window.adsbygoogle = window.adsbygoogle || []).requestNonPersonalizedAds = 1;
     hideConsent();
   }
 
@@ -195,8 +204,8 @@
     box.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:640px;margin:0 auto;'
       + 'background:#0f2233;color:#eafbff;border:1px solid rgba(255,255,255,.16);border-radius:14px;'
       + 'padding:16px 18px;box-shadow:0 18px 40px rgba(0,0,0,.35);font:14px/1.5 system-ui,-apple-system,sans-serif';
-    box.innerHTML = '<p style="margin:0 0 12px">We use cookies for analytics and, if enabled, advertising. '
-      + 'You can accept or decline; declining keeps analytics and ad cookies off. '
+    box.innerHTML = '<p style="margin:0 0 12px">We use optional cookies for analytics. '
+      + 'You can accept or decline; declining keeps analytics cookies off and limits ads to non-personalised ones. '
       + 'Read the <a href="/privacy/" style="color:#7fd6e8">privacy policy</a>.</p>'
       + '<div style="display:flex;gap:10px;flex-wrap:wrap">'
       + '<button type="button" data-consent="yes" style="flex:1 1 140px;padding:10px 16px;border-radius:10px;border:0;'
@@ -214,9 +223,9 @@
 
   function initConsent() {
     var choice = readConsent();
-    if (choice === 'granted') { applyConsent(true); return; }
-    if (choice === 'denied') return;
-    showConsent();
+    if (choice === 'granted') applyConsent(true);
+    else if (choice !== 'denied') showConsent();
+    enableAds();
   }
 
   // Lets the privacy page reopen the banner ("Cookie settings").
@@ -386,7 +395,7 @@
         '<nav class="legal-links" aria-label="Legal and company information">' +
           '<a href="/about/">About</a><a href="/contact/">Contact</a>' +
           '<a href="/editorial-policy/">Editorial Policy</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/privacy/">Privacy</a>' +
-          '<a href="/terms/">Terms</a><a href="/image-credits/">Image Credits</a>' +
+          '<a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a><a href="/image-credits/">Image Credits</a>' +
         '</nav>' +
       '</div>';
 
@@ -406,7 +415,7 @@
       nav.innerHTML =
         '<a href="/about/">About</a><a href="/contact/">Contact</a>' +
         '<a href="/editorial-policy/">Editorial Policy</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/privacy/">Privacy</a>' +
-        '<a href="/terms/">Terms</a><a href="/image-credits/">Image Credits</a>';
+        '<a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a><a href="/image-credits/">Image Credits</a>';
       footer.appendChild(nav);
     });
   }
