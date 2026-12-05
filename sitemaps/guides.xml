@@ -1009,6 +1009,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.fishcareai.com/guides/koi-pond-filter/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.fishcareai.com/guides/canister-filter/</loc>
     <lastmod>2026-09-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -1083,6 +1089,12 @@
   <url>
     <loc>https://www.fishcareai.com/guides/how-to-cycle-a-fish-tank/</loc>
     <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.fishcareai.com/guides/api-master-test-kit/</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
