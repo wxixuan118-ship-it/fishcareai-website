@@ -1,0 +1,25 @@
+"""Full-length replacements for short entries in hubmistake_a, plus betta imbellis and dwarf gourami setup notes."""
+
+MISTAKE = {
+    "featherfin-catfish": "Catching it with a mesh net. Its serrated pectoral and dorsal spines lock into netting, and pulling the fish free tears skin around the spine base, which can become infected. Herd it into a container or a cave you can lift out instead.",
+    "fireline-devario": "Keeping it without a tight lid or in a short tank. Devarios are fast, strong jumpers that need a long swimming lane, and many losses are fish found on the floor after a startled leap rather than fish lost to disease.",
+    "firemouth-cichlid": "Adding a breeding pair to a small community tank. Once they spawn, firemouths defend a territory of several square feet, and smaller tankmates end up with torn fins and constant stress that opens the door to infection.",
+    "flowerhorn-cichlid": "Feeding live feeder fish to boost color or hump growth. Feeders bring parasites and bacteria into the tank and add nothing that a quality cichlid pellet does not already provide, while nitrate from heavy feeding drives hole in the head.",
+    "gold-barb": "Keeping it at tropical temperatures all year. Gold barbs come from subtropical streams with cool winters, and fish kept at 80°F age faster and show more stress than those kept at 64–75°F.",
+    "koi": "Overstocking a small pond and skipping quarantine. Koi grow to two feet or more and produce a lot of waste, and adding a new fish without four to six weeks of quarantine is how koi herpesvirus and parasites enter established ponds.",
+    "kribensis": "Expecting a breeding pair to stay peaceful in a crowded tank. While guarding fry, kribensis defend their cave aggressively and harass bottom-dwellers such as corys and loaches.",
+    "marbled-hatchetfish": "Leaving gaps in the lid. Hatchetfish jump powerfully from the surface and escape through feeding holes, cable cutouts and gaps around filters, so a fully covered tank is essential.",
+    "molly": "Keeping it in soft, acidic water with tetras. Mollies need hard, alkaline water, and soft water is the most common cause of the shimmies, appetite loss and fungal patches.",
+    "panda-loach": "Adding it to a new or very clean tank. Panda loaches need a mature tank with established biofilm, strong flow and cool water; in new tanks they starve within weeks.",
+    "paradise-fish": "Keeping two males together or with small, long-finned fish. Male paradise fish fight until one is badly injured and will shred the fins of bettas and fancy guppies.",
+    "payara": "Buying a juvenile without a plan for its adult size. Payara grow to two feet or more and need an extremely large tank with strong flow; most fail in home aquariums because they outgrow them.",
+    "pearl-danio": "Keeping it in warm, still water. Pearl danios come from moving hill streams and prefer slightly cooler, oxygen-rich water; warm, still tanks make them lethargic.",
+    "pearl-gourami": "Keeping it with fin nippers such as tiger barbs or serpae tetras. Its long, thread-like ventral feelers are an easy target, and the wounds can become infected.",
+    "pike-livebearer": "Feeding live fish that have not been quarantined. Feeder fish are the most common way parasites and bacteria enter a pike livebearer tank; train it onto frozen foods where possible.",
+    "rainbow-shark": "Keeping two rainbow sharks, or one with a red-tail shark, in the same tank. They fight constantly over territory, and the weaker fish ends up injured and stressed.",
+    "red-terror-cichlid": "Pairing fish without a divider in place. Pair fights between red terrors can be fatal, so a divider during introduction is standard practice.",
+    "rope-fish": "Leaving gaps in the lid. Rope fish escape through very small openings and dry out quickly once outside the tank.",
+    "rummy-nose-tetra": "Adding it to an immature tank. Rummy noses are sensitive to unstable water, and their red noses fade quickly when ammonia or nitrite appear.",
+    "scissortail-rasbora": "Keeping it in a short tank without a lid. Scissortails need open swimming space and jump when startled.",
+    "swordtail": "Keeping several males in a small tank. Males fight over females, and the losers end up with torn fins and swords.",
+}

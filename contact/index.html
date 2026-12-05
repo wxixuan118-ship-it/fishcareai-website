@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-adsense-content="false">
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
@@ -50,28 +50,97 @@ p{margin-bottom:16px;color:var(--mu);line-height:1.8}
 </section>
 
 <div class="con">
-<section class="sec" style="max-width:600px;margin:0 auto">
-  <p style="text-align:center;margin-bottom:32px">Email us and we'll take it from there. We read every message and typically respond within 2–3 business days.</p>
+<section class="sec" style="max-width:680px;margin:0 auto">
+  <p style="text-align:center;margin-bottom:28px">Send us a message using the form below or email us directly. We read every inquiry and typically respond within 2–3 business days.</p>
 
-  <div class="card" style="border-radius:12px;padding:32px;text-align:center">
-    <h2 style="font-size:1.2rem;margin-bottom:10px">Send us an email</h2>
-    <p style="margin-bottom:4px">Write to</p>
-    <p style="font-size:1.25rem;font-weight:700;margin-bottom:20px"><!--email_off--><a href="mailto:dev@evetrend.com">dev@evetrend.com</a><!--/email_off--></p>
+  <div class="card" style="border-radius:12px;padding:32px">
+    <h2 style="font-size:1.25rem;margin-bottom:16px">Send a message</h2>
+    <form id="contact-form" action="https://formsubmit.co/dev@evetrend.com" method="POST">
+      <input type="hidden" name="_subject" value="FishCare AI Contact Form"/>
+      <input type="hidden" name="_template" value="table"/>
+      <input type="hidden" name="_captcha" value="false"/>
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true"/>
+      <div class="form-group">
+        <label for="cf-name">Your name</label>
+        <input id="cf-name" name="name" type="text" required maxlength="120" placeholder="Jane Doe"/>
+      </div>
+      <div class="form-group">
+        <label for="cf-email">Email address</label>
+        <input id="cf-email" name="email" type="email" required maxlength="200" placeholder="you@example.com"/>
+      </div>
+      <div class="form-group">
+        <label for="cf-topic">Topic</label>
+        <select id="cf-topic" name="topic" style="width:100%;padding:10px 12px;border:1.5px solid var(--bd);border-radius:6px;font-size:0.95rem;font-family:inherit;background:#fff;color:#123047">
+          <option value="General question">General aquarium question</option>
+          <option value="Guide correction">Guide correction or factual update</option>
+          <option value="Copyright / DMCA">Copyright, image credit, or DMCA notice</option>
+          <option value="App support">FishCare AI app or subscription support</option>
+          <option value="Technical issue">Website technical issue</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="cf-message">Message</label>
+        <textarea id="cf-message" name="message" required maxlength="4000" placeholder="How can we help? For fish health questions, include your ammonia, nitrite, nitrate, pH, and temperature readings."></textarea>
+      </div>
+      <div id="cf-status" role="status" style="min-height:1.2em;margin-bottom:8px;font-size:.9rem;color:#7debff"></div>
+      <button id="cf-submit" class="btn" type="submit">Send Message</button>
+    </form>
+  </div>
+
+  <div class="card" style="border-radius:12px;padding:32px;text-align:center;margin-top:24px">
+    <h2 style="font-size:1.2rem;margin-bottom:10px">Direct email</h2>
+    <p style="margin-bottom:4px">Prefer your own mail client? Write to</p>
+    <p style="font-size:1.25rem;font-weight:700;margin-bottom:16px"><!--email_off--><a href="mailto:dev@evetrend.com">dev@evetrend.com</a><!--/email_off--></p>
     <!--email_off--><a class="btn" href="mailto:dev@evetrend.com?subject=FishCare%20AI%20enquiry">Email dev@evetrend.com</a><!--/email_off-->
 
     <div class="note" style="text-align:left">
-      ✓ To help us answer faster, include what you need (question, guide correction, partnership, technical issue) in the subject line. For urgent fish health issues, add your ammonia, nitrite, nitrate, pH and temperature readings. Please don't send passwords or full payment details.
+      ✓ To help us answer faster, include your topic (question, guide correction, copyright/DMCA, technical issue) in the subject line. For urgent fish health issues, add your ammonia, nitrite, nitrate, pH and temperature readings. Please don't send passwords or full payment details.
     </div>
   </div>
 
   <div class="card" style="border-radius:12px;padding:32px;text-align:center;margin-top:24px">
     <h2 style="font-size:1.2rem;margin-bottom:10px">Company and mailing address</h2>
-    <p style="margin-bottom:12px">FishCare AI is a product of EverTrend LLC.</p>
+    <p style="margin-bottom:12px">FishCare AI is published and operated by EverTrend LLC.</p>
     <address style="font-style:normal;color:#EAF8FF;line-height:1.7"><strong>EverTrend LLC</strong><br>30 N Gould St, Ste N<br>Sheridan, WY 82801-6317<br>United States</address>
   </div>
 </section>
 </div>
+<script>
+(function(){
+  var form = document.getElementById('contact-form');
+  var status = document.getElementById('cf-status');
+  var btn = document.getElementById('cf-submit');
+  if (!form) return;
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if (form._honey && form._honey.value) return;
+    btn.disabled = true;
+    status.textContent = 'Sending…';
+    var payload = {
+      _subject: 'FishCare AI Contact: ' + (form.topic ? form.topic.value : 'General'),
+      _template: 'table',
+      _captcha: 'false',
+      name: form.name.value.trim(),
+      email: form.email.value.trim(),
+      _replyto: form.email.value.trim(),
+      topic: form.topic ? form.topic.value : '',
+      message: form.message.value.trim()
+    };
+    fetch('https://formsubmit.co/ajax/dev@evetrend.com', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(payload)
+    }).then(function(r){ return r.json(); }).then(function(data){
+      if (String(data.success) !== 'true') throw new Error(data.message || 'failed');
+      form.reset();
+      status.textContent = 'Thank you! Your message has been sent. We typically reply within 2–3 business days.';
+    }).catch(function(){
+      status.innerHTML = 'Could not send via form. Please email <a style="color:#6FD3FF" href="mailto:dev@evetrend.com">dev@evetrend.com</a> directly.';
+    }).then(function(){ btn.disabled = false; });
+  });
+})();
+</script>
 
-<footer class="ft"><div class="con"><div class="ftg"><div class="ftbr"><a class="logo" href="/" aria-label="FishCare AI home"><img class="fishcare-footer-logo-img" src="/assets/fishcare-logo.svg" alt="FishCare AI" width="158" height="40" loading="lazy"></a><p>Practical aquarium care guides, fish encyclopedia, and free tools for freshwater and saltwater fishkeepers.</p></div><div class="ftcol"><h3>Explore</h3><a href="/guides/">All Guides</a><a href="/species">Encyclopedia</a><a href="/compatibility/">Compatibility Guides</a><a href="/fish-health/">Fish Health</a><a href="/aquarium-fish-diseases/clownfish/">Clownfish Health Problems</a><a href="/identify/">Fish Identification</a><a href="/calculators/">Tank Size Calculators</a></div><div class="ftcol"><h3>Aquarium Tools</h3><a href="/tools/aquarium-size-calculator/">Tank Size Calculator</a><a href="/tools/fish-tank-stocking-calculator/">Stocking Calculator</a><a href="/tools/fish-compatibility-checker/">Compatibility Checker</a><a href="/tools/water-parameter-checker/">Water Parameter Checker</a><a href="/tools/betta-fish-water-parameters/">Betta Water Parameters</a><a href="/tools/fish-feeding-calculator/">Feeding Calculator</a><a href="/tools/aquarium-substrate-calculator/">Substrate Calculator</a><a href="/tools/aquarium-equipment-calculator/">Equipment Calculator</a><a href="/tools/aquarium-planner/">Aquarium Planner</a></div><div class="ftcol"><h3>Koi &amp; Pond Tools</h3><a href="/tools/koi-pond-calculator/">Koi Pond Calculator</a><a href="/tools/koi-pond-stocking-calculator/">Pond Stocking Calculator</a><a href="/tools/koi-feeding-calculator/">Koi Feeding Calculator</a><a href="/tools/koi-pond-liner-calculator/">Pond Liner Calculator</a><a href="/tools/koi-pond-pump-calculator/">Pond Pump Calculator</a><a href="/tools/koi-pond-salt-calculator/">Pond Salt Calculator</a></div><div class="ftcol"><h3>Company</h3><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms</a><a href="/editorial-policy/">Editorial Policy</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/resources/">Resources</a><a href="/add-your-site/">Add Your Site</a><a href="https://buymeacoffee.com/vikiyananw6">☕ Buy me a coffee</a></div></div><div class="ftb">© 2026 EverTrend LLC. FishCare AI is a product of EverTrend LLC. All rights reserved.</div><nav class="legal-links" aria-label="Legal and company information"><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/editorial-policy/">Editorial Policy</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/privacy/">Privacy</a><a href="/image-credits/">Image Credits</a><a href="/add-your-site/">Add Your Site</a></nav></div></footer>
+<footer class="ft"><div class="con"><div class="ftg"><div class="ftbr"><a class="logo" href="/" aria-label="FishCare AI home"><img class="fishcare-footer-logo-img" src="/assets/fishcare-logo.svg" alt="FishCare AI" width="158" height="40" loading="lazy"></a><p>Practical aquarium care guides, fish encyclopedia, and free tools for freshwater and saltwater fishkeepers.</p></div><div class="ftcol"><h3>Explore</h3><a href="/guides/">All Guides</a><a href="/species">Encyclopedia</a><a href="/compatibility/">Compatibility Guides</a><a href="/fish-health/">Fish Health</a><a href="/aquarium-fish-diseases/clownfish/">Clownfish Health Problems</a><a href="/identify/">Fish Identification</a><a href="/calculators/">Tank Size Calculators</a></div><div class="ftcol"><h3>Aquarium Tools</h3><a href="/tools/aquarium-size-calculator/">Tank Size Calculator</a><a href="/tools/fish-tank-stocking-calculator/">Stocking Calculator</a><a href="/tools/fish-compatibility-checker/">Compatibility Checker</a><a href="/tools/water-parameter-checker/">Water Parameter Checker</a><a href="/tools/betta-fish-water-parameters/">Betta Water Parameters</a><a href="/tools/fish-feeding-calculator/">Feeding Calculator</a><a href="/tools/aquarium-substrate-calculator/">Substrate Calculator</a><a href="/tools/aquarium-equipment-calculator/">Equipment Calculator</a><a href="/tools/aquarium-planner/">Aquarium Planner</a></div><div class="ftcol"><h3>Koi &amp; Pond Tools</h3><a href="/tools/koi-pond-calculator/">Koi Pond Calculator</a><a href="/tools/koi-pond-stocking-calculator/">Pond Stocking Calculator</a><a href="/tools/koi-feeding-calculator/">Koi Feeding Calculator</a><a href="/tools/koi-pond-liner-calculator/">Pond Liner Calculator</a><a href="/tools/koi-pond-pump-calculator/">Pond Pump Calculator</a><a href="/tools/koi-pond-salt-calculator/">Pond Salt Calculator</a></div><div class="ftcol"><h3>Company</h3><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms</a><a href="/editorial-policy/">Editorial Policy</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/resources/">Resources</a><a href="https://buymeacoffee.com/vikiyananw6">☕ Buy me a coffee</a></div></div><div class="ftb">© 2026 EverTrend LLC. FishCare AI is a product of EverTrend LLC. All rights reserved.</div><nav class="legal-links" aria-label="Legal and company information"><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/editorial-policy/">Editorial Policy</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/privacy/">Privacy</a><a href="/image-credits/">Image Credits</a></nav></div></footer>
 </body>
 </html>

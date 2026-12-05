@@ -54,8 +54,6 @@
     { label: 'Editorial Policy', href: '/editorial-policy/' },
     { label: 'Affiliate Disclosure', href: '/affiliate-disclosure/' },
     { label: 'Resources',     href: '/resources/' },
-    { label: 'Add Your Site', href: '/add-your-site/' },
-    { label: '☕ Buy me a coffee', href: 'https://buymeacoffee.com/vikiyananw6' },
   ];
 
   var COFFEE_URL     = 'https://buymeacoffee.com/vikiyananw6';
@@ -144,11 +142,11 @@
 
   function enableAds() {
     if (document.documentElement.dataset.adsenseContent !== 'true') return;
-    if (document.documentElement.dataset.adsenseApproved !== 'true') return;
     // Content gate: never serve ads on a thin page, whatever the account says.
     var main = document.querySelector('main') || document.body;
     var bodyWords = (main.textContent || '').trim().split(/\s+/).filter(Boolean).length;
     if (bodyWords < 650) return;
+    if (document.querySelector('script[src*="pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"]')) return;
     loadScript(
       'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + ADSENSE_CLIENT,
       'fishcare-adsense', { crossorigin: 'anonymous' }
@@ -388,8 +386,7 @@
         '<nav class="legal-links" aria-label="Legal and company information">' +
           '<a href="/about/">About</a><a href="/contact/">Contact</a>' +
           '<a href="/editorial-policy/">Editorial Policy</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/privacy/">Privacy</a>' +
-          '<a href="/image-credits/">Image Credits</a>' +
-          '<a href="/add-your-site/">Add Your Site</a>' +
+          '<a href="/terms/">Terms</a><a href="/image-credits/">Image Credits</a>' +
         '</nav>' +
       '</div>';
 
@@ -409,8 +406,7 @@
       nav.innerHTML =
         '<a href="/about/">About</a><a href="/contact/">Contact</a>' +
         '<a href="/editorial-policy/">Editorial Policy</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/privacy/">Privacy</a>' +
-        '<a href="/image-credits/">Image Credits</a>' +
-        '<a href="/add-your-site/">Add Your Site</a>';
+        '<a href="/terms/">Terms</a><a href="/image-credits/">Image Credits</a>';
       footer.appendChild(nav);
     });
   }
@@ -622,7 +618,7 @@
     var path = window.location.pathname;
     // /app/ is the download page. Koi and pond pages are included: both live app
     // versions have a Pond tank type.
-    if (/^\/(?:app\/|admin\/|delete-account\/|__forms\.html$|yandex_[^/]+\.html$)/.test(path)) return;
+    if (/^\/(?:app\/|admin\/|delete-account\/|tools\/|calculators\/|__forms\.html$|yandex_[^/]+\.html$)/.test(path)) return;
     if (document.getElementById('fishcare-app-bar') || appBannerSnoozed()) return;
 
     var platform = appPlatform();
@@ -734,8 +730,8 @@
       '#fishcare-feedback .ffab-actions button:disabled{opacity:.6;cursor:default}' +
       '#fishcare-feedback .ffab-status{min-height:1em;margin:0 0 8px;font-size:.82rem;color:#7debff}' +
       '#fishcare-feedback .ffab-hp{position:absolute;left:-9999px}' +
-      '@media(max-width:620px){#fishcare-fab{right:14px;bottom:18px}#fishcare-fab .ffab-btn{width:46px;height:46px}' +
-      '#fishcare-fab .ffab-coffee{font-size:21px}#fishcare-feedback.ffab-panel{right:16px;bottom:130px}}';
+      '@media(max-width:620px){#fishcare-fab{right:10px;bottom:14px;gap:8px}#fishcare-fab .ffab-coffee{display:none}#fishcare-fab .ffab-btn{width:40px;height:40px;opacity:.88}' +
+      '#fishcare-feedback.ffab-panel{right:12px;bottom:70px}}';
     document.head.appendChild(css);
 
     var wrap = document.createElement('div');

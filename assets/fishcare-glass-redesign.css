@@ -1119,3 +1119,13 @@ body.tools-dark-page [style*="background:#fff"]{
 .hub .pair b[style*="#F39C12"]{color:#FFC94D!important}
 .hub .pair b[style*="#27AE60"]{color:#4ADE80!important}
 @media(max-width:620px){.hub .pair b{display:block;margin-top:4px}}
+
+/* Keep dark text legible inside light-background inline callout boxes (e.g. guide-to-wiki banners) */
+[style*="background:#F0FFF8"],
+[style*="background:#F0FFF8"] span,
+[style*="background:#F0FFF8"] strong,
+[style*="background:#f0fff8"],
+[style*="background:#f0fff8"] span,
+[style*="background:#f0fff8"] strong{
+  color:#1A2B3C!important;
+}

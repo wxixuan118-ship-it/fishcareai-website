@@ -64,7 +64,8 @@ def esc(text: str) -> str:
 
 
 def plain(text: str) -> str:
-    return re.sub(r"\s+", " ", re.sub(r"\[\d+\]|<[^>]+>", "", text)).strip()
+    cleaned = re.sub(r"\s+", " ", re.sub(r"\[\d+\]|<[^>]+>", "", text)).strip()
+    return re.sub(r"\s+([.,;:!?])", r"\1", cleaned)
 
 
 def ld(obj: dict) -> str:
@@ -160,8 +161,10 @@ def render_page(c: dict, shell: str) -> str:
     page = f"/species/{slug}"
     url = SITE + page
     head_common = re.search(r'(<link rel="stylesheet" href="/assets/fish-health-static\.css[^>]*>)', shell).group(1)
-    tail_script = re.search(r'(<script defer src="/assets/site-compliance\.js[^"]*"></script>)', shell).group(1)
+    tail_script = re.search(r'(<script defer src="/assets/site-compliance\.js[^"]*"></script>(?:<script defer src="/assets/app-cta\.js[^"]*"></script>)?)', shell).group(1)
     nav = shell[shell.index("<body>"):shell.index("<main>")]
+    nav = nav.replace('href="https://www.fishcareai.com/species/" class="nl"', 'href="/species" class="nl act" aria-current="page"')
+    nav = nav.replace('href="/fish-health/" class="nl act" aria-current="page"', 'href="/fish-health/" class="nl"')
     # Footer column titles are <h5> in the shell; as <h4> they follow the sidebar's <h3> without skipping a level.
     footer = re.sub(r"<(/?)h5>", r"<\1h4>", shell[shell.index("</main>"):])
     photo = c["photo"]
