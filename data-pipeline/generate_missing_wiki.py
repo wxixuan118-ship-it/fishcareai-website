@@ -1086,7 +1086,7 @@ def build_page(sp: dict) -> str:
 <style>{CSS}</style>
 <link rel="stylesheet" href="/assets/fishcare-glass-redesign.css?v=20260801-global-nav"/>
 <meta name="google-adsense-account" content="ca-pub-6697313643773879">
-<script defer src="/assets/site-compliance.js?v=20261204"></script>
+<script defer src="/assets/site-compliance.js?v=20261205b"></script>
 </head>
 <body>
 <nav class="nb">

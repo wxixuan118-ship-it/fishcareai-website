@@ -498,7 +498,8 @@
   //   iPhone/iPad: App Store bar, except in iOS Safari on pages with the
   //                apple-itunes-app meta, where Safari shows its own banner.
   //   Android:     Google Play bar (PLAY_LIVE; set false to hide it again).
-  //   Desktop:     a small card with a QR code to /app/.
+  //   Desktop:     a small card with App Store and Google Play QR codes
+  //                (/assets/app-qr-*.svg, same files as app-cta.js).
   // Copy must match the live app (hard paywall): no "free" or rating claims.
   var APP_STORE_URL = 'https://apps.apple.com/app/fishcare-ai/id6793299571';
   var PLAY_URL = 'https://play.google.com/store/apps/details?id=com.fishcareai.app';
@@ -602,8 +603,10 @@
       'color:rgba(234,251,255,.55);font-size:20px;line-height:28px;cursor:pointer;align-self:flex-start}' +
       b + ' .fcab-close:hover{color:#fff}' +
       b + '.fcab-desktop{left:20px;right:auto;bottom:20px;width:300px;flex-wrap:wrap;padding:14px}' +
-      b + ' .fcab-qr{display:flex;gap:12px;align-items:center;width:100%;margin-top:4px}' +
-      b + ' .fcab-qr img{width:92px;height:92px;border-radius:8px;background:#fff;padding:4px;flex:0 0 auto}' +
+      b + ' .fcab-qr{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;width:100%;margin-top:4px}' +
+      b + ' .fcab-qrs{display:flex;gap:12px;width:100%}' +
+      b + ' .fcab-qrs figure{margin:0;text-align:center;font-size:.72rem;font-weight:600;color:#fff}' +
+      b + ' .fcab-qr img{display:block;width:92px;height:92px;margin:0 auto 4px;border-radius:8px;background:#fff;padding:4px;flex:0 0 auto}' +
       b + ' .fcab-qr p{margin:0;font-size:.78rem;color:rgba(234,251,255,.75)}' +
       b + ' .fcab-qr a{color:#7debff;font-weight:600}' +
       '@media (max-width:760px){' + b + '.fcab-desktop{display:none}}' +
@@ -651,7 +654,10 @@
         '<div class="fcab-text"><p class="fcab-name">' + name + ' for ' + stores + '</p>' +
         '<p class="fcab-sub">' + sub + '</p></div>' +
         '<button class="fcab-close" type="button" aria-label="Dismiss">&times;</button>' +
-        '<div class="fcab-qr"><img src="/assets/app-qr.svg" alt="QR code for the FishCare AI app page" width="92" height="92">' +
+        '<div class="fcab-qr"><div class="fcab-qrs">' +
+        '<figure><img src="/assets/app-qr-app-store.svg" alt="QR code to download FishCare AI on the App Store" width="92" height="92">App Store</figure>' +
+        (PLAY_LIVE ? '<figure><img src="/assets/app-qr-google-play.svg" alt="QR code to get FishCare AI on Google Play" width="92" height="92">Google Play</figure>' : '') +
+        '</div>' +
         '<p>Scan with your phone camera to get the app.<br><a class="fcab-link" href="/app/?utm_source=web&amp;utm_medium=floating-card&amp;src=fc_' + PAGE.category + '">See the app</a></p></div>';
     } else {
       var href = platform === 'ios' ? appStoreLink() : playLink(placement);
