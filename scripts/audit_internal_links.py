@@ -247,7 +247,7 @@ def collect_pages(site_root: Path, identify_root: Path):
     return pages
 
 
-def audit(site_root: Path, identify_root: Path):
+def audit(site_root: Path, identify_root: Path, assume_identify: bool = False):
     pages = collect_pages(site_root, identify_root)
     exact, regexes = parse_nginx(site_root / "nginx.conf")
 
@@ -287,6 +287,10 @@ def audit(site_root: Path, identify_root: Path):
             elif tpage is not None:
                 kind, detail = "ok", tpage["url"]
             elif APP_ROUTE_RE.match(target):
+                kind, detail = "ok", target
+            elif assume_identify and target.startswith("/identify/"):
+                # CI checks out the website repo only; the fish-ID pages live
+                # in a separate repo, so treat their paths as valid there.
                 kind, detail = "ok", target
             else:
                 kind, detail = "404", target
@@ -331,11 +335,15 @@ def main(argv=None):
     parser.add_argument("--identify-root",
                         default=str(site_root.parent / "fish-identification-project" / "public"))
     parser.add_argument("--out-dir", default=str(site_root / "reports" / "internal-link-audit"))
+    parser.add_argument("--strict", action="store_true",
+                        help="exit 1 when noindex/redirect/404 links are found")
+    parser.add_argument("--assume-identify", action="store_true",
+                        help="treat /identify/* as valid when that repo is not checked out")
     args = parser.parse_args(argv)
 
     out = Path(args.out_dir)
     out.mkdir(parents=True, exist_ok=True)
-    result = audit(Path(args.site_root), Path(args.identify_root))
+    result = audit(Path(args.site_root), Path(args.identify_root), args.assume_identify)
     rows = result["rows"]
 
     counts = {
@@ -358,6 +366,8 @@ def main(argv=None):
 
     print(json.dumps(counts, indent=2))
     print("out:", out)
+    if args.strict and (counts["noindex_links"] or counts["redirect_links"] or counts["broken_links"]):
+        return 1
     return 0
 
 
