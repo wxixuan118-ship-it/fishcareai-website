@@ -7,13 +7,181 @@
   <atom:link href="https://www.fishcareai.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>New aquarium fish care guides, species care sheets and fish health troubleshooting from FishCare AI.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 28 Sep 2026 10:17:16 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 01:35:40 GMT</lastBuildDate>
   <ttl>1440</ttl>
   <image>
     <url>https://www.fishcareai.com/assets/pwa/icon-192.png</url>
     <title>FishCare AI — Aquarium Care Guides</title>
     <link>https://www.fishcareai.com/</link>
   </image>
+  <item>
+    <title>Pond Filter Guide: Types, Sizing &amp; Setup for Garden Ponds</title>
+    <link>https://www.fishcareai.com/guides/pond-filter/</link>
+    <guid isPermaLink="true">https://www.fishcareai.com/guides/pond-filter/</guid>
+    <pubDate>Sun, 06 Dec 2026 01:35:40 GMT</pubDate>
+    <description>How to choose a pond filter for a garden or goldfish pond: pressurised vs box vs bead filters, sizing by litres and fish load, pump flow, UV for green water and summer care.</description>
+    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/goldfish-wikimedia-real.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>How to Lower Ammonia in an Aquarium: Fast Steps &amp; Safe Levels</title>
+    <link>https://www.fishcareai.com/guides/how-to-lower-ammonia-in-aquarium/</link>
+    <guid isPermaLink="true">https://www.fishcareai.com/guides/how-to-lower-ammonia-in-aquarium/</guid>
+    <pubDate>Sun, 06 Dec 2026 01:35:40 GMT</pubDate>
+    <description>How to lower ammonia in a fish tank: what to do in the first hour, safe ppm levels, why pH and temperature change how toxic it is, and how to stop it coming back.</description>
+    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/neon-tetra-wikimedia-real.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Fish Tank Filter Guide: Types, Flow Rates &amp; How to Choose</title>
+    <link>https://www.fishcareai.com/guides/fish-tank-filter/</link>
+    <guid isPermaLink="true">https://www.fishcareai.com/guides/fish-tank-filter/</guid>
+    <pubDate>Sun, 06 Dec 2026 01:35:40 GMT</pubDate>
+    <description>How to choose a fish tank filter: hang-on-back, internal, sponge, canister and sump compared, how much flow you need in litres and gallons per hour, media order and cleaning.</description>
+    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/corydoras-wikimedia-real.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Aquarium Heater Guide: What Size, Which Type &amp; Fixes</title>
+    <link>https://www.fishcareai.com/guides/aquarium-heater/</link>
+    <guid isPermaLink="true">https://www.fishcareai.com/guides/aquarium-heater/</guid>
+    <pubDate>Sun, 06 Dec 2026 01:35:40 GMT</pubDate>
+    <description>How to choose an aquarium heater: watts by tank size and room temperature, glass vs titanium vs inline, where to put it, and how to tell when a heater is failing.</description>
+    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/discus-wikimedia-real.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Aquarium Chiller: What Size You Need &amp; When a Fan Will Do</title>
+    <link>https://www.fishcareai.com/guides/aquarium-chiller/</link>
+    <guid isPermaLink="true">https://www.fishcareai.com/guides/aquarium-chiller/</guid>
+    <pubDate>Sun, 06 Dec 2026 01:35:40 GMT</pubDate>
+    <description>Aquarium chiller guide for hot summers: how to size a chiller by litres and temperature drop, when fans are enough, setup, running costs and what to do in a heatwave.</description>
+    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/ocellaris-clownfish-wikimedia-real.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Koi Pond Filter: What Size You Need &amp; Which Type to Buy</title>
+    <link>https://www.fishcareai.com/guides/koi-pond-filter/</link>
+    <guid isPermaLink="true">https://www.fishcareai.com/guides/koi-pond-filter/</guid>
+    <pubDate>Sat, 05 Dec 2026 13:33:58 GMT</pubDate>
+    <description>Koi pond filter sizing: buy a filter rated for 2× your pond volume, turn the pond over once an hour and add about 10 W of UV per 1,000 gallons. Types compared.</description>
+    <media:content url="https://www.fishcareai.com/assets/freshwater-fish-care-hero-optimized.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>API Master Test Kit: How to Use It &amp; Read the Results</title>
+    <link>https://www.fishcareai.com/guides/api-master-test-kit/</link>
+    <guid isPermaLink="true">https://www.fishcareai.com/guides/api-master-test-kit/</guid>
+    <pubDate>Sat, 05 Dec 2026 13:33:58 GMT</pubDate>
+    <description>How to use the API Freshwater Master Test Kit: drops and wait times for pH, ammonia, nitrite and nitrate, what each colour means, and fixes for false readings.</description>
+    <media:content url="https://www.fishcareai.com/assets/freshwater-fish-care-hero-optimized.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Pop-Eye in Fish: Causes, Treatment and Recovery Time</title>
+    <link>https://www.fishcareai.com/guides/pop-eye-treatment/</link>
+    <guid isPermaLink="true">https://www.fishcareai.com/guides/pop-eye-treatment/</guid>
+    <pubDate>Fri, 04 Dec 2026 07:43:27 GMT</pubDate>
+    <description>Fish with bulging or popped out eyes? One eye usually means injury, both eyes mean water or infection. Day-by-day pop-eye treatment and recovery times.</description>
+    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/goldfish-wikimedia-real.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Cloudy Eye in Fish: Causes, Treatment and When It Clears</title>
+    <link>https://www.fishcareai.com/guides/cloudy-eye-treatment/</link>
+    <guid isPermaLink="true">https://www.fishcareai.com/guides/cloudy-eye-treatment/</guid>
+    <pubDate>Fri, 04 Dec 2026 07:43:27 GMT</pubDate>
+    <description>Fish with cloudy eyes? Usually the water, sometimes an injury or infection. How to tell cloudy eye from cataracts, a day-by-day treatment plan and when it clears.</description>
+    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/oscar-fish-wikimedia-real.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Black Spot Disease in Fish: Causes and When to Treat</title>
+    <link>https://www.fishcareai.com/guides/black-spot-disease/</link>
+    <guid isPermaLink="true">https://www.fishcareai.com/guides/black-spot-disease/</guid>
+    <pubDate>Fri, 04 Dec 2026 07:43:27 GMT</pubDate>
+    <description>Black spots on fish can be a harmless fluke larva, healing ammonia burns, natural color change or marine black ich. How to tell them apart and when to treat.</description>
+    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/goldfish-wikimedia-real.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>New Tank Syndrome: Symptoms, Safe Levels and Day-by-Day Fix</title>
+    <link>https://www.fishcareai.com/guides/new-tank-syndrome/</link>
+    <guid isPermaLink="true">https://www.fishcareai.com/guides/new-tank-syndrome/</guid>
+    <pubDate>Sat, 21 Nov 2026 10:47:50 GMT</pubDate>
+    <description>New tank syndrome is ammonia and nitrite poisoning in an uncycled tank. What to do today, dangerous ppm levels, how much water to change and how long it lasts.</description>
+    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/guppy-wikimedia-real.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>How to Lower Nitrates in an Aquarium: Steps, Levels &amp; Timeline</title>
+    <link>https://www.fishcareai.com/guides/how-to-lower-nitrates-in-aquarium/</link>
+    <guid isPermaLink="true">https://www.fishcareai.com/guides/how-to-lower-nitrates-in-aquarium/</guid>
+    <pubDate>Sat, 21 Nov 2026 10:47:50 GMT</pubDate>
+    <description>How to lower nitrates in an aquarium: safe levels in ppm, how much water to change and how often, how fast it drops and when the problem counts as fixed.</description>
+    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/cardinal-tetra-wikimedia-real.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>How to Cycle a Fish Tank: Fishless Method, Doses and Timeline</title>
+    <link>https://www.fishcareai.com/guides/how-to-cycle-a-fish-tank/</link>
+    <guid isPermaLink="true">https://www.fishcareai.com/guides/how-to-cycle-a-fish-tank/</guid>
+    <pubDate>Sat, 21 Nov 2026 10:47:50 GMT</pubDate>
+    <description>How to cycle a fish tank without fish: dose ammonia to 2 ppm, test every 2–3 days, pass the 24-hour test. Week-by-week plan, dose calculator, stall fixes.</description>
+    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/zebra-danio-wikimedia-real.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Cloudy Aquarium Water: Causes by Color and How Long It Lasts</title>
+    <link>https://www.fishcareai.com/guides/cloudy-aquarium-water/</link>
+    <guid isPermaLink="true">https://www.fishcareai.com/guides/cloudy-aquarium-water/</guid>
+    <pubDate>Sat, 21 Nov 2026 10:47:50 GMT</pubDate>
+    <description>Cloudy aquarium water by color: grey dust, white bacterial bloom, green algae or brown tannins. How to fix each, how long it takes to clear, when it is urgent.</description>
+    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/neon-tetra-wikimedia-real.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>How to Choose an Aquarium: Size, Glass vs Acrylic &amp; Shape</title>
+    <link>https://www.fishcareai.com/guides/how-to-choose-an-aquarium/</link>
+    <guid isPermaLink="true">https://www.fishcareai.com/guides/how-to-choose-an-aquarium/</guid>
+    <pubDate>Thu, 19 Nov 2026 02:46:40 GMT</pubDate>
+    <description>How to choose an aquarium: tank sizes with dimensions and filled weight, glass vs acrylic, low-iron glass, tank shapes, stands, kits and used tanks.</description>
+    <media:content url="https://www.fishcareai.com/assets/guides/setup/aquarium-setup-living-room.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Ich Treatment: Day-by-Day Schedule for Freshwater White Spot</title>
+    <link>https://www.fishcareai.com/guides/ich-treatment/</link>
+    <guid isPermaLink="true">https://www.fishcareai.com/guides/ich-treatment/</guid>
+    <pubDate>Tue, 17 Nov 2026 02:44:00 GMT</pubDate>
+    <description>Freshwater ich treatment day by day: what to use, how often to dose, when to change water, when to recheck and when it is safe to stop, based on UF/IFAS guidance.</description>
+    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/clown-loach-wikimedia-real.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Fin Rot Treatment: Day-by-Day Plan and When to Use Antibiotics</title>
+    <link>https://www.fishcareai.com/guides/fin-rot-treatment/</link>
+    <guid isPermaLink="true">https://www.fishcareai.com/guides/fin-rot-treatment/</guid>
+    <pubDate>Tue, 17 Nov 2026 02:44:00 GMT</pubDate>
+    <description>Fin rot treatment day by day: clean water first, when to recheck, when antibiotics are needed, how long fins take to grow back and when to stop treating.</description>
+    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/betta-fish-wikimedia-real.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Saltwater Ich Treatment: Copper, Hyposalinity, Tank Transfer</title>
+    <link>https://www.fishcareai.com/guides/saltwater-ich-treatment/</link>
+    <guid isPermaLink="true">https://www.fishcareai.com/guides/saltwater-ich-treatment/</guid>
+    <pubDate>Sat, 07 Nov 2026 05:28:08 GMT</pubDate>
+    <description>Saltwater ich treatment compared: copper, hyposalinity, tank transfer and chloroquine, with doses from UF/IFAS, and why a reef needs a fallow period.</description>
+    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/blue-tang-wikimedia-real.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Saltwater Fish Quarantine: Tank Setup and 4-6 Week Plan</title>
+    <link>https://www.fishcareai.com/guides/saltwater-fish-quarantine/</link>
+    <guid isPermaLink="true">https://www.fishcareai.com/guides/saltwater-fish-quarantine/</guid>
+    <pubDate>Sat, 07 Nov 2026 05:28:08 GMT</pubDate>
+    <description>Saltwater fish quarantine explained: how long to quarantine, the bare-bottom tank setup, what to watch each week and when a new fish is safe to add.</description>
+    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/yellow-tang-wikimedia-real.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Reef Tank Salinity: Ideal Level, SG to PPT Chart</title>
+    <link>https://www.fishcareai.com/guides/reef-tank-salinity/</link>
+    <guid isPermaLink="true">https://www.fishcareai.com/guides/reef-tank-salinity/</guid>
+    <pubDate>Sat, 07 Nov 2026 05:28:08 GMT</pubDate>
+    <description>Reef tank salinity explained: why 35 ppt is SG 1.0264 and not 1.025, a conversion chart and calculator, how to calibrate, and how to raise or lower salinity.</description>
+    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/ocellaris-clownfish-wikimedia-real.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Betta Fish Hiding? Usually Rest, Cold Water or a Bare Tank</title>
+    <link>https://www.fishcareai.com/fish-health/betta-fish-hiding</link>
+    <guid isPermaLink="true">https://www.fishcareai.com/fish-health/betta-fish-hiding</guid>
+    <pubDate>Fri, 30 Oct 2026 04:49:52 GMT</pubDate>
+    <description>Betta fish hiding? Most are resting on plants, cold below 24 °C, or exposed in a bare tank with strong flow. How to tell rest from illness, and what to fix.</description>
+    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/betta-fish-wikimedia-real.jpg" medium="image"/>
+  </item>
   <item>
     <title>Oscar White Spots? Ich or Hole-in-the-Head — How to Tell</title>
     <link>https://www.fishcareai.com/fish-health/oscar-white-spots</link>
@@ -245,174 +413,6 @@
     <pubDate>Mon, 28 Sep 2026 10:12:44 GMT</pubDate>
     <description>A round-bellied bristlenose is usually overfed or a female full of eggs. How to sex it, check the belly and tell diet bloat from dropsy or parasites.</description>
     <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/bristlenose-pleco-wikimedia-real.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Weather Loach Jumping? Pressure Changes, Warm Water &amp; Lids</title>
-    <link>https://www.fishcareai.com/fish-health/weather-fish-jumping</link>
-    <guid isPermaLink="true">https://www.fishcareai.com/fish-health/weather-fish-jumping</guid>
-    <pubDate>Mon, 28 Sep 2026 10:10:23 GMT</pubDate>
-    <description>Weather loaches get restless and jump when air pressure changes, which is how they got their name. Why yours is jumping and how to stop it escaping.</description>
-    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/weather-fish-wikimedia-real.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Weather Loach Floating at the Top? Too Warm or Short of Air</title>
-    <link>https://www.fishcareai.com/fish-health/weather-fish-floating</link>
-    <guid isPermaLink="true">https://www.fishcareai.com/fish-health/weather-fish-floating</guid>
-    <pubDate>Mon, 28 Sep 2026 10:10:23 GMT</pubDate>
-    <description>Weather loaches gulp air, but one that hangs at the surface is usually too warm or short of oxygen. How to tell normal air breathing from real trouble.</description>
-    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/weather-fish-wikimedia-real.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Silver Arowana Not Eating? New-Tank Stress or Wrong Food</title>
-    <link>https://www.fishcareai.com/fish-health/silver-arowana-not-eating</link>
-    <guid isPermaLink="true">https://www.fishcareai.com/fish-health/silver-arowana-not-eating</guid>
-    <pubDate>Mon, 28 Sep 2026 10:10:23 GMT</pubDate>
-    <description>A new silver arowana often refuses food for days. How to tell settling-in stress and food refusal from cold water, poor water quality and illness.</description>
-    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/silver-arowana-wikimedia-real.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Silver Arowana Jumping? It's Hunting Instinct — Lid It Now</title>
-    <link>https://www.fishcareai.com/fish-health/silver-arowana-jumping</link>
-    <guid isPermaLink="true">https://www.fishcareai.com/fish-health/silver-arowana-jumping</guid>
-    <pubDate>Mon, 28 Sep 2026 10:10:23 GMT</pubDate>
-    <description>Silver arowana leap from the water to catch insects in the wild, so jumping in a tank is instinct. Why it happens, what triggers it and how to stop injuries.</description>
-    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/silver-arowana-wikimedia-real.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Oscar Fish Jumping? Startled by Lights, Feeding or Bad Water</title>
-    <link>https://www.fishcareai.com/fish-health/oscar-jumping</link>
-    <guid isPermaLink="true">https://www.fishcareai.com/fish-health/oscar-jumping</guid>
-    <pubDate>Mon, 28 Sep 2026 10:10:23 GMT</pubDate>
-    <description>Oscars jump when startled, often by lights switched on in a dark room, or when lunging for food. How to stop it and rescue an oscar on the floor.</description>
-    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/oscar-wikimedia-real.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Molly Jumping Out of Tank? Male Harassment or Low Oxygen</title>
-    <link>https://www.fishcareai.com/fish-health/molly-jumping</link>
-    <guid isPermaLink="true">https://www.fishcareai.com/fish-health/molly-jumping</guid>
-    <pubDate>Mon, 28 Sep 2026 10:10:23 GMT</pubDate>
-    <description>Female mollies flee relentless males; mollies gasping at the surface mean low oxygen. How to tell which, fix it today, and save a molly on the floor.</description>
-    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/molly-wikimedia-real.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Guppy Jumping Out of Tank? Natural Leaps or Harassed Females</title>
-    <link>https://www.fishcareai.com/fish-health/guppy-jumping</link>
-    <guid isPermaLink="true">https://www.fishcareai.com/fish-health/guppy-jumping</guid>
-    <pubDate>Mon, 28 Sep 2026 10:10:23 GMT</pubDate>
-    <description>Guppies are proven jumpers, and females chased by males try hard to get away. How to tell that from bad water, and what to do for a guppy found on the floor.</description>
-    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/guppy-wikimedia-real.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Goldfish Jumping Out of Tank? Low Oxygen or Ammonia</title>
-    <link>https://www.fishcareai.com/fish-health/goldfish-jumping</link>
-    <guid isPermaLink="true">https://www.fishcareai.com/fish-health/goldfish-jumping</guid>
-    <pubDate>Mon, 28 Sep 2026 10:10:23 GMT</pubDate>
-    <description>A goldfish that jumps is usually escaping stale water: low oxygen or ammonia in a small, crowded tank. How to test, fix it today and rescue a fish on the floor.</description>
-    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/goldfish-wikimedia-real.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Betta Fish Jumping? Open Tops, Strong Current or Bad Water</title>
-    <link>https://www.fishcareai.com/fish-health/betta-fish-jumping</link>
-    <guid isPermaLink="true">https://www.fishcareai.com/fish-health/betta-fish-jumping</guid>
-    <pubDate>Mon, 28 Sep 2026 10:10:23 GMT</pubDate>
-    <description>Bettas live at the surface and jump readily. Why yours leaps — open tank, strong filter, cold or dirty water — and how to rescue a betta found on the floor.</description>
-    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/betta-fish-wikimedia-real.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Betta Floating at the Top? Resting, Bloated or Sick</title>
-    <link>https://www.fishcareai.com/fish-health/betta-fish-floating</link>
-    <guid isPermaLink="true">https://www.fishcareai.com/fish-health/betta-fish-floating</guid>
-    <pubDate>Mon, 28 Sep 2026 10:10:23 GMT</pubDate>
-    <description>A betta at the surface is often just resting or breathing air. How to tell normal rest from overfeeding, swim bladder trouble and a fish that is dying.</description>
-    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/betta-fish-wikimedia-real.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Guppy Bloated? Pregnant, Overfed or Dropsy — How to Tell</title>
-    <link>https://www.fishcareai.com/fish-health/guppy-bloated</link>
-    <guid isPermaLink="true">https://www.fishcareai.com/fish-health/guppy-bloated</guid>
-    <pubDate>Mon, 28 Sep 2026 09:47:01 GMT</pubDate>
-    <description>A bloated female guppy is usually pregnant. How to check the gravid spot, and how to tell overfeeding, Camallanus worms and dropsy apart.</description>
-    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/guppy-wikimedia-real.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>How to Get Rid of Algae in Fish Tank: 7 Steps That Work</title>
-    <link>https://www.fishcareai.com/guides/how-to-get-rid-of-algae-in-fish-tank/</link>
-    <guid isPermaLink="true">https://www.fishcareai.com/guides/how-to-get-rid-of-algae-in-fish-tank/</guid>
-    <pubDate>Sat, 19 Sep 2026 07:05:16 GMT</pubDate>
-    <description>How to get rid of algae in fish tank glass, gravel and plants in 7 steps: light, nutrients, water changes, scrubbing, flow, algae eaters and safe drops.</description>
-    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/algae-eater-fish-wikimedia-real.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Filtration Canister Guide: Choosing a Tank Canister Filter</title>
-    <link>https://www.fishcareai.com/guides/canister-filter/</link>
-    <guid isPermaLink="true">https://www.fishcareai.com/guides/canister-filter/</guid>
-    <pubDate>Sat, 19 Sep 2026 07:05:16 GMT</pubDate>
-    <description>Filtration canister guide: how a tank canister filter works, the flow rate per gallon, what media to load, how often to clean it and what public aquariums use.</description>
-    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/algae-eater-fish-wikimedia-real.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Black Beard Algae: How to Identify and Kill BBA</title>
-    <link>https://www.fishcareai.com/guides/black-beard-algae/</link>
-    <guid isPermaLink="true">https://www.fishcareai.com/guides/black-beard-algae/</guid>
-    <pubDate>Sat, 19 Sep 2026 07:05:16 GMT</pubDate>
-    <description>Black beard algae identified and treated: what causes BBA, how to kill it with hydrogen peroxide and siamese algae eaters, and how it differs from brown algae.</description>
-    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/algae-eater-fish-wikimedia-real.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Siamese Algae Eaters: True SAE vs Chinese Algae Eater</title>
-    <link>https://www.fishcareai.com/guides/algae-eater-fish/siamese-algae-eaters/</link>
-    <guid isPermaLink="true">https://www.fishcareai.com/guides/algae-eater-fish/siamese-algae-eaters/</guid>
-    <pubDate>Sat, 19 Sep 2026 07:05:16 GMT</pubDate>
-    <description>Siamese algae eaters explained: how to tell a true SAE from the flying fox and chinese algae eater fish, what they eat, tank size and why they stop grazing.</description>
-    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/algae-eater-fish-wikimedia-real.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Algae Eater Fish: Best Algae Eaters for Freshwater Tanks</title>
-    <link>https://www.fishcareai.com/guides/algae-eater-fish/</link>
-    <guid isPermaLink="true">https://www.fishcareai.com/guides/algae-eater-fish/</guid>
-    <pubDate>Sat, 19 Sep 2026 07:05:16 GMT</pubDate>
-    <description>Algae eater fish compared by tank size and algae type: otocinclus, siamese algae eater, bristlenose pleco, nerite snail and amano shrimp, plus the two to avoid.</description>
-    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/algae-eater-fish-wikimedia-real.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Grouper Fish Water Parameters: Temperature, Salinity, pH</title>
-    <link>https://www.fishcareai.com/guides/grouper-fish-care/water-parameters/</link>
-    <guid isPermaLink="true">https://www.fishcareai.com/guides/grouper-fish-care/water-parameters/</guid>
-    <pubDate>Thu, 17 Sep 2026 14:43:15 GMT</pubDate>
-    <description>Grouper fish water parameters: 74–80°F, salinity 1.023–1.026, pH 8.1–8.4, nitrate under 30 ppm, and the skimmer and water changes a predator's bioload demands.</description>
-    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/grouper-fish-wikimedia-real.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Types of Grouper Fish for the Aquarium: 12 Species Compared</title>
-    <link>https://www.fishcareai.com/guides/grouper-fish-care/types/</link>
-    <guid isPermaLink="true">https://www.fishcareai.com/guides/grouper-fish-care/types/</guid>
-    <pubDate>Thu, 17 Sep 2026 14:43:15 GMT</pubDate>
-    <description>Types of grouper fish for the aquarium: miniatus, panther, leopard, bluespotted, lyretail and blue-line hind compared by adult size, minimum tank, temperament.</description>
-    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/grouper-fish-wikimedia-real.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Grouper Fish Tank Size: Minimum Gallons by Species</title>
-    <link>https://www.fishcareai.com/guides/grouper-fish-care/tank-size/</link>
-    <guid isPermaLink="true">https://www.fishcareai.com/guides/grouper-fish-care/tank-size/</guid>
-    <pubDate>Thu, 17 Sep 2026 14:43:15 GMT</pubDate>
-    <description>Grouper fish tank size by species: 75–100 gallons for dwarf hinds, 100–125 for miniatus, 180 for panther groupers, 180–300 for bluespotted and lyretail.</description>
-    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/grouper-fish-wikimedia-real.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Grouper Fish Tank Mates: What Can Live With a Grouper</title>
-    <link>https://www.fishcareai.com/guides/grouper-fish-care/tank-mates/</link>
-    <guid isPermaLink="true">https://www.fishcareai.com/guides/grouper-fish-care/tank-mates/</guid>
-    <pubDate>Thu, 17 Sep 2026 14:43:15 GMT</pubDate>
-    <description>Grouper fish tank mates: the lionfish, tangs, angels, triggers and eels that work, the clownfish, gobies and shrimp that get eaten, and reef safety.</description>
-    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/grouper-fish-wikimedia-real.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Grouper Fish Size and Lifespan: How Big and How Fast</title>
-    <link>https://www.fishcareai.com/guides/grouper-fish-care/size-lifespan/</link>
-    <guid isPermaLink="true">https://www.fishcareai.com/guides/grouper-fish-care/size-lifespan/</guid>
-    <pubDate>Thu, 17 Sep 2026 14:43:15 GMT</pubDate>
-    <description>Grouper fish size in the aquarium by species (8 inches for dwarf hinds to 30 for lyretail), growth of 6–10 inches in year one, and a lifespan of 10–20 years.</description>
-    <media:content url="https://www.fishcareai.com/assets/encyclopedia/real/grouper-fish-wikimedia-real.jpg" medium="image"/>
   </item>
 </channel>
 </rss>
