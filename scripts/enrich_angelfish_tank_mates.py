@@ -66,7 +66,10 @@ FAQ = [
 def build():
     t = PAGE.read_text()
     a = t.index("<h1>Best Angelfish Tank Mates</h1>") + len("<h1>Best Angelfish Tank Mates</h1>")
-    b = t.index("<!--sharecite:start-->")
+    # The share strip (scripts/share-cite.mjs) sits right after the H1; keep it.
+    if t[a:].lstrip().startswith("<!--sharecite:start-->"):
+        a = t.index("<!--sharecite:end-->", a) + len("<!--sharecite:end-->")
+    b = t.index("</main>", a)
     keep_fig = re.search(r"<figure>.*?</figure>", t[a:b], re.S).group(0)
 
     rows = "".join(

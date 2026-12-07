@@ -92,3 +92,49 @@
   .sharecite.sharecite a.sc-btn,
   .sharecite.sharecite button.sc-btn{padding:8px 13px;font-size:.8rem}
 }
+
+/* One-line strip under a guide's H1 (scripts/share-cite.mjs → shareStripHtml).
+ * Unlike the card above, it takes its colour from wherever it lands — white on
+ * photo heroes, navy on light headers — so every colour here is currentColor.
+ * .sharecite x3 outranks the card rules (x2) and the global button override. */
+.sharecite.sharecite.sharecite--strip{
+  display:flex;flex-wrap:wrap;align-items:center;gap:6px;
+  margin:10px 0 14px;padding:0;border:0;border-radius:0;
+  background:transparent!important;box-shadow:none;
+  font-size:12px;line-height:1;color:inherit;
+}
+.sharecite.sharecite.sharecite--strip .sc-caption{
+  font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
+  opacity:.75;margin-right:2px;
+}
+.sharecite.sharecite.sharecite--strip .sc-sep{
+  width:1px;height:14px;background:currentColor;opacity:.3;margin:0 3px;
+}
+.sharecite.sharecite.sharecite--strip a.sc-btn,
+.sharecite.sharecite.sharecite--strip button.sc-btn{
+  display:inline-flex;align-items:center;
+  padding:4px 10px!important;min-height:0;height:auto;width:auto;
+  font:inherit;font-size:12px;font-weight:600;line-height:1.2;
+  color:inherit!important;background:transparent!important;
+  border:1px solid color-mix(in srgb,currentColor 32%,transparent)!important;
+  border-radius:999px!important;box-shadow:none!important;
+  text-decoration:none;transform:none;cursor:pointer;
+}
+.sharecite.sharecite.sharecite--strip a.sc-btn:hover,
+.sharecite.sharecite.sharecite--strip button.sc-btn:hover{
+  color:inherit!important;
+  background:color-mix(in srgb,currentColor 12%,transparent)!important;
+  border-color:currentColor!important;transform:none;
+}
+.sharecite.sharecite.sharecite--strip a.sc-btn:focus-visible,
+.sharecite.sharecite.sharecite--strip button.sc-btn:focus-visible{
+  outline:2px solid currentColor;outline-offset:1px;
+}
+.sharecite.sharecite.sharecite--strip button.sc-btn.is-done{
+  background:#27AE60!important;border-color:#27AE60!important;color:#fff!important;
+}
+@media(max-width:600px){
+  .sharecite.sharecite.sharecite--strip{margin:8px 0 12px;gap:5px}
+  .sharecite.sharecite.sharecite--strip a.sc-btn,
+  .sharecite.sharecite.sharecite--strip button.sc-btn{padding:4px 9px!important;font-size:11.5px}
+}

@@ -1,6 +1,6 @@
 /**
  * Injects the "Share this page / Cite this page" module into the static guide
- * pages, just before </main>.
+ * pages, as a one-line strip directly under the H1.
  *
  * The module gives readers a one-click way to share the page and a ready-made
  * citation plus a copy-paste HTML link — the shape of thing that earns inbound
@@ -69,6 +69,35 @@ export function shareCiteHtml(title, url, noun = 'guide') {
 </section>`;
 }
 
+/**
+ * One-line strip placed directly under a guide's H1. Text colour is inherited
+ * from wherever it lands (white on photo heroes, navy on light headers). The
+ * citation and embed snippet stay in the static HTML, hidden, so the copy
+ * buttons and crawlers still get the full text.
+ */
+export function shareStripHtml(title, url, noun = 'guide') {
+  const t = h(title);
+  const u = h(url);
+  const eu = encodeURIComponent(url);
+  const et = encodeURIComponent(title);
+  const embed = h(`<a href="${url}">${title}</a>`);
+
+  return `<div class="sharecite sharecite--strip" role="group" aria-label="Share this ${noun}">
+  <span class="sc-caption">Share</span>
+  <a class="sc-btn" href="https://x.com/intent/post?url=${eu}&amp;text=${et}" target="_blank" rel="noopener nofollow">X</a>
+  <a class="sc-btn" href="https://www.facebook.com/sharer/sharer.php?u=${eu}" target="_blank" rel="noopener nofollow">Facebook</a>
+  <a class="sc-btn" href="https://www.reddit.com/submit?url=${eu}&amp;title=${et}" target="_blank" rel="noopener nofollow">Reddit</a>
+  <a class="sc-btn" href="https://pinterest.com/pin/create/button/?url=${eu}&amp;description=${et}" target="_blank" rel="noopener nofollow">Pinterest</a>
+  <span class="sc-sep" aria-hidden="true"></span>
+  <button type="button" class="sc-btn" data-sc-copy="#sc-url"><span data-sc-label>Copy link</span></button>
+  <button type="button" class="sc-btn" data-sc-copy="#sc-citation" title="Copy an MLA-style citation"><span data-sc-label>Cite</span></button>
+  <button type="button" class="sc-btn" data-sc-copy="#sc-embed" title="Copy an HTML link to this page"><span data-sc-label>Embed</span></button>
+  <div hidden id="sc-url">${u}</div>
+  <div hidden id="sc-citation">FishCare AI. &ldquo;${t}.&rdquo; <em>FishCare AI</em>, ${u}.<span data-sc-accessed></span></div>
+  <code hidden id="sc-embed">${embed}</code>
+</div>`;
+}
+
 function ensureAssets(html) {
   let out = html;
   if (!out.includes('/assets/share-cite.css')) {
@@ -123,11 +152,6 @@ for (const rel of files) {
     skipped++;
     continue;
   }
-  // Preserve intentionally custom share controls and their title-adjacent placement.
-  if (before.includes('data-sharecite-custom="true"')) {
-    skipped++;
-    continue;
-  }
   const { url, title } = pageMeta(before, rel);
   if (!title) {
     console.warn(`  ! ${rel} — no title/h1 found, skipped`);
@@ -135,10 +159,16 @@ for (const rel of files) {
     continue;
   }
 
-  const block = `${START}\n${shareCiteHtml(title, url, 'guide')}\n${END}`;
-  let after = before.includes(START)
-    ? before.replace(new RegExp(esc(START) + '[\\s\\S]*?' + esc(END)), block)
-    : before.replace('</main>', `${block}\n</main>`);
+  const block = `${START}\n${shareStripHtml(title, url, 'guide')}\n${END}`;
+  // Drop any existing block (old bottom card or a previous strip), then put the
+  // strip right after the first </h1>.
+  let after = before.replace(new RegExp('\\n?' + esc(START) + '[\\s\\S]*?' + esc(END)), '');
+  if (!/<\/h1>/i.test(after)) {
+    console.warn(`  ! ${rel} — no </h1>, skipped`);
+    skipped++;
+    continue;
+  }
+  after = after.replace(/<\/h1>/i, `</h1>\n${block}`);
   after = ensureAssets(after);
 
   if (after !== before) {
