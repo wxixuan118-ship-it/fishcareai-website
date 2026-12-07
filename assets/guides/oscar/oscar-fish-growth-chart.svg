@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="t d">
+<title id="t">Oscar fish growth chart: length by age</title>
+<desc id="d">Oscar fish grow about 1 inch a month in the first year, reaching 9 to 11 inches at 12 months and 11 to 14 inches at full size by 2 to 3 years.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#061b2c"/><stop offset="1" stop-color="#0c3d5c"/></linearGradient></defs>
+<rect width="1200" height="640" rx="24" fill="url(#bg)"/>
+<text x="48" y="62" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="30" font-weight="800" fill="#ffffff">Oscar fish growth chart: how big by age?</text>
+<text x="48" y="96" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="17" fill="#8aaec2">About 1 inch a month for the first year, then growth slows. Shaded band = typical range for a well-fed oscar in a large tank.</text>
+<line x1="110" y1="560.0" x2="1140" y2="560.0" stroke="#3e8cb4" stroke-opacity=".22" stroke-width="1"/>
+<text x="96" y="566.0" text-anchor="end" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="15" fill="#8aaec2">0 in</text>
+<line x1="110" y1="501.4" x2="1140" y2="501.4" stroke="#3e8cb4" stroke-opacity=".22" stroke-width="1"/>
+<text x="96" y="507.4" text-anchor="end" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="15" fill="#8aaec2">2 in</text>
+<line x1="110" y1="442.9" x2="1140" y2="442.9" stroke="#3e8cb4" stroke-opacity=".22" stroke-width="1"/>
+<text x="96" y="448.9" text-anchor="end" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="15" fill="#8aaec2">4 in</text>
+<line x1="110" y1="384.3" x2="1140" y2="384.3" stroke="#3e8cb4" stroke-opacity=".22" stroke-width="1"/>
+<text x="96" y="390.3" text-anchor="end" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="15" fill="#8aaec2">6 in</text>
+<line x1="110" y1="325.7" x2="1140" y2="325.7" stroke="#3e8cb4" stroke-opacity=".22" stroke-width="1"/>
+<text x="96" y="331.7" text-anchor="end" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="15" fill="#8aaec2">8 in</text>
+<line x1="110" y1="267.1" x2="1140" y2="267.1" stroke="#3e8cb4" stroke-opacity=".22" stroke-width="1"/>
+<text x="96" y="273.1" text-anchor="end" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="15" fill="#8aaec2">10 in</text>
+<line x1="110" y1="208.6" x2="1140" y2="208.6" stroke="#3e8cb4" stroke-opacity=".22" stroke-width="1"/>
+<text x="96" y="214.6" text-anchor="end" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="15" fill="#8aaec2">12 in</text>
+<line x1="110" y1="150.0" x2="1140" y2="150.0" stroke="#3e8cb4" stroke-opacity=".22" stroke-width="1"/>
+<text x="96" y="156.0" text-anchor="end" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="15" fill="#8aaec2">14 in</text>
+<text x="110.0" y="590" text-anchor="middle" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="15" fill="#8aaec2">Hatch</text>
+<text x="195.8" y="590" text-anchor="middle" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="15" fill="#8aaec2">3 mo</text>
+<text x="281.7" y="590" text-anchor="middle" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="15" fill="#8aaec2">6 mo</text>
+<text x="367.5" y="590" text-anchor="middle" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="15" fill="#8aaec2">9 mo</text>
+<text x="453.3" y="590" text-anchor="middle" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="15" fill="#8aaec2">12 mo</text>
+<text x="625.0" y="590" text-anchor="middle" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="15" fill="#8aaec2">18 mo</text>
+<text x="796.7" y="590" text-anchor="middle" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="15" fill="#8aaec2">2 yr</text>
+<text x="1140.0" y="590" text-anchor="middle" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="15" fill="#8aaec2">3 yr</text>
+<text x="625.0" y="618" text-anchor="middle" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="14" fill="#8aaec2">Age</text>
+<polygon points="110.0,551.2 138.6,530.7 195.8,457.5 281.7,355.0 367.5,296.4 453.3,237.9 625.0,208.6 796.7,179.3 1140.0,150.0 1140.0,237.9 796.7,237.9 625.0,267.1 453.3,296.4 367.5,355.0 281.7,413.6 195.8,486.8 138.6,538.0 110.0,551.2" fill="#2bd4c4" fill-opacity=".18" stroke="none"/>
+<polyline points="110.0,551.2 138.6,534.4 195.8,472.1 281.7,384.3 367.5,325.7 453.3,267.1 625.0,237.9 796.7,208.6 1140.0,193.9" fill="none" stroke="#2bd4c4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="138.6" cy="534.4" r="6" fill="#061b2c" stroke="#2bd4c4" stroke-width="3"/>
+<circle cx="195.8" cy="472.1" r="6" fill="#061b2c" stroke="#2bd4c4" stroke-width="3"/>
+<circle cx="281.7" cy="384.3" r="6" fill="#061b2c" stroke="#2bd4c4" stroke-width="3"/>
+<circle cx="367.5" cy="325.7" r="6" fill="#061b2c" stroke="#2bd4c4" stroke-width="3"/>
+<circle cx="453.3" cy="267.1" r="6" fill="#061b2c" stroke="#2bd4c4" stroke-width="3"/>
+<circle cx="625.0" cy="237.9" r="6" fill="#061b2c" stroke="#2bd4c4" stroke-width="3"/>
+<circle cx="796.7" cy="208.6" r="6" fill="#061b2c" stroke="#2bd4c4" stroke-width="3"/>
+<circle cx="1140.0" cy="193.9" r="6" fill="#061b2c" stroke="#2bd4c4" stroke-width="3"/>
+<line x1="195.8" y1="472.1" x2="235.8" y2="538.1" stroke="#f4a23e" stroke-width="1.5" stroke-opacity=".8"/>
+<text x="239.8" y="532.1" text-anchor="start" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="16" font-weight="700" fill="#f4a23e">3 months: 2.5–3.5 in</text>
+<text x="239.8" y="552.1" text-anchor="start" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="16" font-weight="400" fill="#dff0fa">Typical store size</text>
+<line x1="367.5" y1="325.7" x2="417.5" y2="401.7" stroke="#f4a23e" stroke-width="1.5" stroke-opacity=".8"/>
+<text x="421.5" y="395.7" text-anchor="start" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="16" font-weight="700" fill="#f4a23e">9 months: 7–9 in</text>
+<text x="421.5" y="415.7" text-anchor="start" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="16" font-weight="400" fill="#dff0fa">Move to the permanent tank</text>
+<line x1="453.3" y1="267.1" x2="483.3" y2="153.1" stroke="#f4a23e" stroke-width="1.5" stroke-opacity=".8"/>
+<text x="487.3" y="147.1" text-anchor="start" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="16" font-weight="700" fill="#f4a23e">12 months: 9–11 in</text>
+<text x="487.3" y="167.1" text-anchor="start" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="16" font-weight="400" fill="#dff0fa">Growth starts to slow</text>
+<line x1="1140.0" y1="193.9" x2="1130.0" y2="289.9" stroke="#f4a23e" stroke-width="1.5" stroke-opacity=".8"/>
+<text x="1126.0" y="283.9" text-anchor="end" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="16" font-weight="700" fill="#f4a23e">2–3 years: 11–14 in</text>
+<text x="1126.0" y="303.9" text-anchor="end" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="16" font-weight="400" fill="#dff0fa">Full adult size</text>
+</svg>
