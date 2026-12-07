@@ -11,6 +11,14 @@
   var TAG = 'fishcareai-20';
   var TANKS = [5, 10, 20, 29, 40, 55, 75, 90, 125, 150, 180];
   var KITS = [5, 10, 20, 29];
+  var CSS_VERSION = '20261208';
+  // Widely sold adjustable heaters and the wattages each comes in (searches, not tested picks).
+  var HEATERS = [
+    { name: 'Aqueon Pro', q: 'Aqueon Pro', w: [50, 100, 150, 200, 250, 300], why: 'Shatterproof, adjustable.' },
+    { name: 'Fluval M', q: 'Fluval M', w: [50, 100, 150, 200, 250], why: 'Slim glass, adjustable dial.' },
+    { name: 'Eheim J\u00e4ger', q: 'Eheim Jager', w: [25, 50, 75, 100, 150, 200, 250, 300], why: 'Glass, adjustable dial.' },
+    { name: 'Cobalt Neo-Therm', q: 'Cobalt Neo-Therm', w: [25, 50, 75, 100, 150, 200, 250, 300], why: 'Flat, shatterproof, adjustable.' }
+  ];
 
   function esc(s) {
     return String(s).replace(/[&<>"']/g, function (c) {
@@ -32,37 +40,26 @@
   }
 
   function css() {
-    if (document.getElementById('calc-shop-css')) return;
-    var st = document.createElement('style');
-    st.id = 'calc-shop-css';
-    st.textContent =
-      'body .calc-shop.calc-shop{margin:14px 0 0;padding:14px 16px;border-radius:12px;background:#fff!important;border:1px solid #D0E4F0;color:#1A2B3C!important;text-align:left}' +
-      'body .calc-shop.calc-shop .cs-h{margin:0 0 8px;font-weight:800;font-size:.95rem;color:#0F3D5E!important}' +
-      'body .calc-shop.calc-shop ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}' +
-      'body .calc-shop.calc-shop li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;padding:9px 11px;border:1px solid #E3EEF6;border-radius:9px;background:#F8FBFE!important}' +
-      'body .calc-shop.calc-shop li strong{display:block;color:#1A2B3C!important;font-size:.9rem}' +
-      'body .calc-shop.calc-shop li span{display:block;color:#5A7A94!important;font-size:.8rem;line-height:1.45}' +
-      'body .calc-shop.calc-shop.calc-shop.calc-shop li a{flex:none;background:#F5A623!important;color:#1A2B3C!important;font-weight:700;font-size:.82rem;padding:7px 12px;border-radius:8px;text-decoration:none}' +
-      'body .calc-shop.calc-shop.calc-shop.calc-shop li a:hover{background:#E8961A!important}' +
-      'body .calc-shop.calc-shop .cs-note{margin:9px 0 0;font-size:.74rem;color:#5A7A94!important;line-height:1.45}' +
-      'body .calc-shop.calc-shop.calc-shop.calc-shop .cs-note a{color:#1B5E8B!important}' +
-      'body .calc-shop.calc-shop .cs-note strong{color:#1A2B3C!important}';
-    document.head.appendChild(st);
+    if (document.querySelector('link[href*="/assets/shop-links.css"]')) return;
+    var l = document.createElement('link');
+    l.rel = 'stylesheet';
+    l.href = '/assets/shop-links.css?v=' + CSS_VERSION;
+    document.head.appendChild(l);
   }
 
   function box(el, page, heading, items) {
     if (!el || !items.length) return;
     css();
-    var html = '<aside class="calc-shop" data-placement="calc-' + page + '" aria-label="' + esc(heading) + '">' +
-      '<div class="cs-h">' + esc(heading) + '</div><ul>' +
+    var html = '<aside class="shop-links calc-shop" data-placement="calc-' + page + '" aria-label="' + esc(heading) + '">' +
+      '<p class="sl-heading">' + esc(heading) + '</p><ul>' +
       items.map(function (it, i) {
         return '<li><div><strong>' + esc(it.label) + '</strong><span>' + esc(it.why) + '</span></div>' +
           '<a href="' + esc(amz(it.q)) + '" target="_blank" rel="sponsored nofollow noopener" data-pick="' + esc(slug(it.id || it.q)) +
           '" data-pos="' + (i + 1) + '" aria-label="Search Amazon for ' + esc(it.label) + ' (paid link, opens in a new tab)">Search Amazon</a></li>';
       }).join('') +
-      '</ul><div class="cs-note"><strong>Paid links.</strong> As an Amazon Associate I earn from qualifying purchases. ' +
+      '</ul><p class="sl-note"><strong>Paid links.</strong> As an Amazon Associate I earn from qualifying purchases. ' +
       'These links open Amazon search results; we haven’t tested or checked the products listed there. ' +
-      '<a href="/affiliate-disclosure/">Affiliate disclosure</a></div></aside>';
+      '<a href="/affiliate-disclosure/">Affiliate disclosure</a></p></aside>';
     el.insertAdjacentHTML('beforeend', html);
     var aside = el.lastElementChild;
     if ('IntersectionObserver' in window && typeof window.gtag === 'function') {
@@ -135,6 +132,19 @@
         { label: (std ? std[0] + ' × ' + std[1] + ' ft ' : '') + mat + ' pond liners', q: mat + ' pond liner ' + size, id: 'liner-' + mat + '-' + size, why: 'Fish-safe ' + matLabel + ' at the nearest standard size. Check the listing says fish safe.' },
         { label: 'Pond liner underlayment', q: 'pond liner underlayment', why: 'Goes under the liner to stop stones and roots puncturing it.' }
       ]);
+    },
+    // Heater calculator: models sold at the per-heater size, plus a controller for big setups.
+    heater: function (el, sz, n) {
+      var items = [];
+      if (sz && sz <= 300) {
+        HEATERS.forEach(function (m) {
+          if (items.length < 3 && m.w.indexOf(sz) > -1) items.push({ label: m.name + ' ' + sz + ' W', q: m.q + ' ' + sz + 'W aquarium heater', id: m.q + '-' + sz, why: m.why });
+        });
+      } else {
+        items.push({ label: 'Titanium heaters', q: 'titanium aquarium heater with controller', id: 'titanium-large', why: 'Split the total across two or more; always run with a controller.' });
+      }
+      if (sz >= 200 || n > 1) items.push({ label: 'Inkbird ITC-306A controller', q: 'Inkbird ITC-306A aquarium temperature controller', id: 'inkbird-itc-306a', why: 'Cuts power if a heater sticks on.' });
+      box(el, 'aquarium-heater', sz ? 'Heaters sold at ' + (n > 1 ? n + ' \u00d7 ' : '') + sz + ' W' : 'Heaters for this tank', items);
     },
     pump: function (el, gph, tdh) {
       var g = Math.ceil(gph / 500) * 500;

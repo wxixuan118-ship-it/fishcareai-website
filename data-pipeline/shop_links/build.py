@@ -23,7 +23,7 @@ from urllib.parse import urlencode
 
 ROOT = Path(__file__).resolve().parents[2]
 TAG = 'fishcareai-20'
-VERSION = '20261130'
+VERSION = '20261208'
 
 # key: (label, Amazon search)
 CATEGORIES = {
@@ -168,9 +168,8 @@ PAGES = {
     'guides/guppy-fish-care': ('Shop for guppy food', '<section class="card" id="feeding">', [
         ('guppy-food', 'Look for a complete micro-pellet or flake for small tropical fish.'),
     ]),
-    'guides/betta-fish-care/temperature': ('Shop for a betta tank heater', '<h2 id="parameters">', [
-        ('heater', 'Look for an adjustable submersible heater. Match the watts to your tank: 25W for 5 gallons, 50W for 10 or 100W for 20.'),
-    ]),
+    # The heater-by-model table under #heater-buy already links heaters.
+    'guides/betta-fish-care/temperature': ('Shop for a betta tank heater', '<h2 id="parameters">', []),
     'guides/how-to-choose-an-aquarium': ('Shop for 20-gallon aquarium kits', '<h2 id="footprint">', [
         ('tank-kit', 'Choose the size for your fish first. 20 gallons is too small for many species. Then check the tank size, what\'s included, and whether the filter and light suit your fish.'),
     ]),

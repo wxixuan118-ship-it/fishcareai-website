@@ -1,23 +1,44 @@
 /*
- * Amazon category links. The HTML comes from data-pipeline/shop_links/build.py.
- * Colors match buying-box.css. They use !important, and :is(#sl, …) raises the
- * specificity, because the site theme forces its own text colors with !important.
+ * One style for every affiliate box: Amazon category boxes and partner boxes
+ * (data-pipeline/shop_links/build.py), calculator boxes (assets/calc-shop.js)
+ * and the model tables on the heater, betta and canister guides.
+ * A quiet card in the site's dark glass theme: rows, small outlined links,
+ * the disclosure as one line at the foot. The site theme forces text colors
+ * with !important, so these do too, and :is(#sl, …) raises the specificity.
  * No element has the id "sl".
  */
-:is(#sl,.shop-links){margin:24px 0;padding:16px;border:1px solid #2F6685!important;border-radius:12px;background:#08304A!important;color:#D5E8F3!important;text-align:left;font-size:.9rem;line-height:1.5;min-width:0}
-:is(#sl,.shop-links) p{margin:0 0 10px;color:#C3DCEA!important}
-:is(#sl,.shop-links) p.sl-heading{font-size:1rem;font-weight:700;color:#fff!important;margin-bottom:4px}
-:is(#sl,.shop-links) p.sl-note{font-size:.8rem}
-:is(#sl,.shop-links) .sl-note strong{color:#fff!important}
-:is(#sl,.shop-links) .sl-note a{color:#7FDCFF!important;text-decoration:underline}
-:is(#sl,.shop-links) ul{list-style:none;margin:0;padding:0}
-:is(#sl,.shop-links) li{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:0;padding:12px 0;border:0;border-top:1px solid #2F6685;background:none!important;color:#D5E8F3!important}
-:is(#sl,.shop-links) li:last-child{padding-bottom:0}
+:is(#sl,.shop-links){
+  --sl-line:rgba(127,220,255,.16);--sl-text:#EAF7FF;--sl-muted:rgba(214,236,248,.68);--sl-accent:#7FDCFF;
+  display:flex;flex-direction:column;margin:22px 0;padding:14px 16px 12px;border:1px solid var(--sl-line)!important;border-radius:14px;
+  background:rgba(255,255,255,.035)!important;color:var(--sl-text)!important;text-align:left;font-size:.9rem;line-height:1.45;min-width:0;box-shadow:none!important}
+:is(#sl,.shop-links) p{margin:0;color:var(--sl-muted)!important}
+:is(#sl,.shop-links) p.sl-heading{order:0;display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--sl-muted)!important}
+:is(#sl,.shop-links) p.sl-heading::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--sl-accent)}
+:is(#sl,.shop-links) ul{order:1;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;column-gap:22px}
+:is(#sl,.shop-links) ul:has(> li:nth-child(5)){grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+:is(#sl,.shop-links) li{display:flex;align-items:center;gap:12px;margin:0;padding:9px 0;border:0;border-top:1px solid var(--sl-line);background:none!important;color:var(--sl-text)!important;min-width:0}
 :is(#sl,.shop-links) li::before{content:none}
-:is(#sl,.shop-links) li>div{flex:1 1 200px;min-width:0}
-:is(#sl,.shop-links) li strong,:is(#sl,.shop-links) li span{display:block;color:#D5E8F3!important}
-:is(#sl,.shop-links) li strong{color:#fff!important}
-:is(#sl,.shop-links) li>a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:8px;background:#fff!important;color:#0F3D5E!important;font-weight:700;text-decoration:none}
-:is(#sl,.shop-links) li>a:hover{background:#D5E8F3!important}
-:is(#sl,.shop-links) a:focus-visible{outline:3px solid #F5A623;outline-offset:2px}
+:is(#sl,.shop-links) li>div{flex:1 1 auto;min-width:0}
+:is(#sl,.shop-links) li strong{display:block;font-size:.92rem;font-weight:650;color:var(--sl-text)!important}
+:is(#sl,.shop-links) li span{display:block;margin-top:1px;font-size:.8rem;color:var(--sl-muted)!important}
+:is(#sl,.shop-links) li>a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:34px;padding:0 12px;border:1px solid rgba(127,220,255,.45)!important;border-radius:999px;
+  background:transparent!important;color:var(--sl-accent)!important;font-size:.8rem;font-weight:650;white-space:nowrap;text-decoration:none!important;transition:background .15s,border-color .15s}
+:is(#sl,.shop-links) li>a:hover{background:rgba(127,220,255,.12)!important;border-color:var(--sl-accent)!important}
+:is(#sl,.shop-links) a:focus-visible{outline:2px solid var(--sl-accent);outline-offset:2px}
+:is(#sl,.shop-links) p.sl-note{order:2;margin-top:10px;padding-top:9px;border-top:1px solid var(--sl-line);font-size:.74rem;line-height:1.5;color:var(--sl-muted)!important}
+:is(#sl,.shop-links) .sl-note strong{color:var(--sl-text)!important;font-weight:650}
+:is(#sl,.shop-links) .sl-note a{color:var(--sl-accent)!important;text-decoration:underline}
+/* Model tables inside a box: same card, links as the same small outlined pills. */
+:is(#sl,.shop-links) .table-wrap{order:1;margin:0}
+:is(#sl,.shop-links) table.ptbl{margin:0;box-shadow:none!important}
+:is(#sl,.shop-links,.sl-table) table.ptbl a[data-category]{display:inline-flex;align-items:center;min-height:30px;margin:2px 4px 2px 0;padding:0 10px;border:1px solid rgba(127,220,255,.4)!important;border-radius:999px;
+  background:transparent!important;color:var(--sl-accent)!important;font-size:.78rem;font-weight:600;white-space:nowrap;text-decoration:none!important}
+:is(#sl,.shop-links,.sl-table) table.ptbl a[data-category]:hover{background:rgba(127,220,255,.12)!important}
+:is(#sl,.sl-table)>p.sl-note{margin:0 0 8px;font-size:.74rem;line-height:1.5;color:rgba(214,236,248,.68)!important}
+:is(#sl,.sl-table)>p.sl-note a{color:#7FDCFF!important;text-decoration:underline}
+@media (max-width:520px){
+  :is(#sl,.shop-links) li{flex-wrap:wrap;gap:6px 12px}
+  :is(#sl,.shop-links) li>a{min-height:40px}
+}
 @media print{:is(#sl,.shop-links){display:none}}
+:is(#sl,.shop-links).calc-shop{margin:16px 0 0}

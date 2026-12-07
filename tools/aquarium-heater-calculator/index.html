@@ -303,33 +303,11 @@ p{margin-bottom:.85rem;color:var(--mu)}p:last-child{margin-bottom:0}
 
 <footer class="ft"><div class="con"><div class="ftg"><div class="ftbr"><a class="logo" href="/" aria-label="FishCare AI home"><img class="fishcare-footer-logo-img" src="/assets/fishcare-logo.svg" alt="FishCare AI" width="158" height="40" loading="lazy"></a><p>Practical aquarium care guides, fish encyclopedia, and free tools for freshwater and saltwater fishkeepers.</p></div><div class="ftcol"><h3>Explore</h3><a href="/guides/">All Guides</a><a href="/species">Encyclopedia</a><a href="/compatibility/">Compatibility Guides</a><a href="/fish-health/">Fish Health</a><a href="/aquarium-fish-diseases/clownfish/">Clownfish Health Problems</a><a href="/identify/">Fish Identification</a><a href="/calculators/">Tank Size Calculators</a></div><div class="ftcol"><h3>Aquarium Tools</h3><a href="/tools/aquarium-size-calculator/">Tank Size Calculator</a><a href="/tools/fish-tank-stocking-calculator/">Stocking Calculator</a><a href="/tools/fish-compatibility-checker/">Compatibility Checker</a><a href="/tools/water-parameter-checker/">Water Parameter Checker</a><a href="/tools/betta-fish-water-parameters/">Betta Water Parameters</a><a href="/tools/fish-feeding-calculator/">Feeding Calculator</a><a href="/tools/aquarium-substrate-calculator/">Substrate Calculator</a><a href="/tools/aquarium-equipment-calculator/">Equipment Calculator</a><a href="/tools/aquarium-planner/">Aquarium Planner</a></div><div class="ftcol"><h3>Koi &amp; Pond Tools</h3><a href="/tools/koi-pond-calculator/">Koi Pond Calculator</a><a href="/tools/koi-pond-stocking-calculator/">Pond Stocking Calculator</a><a href="/tools/koi-feeding-calculator/">Koi Feeding Calculator</a><a href="/tools/koi-pond-liner-calculator/">Pond Liner Calculator</a><a href="/tools/koi-pond-pump-calculator/">Pond Pump Calculator</a><a href="/tools/koi-pond-salt-calculator/">Pond Salt Calculator</a></div><div class="ftcol"><h3>Company</h3><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms</a><a href="/editorial-policy/">Editorial Policy</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/disclaimer/">Disclaimer</a><a href="/resources/">Resources</a><a href="https://buymeacoffee.com/vikiyananw6">☕ Buy me a coffee</a></div></div><div class="ftb">© 2026 EverTrend LLC. FishCare AI is a product of EverTrend LLC. All rights reserved.</div><nav class="legal-links" aria-label="Legal and company information"><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/editorial-policy/">Editorial Policy</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a><a href="/image-credits/">Image Credits</a></nav></div></footer>
 
+<script src="/assets/calc-shop.js?v=20261208"></script>
 <script>
 (function(){
   var $=function(i){return document.getElementById(i)};
   var SIZES=[25,50,75,100,150,200,250,300,400,500,600,800];
-  // Swap for a dedicated Amazon tracking ID once it exists, to see calculator sales apart from guide sales.
-  var TAG='fishcareai-20';
-  // Widely sold adjustable heaters and the wattages each comes in. Searches, not tested picks.
-  var MODELS=[
-    {name:'Aqueon Pro',q:'Aqueon Pro',w:[50,100,150,200,250,300],why:'shatterproof, adjustable'},
-    {name:'Fluval M',q:'Fluval M',w:[50,100,150,200,250],why:'slim glass, adjustable dial'},
-    {name:'Eheim J\u00e4ger',q:'Eheim Jager',w:[25,50,75,100,150,200,250,300],why:'glass, adjustable dial'},
-    {name:'Cobalt Neo-Therm',q:'Cobalt Neo-Therm',w:[25,50,75,100,150,200,250,300],why:'flat, shatterproof, adjustable'}
-  ];
-  function amz(q){return 'https://www.amazon.com/s?k='+encodeURIComponent(q).replace(/%20/g,'+')+'&tag='+TAG;}
-  function picks(sz,n){
-    var items=[];
-    if(sz&&sz<=300){
-      MODELS.forEach(function(m){if(items.length<3&&m.w.indexOf(sz)>-1)items.push({label:m.name+' '+sz+' W',why:m.why,q:m.q+' '+sz+'W aquarium heater',id:m.q.toLowerCase().replace(/[^a-z0-9]+/g,'-')+'-'+sz});});
-    }else{
-      items.push({label:'Titanium heaters',why:'split the total across two or more, always run with a controller',q:'titanium aquarium heater with controller',id:'titanium-large'});
-    }
-    if(sz>=200||n>1)items.push({label:'Inkbird ITC-306A controller',why:'cuts power if a heater sticks on',q:'Inkbird ITC-306A aquarium temperature controller',id:'inkbird-itc-306a'});
-    if(!items.length)return '';
-    return '<div class="calc-picks" data-placement="calc-aquarium-heater"><p style="margin:12px 0 4px"><strong>Heaters sold at '+(sz?(n>1?n+' \u00d7 ':'')+sz+' W':'this size')+':</strong></p><ul>'+items.map(function(it,i){
-      return '<li><a href="'+amz(it.q)+'" target="_blank" rel="sponsored nofollow noopener" data-pick="'+it.id+'" data-pos="'+(i+1)+'">'+it.label+'</a> \u2013 '+it.why+'</li>';
-    }).join('')+'</ul><p class="calc-note">Paid links: as an Amazon Associate I earn from qualifying purchases. These open Amazon search results; we haven\u2019t tested these heaters. <a href="/affiliate-disclosure/">Affiliate disclosure</a></p></div>';
-  }
   function up(w){for(var i=0;i<SIZES.length;i++)if(SIZES[i]>=w)return SIZES[i];return null;}
   function perGal(g){return g<=55?5:g>=60?3:5-(g-55)*0.4;}
   function run(){
@@ -345,15 +323,11 @@ p{margin-bottom:.85rem;color:var(--mu)}p:last-child{margin-bottom:0}
     if(rise>=20)extra.push('A rise of this size is demanding. Check the heater maker\u2019s chart for this rise, and insulate or warm the room if you can.');
     if(sz===null)extra.push('That is more than a single common heater size. Split the load across more heaters.');
     extra.push('Use a separate thermometer, and consider a temperature controller as a cut-off if a heater sticks on.');
-    o.innerHTML='<div class="calc-big">About '+Math.round(w)+' W total</div><div>'+(sz?n+' \u00d7 '+sz+' W heater'+(n>1?'s are':' is')+' the nearest common size.':'')+' Temperature rise: '+Math.round(rise)+'\u00b0F ('+(rise/1.8).toFixed(1)+'\u00b0C).</div><ul>'+extra.map(function(e){return '<li>'+e+'</li>'}).join('')+'</ul>'+picks(sz,n);
+    o.innerHTML='<div class="calc-big">About '+Math.round(w)+' W total</div><div>'+(sz?n+' \u00d7 '+sz+' W heater'+(n>1?'s are':' is')+' the nearest common size.':'')+' Temperature rise: '+Math.round(rise)+'\u00b0F ('+(rise/1.8).toFixed(1)+'\u00b0C).</div><ul>'+extra.map(function(e){return '<li>'+e+'</li>'}).join('')+'</ul>';
+    if(window.FCShop)FCShop.heater(o,sz,n);
     if(typeof window.gtag==='function')window.gtag('event','tool_calculate',{tool:'aquarium-heater-calculator'});
   }
   $('h-go').addEventListener('click',run);
-  $('h-out').addEventListener('click',function(e){
-    var a=e.target.closest&&e.target.closest('a[data-pick]');
-    if(!a||typeof window.gtag!=='function')return;
-    try{window.gtag('event','buying_box_click',{product_id:'calc:'+a.getAttribute('data-pick'),position:+a.getAttribute('data-pos'),placement:'calc-aquarium-heater',link_type:'affiliate',page_path:location.pathname,transport_type:'beacon'});}catch(err){}
-  });
   $('h-unit').addEventListener('change',function(){var c=this.value==='c';$('h-room').value=c?20:68;$('h-target').value=c?25.5:78;});
   Array.prototype.forEach.call(document.querySelectorAll('[data-g]'),function(b){b.addEventListener('click',function(){$('h-vol-unit').value='gal';$('h-vol').value=b.getAttribute('data-g');run();});});
 })();
