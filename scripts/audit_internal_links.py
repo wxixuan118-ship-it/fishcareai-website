@@ -39,6 +39,9 @@ ASSET_EXT = {
 }
 APP_ROUTE_RE = re.compile(r"^/(species(/[^/]+)?|fish-health(/fish/[^/]+|/[^/]+)?)/?$")
 ROOT_VERIFY_RE = re.compile(r"^(yandex|google)[_-][^/]*\.html$", re.I)
+# Utility pages that are noindex on purpose but must stay linked: app stores
+# require the account-deletion page to be reachable from privacy and support.
+NOINDEX_LINK_OK = {"/delete-account/"}
 HUB_PATHS = {
     "/", "/species", "/species/", "/guides/", "/compatibility/",
     "/fish-health/", "/tools/", "/calculators/", "/identify/",
@@ -282,7 +285,7 @@ def audit(site_root: Path, identify_root: Path, assume_identify: bool = False):
             tpage = url_index.get(target)
             if redir:
                 kind, detail = "redirect", redir
-            elif tpage is not None and tpage["noindex"]:
+            elif tpage is not None and tpage["noindex"] and tpage["url"] not in NOINDEX_LINK_OK:
                 kind, detail = "noindex", tpage["url"]
             elif tpage is not None:
                 kind, detail = "ok", tpage["url"]

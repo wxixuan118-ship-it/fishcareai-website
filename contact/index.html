@@ -5,11 +5,11 @@
 <meta name="google-adsense-account" content="ca-pub-6697313643773879">
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>Contact FishCare AI: Get in Touch</title>
-<meta name="description" content="Have a question about aquarium care or feedback for FishCare AI? Email dev@evetrend.com. We read every inquiry."/>
+<meta name="description" content="Have a question about aquarium care or feedback for FishCare AI? Email support@fishcareai.com. We read every inquiry."/>
 <link rel="canonical" href="https://www.fishcareai.com/contact/"/>
 <meta property="og:type" content="website"/>
 <meta property="og:title" content="Contact FishCare AI"/>
-<meta property="og:description" content="Email dev@evetrend.com with your question or feedback. We respond within 2–3 business days."/>
+<meta property="og:description" content="Email support@fishcareai.com with your question or feedback. We respond within 2–3 business days."/>
 <meta property="og:url" content="https://www.fishcareai.com/contact/"/>
 <meta name="twitter:card" content="summary"/>
 <meta name="robots" content="index,follow"/>
@@ -56,7 +56,7 @@ p{margin-bottom:16px;color:var(--mu);line-height:1.8}
 
   <div class="card" style="border-radius:12px;padding:32px">
     <h2 style="font-size:1.25rem;margin-bottom:16px">Send a message</h2>
-    <form id="contact-form" action="https://formsubmit.co/dev@evetrend.com" method="POST">
+    <form id="contact-form" action="https://formsubmit.co/support@fishcareai.com" method="POST">
       <input type="hidden" name="_subject" value="FishCare AI Contact Form"/>
       <input type="hidden" name="_template" value="table"/>
       <input type="hidden" name="_captcha" value="false"/>
@@ -91,8 +91,8 @@ p{margin-bottom:16px;color:var(--mu);line-height:1.8}
   <div class="card" style="border-radius:12px;padding:32px;text-align:center;margin-top:24px">
     <h2 style="font-size:1.2rem;margin-bottom:10px">Direct email</h2>
     <p style="margin-bottom:4px">Prefer your own mail client? Write to</p>
-    <p style="font-size:1.25rem;font-weight:700;margin-bottom:16px"><!--email_off--><a href="mailto:dev@evetrend.com">dev@evetrend.com</a><!--/email_off--></p>
-    <!--email_off--><a class="btn" href="mailto:dev@evetrend.com?subject=FishCare%20AI%20enquiry">Email dev@evetrend.com</a><!--/email_off-->
+    <p style="font-size:1.25rem;font-weight:700;margin-bottom:16px"><!--email_off--><a href="mailto:support@fishcareai.com">support@fishcareai.com</a><!--/email_off--></p>
+    <!--email_off--><a class="btn" href="mailto:support@fishcareai.com?subject=FishCare%20AI%20enquiry">Email support@fishcareai.com</a><!--/email_off-->
 
     <div class="note" style="text-align:left">
       ✓ To help us answer faster, include your topic (question, guide correction, copyright/DMCA, technical issue) in the subject line. For urgent fish health issues, add your ammonia, nitrite, nitrate, pH and temperature readings. Please don't send passwords or full payment details.
@@ -127,7 +127,7 @@ p{margin-bottom:16px;color:var(--mu);line-height:1.8}
       topic: form.topic ? form.topic.value : '',
       message: form.message.value.trim()
     };
-    fetch('https://formsubmit.co/ajax/dev@evetrend.com', {
+    fetch('https://formsubmit.co/ajax/support@fishcareai.com', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
       body: JSON.stringify(payload)
@@ -136,7 +136,7 @@ p{margin-bottom:16px;color:var(--mu);line-height:1.8}
       form.reset();
       status.textContent = 'Thank you! Your message has been sent. We typically reply within 2–3 business days.';
     }).catch(function(){
-      status.innerHTML = 'Could not send via form. Please email <a style="color:#6FD3FF" href="mailto:dev@evetrend.com">dev@evetrend.com</a> directly.';
+      status.innerHTML = 'Could not send via form. Please email <a style="color:#6FD3FF" href="mailto:support@fishcareai.com">support@fishcareai.com</a> directly.';
     }).then(function(){ btn.disabled = false; });
   });
 })();

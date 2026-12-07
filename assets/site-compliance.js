@@ -11,7 +11,7 @@
     { label: 'Guides',        href: '/guides/',                             section: 'guides' },
     { label: 'Encyclopedia',  href: '/species',                             section: 'species' },
     { label: 'Compatibility', href: '/compatibility/',                      section: 'compatibility' },
-    { label: 'Fish Health',   href: '/fish-health/',                        section: 'fish-health' },
+    { label: 'Fish Health',   href: '/fish-health',                         section: 'fish-health' },
     { label: 'Fish ID',       href: '/identify/',                           section: 'identify' },
     { label: 'App', href: '/app/', section: 'app', extraClass: 'nl-app-btn' },
     { label: 'About', href: '/about/', section: 'about' },
@@ -22,7 +22,7 @@
     { label: 'All Guides',    href: '/guides/' },
     { label: 'Encyclopedia',  href: '/species' },
     { label: 'Compatibility Guides', href: '/compatibility/' },
-    { label: 'Fish Health',   href: '/fish-health/' },
+    { label: 'Fish Health',   href: '/fish-health' },
     { label: 'Clownfish Health Problems', href: '/aquarium-fish-diseases/clownfish/' },
     { label: 'Fish Identification', href: '/identify/' },
     { label: 'Tank Size Calculators', href: '/calculators/' },
@@ -60,7 +60,7 @@
   var COFFEE_URL     = 'https://buymeacoffee.com/vikiyananw6';
   // FormSubmit relays the form to this inbox. The first submission sends an
   // activation email there; nothing is delivered until that link is clicked.
-  var FEEDBACK_ENDPOINT = 'https://formsubmit.co/ajax/dev@evetrend.com';
+  var FEEDBACK_ENDPOINT = 'https://formsubmit.co/ajax/support@fishcareai.com';
 
   // ── Analytics / Ads ───────────────────────────────────────────────────────
   window.dataLayer = window.dataLayer || [];
@@ -902,7 +902,7 @@
         setTimeout(function () { setOpen(false); status.textContent = ''; }, 2500);
       }).catch(function () {
         status.innerHTML = 'Could not send. Please email <a style="color:#7debff" ' +
-          'href="mailto:dev@evetrend.com">dev@evetrend.com</a>.';
+          'href="mailto:support@fishcareai.com">support@fishcareai.com</a>.';
       }).then(function () { send.disabled = false; });
     });
   }
