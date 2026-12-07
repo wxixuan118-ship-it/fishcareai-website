@@ -36,12 +36,13 @@ SECTION_NAMES = {
     "compatibility": "Compatibility", "wiki": "Wiki", "tanks": "Tank Sizes",
     "tank-sizes": "Tank Sizes", "aquarium-fish-diseases": "Fish Diseases",
 }
-STYLE = ("<style>.fc-crumbs{background:#f4f8fb;border-bottom:1px solid #e3ebf2;font:13px/1.4 system-ui,-apple-system,"
-         "'Segoe UI',sans-serif}.fc-crumbs ol{max-width:1120px;margin:0 auto;padding:9px 22px;list-style:none;"
-         "display:flex;flex-wrap:wrap;gap:4px 0;color:#52667a}.fc-crumbs li{display:inline;white-space:nowrap;"
-         "overflow:hidden;text-overflow:ellipsis;max-width:100%}.fc-crumbs li+li:before{content:'\\203A';"
-         "margin:0 8px;color:#9aabbb}.fc-crumbs a{color:#1b5e8b;text-decoration:none}.fc-crumbs a:hover"
-         "{text-decoration:underline}.fc-crumbs [aria-current]{color:#2c3e50}</style>")
+STYLE = ("<style>nav.fc-crumbs{background:#0a2638;border-bottom:1px solid rgba(255,255,255,.08);"
+         "font:13px/1.4 system-ui,-apple-system,'Segoe UI',sans-serif}nav.fc-crumbs ol{max-width:1120px;margin:0 auto;"
+         "padding:9px 22px;list-style:none;display:flex;flex-wrap:wrap;gap:4px 0}nav.fc-crumbs li{display:inline;"
+         "white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;color:#b9d3e3!important}"
+         "nav.fc-crumbs li+li:before{content:'\\203A';margin:0 8px;color:#6f8fa5}nav.fc-crumbs a{color:#7fd0ff!important;"
+         "text-decoration:none}nav.fc-crumbs a:hover{text-decoration:underline}nav.fc-crumbs li[aria-current]"
+         "{color:#eafbff!important}</style>")
 
 
 def ui(lang: str, key: str) -> str:
