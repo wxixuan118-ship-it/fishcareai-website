@@ -51,6 +51,7 @@ SITE = "https://www.fishcareai.com"
 REGISTRY = ROOT / "scripts" / "data" / "seo-registry.json"
 SITEMAP_DIR = ROOT / "sitemaps"
 INDEX = ROOT / "sitemap.xml"
+I18N = ROOT / "scripts" / "data" / "i18n.json"
 TODAY = dt.date.today().isoformat()
 
 # How URLs are formed, per owner. Do not change existing URLs: these rules
@@ -61,12 +62,29 @@ URL_RULES = {
     "species-app": "No trailing slash: /species/x, /fish-health/x, /fish-health/fish/x (x/ 308s to x)",
     "identify-app": "Index has a slash (/identify/); children have none (/identify/x)",
     "i18n": {
-        "default_locale": "en",
-        "locales": ["en"],
+        "config": "scripts/data/i18n.json (locales, URL prefixes, translation groups); see docs/i18n.md",
         "pattern": "/{locale}{path} for every non-default locale; the English URL is unprefixed and is x-default",
-        "status": "planned; no hreflang emitted until a second locale ships",
+        "hreflang": "written by scripts/i18n_hreflang.py only for pages with a translation; none for single-language pages",
     },
 }
+
+
+def i18n_config() -> tuple[str, dict]:
+    if I18N.exists():
+        cfg = json.loads(I18N.read_text())
+        return cfg["default_locale"], cfg["locales"]
+    return "en", {"en": {"prefix": ""}}
+
+
+DEFAULT_LOCALE, LOCALES = i18n_config()
+
+
+def locale_of(path: str) -> str:
+    for code, loc in LOCALES.items():
+        pre = loc.get("prefix") or ""
+        if pre and (path == f"/{pre}/" or path.startswith(f"/{pre}/")):
+            return code
+    return DEFAULT_LOCALE
 
 # Child sitemaps this repo generates, in index order. A page goes to the first
 # group whose pattern matches its URL path.
@@ -187,7 +205,13 @@ def read_page(text: str) -> dict:
         if re.search(r'rel\s*=\s*["\']canonical["\']', tag, re.I):
             canon = first(r'href\s*=\s*["\']([^"\']+)', tag)
             break
-    hreflang = sorted(set(re.findall(r'hreflang\s*=\s*["\']([^"\']+)', head, re.I)))
+    alternates = []
+    for tag in re.findall(r"<link\b[^>]*>", head, re.I):
+        if re.search(r'rel\s*=\s*["\']alternate["\']', tag, re.I) and "hreflang" in tag.lower():
+            alternates.append([first(r'hreflang\s*=\s*["\']([^"\']+)', tag),
+                               first(r'href\s*=\s*["\']([^"\']+)', tag)])
+    alternates.sort()
+    hreflang = sorted({a[0] for a in alternates})
     types: set[str] = set()
     for block in re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', text, re.S | re.I):
         types.update(re.findall(r'"@type"\s*:\s*"([^"]+)"', block))
@@ -198,6 +222,7 @@ def read_page(text: str) -> dict:
         "robots": meta("name", "robots", head).lower(),
         "lang": first(r"<html\b[^>]*\blang\s*=\s*[\"']([^\"']+)", text[:3000]),
         "hreflang": hreflang,
+        "alternates": alternates,
         "h1": len(re.findall(r"<h1[\s>]", visible, re.I)),
         "og": bool(meta("property", "og:title", head)),
         "schema": sorted(types),
@@ -304,6 +329,7 @@ def build(prev: dict[str, dict], app_urls: set[str] | None) -> list[dict]:
                 "file": rel,
                 "owner": owner(path),
                 "section": path.strip("/").split("/")[0] or "home",
+                "locale": locale_of(path),
                 "status": status,
                 "indexable": indexable,
                 "reason": reason,
@@ -312,7 +338,7 @@ def build(prev: dict[str, dict], app_urls: set[str] | None) -> list[dict]:
                 "lastmod": lastmod,
                 "hash": h,
                 **{k: info[k] for k in ("title", "description", "canonical", "robots", "lang",
-                                        "hreflang", "h1", "og", "schema")},
+                                        "hreflang", "alternates", "h1", "og", "schema")},
             })
     pages.sort(key=lambda p: p["url"])
     return pages
@@ -328,10 +354,14 @@ def group_of(path: str) -> str:
 # ── sitemaps ────────────────────────────────────────────────────────────────
 
 def urlset(entries: list[dict]) -> str:
+    multi = any(p.get("alternates") for p in entries)
+    ns = ' xmlns:xhtml="http://www.w3.org/1999/xhtml"' if multi else ""
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
-           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+           f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"{ns}>']
     for p in entries:
-        out.append(f"  <url>\n    <loc>{html.escape(p['url'])}</loc>\n    <lastmod>{p['lastmod']}</lastmod>\n  </url>")
+        alt = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{html.escape(c)}" href="{html.escape(h)}"/>'
+                      for c, h in p.get("alternates") or [])
+        out.append(f"  <url>\n    <loc>{html.escape(p['url'])}</loc>\n    <lastmod>{p['lastmod']}</lastmod>{alt}\n  </url>")
     out.append("</urlset>\n")
     return "\n".join(out)
 
@@ -381,10 +411,24 @@ def problems(pages: list[dict]) -> list[str]:
             out.append(f"{p['h1']} visible <h1>: {u}")
         if not p["og"]:
             out.append(f"no og:title: {u}")
-        if p["lang"] != "en":
-            out.append(f"html lang={p['lang']!r}: {u}")
+        if p["lang"] != p["locale"]:
+            out.append(f"html lang={p['lang']!r} but URL locale is {p['locale']!r}: {u}")
         if not p["schema"]:
             out.append(f"no JSON-LD: {u}")
+    # hreflang sets must be reciprocal and point at indexable pages.
+    by_url = {p["url"]: p for p in pages}
+    for p in pages:
+        if not p["indexable"] or not p["alternates"]:
+            continue
+        mine = {tuple(a) for a in p["alternates"]}
+        if not any(h == p["url"] for _, h in mine):
+            out.append(f"hreflang set does not include the page itself: {p['url']}")
+        for code, h in mine:
+            q = by_url.get(h)
+            if q is None or not q["indexable"]:
+                out.append(f"hreflang {code} → non-indexable {h}: {p['url']}")
+            elif {tuple(a) for a in q["alternates"]} != mine:
+                out.append(f"hreflang not reciprocal with {h}: {p['url']}")
     for t, us in titles.items():
         if len(us) > 1:
             out.append(f"duplicate title ({len(us)}): {us[0]} …")
