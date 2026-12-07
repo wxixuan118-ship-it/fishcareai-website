@@ -157,8 +157,17 @@ p{margin-bottom:.85rem;color:var(--mu)}p:last-child{margin-bottom:0}
 .artc .app-next .app-fine{font-size:.76rem;color:rgba(255,255,255,.7);margin:10px 0 0}
 .artc .app-next li{color:rgba(255,255,255,.9);font-size:.86rem}
 .artc .app-next a{display:inline-block;background:#fff;color:#0F3D5E;padding:9px 18px;border-radius:8px;font-weight:700;font-size:.88rem}
+.mail-me{margin-top:16px;border:1px solid var(--bd);border-radius:14px;padding:16px 18px;background:#fff}
+.artc .mail-me h3{margin:0 0 4px;font-size:1rem;color:var(--pd)}
+.artc .mail-me p{font-size:.86rem;color:var(--mu);margin:0 0 10px}
+.mail-me form{display:flex;flex-wrap:wrap;gap:8px}
+.mail-me input[type=email]{flex:1 1 220px;min-width:0;padding:10px 12px;border:1px solid var(--bd);border-radius:8px;font-size:.95rem}
+.mail-me button{padding:10px 16px;border:0;border-radius:8px;background:var(--p);color:#fff;font-weight:700;font-size:.9rem;cursor:pointer}
+.mail-me button[disabled]{opacity:.6;cursor:default}
+.artc .mail-me .mail-fine{font-size:.74rem;margin:8px 0 0}
+.artc .mail-me .mail-status{margin:8px 0 0;font-weight:600;color:var(--pd)}
 .disclaim{font-size:.84rem;border:1px dashed var(--bd);border-radius:10px;padding:10px 12px;margin-top:12px;color:var(--mu)}
-@media print{.nb,.ft,.sidebar,.guide-hero,.app-next,.row-actions,.calc-btn,#fishcare-app-banner,.artc>*:not(.calc-box){display:none!important}.artlay{display:block;margin:0}.artc{box-shadow:none;border:0;padding:0}.calc-box>*:not(.out){display:none!important}}
+@media print{.nb,.ft,.sidebar,.guide-hero,.app-next,.mail-me,.row-actions,.calc-btn,#fishcare-app-banner,.artc>*:not(.calc-box){display:none!important}.artlay{display:block;margin:0}.artc{box-shadow:none;border:0;padding:0}.calc-box>*:not(.out){display:none!important}}
 </style></head>
 <body>
 <nav class="nb fishcare-global-nav" id="fishcare-global-navigation" aria-label="Main navigation"><a class="brand" href="/" aria-label="FishCare AI home"><img class="fishcare-logo-img" src="/assets/fishcare-logo.svg" alt="FishCare AI" width="142" height="36"></a><div class="nlinks" id="fishcare-nlinks"><a class="nl" href="/">Home</a><a class="nl" href="/tools/">Tools</a><a class="nl" href="/guides/">Guides</a><a class="nl" href="/species">Encyclopedia</a><a class="nl" href="/compatibility/">Compatibility</a><a class="nl" href="/fish-health/">Fish Health</a><a class="nl" href="/identify/">Fish ID</a><a class="nl nl-app-btn" href="/app/">App</a><a class="nl" href="/about/">About</a></div><button type="button" class="hbg" aria-label="Open navigation menu" aria-controls="fishcare-nlinks" aria-expanded="false"><span></span><span></span><span></span></button></nav>
@@ -222,6 +231,17 @@ p{margin-bottom:.85rem;color:var(--mu)}p:last-child{margin-bottom:0}
       </div>
       <button class="calc-btn" id="sc-go" type="button">Check My Fish</button>
       <div class="out" id="sc-out" aria-live="polite"></div>
+      <div class="mail-me" id="sc-mail" hidden>
+        <h3>📧 Email me this result and a recheck reminder</h3>
+        <p>Get this plan in your inbox, plus one email in <span id="sc-mail-hours">48 hours</span> telling you what to look at. Works on any device.</p>
+        <form id="sc-mail-form" novalidate>
+          <input type="email" id="sc-mail-email" name="email" autocomplete="email" placeholder="you@example.com" aria-label="Your email address" required>
+          <button type="submit" id="sc-mail-go">Email it to me</button>
+        </form>
+        <div id="sc-mail-ts"></div>
+        <p class="mail-status" id="sc-mail-status" role="status" aria-live="polite"></p>
+        <p class="mail-fine">Two emails, then we stop. No newsletter, and every email has an unsubscribe link. See our <a href="/privacy/#email-reminders">privacy policy</a>.</p>
+      </div>
       <div class="app-next" id="sc-app" hidden>
         <h3 id="sc-app-h">📱 Then what? Check again in 48 hours</h3>
         <p>Most fish problems are decided by what happens over the next two days. The FishCare AI app handles the follow-up:</p>
@@ -399,7 +419,8 @@ p{margin-bottom:.85rem;color:var(--mu)}p:last-child{margin-bottom:0}
     if (has('not_eating') && steps.length < 3) steps.push('Remove uneaten food after 2 minutes. Offer a small amount of a favorite food tomorrow rather than adding more today.');
     if (tempOff && steps.length < 3) steps.push('Bring the temperature back into the ' + lo + '–' + hi + '°F range slowly, about 2°F a day.');
     if (has('pale') && steps.length < 3) steps.push('Watch the tank for 10 minutes for chasing or bullying. Dim the lights and avoid rearranging decor for a few days.');
-    if (steps.length < 3) steps.push('Do not add medicine yet unless you can name the disease. Many signs come from the water, and the wrong medicine adds stress.');
+    // Not when the signs already name the disease (ich, fin rot): the steps above treat it.
+    if (steps.length < 3 && !has('white_spots') && !has('fin_rot')) steps.push('Do not add medicine yet unless you can name the disease. Many signs come from the water, and the wrong medicine adds stress.');
     if (steps.length < 3 && newFish) steps.push('Keep an eye on the newest fish. Quarantine future arrivals for 2–4 weeks before they join the tank.');
     if (steps.length < 3) steps.push('Write down what you see today, so tomorrow you can tell whether it is better or worse.');
     steps = steps.slice(0, 3);
@@ -438,9 +459,79 @@ p{margin-bottom:.85rem;color:var(--mu)}p:last-child{margin-bottom:0}
       '<p style="margin-top:10px"><strong>When to escalate:</strong> ' + r.escalate + '</p>';
     // The app box speaks to the recheck this result asks for.
     $('sc-app-h').textContent = APP_HEADING[r.level];
+    showMail(r.level);
     showApp();
     fcToolEvent('fish-symptom-checker');
     out.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  // "Email me this result": the server recomputes the result from these
+  // answers (supabase/functions/email-capture in fishcare-ai-app), so only the
+  // answers are sent. Turnstile loads on the first submit.
+  var MAIL_API = 'https://vpmklwgewhlmrdgvjsvk.supabase.co/functions/v1/email-capture/subscribe';
+  var TS_KEY = '0x4AAAAAAGMlONc9OsFTetiM';
+  var MAIL_HOURS = { urgent: 12, high: 24, moderate: 48, low: 48 };
+  var mailSeen = false, tsLoad = null, tsId = null, tsWait = null;
+  var device = (function(){ var ua = navigator.userAgent; return /iPhone|iPod|iPad/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? 'ios' : /Android/.test(ua) ? 'android' : 'desktop'; })();
+  function mailEvent(name, extra){ try { if (typeof window.gtag !== 'function') return; var p = { tool: 'fish_symptom_checker', device: device }; for (var k in extra) p[k] = extra[k]; window.gtag('event', name, p); } catch (e) {} }
+  function answers(){
+    var t = num('sc-temp');
+    if (t !== null && $('sc-unit').value === 'c') t = t * 1.8 + 32;
+    return { s: picked('sc-sym'), x: picked('sc-extra'), dur: +$('sc-dur').value, newFish: $('sc-new').value === 'yes',
+      young: $('sc-age').value === 'young', cold: $('sc-type').value === 'cold',
+      nh3: num('sc-nh3'), no2: num('sc-no2'), no3: num('sc-no3'), ph: num('sc-ph'), tempF: t };
+  }
+  function showMail(level){
+    $('sc-mail-hours').textContent = MAIL_HOURS[level] + ' hours';
+    $('sc-mail').hidden = false;
+    if (!mailSeen) { mailSeen = true; mailEvent('email_capture_view', { level: level }); }
+  }
+  function turnstileToken(){
+    if (!tsLoad) tsLoad = new Promise(function(resolve, reject){
+      window.fcTsReady = function(){
+        tsId = window.turnstile.render('#sc-mail-ts', { sitekey: TS_KEY, execution: 'execute', appearance: 'interaction-only',
+          callback: function(token){ if (tsWait) { tsWait(token); tsWait = null; } },
+          'error-callback': function(){ if (tsWait) { tsWait(null); tsWait = null; } } });
+        resolve();
+      };
+      var sc = document.createElement('script');
+      sc.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=fcTsReady';
+      sc.async = true; sc.onerror = function(){ tsLoad = null; reject(new Error('turnstile')); };
+      document.head.appendChild(sc);
+    });
+    return tsLoad.then(function(){
+      return new Promise(function(resolve){
+        tsWait = resolve;
+        window.turnstile.reset(tsId);
+        window.turnstile.execute(tsId);
+        setTimeout(function(){ if (tsWait === resolve) { tsWait = null; resolve(null); } }, 45000);
+      });
+    });
+  }
+  $('sc-mail-form').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = $('sc-mail-email').value.trim(), status = $('sc-mail-status'), go = $('sc-mail-go');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { status.textContent = 'Please enter a valid email address.'; return; }
+    var input = answers(), level = $('sc-out').getAttribute('data-level');
+    go.disabled = true; status.textContent = 'Sending…';
+    mailEvent('email_capture_submit', { level: level });
+    turnstileToken().then(function(token){
+      if (!token) throw new Error('turnstile');
+      return fetch(MAIL_API, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: email, turnstileToken: token, input: input, pagePath: location.pathname + location.search }) });
+    }).then(function(r){ return r.json(); }).then(function(d){
+      if (!d.ok) throw new Error(d.error || 'failed');
+      status.textContent = '✅ Sent. Check your inbox (and the spam folder) in a minute.';
+      $('sc-mail-form').hidden = true;
+      mailEvent('email_capture_success', { level: level });
+    }).catch(function(err){
+      go.disabled = false;
+      var code = (err && err.message) || 'failed';
+      status.textContent = code === 'invalid_email' ? 'That email address does not look right.'
+        : code === 'rate_limited' ? 'Too many requests from this network. Try again in an hour.'
+        : 'We could not send it just now. Please try again in a few minutes.';
+      mailEvent('email_capture_error', { level: level, error: code });
+    });
   });
 
   // Symptom pages link here as ?s=white_spots,fin_rot&type=cold#sc-tool, so the
