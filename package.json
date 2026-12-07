@@ -3,6 +3,8 @@
     "build": "node scripts/sync-cms.mjs && node scripts/prerender.mjs",
     "build:cms:check": "CMS_DRY_RUN=1 node scripts/sync-cms.mjs",
     "prerender": "node scripts/prerender.mjs",
+    "seo": "python3 scripts/add_head_seo.py && python3 scripts/seo_registry.py",
+    "seo:check": "python3 scripts/seo_registry.py --check",
     "og:cards": "node scripts/og-cards.mjs",
     "share-cite": "node scripts/share-cite.mjs",
     "start": "sh -c 'python3 -m http.server ${PORT:-3000} --bind 0.0.0.0'",
