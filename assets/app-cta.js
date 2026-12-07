@@ -7,10 +7,13 @@
  *   Desktop      the same box with two QR codes (App Store and Google Play) instead
  *                of a store button; qrPair() builds them for every desktop box
  *
- * Fish-health pages ship a free water-checker box as plain HTML ([data-app-cta]);
- * on iOS and Android this script turns it into a store box.
- * Desktop keeps the water checker there and gets the two store QR codes under it. Long fish-health pages also get a second
- * box before the FAQ (not on the 80 deep-rewrite test pages until the 11/23 check).
+ * Fish-health pages ship a free water-checker box as plain HTML ([data-app-cta]).
+ * On freshwater symptom and disease pages (HANDOFF placements) this script turns
+ * it into a link to the free symptom checker, with the page's sign ticked, on
+ * every device; the app box sits under the checker's result. On saltwater pages
+ * (the checker is freshwater-only) phones get a store box instead. Fish-health
+ * pages, and disease hubs that got the checker link, also get a store box
+ * before the FAQ. On desktop the store boxes carry the two store QR codes.
  * Tool pages load this script with data-tool="<name>"; a box is added after the
  * tool's result. Tank-size calculators, and tools whose slug is a key in TOOLS, are
  * matched by path, so they need no data-tool attribute.
@@ -147,6 +150,35 @@
     return 'care';
   }
 
+  // Symptom and disease pages hand the reader to the free symptom checker
+  // first: a result on the page, then the app box under that result
+  // (fcAppHook in the checker). The checker uses freshwater rules, so
+  // saltwater pages keep the store box. symptomOf() picks the checker's chip
+  // from the page slug, so the reader lands with their sign already ticked.
+  var CHECKER = '/tools/fish-symptom-checker/';
+  var HANDOFF = ['fish-health', 'disease-hub', 'guide-health'];
+  var SALT_RE = /saltwater|reef|marine|tang|clownfish|grouper|firefish|goby|damsel|lionfish|wrasse|anthias|blenny|cardinalfish/;
+  var COLD_RE = /goldfish|koi|white-cloud|weather-?(fish|loach)/;
+  var SYMPTOMS = [
+    [/white-spots/, 'white_spots', 'white spots'],
+    [/fin-rot|torn-fins/, 'fin_rot', 'ragged fins'],
+    [/gasping|rapid-breathing|coughing/, 'gasping', 'fast breathing'],
+    [/swimming-sideways|floating|sinking/, 'sideways', 'trouble staying upright'],
+    [/not-eating|sunken-belly/, 'not_eating', 'not eating'],
+    [/pale-color|losing-color/, 'pale', 'faded color']
+  ];
+  function symptomOf(path) {
+    for (var i = 0; i < SYMPTOMS.length; i++) if (SYMPTOMS[i][0].test(path)) return SYMPTOMS[i];
+    return null;
+  }
+  function checkerLink(path, placement) {
+    var sym = symptomOf(path);
+    var q = ['utm_source=web', 'utm_medium=' + encodeURIComponent(placement)];
+    if (sym) q.push('s=' + sym[1]);
+    if (COLD_RE.test(path)) q.push('type=cold');
+    return CHECKER + '?' + q.join('&') + '#sc-tool';
+  }
+
   // changed: show the box once the result element differs from its initial
   // content and is visible, for tools whose result starts as a placeholder.
   var TOOLS = {
@@ -165,7 +197,19 @@
     'fish-compatibility-checker': { ready: '#compat-results:not(:empty)', audience: 'stock' },
     'tank-size': {
       ready: '#result:not(:empty), #gr-result:not(:empty), #rf-result:not(:empty), #tg-result:not(:empty)',
-      audience: 'stock'
+      audience: 'stock',
+      // The box heading repeats the reader's own number, so it reads as the
+      // next step after this result rather than an ad.
+      heading: function (root) {
+        var rec = root.querySelector('.res-box.rec .val');
+        var min = root.querySelector('.res-box.min');
+        var label = min && min.querySelector('.label');
+        if (!rec || !label) return null;
+        var val = rec.textContent.trim();
+        if (/tank size/i.test(label.textContent)) return '✅ Aim for ' + val + '. Next: pick tank mates that fit it';
+        var comfy = min.querySelector('.val');
+        return comfy ? '✅ ' + comfy.textContent.trim() + ' is comfortable. Next: keep them healthy' : null;
+      }
     },
     'aquarium-planner': { ready: '#planner-result .hs', resultRoot: '#planner-result', audience: 'plan' },
     // Koi pond tools: the result shares a grid with the form, so the box goes
@@ -266,7 +310,7 @@
       var p = {
         placement: placement, button_location: placement, variant: variant, page_path: location.pathname,
         page_category: PAGE.category, page_type: PAGE.type, destination: destination,
-        campaign: 'website_app_promotion', view_type: 'visible_50'
+        campaign: 'website_app_promotion', view_type: 'visible_50', device: platform
       };
       if (name === 'app_cta_click') p.transport_type = 'beacon';
       window.gtag('event', name, p);
@@ -296,6 +340,10 @@
       var placement = box.getAttribute('data-app-cta');
       var link = box.querySelector('a');
       if (!link) return;
+      if (HANDOFF.indexOf(placement) !== -1 && !SALT_RE.test(location.pathname)) {
+        initHandoffBox(box, link, placement);
+        return;
+      }
       var toStore = target === 'app-store' || target === 'play';
       if (toStore) {
         var heading = box.querySelector('h3, h4');
@@ -313,6 +361,33 @@
       }
       instrument(box, [link], placement, toStore ? target : 'water-checker');
     });
+  }
+
+  // A static health box turned into a link to the symptom checker, on every
+  // device. Tracked as tool_handoff_* so it does not count as an app click;
+  // the app click is counted on the checker's result.
+  function initHandoffBox(box, link, placement) {
+    var sym = symptomOf(location.pathname);
+    var heading = box.querySelector('h3, h4');
+    var body = box.querySelector('p');
+    if (heading) heading.textContent = '🩺 Not sure what it is? Check your fish in 1 minute';
+    if (body) body.textContent = 'Tick the signs you see' + (sym ? ' (we have already ticked ' + sym[2] + ')' : '') +
+      ' and add your water readings if you have them. You get a risk level, the most likely causes and three things to do right now. Free, no sign-up.';
+    link.textContent = 'Check My Fish →';
+    link.href = checkerLink(location.pathname, placement);
+    link.removeAttribute('target');
+    box.setAttribute('data-handoff', 'symptom-checker');
+    var p = { placement: placement, page_path: location.pathname, page_category: PAGE.category, page_type: PAGE.type,
+      tool: 'fish_symptom_checker', symptom: sym ? sym[1] : 'none', device: platform };
+    function ev(name) { try { if (typeof window.gtag === 'function') window.gtag('event', name, p); } catch (e) {} }
+    link.addEventListener('click', function () { ev('tool_handoff_click'); });
+    if (!('IntersectionObserver' in window)) return;
+    var observer = new IntersectionObserver(function (entries) {
+      if (!entries.some(function (entry) { return entry.isIntersecting; })) return;
+      observer.disconnect();
+      ev('tool_handoff_view');
+    }, { threshold: 0.5 });
+    observer.observe(box);
   }
 
   // Hand-written link groups ([data-app-links="<placement>"], e.g. the homepage
@@ -412,6 +487,7 @@
     var tool = TOOLS[toolName];
     if (!tool || !target) return;
     var box = buildBox('tool-' + toolName, tool.audience);
+    var defaultHeading = (AUDIENCES[tool.audience] || AUDIENCES.care).heading;
     var initial = tool.changed && document.querySelector(tool.ready);
     var initialHtml = initial ? initial.innerHTML : null;
 
@@ -427,6 +503,12 @@
       }
       var root = tool.resultRoot ? document.querySelector(tool.resultRoot) : ready;
       if (!root) return;
+      if (tool.heading) {
+        var text = null;
+        try { text = tool.heading(root); } catch (e) {}
+        var h = box.firstChild && box.firstChild.firstChild;
+        if (h && h.textContent !== (text || defaultHeading)) h.textContent = text || defaultHeading;
+      }
       if (tool.inside) {
         if (root.lastElementChild !== box) root.appendChild(box);
       } else if (root.nextElementSibling !== box) {
@@ -488,9 +570,13 @@
 
   // Fish-health symptom pages: a second box before the FAQ, after the treatment
   // and vet sections.
+  // Disease hubs whose top box became the checker link get the same store box,
+  // so the page still offers the app directly.
   function placeFishHealthEnd() {
     if (!target) return;
     var slug = (location.pathname.match(/^\/fish-health\/([^/]+)\/?$/) || [])[1];
+    var hub = (location.pathname.match(/^\/aquarium-fish-diseases\/([^/]+)\/?$/) || [])[1];
+    if (hub && document.querySelector('[data-handoff]')) slug = hub;
     if (!slug || !document.querySelector('[data-app-cta]')) return;
     if (Date.now() < FREEZE_UNTIL && FROZEN_HEALTH.indexOf(slug) !== -1) return;
     var root = document.querySelector('article') || document.querySelector('main');

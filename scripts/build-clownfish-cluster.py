@@ -57,7 +57,7 @@ def head(title, desc, canonical, image, schema):
 <link rel="stylesheet" href="/assets/fishcare-glass-redesign.css?v=20260823-screenshot"/>
 <link rel="stylesheet" href="/assets/clownfish-health.css?v=20261008"/>
 <meta name="google-adsense-account" content="ca-pub-6697313643773879"/>
-<script defer src="/assets/site-compliance.js?v=20261205b"></script><script defer src="/assets/app-cta.js?v=20261205b"></script>
+<script defer src="/assets/site-compliance.js?v=20261207c"></script><script defer src="/assets/app-cta.js?v=20261207c"></script>
 <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>
 </head>
 <body>

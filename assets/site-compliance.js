@@ -642,7 +642,7 @@
       var p = {
         placement: placement, button_location: placement, variant: variant, page_path: location.pathname,
         page_category: PAGE.category, page_type: PAGE.type, destination: destination,
-        campaign: 'website_app_promotion', view_type: 'insert'
+        campaign: 'website_app_promotion', view_type: 'insert', device: appPlatform()
       };
       if (name !== 'app_cta_view') p.transport_type = 'beacon';
       window.gtag('event', name, p);
@@ -696,6 +696,9 @@
   }
 
   function barLine(path) {
+    // Identify pages are read by anglers, divers and snorkelers as much as by
+    // fishkeepers. The app's "I only want to identify fish" mode is for them.
+    if (/^\/identify(\/|$)/.test(path)) return 'Name fish you catch or spot from a photo &amp; log your finds';
     if (/^\/(fish-health|aquarium-fish-diseases)\//.test(path) || /(symptom|treatment|disease|ich-|fin-rot)/.test(path)) return 'Free health check for a sick fish';
     if (/^\/compatibility\//.test(path) || /tank-mates|stocking|compatib/.test(path)) return 'Check new fish against your own tank, free';
     if (/koi|pond/.test(path)) return 'Koi feeding by water temperature &amp; pond reminders';

@@ -118,7 +118,7 @@ p{margin-bottom:.85rem;color:var(--mu)}p:last-child{margin-bottom:0}
 </style>
 <link rel="stylesheet" href="/assets/fishcare-glass-redesign.css?v=20260908-artc-contrast"/>
 <meta name="google-adsense-account" content="ca-pub-6697313643773879">
-<script defer src="/assets/site-compliance.js?v=20261207"></script><script defer src="/assets/app-cta.js?v=20261205b"></script>
+<script defer src="/assets/site-compliance.js?v=20261207c"></script><script defer src="/assets/app-cta.js?v=20261207c"></script>
 <style id="mobile-fit">@media(max-width:860px){.artlay>*,.sp-layout>*,.wrap>*,.content>*,.layout>*,main>*{min-width:0}.artc img,main figure img{max-width:100%;height:auto}.fig-scroll{max-width:100%;overflow-x:auto}.artc table,main .card table,.content table,.cmp-table{display:block;max-width:100%;overflow-x:auto}.artc p,.artc li,.artc td,main .card p{overflow-wrap:anywhere}}</style><style>
 <style>
 .st-h{font-size:.95rem;font-weight:700;color:var(--pd);margin:2px 0 10px}
@@ -223,7 +223,7 @@ p{margin-bottom:.85rem;color:var(--mu)}p:last-child{margin-bottom:0}
       <button class="calc-btn" id="sc-go" type="button">Check My Fish</button>
       <div class="out" id="sc-out" aria-live="polite"></div>
       <div class="app-next" id="sc-app" hidden>
-        <h3>📱 Then what? Check again in 48 hours</h3>
+        <h3 id="sc-app-h">📱 Then what? Check again in 48 hours</h3>
         <p>Most fish problems are decided by what happens over the next two days. The FishCare AI app handles the follow-up:</p>
         <ul>
           <li><strong>Save this check</strong> to your tank's health timeline</li>
@@ -336,7 +336,7 @@ p{margin-bottom:.85rem;color:var(--mu)}p:last-child{margin-bottom:0}
     var tool = location.pathname.replace(/^\/tools\/|\/$/g, '').replace(/-/g, '_');
     function ev(n){ try { if (typeof window.gtag !== 'function') return;
       var p = { placement: placement, button_location: placement, variant: variant, page_path: location.pathname,
-        page_category: 'tools', page_type: 'tool_' + tool, destination: dest, campaign: 'website_app_promotion', view_type: 'visible_on_result' };
+        page_category: 'tools', page_type: 'tool_' + tool, destination: dest, campaign: 'website_app_promotion', view_type: 'visible_on_result', device: ios ? 'ios' : android ? 'android' : 'desktop' };
       if (n === 'app_cta_click') p.transport_type = 'beacon';
       window.gtag('event', n, p);
       window.gtag('event', n === 'app_cta_view' ? 'app_promo_view' : 'app_promo_click', p);
@@ -419,6 +419,12 @@ p{margin-bottom:.85rem;color:var(--mu)}p:last-child{margin-bottom:0}
   }
 
   var LABEL = { urgent: 'Urgent — act now', high: 'High — act today', moderate: 'Moderate — fix the likely cause and watch', low: 'Low — monitor' };
+  var APP_HEADING = {
+    urgent: '📱 Retest in 12 hours and know if it is working',
+    high: '📱 Recheck in 24 hours: better or worse?',
+    moderate: '📱 Then what? Check again in 48 hours',
+    low: '📱 Then what? Check again in 48 hours'
+  };
   $('sc-go').addEventListener('click', function(){
     var r = evaluate(), out = $('sc-out');
     if (!r) { out.innerHTML = '<p class="calc-err">Pick at least one sign in step 1.</p>'; return; }
@@ -430,10 +436,23 @@ p{margin-bottom:.85rem;color:var(--mu)}p:last-child{margin-bottom:0}
       '<h3>Do these 3 things now</h3><ol>' + li(r.steps) + '</ol>' +
       '<h3>Watch for these signs</h3><ul>' + li(r.watch) + '</ul>' +
       '<p style="margin-top:10px"><strong>When to escalate:</strong> ' + r.escalate + '</p>';
+    // The app box speaks to the recheck this result asks for.
+    $('sc-app-h').textContent = APP_HEADING[r.level];
     showApp();
     fcToolEvent('fish-symptom-checker');
     out.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
+
+  // Symptom pages link here as ?s=white_spots,fin_rot&type=cold#sc-tool, so the
+  // reader lands on the checker with the sign they were reading about picked.
+  (function prefill(){
+    var q = new URLSearchParams(location.search);
+    (q.get('s') || '').split(',').forEach(function(v){
+      var box = v && document.querySelector('#sc-sym input[value="' + v.replace(/[^a-z_]/g, '') + '"]');
+      if (box) box.checked = true;
+    });
+    if (q.get('type') === 'cold') $('sc-type').value = 'cold';
+  })();
 
 })();
 </script>
