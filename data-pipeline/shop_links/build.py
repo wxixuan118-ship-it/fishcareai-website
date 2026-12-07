@@ -75,7 +75,7 @@ PAGES = {
         ('plant-substrate', 'Look for aqua soil. Plan for about 2 inches at the front and 4 inches at the back.'),
         ('co2-system', 'Most carpet plants need it. Look for a kit with a regulator.'),
     ]),
-    'aquascaping/hardscape': ('Shop for hardscape materials', '<h2 id="build">', [
+    'aquascaping/hardscape': ('Shop for hardscape materials', '<h2 id="test">', [
         ('driftwood-rocks', 'Do the vinegar and KH tests on unknown stones, and soak wood before it goes in.'),
         ('plant-substrate', 'For planted areas. New aqua soil can release ammonia, so test before adding fish.'),
     ]),
@@ -88,11 +88,11 @@ PAGES = {
         ('algae-scraper', 'Acrylic scratches easily, so check that the scraper is safe for your tank.'),
         ('gravel-vacuum', 'Match the tube and hose to your tank so you don\'t drain too much water.'),
     ]),
-    'guides/how-to-cycle-a-fish-tank': ('Shop for cycling supplies', '<h2 id="stalled">', [
+    'guides/how-to-cycle-a-fish-tank': ('Shop for cycling supplies', '<h2 id="dose">', [
         ('api-test-kit', 'Tests ammonia, nitrite, nitrate and pH, the readings you track each day of the cycle.'),
         ('bacteria', 'Look for live nitrifying bacteria and check the expiry date. Keep testing: it doesn\'t replace a full cycle.'),
     ]),
-    'guides/new-tank-syndrome': ('Shop for recovery supplies', '<h2 id="old-tank">', [
+    'guides/new-tank-syndrome': ('Shop for recovery supplies', '<h2 id="plan">', [
         ('api-test-kit', 'Tests ammonia, nitrite, nitrate and pH, so you can see when the readings drop.'),
         ('air-pump', 'Check whether the air stone, airline and check valve are included.'),
         ('air-stone', 'Needs an air pump and airline. It adds oxygen but doesn\'t remove ammonia or nitrite.'),
@@ -110,7 +110,7 @@ PAGES = {
     'guides/betta-fish-care': ('Shop for betta tanks', '<h2 id="small-tank">', [
         ('betta-tank', 'Results include tanks that are too small. Choose at least 5 gallons with a lid, and allow for a heater and a gentle filter.'),
     ]),
-    'guides/how-to-set-up-a-fish-tank': ('Shop for setup supplies', '<h2 id="maintenance">', [
+    'guides/how-to-set-up-a-fish-tank': ('Shop for setup supplies', '<h2 id="tank-size">', [
         ('filter', 'Choose one rated for your tank size, with a flow your fish can handle.'),
         ('heater', 'For tropical fish. Choose a thermostatic heater rated for your tank and room.'),
         ('water-conditioner', 'Check that it treats both chlorine and chloramine, and follow the label dose.'),
@@ -119,17 +119,17 @@ PAGES = {
         ('gravel-vacuum', 'For water changes after setup. Match it to your tank size.'),
         ('fish-net', 'Pick soft mesh, large enough for your fish.'),
     ]),
-    'tools/water-change-schedule': ('Shop for water change supplies', '<h2 id="related">', [
+    'tools/water-change-schedule': ('Shop for water change supplies', '<h2 id="method">', [
         ('water-conditioner', 'Check that it treats both chlorine and chloramine, and follow the label dose.'),
         ('gravel-vacuum', 'Match the tube and hose to your tank size so you can control how much water you drain.'),
         ('thermometer', 'Use it to match the new water to the tank temperature.'),
     ]),
-    'tools/fish-symptom-checker': ('Shop for sick-fish supplies', '<h2 id="how">', [
+    'tools/fish-symptom-checker': ('Shop for sick-fish supplies', '<h2 id="emergency">', [
         ('quarantine-tank', 'For separating a sick fish. It must be big enough, and needs clean, dechlorinated water, heat if the fish needs it, and gentle filtration.'),
         ('air-pump', 'Adds surface movement. Check whether the air stone and airline are included.'),
         ('thermometer', 'Use it to match the temperature during water changes.'),
     ]),
-    'tools/aquarium-weight-calculator': ('Shop for aquarium stands', '<h2 id="faq">', [
+    'tools/aquarium-weight-calculator': ('Shop for aquarium stands', '<h2 id="how">', [
         ('stand', 'Compare its weight rating with your result above, and check the tank footprint and how the base must be supported.'),
     ]),
     'tools/fish-feeding-calculator': ('Shop for automatic feeders', '  </div>\n</section>\n\n<!-- FAQ SECTION -->', [
@@ -141,13 +141,13 @@ PAGES = {
     'tools/water-parameter-checker': ('Shop for a freshwater test kit', '  </div>\n</section>\n\n<!-- ── How It Works ── -->', [
         ('api-test-kit', 'For freshwater ammonia, nitrite, nitrate and pH. Use a thermometer for temperature and a separate kit for GH.'),
     ]),
-    'guides/parrot-fish-care/water-parameters': ('Shop for a liquid test kit', '<h2 id="water-changes">', [
+    'guides/parrot-fish-care/water-parameters': ('Shop for a liquid test kit', '<h2 id="ph">', [
         ('api-test-kit', 'For freshwater ammonia, nitrite, nitrate and pH.'),
     ]),
-    'guides/oscar-fish-care/water-parameters': ('Shop for a liquid test kit', '<h2 id="troubleshooting">', [
+    'guides/oscar-fish-care/water-parameters': ('Shop for a liquid test kit', '<h2 id="temperature">', [
         ('api-test-kit', 'For freshwater ammonia, nitrite, nitrate and pH. KH needs a separate test.'),
     ]),
-    'guides/betta-fish-care/tank-setup': ('Shop for betta tank equipment', '<h2 id="cycling">', [
+    'guides/betta-fish-care/tank-setup': ('Shop for betta tank equipment', '<h2 id="heating">', [
         ('lid', 'Measure the tank first. Leave about an inch of warm air above the water.'),
         ('mesh-lid', 'You can trim mesh to cover cable gaps. A full mesh top lets warm air escape.'),
         ('sponge-filter', 'Match it to your tank size. It needs an air pump and airline.'),
@@ -171,10 +171,10 @@ PAGES = {
     'guides/betta-fish-care/temperature': ('Shop for a betta tank heater', '<h2 id="parameters">', [
         ('heater', 'Look for an adjustable submersible heater. Match the watts to your tank: 25W for 5 gallons, 50W for 10 or 100W for 20.'),
     ]),
-    'guides/how-to-choose-an-aquarium': ('Shop for 20-gallon aquarium kits', '<h2 id="buy-checklist">', [
+    'guides/how-to-choose-an-aquarium': ('Shop for 20-gallon aquarium kits', '<h2 id="footprint">', [
         ('tank-kit', 'Choose the size for your fish first. 20 gallons is too small for many species. Then check the tank size, what\'s included, and whether the filter and light suit your fish.'),
     ]),
-    'guides/aquarium-water-parameters': ('Shop for a liquid test kit', '<h2 id="testing-frequency">', [
+    'guides/aquarium-water-parameters': ('Shop for a liquid test kit', '<h2 id="parameters">', [
         ('api-test-kit', 'For freshwater ammonia, nitrite, nitrate and pH. GH, KH and temperature need separate tests.'),
     ]),
     'tools/aquarium-cycle-tracker': ('Shop for a liquid test kit', '<h2 id="fishless">', [
@@ -183,7 +183,7 @@ PAGES = {
     'guides/goldfish-care/water-parameters': ('Shop for a liquid test kit', '<section id="heater"', [
         ('api-test-kit', 'For freshwater ammonia, nitrite, nitrate and pH.'),
     ]),
-    'guides/rainbow-fish-care/water-parameters': ('Shop for a liquid test kit', '<h2 id="faq">', [
+    'guides/rainbow-fish-care/water-parameters': ('Shop for a liquid test kit', '<h2 id="temperature">', [
         ('api-test-kit', 'For ammonia, nitrite, nitrate and pH. Rainbow fish want hard water, so add a GH/KH kit.'),
     ]),
     'calculators/guppy-tank-size': ('Shop for guppy tank equipment', '  </div>\n\n  <!-- SPECS SIDEBAR -->', [
