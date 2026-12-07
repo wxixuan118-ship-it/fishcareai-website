@@ -700,12 +700,92 @@
      "existing",
      "Specific pairings already covered",
      "<p>See the <a href=\"/compatibility/goldfish/\">goldfish tank mates directory</a> for existing pair pages. Koi require pond-scale planning; tropical fish such as bettas, guppies and angelfish should not be added based only on a shop’s mixed display.</p>"
+    ],
+    [
+     "traits",
+     "Traits of a safer goldfish companion",
+     "<div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Trait to look for</th><th scope=\"col\">Why it matters</th></tr></thead><tbody><tr><td>Similar swimming speed</td><td>Slow fancy goldfish lose food to fast, darting fish</td></tr><tr><td>Too large to be swallowed</td><td>Adult goldfish eat almost anything that fits in their mouth</td></tr><tr><td>Same long-term temperature range</td><td>Goldfish are cool-water fish; a permanent compromise suits neither species</td></tr><tr><td>No fin-nipping or rasping</td><td>Long fins and fancy eyes are easy targets, and some plecos rasp skin</td></tr><tr><td>Tolerates a heavy waste load</td><td>Goldfish produce more waste than most community fish</td></tr><tr><td>No special flow or water needs</td><td>Hillstream loaches, for example, need fast, highly oxygenated water</td></tr></tbody></table></div><p>A companion that fails any one of these checks is a poor long-term match, even if it looks peaceful in a shop tank.</p>"
+    ],
+    [
+     "introduce",
+     "Introducing a companion safely",
+     "<p>Quarantine the newcomer in a separate cycled tank and watch it eat before mixing. After the move, check every fish at each meal for the first weeks: missed food, clamped fins or new marks are early warnings. Keep the quarantine tank running as a fallback so you can separate fish the same day if the pairing fails.</p>"
+    ],
+    [
+     "screening",
+     "Four gates every companion must pass",
+     "<p>Before looking at any individual species, run it through four quick checks. A single “yes” on the left of the chart is enough reason to keep the species in a separate tank.</p><figure class=\"fig\"><img src=\"/assets/guides/goldfish/companion-screening.svg\" width=\"720\" height=\"703\" loading=\"lazy\" decoding=\"async\" alt=\"Flowchart of four screening questions for a goldfish tank mate: mouth size, temperature and flow, speed and nipping, and waste tolerance\"><figcaption class=\"meta\">Passing every gate does not guarantee success; it means a monitored trial is reasonable.</figcaption></figure>"
+    ],
+    [
+     "group-notes",
+     "Group-by-group notes",
+     "<h3>Tetras</h3><p>Most tetras are small, tropical schooling fish. Neon and similar species fit easily in an adult goldfish mouth, and even cooler-tolerant species such as Buenos Aires tetras are known fin-nippers that target long goldfish fins.</p><h3>Plecos</h3><p>The common pleco can grow beyond 30 cm and needs tropical temperatures. Some plecos have been reported to rasp the slime coat of slow goldfish at night. Smaller species such as the bristlenose are still tropical, so none is a simple “goldfish cleaner”.</p><h3>Shrimp and snails</h3><p>Goldfish readily eat shrimp, including adults. Small snails are often eaten too, while large snails may survive but add waste and can have antennae picked at. Keep shrimp in their own tank and check snail species individually.</p><h3>Minnows</h3><p>White cloud mountain minnows tolerate cool water but are small enough to be eaten by large goldfish. Minnows sold as feeder fish may have an uncertain health history, so quarantine is essential if you consider them at all.</p><h3>Loaches</h3><figure class=\"fig\"><img src=\"/assets/encyclopedia/real/weather-loach-wikimedia-real.jpg\" width=\"1600\" height=\"1090\" loading=\"lazy\" decoding=\"async\" alt=\"Weather loach resting on sandy substrate\"><figcaption class=\"meta\">Weather loaches tolerate cool water but grow long and are restricted in some regions. Photo: Wikimedia Commons, see <a href=\"/image-credits/\">image credits</a>.</figcaption></figure><p>Weather (dojo) loaches tolerate cool water and are sometimes kept with goldfish, but they grow long, need a secure lid and are restricted or prohibited in some regions. Hillstream loaches need fast, highly oxygenated flow that fancy goldfish cannot handle. Clown and kuhli loaches are tropical.</p><h3>Turtles</h3><p>Turtles bite and eat fish, need basking areas and dry land, and produce heavy waste. Keep them in a separate, purpose-built enclosure.</p><h3>Other goldfish</h3><p>The most reliable companions are other goldfish of similar body type. Group fast single-tailed fish such as commons and comets together, and keep slow fancy varieties such as telescopes, orandas and ranchus with each other. See the <a href=\"/guides/telescope-goldfish-care/tank-mates/\">telescope tank mates guide</a> for slow fancy pairings.</p>"
+    ],
+    [
+     "warning-signs",
+     "Signs a mix is not working",
+     "<ul><li><strong>Missed meals:</strong> one fish rarely reaches food before it is gone.</li><li><strong>Fin damage:</strong> new splits, nips or shortened fins.</li><li><strong>Night-time marks:</strong> pale patches or scrapes seen in the morning.</li><li><strong>Hiding or clamped fins</strong> in a fish that used to patrol the tank.</li><li><strong>Rising nitrate</strong> after adding the companion.</li></ul><div class=\"callout warn\"><strong>Act early:</strong> separate the fish at the first consistent warning sign. Waiting to see whether things improve usually means waiting for an injury.</div>"
+    ],
+    [
+     "body-types",
+     "Matching goldfish body types",
+     "<div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Body type</th><th scope=\"col\">Examples</th><th scope=\"col\">Best companions</th></tr></thead><tbody><tr><td>Single-tailed, fast</td><td>Common, comet, shubunkin</td><td>Other single-tailed goldfish; often better suited to large tanks or ponds</td></tr><tr><td>Twin-tailed, moderate speed</td><td>Fantail, ryukin, oranda</td><td>Other fancies of similar size and speed</td></tr><tr><td>Slow or limited vision</td><td>Telescope, black moor, celestial, bubble eye, ranchu</td><td>Other slow fancies; keep sharp decor and fast fish away</td></tr></tbody></table></div><p>Matching body type matters more than matching colour. A mixed group of fast and slow goldfish often looks fine at first, then the slower fish gradually lose condition because they miss food.</p>"
+    ],
+    [
+     "space",
+     "Space for a mixed group",
+     "<p>Every fish you add increases waste, oxygen demand and competition at meals. Start from adult sizes, not shop sizes, and use the <a href=\"/calculators/goldfish-tank-size/\">goldfish tank size calculator</a> to estimate volume. Then check the footprint: slow fancy goldfish need room to turn and an open area to feed. If the plan only works on paper with perfect maintenance, choose fewer fish.</p>"
+    ],
+    [
+     "ponds",
+     "Ponds change the picture",
+     "<p>A large, well-filtered pond can house single-tailed goldfish with more room than most tanks, and pond setups have their own stocking and seasonal considerations. Slow fancy varieties usually do better indoors. Read the <a href=\"/guides/goldfish-care/pond/\">goldfish pond guide</a> before moving fish outdoors, and never add pond fish to natural waterways.</p>"
+    ],
+    [
+     "before-buying",
+     "Questions to ask before buying a companion",
+     "<ul><li>What is the exact species name, and how large does it grow as an adult?</li><li>What temperature range does it need long term, not just to survive?</li><li>Does it need a group of its own kind, and is there room for that group?</li><li>Is it known to nip fins, rasp skin or chase slower fish?</li><li>Where will it go if the pairing does not work?</li></ul><p>If a shop cannot answer these questions, look up the species before buying rather than relying on a mixed display tank.</p>"
     ]
    ],
    "faq": [
-    "What are the best tank mates for goldfish?",
-    "Other compatible goldfish with similar swimming ability are often the most practical option. Choose enough space and verify that every fish eats and rests normally."
-   ]
+    [
+     "What are the best tank mates for goldfish?",
+     "Other compatible goldfish with similar swimming ability are often the most practical option. Choose enough space and verify that every fish eats and rests normally."
+    ],
+    [
+     "Can goldfish live with tropical fish?",
+     "Most tropical community fish are a poor match. Goldfish prefer cooler water, produce heavy waste and may eat small fish, so long-term compromises usually fail one species."
+    ],
+    [
+     "Can goldfish live with snails or shrimp?",
+     "Shrimp are usually eaten and are better kept separately. Some large snails can work, but small snails may be swallowed, so check the exact species first."
+    ],
+    [
+     "Can goldfish live with bettas?",
+     "No. Bettas are tropical fish with long fins that suit warm, calm water, while goldfish prefer cooler water and produce heavy waste. Neither species does well in a compromise setup."
+    ],
+    [
+     "Can comet goldfish live with fancy goldfish?",
+     "It is usually not ideal. Comets and commons swim much faster and often outcompete slow fancy goldfish for food. Keep each body type with similar fish where possible."
+    ],
+    [
+     "Do goldfish need a companion?",
+     "Goldfish are social and often do well with other goldfish, but a companion of another species is never required. If space allows a second fish, choose another compatible goldfish."
+    ],
+    [
+     "Can goldfish live with koi?",
+     "Single-tailed goldfish are often kept with koi in large ponds. Koi grow much larger and need pond-scale space and filtration, so fancy goldfish usually struggle in that setting."
+    ],
+    [
+     "How many goldfish can I keep together?",
+     "It depends on tank size, filtration and the goldfish type. Use adult sizes and the tank size calculator, then leave room to spare rather than stocking to the maximum."
+    ],
+    [
+     "Can goldfish live with bristlenose plecos?",
+     "It is not recommended. Bristlenose plecos are smaller than common plecos but still tropical, and plecos have been reported to rasp the skin of slow goldfish. Keep them in separate setups."
+    ]
+   ],
+   "updated": "2026-12-07"
   }
  ],
  "coverage": [

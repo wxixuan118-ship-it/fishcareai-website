@@ -77,6 +77,31 @@
      "maintenance",
      "Check whether the setup still fits",
      "<p>Measure nitrate trends and watch feeding access as fish grow. Regularly siphon accumulated debris and replace conditioned water. The necessary change volume depends on stocking and tests, rather than a universal calendar percentage.</p><p>Persistent crowding, deteriorating water quality or repeated eye collisions are reasons to upgrade or reduce stocking. Use the <a href=\"/calculators/goldfish-tank-size/\">goldfish tank calculator</a> as a general estimate, then apply these telescope-specific footprint and eye-safety checks.</p>"
+    ],
+    [
+     "footprint",
+     "Why footprint matters more than gallons",
+     "<p>Gallon figures are easy to compare on a shop label, but a telescope experiences its tank as floor area. A fish with limited vision and a short, round body needs room to <strong>turn without touching anything</strong>, and that room comes from length and front-to-back depth. A tall, narrow tank can hold the same volume as a long, shallow one while giving the fish far less space to manoeuvre.</p><figure class=\"fig\"><img src=\"/assets/guides/telescope-goldfish/tank-footprints.svg\" width=\"720\" height=\"520\" loading=\"lazy\" decoding=\"async\" alt=\"Scale drawing of three tank footprints for telescope goldfish: 90 by 35 cm for one adult, 90 by 45 cm for a pair and 120 by 60 cm for three adults\"><figcaption class=\"meta\">Drawn to scale from above. The pair tank gives each fish noticeably more turning room than the single tank, even though the gallon figures look similar.</figcaption></figure><p>When you compare two tanks, divide the footprint by the number of adult fish rather than the volume. If one option gives each fish more floor area and a clear central lane, it is usually the better choice for telescopes, even at a slightly lower volume.</p>"
+    ],
+    [
+     "setup-steps",
+     "Step-by-step setup before the fish arrive",
+     "<ol><li><strong>Choose a level, strong stand.</strong> Water weighs about 1 kg per litre, so a filled 40-gallon tank with glass and substrate can approach 180 kg (400 lb). Keep it away from direct sun, radiators and doors that slam.</li><li><strong>Add a thin layer of fine sand or leave the base bare.</strong> Both are easy to clean. Skip coarse gravel that traps food and mouth-sized pebbles.</li><li><strong>Place smooth decor around the edges.</strong> Leave the centre open so the fish can swim a loop without hitting anything.</li><li><strong>Fit the filter with an intake guard.</strong> A sponge pre-filter over the intake stops a slow fish or loose fins from being pulled against it.</li><li><strong>Fill with dechlorinated water and start a fishless cycle.</strong> This commonly takes several weeks. Check temperature against the <a href=\"/guides/telescope-goldfish-care/water-parameters/\">telescope water parameters guide</a>; many indoor tanks need no heater.</li><li><strong>Stock only after repeated zero ammonia and nitrite readings.</strong> Add fish gradually rather than all at once.</li></ol><div class=\"callout tip\"><strong>The tights test:</strong> drag an old pair of nylon tights or a stocking across every ornament and rock before it goes in. If the fabric snags, the surface can scratch a telescope eye.</div>"
+    ],
+    [
+     "outgrown",
+     "Signs the tank is now too small",
+     "<p>Telescopes grow for several years, so a setup that was generous for juveniles can become cramped. Watch for these signs:</p><ul><li><strong>Nitrate rises faster</strong> between water changes than it used to, even with the same feeding.</li><li><strong>Repeated bumps</strong> into glass or decor, or new marks around the eyes.</li><li><strong>Slower fish miss meals</strong> because they cannot reach food before companions.</li><li><strong>Fish hover in one corner</strong> instead of patrolling the length of the tank.</li></ul><p>When you upgrade, move the established filter media or run the old filter on the new tank for several weeks. That carries the beneficial bacteria across and avoids a new cycle with fish present.</p>"
+    ],
+    [
+     "mistakes",
+     "Common telescope tank mistakes",
+     "<ul><li><strong>Tall show tanks</strong> with a small footprint that look impressive but restrict turning.</li><li><strong>Castles and hollow ornaments</strong> with narrow holes that a telescope can wedge its head into.</li><li><strong>Unguarded intakes</strong> and strong hang-on-back outflows that push a weak swimmer around.</li><li><strong>Mixing with fast single-tailed goldfish</strong> that win every meal and may knock into the eyes.</li><li><strong>Buying for juvenile size</strong> and postponing the upgrade until water quality has already slipped.</li></ul>"
+    ],
+    [
+     "equipment",
+     "Equipment checklist and ongoing upkeep",
+     "<ul><li><strong>Tank and stand</strong> rated for the filled weight, plus a lid.</li><li><strong>Filter</strong> with plenty of biological media, and a sponge guard for the intake.</li><li><strong>Liquid test kit</strong> for ammonia, nitrite, nitrate and pH, and a thermometer.</li><li><strong>Water conditioner</strong>, a dedicated bucket and a gravel siphon.</li><li><strong>Air pump and stone</strong> if surface movement is weak.</li><li><strong>Spare sponge filter</strong> kept running for emergencies or quarantine.</li></ul><p>Budget time as well as money. A typical weekly routine of testing, a partial water change and a quick siphon takes around half an hour to an hour for a single tank. Larger tanks are not much more work per week, and their water stays stable for longer between changes.</p>"
     ]
    ],
    "faq": [
@@ -87,8 +112,33 @@
     [
      "Is a tall tank better for telescope goldfish?",
      "A broad footprint generally offers more useful swimming and turning room. Volume alone does not determine suitability."
+    ],
+    [
+     "How many telescope goldfish can go in a 40 gallon tank?",
+     "Treat 40 US gallons as a starting point for one compatible pair, not a group. A third adult needs a substantially larger footprint, such as the 120 × 60 cm example, plus extra filtration."
+    ],
+    [
+     "What size filter does a telescope goldfish tank need?",
+     "There is no single turnover figure. Choose a filter with generous biological media for the full tank volume, then baffle or spread the outflow so a slow telescope is not pushed around."
+    ],
+    [
+     "Do telescope goldfish need a lid?",
+     "A lid is a good idea. It reduces evaporation, keeps debris and pets out and prevents a startled fish from jumping. Leave a small gap or use a mesh section for gas exchange."
+    ],
+    [
+     "Can I keep a telescope goldfish in a 20 gallon tank?",
+     "A 20-gallon tank is small for an adult telescope. It can serve as a temporary grow-out tank for a juvenile, but plan and budget for an adult-sized tank from the start."
+    ],
+    [
+     "How often should I change the water in a telescope tank?",
+     "Many keepers change part of the water weekly, but the right amount depends on stocking and test results. Use nitrate readings to guide volume, and always match temperature and dechlorinate."
+    ],
+    [
+     "Is a bigger tank harder to maintain?",
+     "Not usually. A larger volume dilutes waste and changes temperature more slowly, so it is often more forgiving. Water changes take a little longer, but problems develop less suddenly."
     ]
-   ]
+   ],
+   "updated": "2026-12-07"
   },
   {
    "slug": "water-parameters",
@@ -165,6 +215,36 @@
      "troubleshooting",
      "When a feeding change needs investigation",
      "<p>A telescope that approaches food but misses it needs a different assessment from one that ignores food entirely. Compare the <a href=\"../not-eating/\">not-eating guide</a> with the <a href=\"../eye-problems/\">eye health guide</a>.</p><p>Persistent loss of appetite, weight loss, unusual breathing or a swollen abdomen warrants prompt assessment. Increasing food or adding supplements can worsen waste without addressing the cause. Use a dated record of meals, water tests and behaviour to support veterinary advice.</p>"
+    ],
+    [
+     "formats",
+     "Food formats compared for telescopes",
+     "<div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Format</th><th scope=\"col\">Why it helps</th><th scope=\"col\">What to watch</th></tr></thead><tbody><tr><td>Small sinking pellets</td><td>Stay where a slow, poorly sighted fish can find them</td><td>Pellet size must fit the mouth; remove any left on the bottom</td></tr><tr><td>Complete gel food</td><td>Soft, easy to place in a dish and easy to see being eaten</td><td>Choose a nutritionally complete recipe and remove leftovers promptly</td></tr><tr><td>Floating pellets or flakes</td><td>Widely available and easy to portion</td><td>Faster companions often eat them before the telescope finds them</td></tr><tr><td>Thawed frozen foods</td><td>Add variety and encourage reluctant feeders</td><td>Thaw fully and use as an occasional addition, not the staple</td></tr><tr><td>Blanched vegetables</td><td>Low-calorie variety and fibre</td><td>Not a complete diet; remove uneaten pieces the same day</td></tr></tbody></table></div><p>Many keepers combine one complete sinking staple with small, occasional extras. Whatever format you choose, judge success by whether the telescope itself eats, not by whether the food disappears.</p>"
+    ],
+    [
+     "station",
+     "Build a feeding station",
+     "<p>Telescopes see poorly and swim slowly, so they benefit from eating in the same place every day. A defined feeding station lets the fish learn where food arrives and lets you check that it actually eats.</p><figure class=\"fig\"><img src=\"/assets/guides/telescope-goldfish/feeding-station.svg\" width=\"720\" height=\"468\" loading=\"lazy\" decoding=\"async\" alt=\"Top view of a telescope goldfish tank with a marked feeding spot near the front, a second spot for faster fish and an open swimming lane\"><figcaption class=\"meta\">One clear, smooth feeding spot for the telescope and a second spot for faster companions reduce competition at every meal.</figcaption></figure><ol><li><strong>Pick a clear, smooth patch</strong> near the front glass where you can see the fish eat.</li><li><strong>Feed at roughly the same time</strong> each day so the fish learns the routine.</li><li><strong>Feed faster fish first</strong> at the other end, then release the telescope’s portion close to it.</li><li><strong>Remove leftovers</strong> after a few minutes with a pipette or small siphon.</li></ol><p>Some keepers briefly soak dry pellets so they sink and soften before feeding. Evidence that soaking prevents buoyancy problems is limited, but it does no harm if the soaked food is fed straight away.</p>"
+    ],
+    [
+     "weekly-plan",
+     "A sample weekly feeding plan",
+     "<p>This example plan suits a healthy adult in a stable indoor tank. Adjust portions to body condition and water tests.</p><ul><li><strong>Most days:</strong> one or two small meals of a complete sinking pellet or gel food.</li><li><strong>Once or twice a week:</strong> replace one meal with thawed daphnia or brine shrimp.</li><li><strong>Once or twice a week:</strong> offer a small piece of blanched, deshelled pea, spinach or courgette alongside the staple.</li><li><strong>Every day:</strong> note whether the telescope ate, and remove anything left over.</li></ul><div class=\"callout tip\"><strong>Simple portion check:</strong> if food is still on the bottom after about two minutes, make the next portion smaller. Hungry-looking behaviour at the glass is not proof that the fish needs more.</div>"
+    ],
+    [
+     "overfeeding",
+     "Overfeeding and water quality",
+     "<p>Uneaten food and extra waste break down into ammonia, which a filter must then process. Overfeeding is one of the most common causes of poor water in goldfish tanks. Signs include:</p><ul><li>Cloudy water or a film on the surface after meals.</li><li>Ammonia or nitrite readings above zero in an established tank.</li><li>Long trailing droppings and a fish that looks rounder week by week.</li><li>Fast algae growth and a sour smell from the substrate.</li></ul><p>If you see these signs, reduce portions, siphon the substrate and test more often until readings settle.</p>"
+    ],
+    [
+     "life-stages",
+     "Feeding by life stage and season",
+     "<h3>Juveniles</h3><p>Growing telescopes benefit from two or three smaller meals a day rather than one large one, as long as water quality keeps up. Use food sized for their mouths.</p><h3>Adults</h3><p>One or two small meals a day are usually enough. Watch body shape from above: a healthy adult looks evenly rounded without a sunken belly or bulging sides.</p><h3>Older or less active fish</h3><p>Older telescopes may eat more slowly and need food placed closer. Keep portions modest and watch for weight loss, which can be an early sign of illness.</p>"
+    ],
+    [
+     "hand-feeding",
+     "Target feeding a struggling telescope",
+     "<p>Some telescopes learn to take food from feeding tongs or a pipette held still near them. Keep tools well away from the eyes, never chase the fish, and stop if it seems stressed.</p>"
     ]
    ],
    "faq": [
@@ -175,8 +255,37 @@
     [
      "Do telescope goldfish need a weekly fast?",
      "There is no universal need for a weekly fast. Adjust normal portions to the fish and seek advice for recurring digestive or buoyancy problems."
+    ],
+    [
+     "How much should I feed a telescope goldfish?",
+     "Start with a small portion it finishes within about two minutes, once or twice a day. Adjust using body condition, water tests and how much the telescope actually eats."
+    ],
+    [
+     "Can telescope goldfish eat tropical fish flakes?",
+     "They can eat them, but a complete goldfish food is the better staple. Floating flakes are also harder for a telescope to find than sinking pellets or gel food."
+    ],
+    [
+     "Can telescope goldfish eat bloodworms?",
+     "Yes, as an occasional treat from a reputable frozen source. Bloodworms are rich and not a complete diet, so offer them sparingly alongside a balanced staple."
+    ],
+    [
+     "Should I soak pellets before feeding?",
+     "Soaking is optional. It makes pellets sink and soften, which some telescopes find easier to eat, but feed soaked food straight away and do not rely on it to prevent buoyancy problems."
+    ],
+    [
+     "Why is my telescope goldfish always hungry?",
+     "Goldfish forage constantly and will beg at the glass even when well fed. Judge portions by body condition, droppings and water tests rather than begging behaviour."
+    ],
+    [
+     "How do I know if my telescope goldfish is underweight?",
+     "Viewed from above, an underweight fish looks narrow behind the head with a hollow belly. Compare with older photos and seek advice if weight loss continues despite good feeding."
+    ],
+    [
+     "Can I hand-feed a telescope goldfish?",
+     "Many telescopes learn to take food from tongs or a pipette held still close to them. Keep tools away from the eyes and stop if the fish seems stressed."
     ]
-   ]
+   ],
+   "updated": "2026-12-07"
   },
   {
    "slug": "lifespan",
@@ -346,6 +455,46 @@
      "swelling",
      "A swollen female is not automatically full of eggs",
      "<p>Rapid bloating, raised scales, poor appetite or difficulty swimming should be assessed as health signs. Do not assume a fish is pregnant: goldfish lay eggs. See the <a href=\"../swim-bladder/\">bloating and buoyancy guide</a> when swelling accompanies distress.</p>"
+    ],
+    [
+     "checklist",
+     "Telescope breeding checklist by stage",
+     "<div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Stage</th><th scope=\"col\">What to prepare</th><th scope=\"col\">Common mistake</th></tr></thead><tbody><tr><td>Conditioning adults</td><td>Stable cycled water, a complete varied diet and room to separate fish</td><td>Forcing spawning with abrupt temperature swings</td></tr><tr><td>Spawning</td><td>Spawning mops or fine-leaved plants and smooth decor that cannot catch the eyes</td><td>Leaving a telescope with a male that chases it to exhaustion</td></tr><tr><td>Eggs</td><td>A separate cycled tank with matched water and gentle aeration</td><td>Moving eggs into an unfiltered bowl or bucket</td></tr><tr><td>Fry</td><td>Tiny, frequent portions, a mature sponge filter and careful siphoning</td><td>Overfeeding until leftovers foul the water</td></tr><tr><td>Juveniles</td><td>Size grading, extra tank space and homes arranged in advance</td><td>Keeping more young fish than you can house as adults</td></tr></tbody></table></div><p>Work through the stages before the first spawn rather than during it. Most breeding problems in telescopes come from rushing: fish spawn unexpectedly, eggs end up in poor water and growing fry outpace the available space.</p>"
+    ],
+    [
+     "timeline",
+     "From spawn to juvenile: the timeline",
+     "<p>Goldfish development speeds up in warmer water and slows in cooler water, so the stages below are a planning guide rather than a countdown. The key is to have each piece of equipment ready <strong>before</strong> the stage that needs it.</p><figure class=\"fig\"><img src=\"/assets/guides/telescope-goldfish/breeding-timeline.svg\" width=\"720\" height=\"685\" loading=\"lazy\" decoding=\"async\" alt=\"Timeline of telescope goldfish breeding stages from conditioning adults to grow-out, with typical timings for hatching and free-swimming fry\"><figcaption class=\"meta\">Hatching usually takes from about two days to a week depending on temperature. Fry live on their yolk for a few days before they need food.</figcaption></figure>"
+    ],
+    [
+     "spawning-signs",
+     "Signs a spawn is coming",
+     "<ul><li><strong>Persistent following:</strong> males trail one fish closely and nudge its lower body.</li><li><strong>Breeding tubercles:</strong> small, evenly spaced white bumps on a male’s gill covers and front fin rays.</li><li><strong>A fuller female</strong> that is otherwise active, eating and breathing normally.</li><li><strong>Early-morning activity:</strong> goldfish commonly spawn shortly after lights come on.</li></ul><p>On spawning day, add spawning mops or fine-leaved plants if they are not already in place, keep the area free of sharp decor and watch the female closely. Spawning chases are vigorous, and a telescope’s protruding eyes are easily scraped. Once eggs are on the mops, lift them out to the rearing tank.</p><div class=\"callout warn\"><strong>Watch the eyes:</strong> if a chase pushes a telescope into decor or glass repeatedly, separate the fish with a divider or second tank. A missed spawn is far less serious than an eye injury.</div>"
+    ],
+    [
+     "first-foods",
+     "First foods for telescope fry",
+     "<p>Fry need food small enough for very small mouths, offered little and often. Common options include:</p><ul><li><strong>Commercial fry food</strong> in fine powder or liquid form.</li><li><strong>Newly hatched brine shrimp</strong>, widely used once fry can take them.</li><li><strong>Microworms</strong> or similar small live cultures.</li></ul><p>Feed small amounts several times a day and siphon debris carefully, because leftover fry food fouls a small tank quickly. Small, frequent water changes with matched, dechlorinated water are safer than occasional large ones.</p>"
+    ],
+    [
+     "rehoming",
+     "Planning for the offspring",
+     "<p>A single spawn can produce far more fry than one household can keep. Many young will not develop the eye shape, colour or finnage of their parents, and that is normal. Decide in advance how many you can raise to adulthood, then ask local aquarium clubs or shops whether they accept home-bred goldfish.</p><div class=\"callout warn\"><strong>Never release goldfish outdoors.</strong> Released goldfish can survive, breed and damage native wildlife, and releasing them is illegal in many areas.</div>"
+    ],
+    [
+     "rearing-tank",
+     "Setting up the rearing tank",
+     "<ol><li><strong>Choose a separate tank</strong> with a large, flat footprint and shallow-to-moderate water.</li><li><strong>Use a mature sponge filter</strong> that has run in an established tank, so fry are not sucked in.</li><li><strong>Match temperature and water</strong> to the spawning tank before moving the eggs.</li><li><strong>Keep the base bare</strong> so uneaten food and dead eggs are easy to see and siphon.</li><li><strong>Cover the tank</strong> to reduce dust, temperature swings and evaporation.</li></ol>"
+    ],
+    [
+     "grading",
+     "Grading fry as they grow",
+     "<p>Goldfish fry grow at different rates, and larger siblings can outcompete or even eat much smaller ones. Grading means sorting fry by size into separate containers so each group can feed well.</p><ul><li>Move the largest fry out first, rather than chasing tiny ones with a net.</li><li>Increase tank space as the total mass of fish grows, not just their number.</li><li>Watch body shape and swimming; fry that struggle to swim may need separate, gentle care.</li></ul><div class=\"callout tip\"><strong>Plan the numbers:</strong> decide how many juveniles you can raise to adult size before the eggs hatch, and keep only as many as your space and time allow.</div>"
+    ],
+    [
+     "egg-eating",
+     "Why eggs disappear so quickly",
+     "<p>Adult goldfish, telescopes included, eat their own eggs and fry readily. Spawning mops left in the main tank for even a few hours often end up nearly empty. Moving eggs on the morning of the spawn is the single biggest factor in how many survive.</p>"
     ]
    ],
    "faq": [
@@ -356,8 +505,41 @@
     [
      "Can I sex a baby telescope by eye size?",
      "No. Eye size is not a reliable way to determine sex, especially in juveniles."
+    ],
+    [
+     "How many eggs does a telescope goldfish lay?",
+     "A single spawning can produce hundreds of eggs or more. That is why rearing space, food and rehoming plans should be ready before you encourage breeding."
+    ],
+    [
+     "Should I separate male and female telescope goldfish?",
+     "Separation is not routinely required. Move fish apart if chasing becomes persistent, causes injury or leaves the female unable to rest or feed."
+    ],
+    [
+     "At what age can telescope goldfish breed?",
+     "Many goldfish reach breeding maturity at around one to two years old, depending on growth and conditions. Younger or underweight fish should be allowed to grow before spawning is encouraged."
+    ],
+    [
+     "Why are my telescope goldfish eggs turning white?",
+     "Eggs that turn opaque white are usually unfertilised or dead, and they often grow fungus. Remove them carefully so the fungus does not spread to healthy eggs."
+    ],
+    [
+     "Can I release extra goldfish into a pond or river?",
+     "No. Goldfish released into the wild can become invasive, and doing so is illegal in many places. Rehome extra fish through clubs, shops or other keepers instead."
+    ],
+    [
+     "How many telescope goldfish fry should I keep?",
+     "Keep only as many as you can house as adults. Most hobbyists raise a small number of the strongest fry and rehome or humanely manage the rest with professional guidance."
+    ],
+    [
+     "How fast do telescope goldfish fry grow?",
+     "Growth depends on temperature, food and space. Well-fed fry in clean, roomy water grow noticeably within weeks, while crowded fry grow slowly and unevenly."
+    ],
+    [
+     "Do telescope goldfish eat their own eggs?",
+     "Yes. Adults readily eat eggs and fry, which is why eggs are moved to a separate rearing tank soon after spawning rather than left with the parents."
     ]
-   ]
+   ],
+   "updated": "2026-12-07"
   },
   {
    "slug": "eye-problems",
@@ -472,6 +654,41 @@
      "urgent",
      "When to seek urgent help",
      "<p>Laboured breathing, collapse, bleeding, severe swelling or rapid deterioration needs prompt help. General care information cannot replace a diagnosis. The <a href=\"/aquarium-fish-diseases/goldfish-diseases/\">goldfish disease directory</a> provides broader symptom navigation.</p>"
+    ],
+    [
+     "signs",
+     "Common telescope disease signs at a glance",
+     "<div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Sign</th><th scope=\"col\">Possible causes to consider</th><th scope=\"col\">Sensible first step</th></tr></thead><tbody><tr><td>Frayed or shortened fins</td><td>Nipping, abrasion, poor water or infection</td><td>Test water, remove sharp decor and take dated photos</td></tr><tr><td>Scattered white spots</td><td>Ich, breeding tubercles or other skin changes</td><td>Note distribution and behaviour; seek an examination</td></tr><tr><td>Cloudy or swollen eye</td><td>Injury, poor water or infection</td><td>Check decor and follow the eye problems guide</td></tr><tr><td>Red streaks in fins</td><td>Poor water, stress or infection</td><td>Test ammonia and nitrite immediately</td></tr><tr><td>Rubbing against surfaces</td><td>Parasites or water irritants</td><td>Test water and watch the whole group</td></tr><tr><td>Rapid gill movement</td><td>Low oxygen, gill disease or toxins</td><td>Increase aeration, test water and act promptly</td></tr></tbody></table></div><p>Several signs share the same first step because water problems cause or worsen many conditions. Treat the table as a way to organise observations before speaking to a vet, not as a list of matching cures.</p>"
+    ],
+    [
+     "triage-order",
+     "A triage order that avoids wasted treatments",
+     "<p>The most common mistake with a sick goldfish is reaching for medicine before testing the water. Many symptoms are caused or worsened by ammonia, nitrite or temperature problems, and no medicine fixes those.</p><figure class=\"fig\"><img src=\"/assets/guides/telescope-goldfish/disease-triage.svg\" width=\"720\" height=\"490\" loading=\"lazy\" decoding=\"async\" alt=\"Four-step triage order for a sick telescope goldfish beside a list of urgent signs that need immediate help\"><figcaption class=\"meta\">Follow the steps in order unless one of the urgent signs on the right applies.</figcaption></figure>"
+    ],
+    [
+     "telescope-risks",
+     "Why telescopes need extra caution",
+     "<ul><li><strong>Exposed eyes</strong> are easily scraped, and an injury can become infected.</li><li><strong>Poor vision</strong> means they find food late and may lose condition when competing.</li><li><strong>Slow swimming</strong> makes them targets for nippy or boisterous companions.</li><li><strong>Round bodies</strong> make buoyancy and digestive problems more likely.</li></ul><p>Because of these traits, small problems in a telescope can escalate faster than in a sturdy common goldfish. Check eyes, fins and feeding daily, and keep the <a href=\"/guides/telescope-goldfish-care/eye-problems/\">eye problems guide</a> to hand.</p>"
+    ],
+    [
+     "toolkit",
+     "A sensible fish-health toolkit",
+     "<ul><li>Liquid test kit for ammonia, nitrite, nitrate and pH.</li><li>Reliable thermometer.</li><li>Spare tank, cycled sponge filter and air pump.</li><li>Water conditioner and a dedicated bucket and net.</li><li>Phone camera for dated photos and short videos.</li></ul><p>Stockpiling medicines without a diagnosis is rarely helpful: products expire, and the wrong treatment can delay the right one.</p>"
+    ],
+    [
+     "medication-safety",
+     "Using medication safely",
+     "<ul><li><strong>Confirm the problem</strong> before choosing a product.</li><li><strong>Remove activated carbon</strong>, which can absorb many medicines.</li><li><strong>Dose by actual water volume</strong>, not the tank’s nominal size.</li><li><strong>Increase aeration</strong>, since some treatments lower oxygen levels.</li><li><strong>Do not combine treatments</strong> unless a professional advises it.</li><li><strong>Watch filter health</strong> and test ammonia during and after treatment.</li></ul>"
+    ],
+    [
+     "other-conditions",
+     "Other conditions seen in telescopes",
+     "<h3>Cloudy or damaged eyes</h3><p>Cloudiness, swelling or a scraped eye surface is common in telescopes because the eyes protrude. Check decor and water first, then follow the <a href=\"/guides/telescope-goldfish-care/eye-problems/\">eye problems guide</a>.</p><h3>Fungal growth</h3><p>White or grey cotton-like tufts usually grow on tissue that is already damaged or on dead eggs. Treat the underlying injury and water quality as well as the visible growth.</p><h3>Gill and skin flukes</h3><p>These tiny parasites can cause flashing, rapid gill movement and excess mucus. They cannot be seen without a microscope, so a vet or experienced keeper with a microscope is needed to confirm them.</p><h3>Ulcers</h3><p>Open, red sores on the body often involve bacterial infection and can deepen quickly. They warrant prompt professional advice rather than general-purpose remedies.</p><h3>Swelling and raised scales</h3><p>A swollen body with raised, pinecone-like scales is a serious sign. See the <a href=\"/guides/telescope-goldfish-care/swim-bladder/\">buoyancy and bloating guide</a> and seek help promptly.</p>"
+    ],
+    [
+     "after-recovery",
+     "After a fish recovers",
+     "<p>Recovery is a good moment to review what went wrong. Look back at your notes: was there a new fish, a missed water change, a filter clean or a temperature swing before the first signs? Fix that link in the chain, keep testing a little more often for a few weeks, and return the fish to the main tank only once it is eating, swimming and breathing normally.</p>"
     ]
    ],
    "faq": [
@@ -482,8 +699,41 @@
     [
      "Should I treat the whole tank?",
      "That depends on the diagnosis and treatment protocol. Some parasites require aquarium-wide management; an isolated traumatic injury may not."
+    ],
+    [
+     "Can I use aquarium salt for telescope goldfish?",
+     "Salt is used in some specific protocols, but it is not a universal cure and can harm fish or plants when misused. Use it only for an identified purpose with measured dosing."
+    ],
+    [
+     "How long should I quarantine a new telescope goldfish?",
+     "Several weeks of observation in a separate cycled tank is a common practice. Extend the period if the newcomer shows any sign of illness before mixing fish or equipment."
+    ],
+    [
+     "What does fin rot look like on a telescope goldfish?",
+     "Fin rot usually appears as ragged, shortening fin edges, sometimes with white or red margins. Compare dated photos to tell ongoing loss from an old, healed tear."
+    ],
+    [
+     "Can telescope goldfish get ich from new plants?",
+     "Plants and water from an infected tank can carry parasites. Quarantine new plants in a separate tank or buy from fish-free sources to reduce the risk."
+    ],
+    [
+     "Why is my telescope goldfish covered in slime?",
+     "Excess mucus or a cloudy coating on the skin can be a response to irritants, parasites or poor water. Test the water first and seek an examination if it persists."
+    ],
+    [
+     "Can goldfish diseases spread to humans?",
+     "It is uncommon, but some fish bacteria can infect cuts on human skin. Wear gloves if you have wounds on your hands, and wash your hands after working in the tank."
+    ],
+    [
+     "What should I do if one of my telescope goldfish dies?",
+     "Remove the body promptly, test the water and watch the remaining fish closely. If the cause is unclear and other fish look unwell, ask a fish vet whether an examination would help."
+    ],
+    [
+     "How long does fin rot take to heal?",
+     "Once the cause is fixed, fins usually begin to regrow over several weeks. New growth often looks thin and clear at first. Continued loss after treatment needs another assessment."
     ]
-   ]
+   ],
+   "updated": "2026-12-07"
   },
   {
    "slug": "not-eating",
@@ -520,6 +770,36 @@
      "prevention",
      "Reduce recurring feeding stress",
      "<p>Maintain a predictable routine, smooth decor and several feeding locations. Review the <a href=\"../feeding/\">feeding guide</a> for portion control and the <a href=\"../tank-mates/\">tank-mate guide</a> for competition risks.</p>"
+    ],
+    [
+     "first-48-hours",
+     "A practical log for the first 48 hours",
+     "<div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">When</th><th scope=\"col\">What to do</th><th scope=\"col\">What to record</th></tr></thead><tbody><tr><td>First hour</td><td>Test ammonia, nitrite, temperature and pH; check filter flow and aeration</td><td>Readings and any equipment fault</td></tr><tr><td>Same day</td><td>Offer one small sinking portion with faster companions distracted</td><td>Whether it approaches, misses, spits out or ignores food</td></tr><tr><td>Days 1–2</td><td>Repeat small observed meals, remove leftovers and retest water</td><td>Appetite, droppings, breathing and resting position</td></tr><tr><td>At any point</td><td>Contact an aquatic vet for collapse, laboured breathing or rapid swelling</td><td>A short video and the timeline so far</td></tr></tbody></table></div><p>A written log turns a vague worry into evidence. It shows whether the fish is improving, whether a water fix helped and which detail a veterinarian should look at first.</p>"
+    ],
+    [
+     "decision",
+     "Read the clue in one small meal",
+     "<p>What the fish does with food is the fastest way to narrow down the cause. Offer one small sinking portion and watch closely before changing anything else.</p><figure class=\"fig\"><img src=\"/assets/guides/telescope-goldfish/not-eating-decision.svg\" width=\"720\" height=\"404\" loading=\"lazy\" decoding=\"async\" alt=\"Decision chart for a telescope goldfish that will not eat, split by whether it misses food, spits it out or ignores it\"><figcaption class=\"meta\">A fish that tries and misses usually has a vision or competition problem; a fish that ignores food points first to water or illness.</figcaption></figure>"
+    ],
+    [
+     "causes",
+     "Common reasons a telescope stops eating",
+     "<ul><li><strong>Water quality:</strong> ammonia or nitrite, low oxygen or a pH crash.</li><li><strong>Temperature:</strong> cooler water slows metabolism and appetite; sudden drops cause stress.</li><li><strong>New surroundings:</strong> recently moved fish often eat little for the first days.</li><li><strong>Competition:</strong> faster companions take food before the telescope finds it.</li><li><strong>Eye problems:</strong> cloudiness or injury make food harder to find.</li><li><strong>Food issues:</strong> pieces too large or hard, stale food or a sudden change of brand.</li><li><strong>Illness:</strong> parasites, infections and internal problems reduce appetite.</li></ul><div class=\"callout warn\"><strong>Avoid while investigating:</strong> tapping the glass, chasing the fish with a net, adding medicine “just in case” and force-feeding. Each adds stress without telling you more.</div>"
+    ],
+    [
+     "recovery",
+     "Encouraging appetite during recovery",
+     "<ul><li><strong>Offer soft, appealing food</strong> such as a complete gel food or thawed daphnia in small amounts.</li><li><strong>Feed in calm conditions</strong>, at the usual spot and time, with faster companions fed elsewhere first.</li><li><strong>Keep water excellent</strong>, because recovering fish are sensitive to small changes.</li><li><strong>Change one thing at a time</strong> so you can tell what helped.</li><li><strong>Remove leftovers</strong> after each attempt, even if the fish ate nothing.</li></ul><p>Appetite often returns gradually. A fish that takes a few pieces one day and a little more the next is usually moving in the right direction.</p>"
+    ],
+    [
+     "body-condition",
+     "Tracking body condition",
+     "<p>Weight changes are easier to see in photos than in the tank. Take a photo from above and from the side once a week in the same spot. Signs of weight loss include a narrow area behind the head, a hollow belly and a visibly ridged back. A fish that is losing weight despite eating may have an internal problem and should be assessed.</p><div class=\"callout tip\"><strong>Keep a simple log:</strong> date, what you offered, what was eaten, water results and anything unusual. A week of notes is often more useful to a vet than a single description.</div>"
+    ],
+    [
+     "older-telescopes",
+     "Appetite in older telescopes",
+     "<p>Telescopes can live for many years, and older fish often eat more slowly and less eagerly than they did when young. Their vision may also worsen. Give older fish their own feeding spot, offer soft, easy-to-find food and keep companions calm. A gradual, mild slowdown can be normal with age; a sudden drop, weight loss or new physical signs is not, and should be investigated like any other refusal.</p>"
     ]
    ],
    "faq": [
@@ -530,8 +810,37 @@
     [
      "Should I keep adding food until it eats?",
      "No. Offer a small observed portion and remove leftovers while investigating the cause."
+    ],
+    [
+     "How long can a telescope goldfish go without eating?",
+     "Healthy adults can tolerate short gaps, but a sudden refusal is a symptom to investigate rather than a period to wait out. Act promptly if other signs appear."
+    ],
+    [
+     "Why does my telescope goldfish spit out its food?",
+     "Food that is too large, too hard or unfamiliar is often spat out. Try smaller or softer pieces, and seek advice if spitting comes with breathing or mouth changes."
+    ],
+    [
+     "Why does my telescope goldfish stay at the top but not eat?",
+     "Hanging at the surface, especially with fast gill movement, can point to low oxygen or poor water. Test immediately, increase aeration and see the gasping guide for urgent steps."
+    ],
+    [
+     "Can stress make a goldfish stop eating?",
+     "Yes. Moving, new tank mates, loud surroundings and water changes can all reduce appetite briefly. Appetite usually returns once the cause settles; investigate if it does not."
+    ],
+    [
+     "Will a sick goldfish still eat?",
+     "Often, at least early on. A normal appetite does not rule out illness, so keep watching breathing, swimming, skin and droppings as well as feeding."
+    ],
+    [
+     "Is it normal for a goldfish to skip a meal?",
+     "An occasional skipped meal in an otherwise normal fish is not unusual. Repeated refusals, or a skipped meal with other signs, should be investigated."
+    ],
+    [
+     "Should I try a different food if my goldfish will not eat?",
+     "A softer or smaller food can help if the fish tries but struggles. Change one thing at a time, and test water and look for illness first rather than cycling through many foods."
     ]
-   ]
+   ],
+   "updated": "2026-12-07"
   },
   {
    "slug": "swim-bladder",
@@ -569,6 +878,41 @@
      "record",
      "What to record for a vet",
      "<p>Capture a short video of normal attempts to swim and rest. Record onset, water tests, diet, tank mates and any abdominal change. Explain whether the problem is constant or follows a meal.</p><p>Use the <a href=\"../feeding/\">feeding guide</a> to review meal access, and the <a href=\"../diseases/\">health guide</a> when skin changes or respiratory signs occur too.</p>"
+    ],
+    [
+     "signs-table",
+     "Buoyancy signs and how urgent they are",
+     "<div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">What you see</th><th scope=\"col\">Check first</th><th scope=\"col\">Urgency</th></tr></thead><tbody><tr><td>Floats after meals, then recovers</td><td>Meal size, food format and how fast the fish eats</td><td>Monitor and review feeding</td></tr><tr><td>Persistent floating or upside down</td><td>Water tests, onset date and a short video</td><td>Seek fish veterinary advice</td></tr><tr><td>Sinks and struggles to rise</td><td>Ammonia, nitrite, oxygen, breathing and weakness</td><td>Prompt assessment</td></tr><tr><td>Swelling with raised scales</td><td>View from above, appetite and breathing</td><td>Urgent veterinary help</td></tr><tr><td>Long-standing mild tilt in a fancy fish</td><td>Whether it still eats and rests normally</td><td>Monitor for any new change</td></tr></tbody></table></div><p>The table is a triage aid, not a diagnosis. A sign that is getting worse moves up a level, and any buoyancy change that appears together with laboured breathing or several sick fish should be treated as urgent.</p>"
+    ],
+    [
+     "how-buoyancy-works",
+     "How goldfish buoyancy works",
+     "<p>Goldfish control buoyancy with a gas-filled swim bladder that has <strong>two chambers</strong> and is connected to the gut by a small duct. By adding or releasing gas, a fish can hover at any depth with little effort. Anything that changes the size or position of the bladder, or the pressure around it, can make a fish float, sink or tilt.</p><p>Fancy goldfish such as telescopes have been bred for short, rounded bodies. That compact shape leaves less room for internal organs, so a full gut, swelling or a mass can press on the swim bladder more easily than in a slim, single-tailed goldfish. This is one reason fancy varieties show buoyancy problems more often.</p>"
+    ],
+    [
+     "causes",
+     "Common causes, grouped",
+     "<h3>Feeding-related</h3><ul><li>Large meals eaten quickly, especially floating food.</li><li>Sudden diet changes or very rich foods.</li></ul><h3>Water-related</h3><ul><li>Ammonia or nitrite exposure.</li><li>Sudden temperature drops or swings.</li></ul><h3>Health-related</h3><ul><li>Bacterial or other infections affecting internal organs.</li><li>Internal masses, cysts or organ enlargement.</li><li>Injury from a fall, net or collision.</li></ul><h3>Body shape</h3><ul><li>Inherited body shape that leaves some fancy fish with a mild, long-standing tilt.</li></ul><p>More than one cause can apply at once, which is why a single home remedy rarely fixes every case.</p>"
+    ],
+    [
+     "decision",
+     "Decide what to do next",
+     "<figure class=\"fig\"><img src=\"/assets/guides/telescope-goldfish/buoyancy-decision.svg\" width=\"720\" height=\"590\" loading=\"lazy\" decoding=\"async\" alt=\"Decision chart for a floating or sinking telescope goldfish: check water, feeding pattern, urgent signs and persistence, with an action for each\"><figcaption class=\"meta\">Work down the left column. Water comes first because it is quick to test and affects every other cause.</figcaption></figure>"
+    ],
+    [
+     "prevention",
+     "Reducing the risk of buoyancy problems",
+     "<ul><li><strong>Feed sinking food in small portions</strong> so the fish eats calmly rather than gulping at the surface.</li><li><strong>Keep the diet consistent</strong> and introduce new foods gradually.</li><li><strong>Test water regularly</strong> and keep ammonia and nitrite at zero.</li><li><strong>Avoid sudden temperature changes</strong> during water changes or in rooms that cool sharply at night.</li><li><strong>Choose calm companions</strong> so a slow telescope is not rushed at meals.</li><li><strong>Buy from sellers who keep healthy stock</strong>, and quarantine new fish.</li></ul><p>None of these steps guarantees that a fancy goldfish will never develop a buoyancy problem, but together they remove the most common avoidable causes.</p>"
+    ],
+    [
+     "vet-visit",
+     "What a fish vet may do",
+     "<p>A veterinarian with fish experience will usually review the water results, history and videos before examining the fish. Depending on the case, they may sedate the fish briefly for a closer look, take skin or gill samples, or use imaging such as X-rays or ultrasound to look at the swim bladder and other organs. Treatment depends on what they find, and may range from diet and environment changes to medicine or, in some cases, a discussion about long-term welfare.</p><div class=\"callout tip\"><strong>Bring evidence:</strong> a short video of the fish swimming and resting, your recent water results and a list of foods and treatments used make a consultation far more useful.</div>"
+    ],
+    [
+     "fasting",
+     "Short pauses versus prolonged fasting",
+     "<p>A pause of a day or so is sometimes suggested when floating clearly follows meals. Longer fasting weakens the fish, hides the real cause and should only happen on professional advice.</p>"
     ]
    ],
    "faq": [
@@ -579,8 +923,45 @@
     [
      "Is a bloated telescope goldfish pregnant?",
      "Goldfish lay eggs. A swollen abdomen can have several causes, including illness, so do not infer egg carrying from shape alone."
+    ],
+    [
+     "Can a telescope goldfish recover from swim bladder problems?",
+     "Some fish recover once a correctable water or feeding problem is fixed. Others have anatomical or internal causes that need ongoing management, so the outlook depends on the cause."
+    ],
+    [
+     "Should I lower the water level for a floating goldfish?",
+     "Only under professional guidance and only in a filtered, stable setup. Lower water can help some fish reach food, but it does not treat the underlying cause."
+    ],
+    [
+     "Is swim bladder disease contagious?",
+     "Buoyancy trouble itself is not contagious, but an infection that causes it can be. If several fish show signs, treat it as a shared water or disease problem and seek advice."
+    ],
+    [
+     "Why does my telescope goldfish float after eating?",
+     "Gulping floating food quickly or eating a large meal can cause temporary floating. Try smaller portions of sinking food, and seek advice if the problem lasts or keeps returning."
+    ],
+    [
+     "Can a goldfish live upside down permanently?",
+     "Some fish with long-term buoyancy problems live for a time with careful management, but exposed skin can develop sores and welfare must be assessed. Discuss quality of life with a fish vet."
+    ],
+    [
+     "Does Epsom salt help swim bladder problems?",
+     "Epsom salt is sometimes suggested for swelling, but it is not a universal cure and can be harmful if misused. Use it only on professional advice with measured dosing."
+    ],
+    [
+     "Can swim bladder problems kill a goldfish?",
+     "The buoyancy sign itself is not usually fatal, but serious underlying causes such as infection, organ disease or poor water can be. Persistent or worsening cases deserve professional assessment."
+    ],
+    [
+     "Are telescope goldfish more prone to swim bladder problems?",
+     "Fancy, round-bodied goldfish such as telescopes appear more prone than slim, single-tailed goldfish, likely because their compact bodies leave less room for internal organs."
+    ],
+    [
+     "Should I stop feeding a goldfish with swim bladder problems?",
+     "A short pause of a day or so is sometimes suggested when signs follow meals, but prolonged fasting weakens fish and can hide the cause. Ask a fish vet before withholding food longer."
     ]
-   ]
+   ],
+   "updated": "2026-12-07"
   },
   {
    "slug": "color-change",
