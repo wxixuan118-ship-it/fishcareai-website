@@ -1,0 +1,53 @@
+/* Reading-path and on-page tool blocks (scripts/add_engagement_blocks.py).
+   Colours inherit from the page so the same blocks sit on the dark glass
+   theme and the light goldfish cluster theme. */
+.fc-toc,.fc-related,.fc-mini,.fc-video,.fc-back{box-sizing:border-box;margin:22px 0;border:1px solid rgba(125,180,210,.35);border-radius:14px;background:rgba(37,150,215,.08);color:inherit}
+.fc-toc{padding:4px 18px}
+.fc-toc>summary{cursor:pointer;font-weight:700;padding:12px 0;list-style-position:inside}
+.fc-toc ol{margin:0 0 14px;padding-left:22px;columns:2 260px;column-gap:28px}
+.fc-toc li{break-inside:avoid;margin:0 0 6px;line-height:1.4}
+.fc-toc a,.fc-related a{color:inherit;text-decoration:underline;text-decoration-color:rgba(125,180,210,.6);text-underline-offset:3px}
+.fc-related{padding:16px 18px}
+.fc-related h2{margin:0 0 10px;font-size:1.2rem}
+.fc-related ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}
+.fc-related li a{display:block;padding:10px 12px;border-radius:10px;border:1px solid rgba(125,180,210,.3);text-decoration:none;font-weight:600;line-height:1.35}
+.fc-related li a:hover{background:rgba(37,150,215,.14)}
+.fc-related li small{display:block;font-weight:400;opacity:.75;margin-top:2px}
+.fc-mini{padding:16px 18px}
+.fc-mini h3{margin:0 0 6px;font-size:1.05rem}
+.fc-mini p{margin:0 0 10px;opacity:.88}
+.fc-mini form{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0}
+.fc-mini label{font-size:.92rem}
+.fc-mini select,.fc-mini input[type=number]{font:inherit;padding:8px 10px;border-radius:9px;border:1px solid rgba(125,180,210,.5);background:#fff;color:#0d2b40;min-width:0}
+.fc-mini input[type=number]{width:110px}
+.fc-mini .fc-chk{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px 14px;width:100%;margin-bottom:4px}
+.fc-mini .fc-chk label{display:flex;gap:8px;align-items:center;cursor:pointer}
+.fc-btn{display:inline-block;font:inherit;font-weight:700;padding:9px 16px;border-radius:10px;border:0;background:#0B6FA4;color:#fff!important;text-decoration:none!important;cursor:pointer}
+.fc-btn:hover{background:#095b87}
+.fc-mini .fc-alt{font-size:.88rem;opacity:.8;margin:8px 0 0}
+.fc-mini .fc-alt a{color:inherit}
+.fc-video{padding:0;overflow:hidden}
+.fc-video .fc-video-frame{position:relative;aspect-ratio:16/9;background:#000}
+.fc-video button{all:unset;position:absolute;inset:0;cursor:pointer;display:block}
+.fc-video button img{width:100%;height:100%;object-fit:cover;display:block;opacity:.88}
+.fc-video button::after{content:"";position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;border-radius:12px;background:#e62117 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M8 5v14l11-7z'/%3E%3C/svg%3E") center/26px no-repeat}
+.fc-video button:focus-visible{outline:3px solid #25D7FF;outline-offset:-3px}
+.fc-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.fc-video figcaption{padding:10px 14px;font-size:.9rem;opacity:.9}
+.fc-video figcaption a{color:inherit}
+.fc-back{padding:12px 16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.fc-back p{margin:0;font-weight:600}
+.fc-back .fc-x{all:unset;cursor:pointer;opacity:.7;padding:2px 6px;font-size:1.1rem}
+#fc-nextbar{position:fixed;left:0;right:0;z-index:45;display:flex;gap:12px;align-items:center;justify-content:center;padding:8px 44px 8px 14px;background:rgba(6,24,39,.94);color:#EAFBFF;font-size:.92rem;box-shadow:0 6px 18px rgba(0,0,0,.25);transform:translateY(-130%);transition:transform .25s ease;pointer-events:none}
+#fc-nextbar.on{transform:none;pointer-events:auto}
+#fc-nextbar a{color:#39F2C5;font-weight:700;text-decoration:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:70vw}
+#fc-nextbar span{opacity:.75;white-space:nowrap}
+#fc-nextbar button{all:unset;position:absolute;right:12px;top:50%;transform:translateY(-50%);cursor:pointer;font-size:1.2rem;opacity:.75;padding:2px 6px}
+@media (prefers-reduced-motion:reduce){#fc-nextbar{transition:none}}
+@media print{#fc-nextbar,.fc-mini,.fc-back,.fc-video{display:none}}
+/* The site theme styles every <button> as a gradient pill (with !important);
+   reset the bare icon/overlay buttons used here. */
+.fc-video .fc-video-frame>button,#fc-nextbar>button,.fc-back .fc-x{background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important;min-height:0!important;color:inherit!important;transform:none;filter:none!important}
+.fc-video .fc-video-frame>button{width:100%!important;height:100%!important}
+#fc-nextbar>button{padding:2px 6px!important;transform:translateY(-50%)}
+.fc-back .fc-x{padding:2px 6px!important}

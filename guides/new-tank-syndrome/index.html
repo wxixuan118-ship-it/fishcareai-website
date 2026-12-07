@@ -141,6 +141,7 @@ p{margin-bottom:.85rem;color:var(--mu)}p:last-child{margin-bottom:0}
 </style>
 <link rel="stylesheet" href="/assets/share-cite.css?v=34402538"/>
 <script defer src="/assets/share-cite.js?v=34402538"></script>
+<link rel="stylesheet" href="/assets/engage.css?v=20261207e">
 </head>
 <body>
 <nav class="nb fishcare-global-nav" id="fishcare-global-navigation" aria-label="Main navigation"><a class="brand" href="/" aria-label="FishCare AI home"><img class="fishcare-logo-img" src="/assets/fishcare-logo.svg" alt="FishCare AI" width="142" height="36"></a><div class="nlinks" id="fishcare-nlinks"><a class="nl" href="/">Home</a><a class="nl act" href="/guides/" aria-current="page">Guides</a><a class="nl" href="/species">Encyclopedia</a><a class="nl" href="/compatibility/">Compatibility</a><a class="nl" href="/fish-health/">Fish Health</a><a class="nl" href="/identify/">Fish ID</a><a class="nl" href="/about/">About</a><a class="nl nl-app-btn" href="/app/">📱 App</a></div><button type="button" class="hbg" aria-label="Open navigation menu" aria-controls="fishcare-nlinks" aria-expanded="false"><span></span><span></span><span></span></button></nav>
@@ -204,7 +205,8 @@ p{margin-bottom:.85rem;color:var(--mu)}p:last-child{margin-bottom:0}
     </ul>
     <p>These signs overlap with many diseases, so the test kit makes the diagnosis. Strips are fine in an emergency, but a liquid kit is more accurate at the low readings that matter here.</p>
 
-    <h2 id="levels">How Much Ammonia and Nitrite Is Dangerous?</h2>
+    <!--fc-engage:symptom:start--><div class="fc-mini fc-symptom"><h3>Not sure what your fish has?</h3><p>Tick what you see and the symptom checker will tell you what to test and what to do first.</p><form action="/tools/fish-symptom-checker/" method="get"><div class="fc-chk"><label><input type="checkbox" name="s" value="white_spots"> White spots like salt grains</label><label><input type="checkbox" name="s" value="fin_rot"> Ragged or rotting fins</label><label><input type="checkbox" name="s" value="gasping" checked> Gasping at the surface</label><label><input type="checkbox" name="s" value="sideways"> Lying on its side or upside down</label><label><input type="checkbox" name="s" value="not_eating"> Not eating</label><label><input type="checkbox" name="s" value="pale"> Faded or pale color</label></div><label for="fc-type">Tank type</label><select id="fc-type" name="type"><option value="tropical" selected>Tropical</option><option value="cold">Coldwater (goldfish, koi)</option></select><button class="fc-btn" type="submit">Check symptoms →</button></form></div><!--fc-engage:symptom:end-->
+<h2 id="levels">How Much Ammonia and Nitrite Is Dangerous?</h2>
     <div class="table-wrap"><table class="ptbl">
       <tr><th>Reading</th><th>Ammonia (total)</th><th>Nitrite</th><th>Action</th></tr>
       <tr class="lvl-ok"><td>Safe</td><td>0 ppm</td><td>0 ppm</td><td>Test every 2–3 days while the tank is new.</td></tr>
@@ -258,7 +260,8 @@ p{margin-bottom:.85rem;color:var(--mu)}p:last-child{margin-bottom:0}
       <a href="/app/?utm_source=web&amp;utm_medium=new-tank-syndrome-reminder">See the app</a></div>
     </div>
 
-    <h2 id="helpers">What Helps, and What Doesn't</h2>
+    <!--fc-engage:quiz:start--><div class="fc-mini fc-quiz"><h3>Is your tank ready for fish yet?</h3><p>Answer 8 quick questions about cycling and water tests and see what to fix before adding fish.</p><a class="fc-btn" href="/tools/is-my-tank-ready-for-fish/">Check my tank →</a></div><!--fc-engage:quiz:end-->
+<h2 id="helpers">What Helps, and What Doesn't</h2>
     <div class="table-wrap"><table class="ptbl">
       <tr><th>Option</th><th>Verdict</th><th>Notes</th></tr>
       <tr><td>Water changes</td><td>Essential</td><td>The only thing that removes ammonia and nitrite immediately.</td></tr>
@@ -362,5 +365,6 @@ p{margin-bottom:.85rem;color:var(--mu)}p:last-child{margin-bottom:0}
   });
 })();
 </script>
+<script defer src="/assets/engage.js?v=20261207e" data-next="/guides/cloudy-aquarium-water/" data-next-title="Cloudy Aquarium Water"></script>
 </body>
 </html>
