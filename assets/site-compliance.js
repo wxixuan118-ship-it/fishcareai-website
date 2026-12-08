@@ -166,9 +166,11 @@
     var main = document.querySelector('main') || document.body;
     var bodyWords = (main.textContent || '').trim().split(/\s+/).filter(Boolean).length;
     if (bodyWords < 650) return;
-    if (document.querySelector('script[src*="pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"]')) return;
     setupAdLayout();
+    insertHeaderAd();
     insertTopAd();
+    // Some pages (the homepage) already include adsbygoogle.js in their HTML.
+    if (document.querySelector('script[src*="pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"]')) return;
     loadScript(
       'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + ADSENSE_CLIENT,
       'fishcare-adsense', { crossorigin: 'anonymous' }
@@ -204,12 +206,48 @@
       '.fc-top-ad ins.adsbygoogle{display:inline-block;margin:0 auto;vertical-align:top}' +
       '.fc-top-ad:has(ins.adsbygoogle[data-ad-status="unfilled"]){display:none!important}' +
       '@media print{.fc-top-ad{display:none!important}}' +
+      '.fc-header-ad{display:block;box-sizing:border-box;position:relative;width:100%;text-align:center;' +
+      'padding:1.35rem 0 .75rem;margin:0;clear:both;border-bottom:1px solid rgba(128,140,160,.18)}' +
+      '.fc-header-ad::before{content:"Advertisement";position:absolute;top:.4rem;left:0;right:0;' +
+      'font:600 10px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;' +
+      'letter-spacing:.12em;text-transform:uppercase;color:rgba(128,140,160,.9)}' +
+      '.fc-header-ad ins.adsbygoogle{display:inline-block;vertical-align:top}' +
+      '.fc-header-ad:has(ins.adsbygoogle[data-ad-status="unfilled"]){display:none!important}' +
+      '@media (max-width:1023px){.fc-header-ad{display:none!important}}' +
+      '@media print{.fc-header-ad{display:none!important}}' +
       'html.fc-left-rail #fishcare-app-bar.fcab-desktop{display:none!important}' +
       '#fishcare-app-bar,#fishcare-fab,#fishcare-feedback.ffab-panel,#fc-consent{' +
       'translate:0 calc(-1 * var(--fc-anchor-h));transition:translate .25s ease}' +
       '@media print{' + slot + '{display:none!important}}';
     document.head.appendChild(css);
     trackAnchorAd();
+  }
+
+  // Desktop header banner (ad unit "fishcareai-desktop-header"): one 728x90
+  // strip between the site nav and the page's title area, on screens 1024px
+  // and wider only. Phones keep just the in-content banner below the intro.
+  var HEADER_AD_SLOT = '3685811054';
+  function insertHeaderAd() {
+    if (window.innerWidth < 1024 || document.querySelector('.fc-header-ad')) return;
+    var nav = document.getElementById('fishcare-global-navigation') || document.querySelector('body > nav');
+    if (!nav || !nav.parentNode) return;
+    var pos = getComputedStyle(nav).position;
+    var box = document.createElement('div');
+    box.className = 'fc-header-ad';
+    box.style.minHeight = 'calc(90px + 2.1rem)';
+    // A fixed nav sits on top of the page flow; start the strip below it.
+    if (pos === 'fixed') box.style.marginTop = nav.getBoundingClientRect().height + 'px';
+    // Same backdrop as the nav, so the strip reads as part of the header
+    // rather than a white band between a dark nav and a dark hero.
+    var bg = getComputedStyle(nav).backgroundColor;
+    var m = /rgba?\(([^)]+)\)/.exec(bg || '');
+    var parts = m ? m[1].split(',') : [];
+    box.style.background = (parts.length >= 3 && (parts.length < 4 || parseFloat(parts[3]) > 0.5))
+      ? 'rgb(' + parts.slice(0, 3).join(',') + ')' : '#051A2C';
+    box.innerHTML = '<ins class="adsbygoogle" style="display:inline-block;width:728px;height:90px"' +
+      ' data-ad-client="' + ADSENSE_CLIENT + '" data-ad-slot="' + HEADER_AD_SLOT + '" data-full-width-responsive="false"></ins>';
+    nav.parentNode.insertBefore(box, nav.nextSibling);
+    (window.adsbygoogle = window.adsbygoogle || []).push({});
   }
 
   // Top-of-content banner (ad unit "fishcareai-top-banner"). One fixed-size
