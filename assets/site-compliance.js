@@ -217,6 +217,7 @@
   // the title, never in front of a calculator or table, and its height is
   // reserved so the text does not jump when the ad arrives. The size is
   // picked from the column width: 728x90, 468x60, or 320x100 on phones.
+  // Pages without an intro paragraph use the fallback below.
   var TOP_AD_SLOT = '2226097566';
   function insertTopAd() {
     if (document.querySelector('.fc-top-ad')) return;
@@ -234,6 +235,24 @@
       target = p;
       break;
     }
+    // Fallback for pages that open with cards or tables instead of an intro
+    // paragraph (e.g. compatibility hubs): after the first content block
+    // that sits directly in <main>, as long as more content follows it.
+    if (!target) {
+      var skip = /cta|partner|shop|affiliate|buy|calc|faq|sharecite|back-link|breadcrumb/i;
+      for (var k = 0; k < main.children.length && k < 8; k++) {
+        var el = main.children[k];
+        if (!/^(SECTION|DIV|ARTICLE)$/.test(el.tagName) || skip.test(el.className || '')) continue;
+        if (el.querySelector('form,input,select,button')) continue;
+        if (el.getBoundingClientRect().height < 80) continue;
+        if (el.getBoundingClientRect().top + window.scrollY > 2600) return;
+        var next = el.nextElementSibling;
+        if (!next) return;
+        if (skip.test(next.className || '')) continue; // never right above a promo box
+        target = el;
+        break;
+      }
+    }
     if (!target) return;
     var w = target.parentNode.getBoundingClientRect().width;
     var size = w >= 728 ? [728, 90] : w >= 468 ? [468, 60] : w >= 320 ? [320, 100] : null;
@@ -241,8 +260,11 @@
     var box = document.createElement('div');
     box.className = 'fc-top-ad';
     box.style.minHeight = 'calc(' + size[1] + 'px + 2.15rem)';
-    box.innerHTML = '<ins class="adsbygoogle" style="width:' + size[0] + 'px;height:' + size[1] + 'px"' +
-      ' data-ad-client="' + ADSENSE_CLIENT + '" data-ad-slot="' + TOP_AD_SLOT + '"></ins>';
+    // Fixed size, pinned inline: without display:inline-block in the style
+    // attribute and full-width-responsive off, AdSense stretches the slot to a
+    // full-width square (375x375) on phones.
+    box.innerHTML = '<ins class="adsbygoogle" style="display:inline-block;width:' + size[0] + 'px;height:' + size[1] + 'px"' +
+      ' data-ad-client="' + ADSENSE_CLIENT + '" data-ad-slot="' + TOP_AD_SLOT + '" data-full-width-responsive="false"></ins>';
     target.parentNode.insertBefore(box, target.nextSibling);
     (window.adsbygoogle = window.adsbygoogle || []).push({});
   }
