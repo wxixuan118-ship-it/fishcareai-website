@@ -55,6 +55,7 @@
     { label: 'Affiliate Disclosure', href: '/affiliate-disclosure/' },
     { label: 'Disclaimer',    href: '/disclaimer/' },
     { label: 'Resources',     href: '/resources/' },
+    { label: 'YouTube Channel', href: 'https://www.youtube.com/@FishCareAI', rel: 'me noopener', newTab: true },
   ];
 
   var COFFEE_URL     = 'https://buymeacoffee.com/vikiyananw6';
@@ -577,7 +578,9 @@
   // ── Render a footer column ─────────────────────────────────────────────────
   function renderFooterCol(heading, items) {
     var links = items.map(function (item) {
-      return '<a href="' + item.href + '">' + item.label + '</a>';
+      return '<a href="' + item.href + '"' +
+        (item.rel ? ' rel="' + item.rel + '"' : '') +
+        (item.newTab ? ' target="_blank"' : '') + '>' + item.label + '</a>';
     }).join('');
     return '<div class="ftcol"><h3>' + heading + '</h3>' + links + '</div>';
   }
