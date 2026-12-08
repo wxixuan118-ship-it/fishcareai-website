@@ -727,7 +727,7 @@ def species_hub(slug, ranked):
     for other, result, priority in ranked:
         pair = "-and-".join(sorted((slug, other)))
         cards.append(f'''<a class="pair" href="/compatibility/{pair}/"><span><strong>{html.escape(fish['name'])} + {html.escape(v1.SPECIES[other]['name'])}</strong></span><b style="color:{result['color']}">{result['score']}/100 · {v1.VERDICT_TEXT[result['verdict']]}</b></a>''')
-    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    return f'''<!doctype html><html lang="en" data-adsense-content="true"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(fish['name'])} Tank Mates: 90 Compatibility Guides | FishCare AI</title><meta name="description" content="Compare {html.escape(fish['name'])} with 90 aquarium species. Ranked compatibility scores, water requirements, behavior risks, and tank size guidance.">
 <link rel="canonical" href="https://www.fishcareai.com/compatibility/{slug}/"><link rel="stylesheet" href="/assets/fishcare-glass-redesign.css?v=20260818-compat-v2">
 <style>{v1.CSS}.hub{{max-width:960px;margin:32px auto;padding:0 22px}}.pair{{display:flex;justify-content:space-between;gap:16px;background:#fff;border:1px solid var(--bd);border-radius:12px;padding:14px 16px;margin:8px 0;color:var(--tx)}}.pair small{{display:block;color:var(--mu)}}@media(max-width:620px){{.pair{{display:block}}}}</style></head><body>

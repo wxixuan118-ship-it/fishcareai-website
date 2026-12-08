@@ -37,7 +37,7 @@ FOOTER = ('<footer>© 2026 FishCare AI · {name}<nav class="legal-links" aria-la
 def head(title, desc, canonical, image, schema):
     t = html.unescape(title)
     return f"""<!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-adsense-content="true">
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>

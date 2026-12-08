@@ -262,7 +262,7 @@ def render_page(c: dict, live: dict, shell: str) -> str:
              if c.get("short_answer") else "")
 
     return f"""<!doctype html>
-<html lang="en">
+<html lang="en" data-adsense-content="true">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">

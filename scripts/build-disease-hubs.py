@@ -44,7 +44,7 @@ def document(title: str, description: str, canonical: str, schema: list[dict], b
         '<script type="application/ld+json">' + json.dumps(item, separators=(",", ":")) + "</script>" for item in schema
     )
     return f'''<!doctype html>
-<html lang="en" data-adsense-content="false"><head><meta charset="utf-8">
+<html lang="en" data-adsense-content="true"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(title)}</title><meta name="description" content="{html.escape(description)}">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">

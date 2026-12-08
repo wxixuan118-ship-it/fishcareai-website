@@ -25,7 +25,7 @@ for p in pages:
  refs=''.join(f'<li><a href="{sources[k][1]}">{e(sources[k][0])}</a></li>' for k in source_map[p['slug']])
  crumb_html=' / '.join(f'<a href="{l}">{e(n)}</a>' if i<len(crumbs)-1 else f'<span aria-current="page">{e(n)}</span>' for i,(n,l) in enumerate(crumbs))
  doc=f'''<!doctype html>
-<html lang="en" data-global-chrome="false"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en" data-global-chrome="false" data-adsense-content="true"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="{D+u}"><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/assets/goldfish-cluster.css">
 <meta property="og:type" content="article"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{D+u}"><meta property="og:image" content="{D}/assets/encyclopedia/real/goldfish-wikimedia-real.jpg"><meta property="og:image:alt" content="Goldfish photograph representing the FishCare AI goldfish care library"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{D}/assets/encyclopedia/real/goldfish-wikimedia-real.jpg">
 {''.join('<script type="application/ld+json">'+json.dumps(s)+'</script>' for s in schema)}
