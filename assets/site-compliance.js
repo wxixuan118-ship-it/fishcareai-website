@@ -168,6 +168,7 @@
     if (bodyWords < 650) return;
     if (document.querySelector('script[src*="pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"]')) return;
     setupAdLayout();
+    insertTopAd();
     loadScript(
       'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + ADSENSE_CLIENT,
       'fishcare-adsense', { crossorigin: 'anonymous' }
@@ -195,12 +196,55 @@
       slot + ' ins.adsbygoogle{margin:0 auto!important}' +
       slot + ' ins.adsbygoogle:not([data-ad-status]){min-height:250px}' +
       slot + ':has(ins.adsbygoogle[data-ad-status="unfilled"]){display:none!important}' +
+      '.fc-top-ad{clear:both;display:block;box-sizing:border-box;position:relative;text-align:center;margin:1.5rem auto 1.75rem;' +
+      'padding:1.45rem 0 .7rem;border-top:1px solid rgba(128,140,160,.22);border-bottom:1px solid rgba(128,140,160,.22)}' +
+      '.fc-top-ad::before{content:"Advertisement";position:absolute;top:.45rem;left:0;right:0;' +
+      'font:600 10px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;' +
+      'letter-spacing:.12em;text-transform:uppercase;color:rgba(128,140,160,.9)}' +
+      '.fc-top-ad ins.adsbygoogle{display:inline-block;margin:0 auto;vertical-align:top}' +
+      '.fc-top-ad:has(ins.adsbygoogle[data-ad-status="unfilled"]){display:none!important}' +
+      '@media print{.fc-top-ad{display:none!important}}' +
       'html.fc-left-rail #fishcare-app-bar.fcab-desktop{display:none!important}' +
       '#fishcare-app-bar,#fishcare-fab,#fishcare-feedback.ffab-panel,#fc-consent{' +
       'translate:0 calc(-1 * var(--fc-anchor-h));transition:translate .25s ease}' +
       '@media print{' + slot + '{display:none!important}}';
     document.head.appendChild(css);
     trackAnchorAd();
+  }
+
+  // Top-of-content banner (ad unit "fishcareai-top-banner"). One fixed-size
+  // slot right after the first real intro paragraph of <main>: never above
+  // the title, never in front of a calculator or table, and its height is
+  // reserved so the text does not jump when the ad arrives. The size is
+  // picked from the column width: 728x90, 468x60, or 320x100 on phones.
+  var TOP_AD_SLOT = '2226097566';
+  function insertTopAd() {
+    if (document.querySelector('.fc-top-ad')) return;
+    var main = document.querySelector('main');
+    if (!main) return;
+    var ps = main.querySelectorAll('p');
+    var target = null;
+    for (var i = 0; i < ps.length && i < 40; i++) {
+      var p = ps[i];
+      if (p.closest('nav,table,li,blockquote,aside,details,form,figure,header,footer,[role="tablist"],.calc,.card-grid,.faq,.sharecite,[class*="cta"],[class*="partner"],[class*="shop"],[class*="affiliate"],[class*="buy"]')) continue;
+      var words = (p.textContent || '').trim().split(/\s+/).length;
+      if (words < 25) continue;
+      var top = p.getBoundingClientRect().top + window.scrollY;
+      if (top > 2600) return; // no intro near the top: leave it to Auto ads
+      target = p;
+      break;
+    }
+    if (!target) return;
+    var w = target.parentNode.getBoundingClientRect().width;
+    var size = w >= 728 ? [728, 90] : w >= 468 ? [468, 60] : w >= 320 ? [320, 100] : null;
+    if (!size) return;
+    var box = document.createElement('div');
+    box.className = 'fc-top-ad';
+    box.style.minHeight = 'calc(' + size[1] + 'px + 2.15rem)';
+    box.innerHTML = '<ins class="adsbygoogle" style="width:' + size[0] + 'px;height:' + size[1] + 'px"' +
+      ' data-ad-client="' + ADSENSE_CLIENT + '" data-ad-slot="' + TOP_AD_SLOT + '"></ins>';
+    target.parentNode.insertBefore(box, target.nextSibling);
+    (window.adsbygoogle = window.adsbygoogle || []).push({});
   }
 
   function trackAnchorAd() {
