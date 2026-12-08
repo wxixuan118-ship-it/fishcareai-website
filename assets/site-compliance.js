@@ -447,10 +447,29 @@
       applyAnalyticsConsent(choice === 'tcf-granted');
       watchTcf(function () {});
     } else if (adsOnPage) {
-      watchTcf(function (tcfApplies) { if (!tcfApplies && !readConsent()) showConsent(); });
+      // Google's CMP knows the visitor's region from the IP address.
+      watchTcf(function (tcfApplies) { if (!tcfApplies && !readConsent()) bannerOrDefault(); });
     } else {
-      showConsent();
+      bannerOrDefault();
     }
+  }
+
+  // Outside the EEA, UK and Switzerland there is no site banner: analytics
+  // runs by default and ads stay personalised. The choice can still be
+  // changed from the privacy page ("cookie settings"), and a stored Decline
+  // is always honoured. Where Google's CMP has not answered (pages without
+  // ads), the device time zone decides; an unknown zone keeps the banner.
+  function inConsentRegion() {
+    var tz = '';
+    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+    if (!tz) return true;
+    return /^Europe\//.test(tz) ||
+      /^(Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe)|Arctic\/Longyearbyen)$/.test(tz);
+  }
+
+  function bannerOrDefault() {
+    if (inConsentRegion()) { showConsent(); return; }
+    applyAnalyticsConsent(true);
   }
 
   // Lets the privacy page reopen the consent choice ("Cookie settings").
