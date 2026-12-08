@@ -127,6 +127,90 @@
     }
   };
 
+  // ── Result-driven "next steps" card ────────────────────────────────────
+  // Reads the gallons the calculator just produced and points to the
+  // matching /tank-sizes/ guide plus the tools that need that volume next.
+  // The same links exist statically in the page's #tank-size-guides block
+  // (scripts/add_calc_tank_links.py); this card only puts the relevant one
+  // in front of the user at the moment they have a number.
+  const SIZE_PAGES = [5, 10, 20, 29, 40, 50, 55, 100];
+  const COLDWATER = /^\/calculators\/(goldfish|koi-fish)-tank-size$/;
+  const sizeTargets = {
+    '/calculators/angelfish-tank-size': '#result', '/calculators/betta-fish-tank-size': '#result',
+    '/calculators/discus-fish-tank-size': '#result', '/calculators/goldfish-tank-size': '#result',
+    '/calculators/guppy-tank-size': '#result', '/calculators/koi-fish-tank-size': '#result',
+    '/calculators/molly-fish-tank-size': '#result', '/calculators/oscar-fish-tank-size': '#result',
+    '/calculators/swordtail-fish-tank-size': '#result', '/calculators/zebra-danio-tank-size': '#result',
+    '/calculators/grouper-fish-tank-size': '#gr-result', '/calculators/rainbow-fish-tank-size': '#rf-result',
+    '/calculators/tang-fish-tank-size': '#tg-result',
+    '/tools/aquarium-size-calculator': '#vol-result', '/tools/aquarium-heater-calculator': '#h-out',
+    '/tools/aquarium-weight-calculator': '#w-out', '/tools/aquarium-equipment-calculator': '#equip-result'
+  };
+  // Tools whose result does not restate the volume: read it from the input.
+  const volInputs = {
+    '/tools/aquarium-heater-calculator': ['#h-vol', '#h-vol-unit'],
+    '/tools/aquarium-weight-calculator': ['#w-vol', '#w-vol-unit'],
+    '/tools/aquarium-equipment-calculator': ['#eq-volume', null]
+  };
+  const gallonsIn = (el) => {
+    const vi = volInputs[path];
+    if (vi) {
+      const inp = document.querySelector(vi[0]);
+      const unit = vi[1] && document.querySelector(vi[1]);
+      const v = inp && parseFloat(inp.value);
+      if (!(v > 0) || /will appear/i.test(el.textContent)) return null;
+      return unit && /^l/i.test(unit.value) ? v / 3.785 : v;
+    }
+    const clone = el.cloneNode(true);
+    clone.querySelectorAll('.tool-next-card,.tool-related-card').forEach((n) => n.remove());
+    // Prefer the "recommended" figure when a calculator shows min + recommended.
+    const rec = clone.querySelector('.rec .val, .res-box.rec');
+    const text = ((rec && /gal|\bL\b/i.test(rec.textContent) ? rec.textContent + ' ' : '') + clone.textContent).replace(/\s+/g, ' ');
+    let m = text.match(/(\d[\d,]*(?:\.\d+)?)\s*(?:US\s*)?(?:-\s*)?(?:gallons?|gal)\b/i);
+    if (m) return parseFloat(m[1].replace(/,/g, ''));
+    m = text.match(/(\d[\d,]*(?:\.\d+)?)\s*(?:L|litres?|liters?)\b/);
+    return m ? parseFloat(m[1].replace(/,/g, '')) / 3.785 : null;
+  };
+  const nextCard = (gal) => {
+    const size = SIZE_PAGES.find((s) => s >= Math.round(gal));
+    const links = [];
+    if (size) links.push([`/tank-sizes/${size}-gallon-fish-tank/`, `${size} Gallon Fish Tank guide`]);
+    if (!/fish-tank-stocking-calculator/.test(path)) links.push(['/tools/fish-tank-stocking-calculator/', 'Stocking Calculator']);
+    if (!/aquarium-heater-calculator/.test(path) && !COLDWATER.test(path)) links.push(['/tools/aquarium-heater-calculator/', 'Heater Calculator']);
+    if (!/aquarium-weight-calculator/.test(path)) links.push(['/tools/aquarium-weight-calculator/', 'Tank Weight Calculator']);
+    const g = Math.round(gal);
+    const lead = size
+      ? `Dimensions, filled weight and the best fish for a ${size}-gallon tank are in the ${size} gallon guide.`
+      : `At ${g.toLocaleString()} gallons this is beyond a standard aquarium; check the stand and floor load first.`;
+    return `<aside class="tool-next-card" data-gal="${g}" aria-label="Next steps for this tank size"><span class="tool-related-eyebrow">Next steps for your ~${g.toLocaleString()} gallon tank</span><p>${lead}</p><div class="tool-next-links">${links.map(([h, t], i) => `<a href="${h}"${i ? ' class="alt"' : ''}>${t} →</a>`).join('')}</div></aside>`;
+  };
+  const sizeSel = sizeTargets[path];
+  if (sizeSel) {
+    const run = () => {
+      const target = document.querySelector(sizeSel);
+      if (!target) return;
+      const css = document.createElement('style');
+      css.textContent = '.tool-next-card{margin:18px 0 0;padding:16px 18px;border:1px solid rgba(52,198,193,.55);border-radius:14px;background:rgba(28,180,166,.08);color:inherit}.tool-next-card p{margin:6px 0 12px;line-height:1.5}.tool-next-links{display:flex;flex-wrap:wrap;gap:8px}.tool-next-links a{display:inline-block;padding:9px 13px;border-radius:8px;background:#19b8ae;color:#06293a!important;font-weight:800;text-decoration:none}.tool-next-links a.alt{background:transparent;border:1px solid #19b8ae;color:inherit!important}.tool-related-eyebrow{display:block;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:.78}';
+      document.head.appendChild(css);
+      let busy = false;
+      const update = () => {
+        if (busy) return;
+        const gal = gallonsIn(target);
+        const old = target.querySelector('.tool-next-card');
+        if (!gal || gal < 1) { if (old) { busy = true; old.remove(); busy = false; } return; }
+        if (old && old.dataset.gal === String(Math.round(gal))) return;
+        busy = true;
+        if (old) old.remove();
+        target.insertAdjacentHTML('beforeend', nextCard(gal));
+        busy = false;
+      };
+      update();
+      new MutationObserver(update).observe(target, { childList: true, subtree: true, characterData: true });
+    };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run, { once: true });
+    else run();
+  }
+
   const config = recommendations[path];
   if (!config) return;
 
