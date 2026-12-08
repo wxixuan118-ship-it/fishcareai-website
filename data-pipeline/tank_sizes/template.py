@@ -380,6 +380,21 @@ def render_setup(p):
 </section>"""
 
 
+def render_equip_links(g):
+    """Marker block linking the equipment guides from the equipment section.
+    scripts/add_tank_size_links.py patches live HTML with the same output."""
+    heater = (f'<a href="/guides/aquarium-heater/#{g}-gallon">aquarium heater for a {g} gallon tank</a>'
+              if g in (10, 20) else
+              f'<a href="/guides/aquarium-heater/#size">aquarium heater size chart</a>')
+    out = (f'<p>For the full picture, the <a href="/guides/fish-tank-filter/#flow">fish tank filter guide</a> '
+           f'shows how much flow to buy for light, normal and heavy stocking, and the {heater} '
+           f'covers wattage for cold and warm rooms')
+    if g >= 50:
+        out += (f'. Canisters suit a tank this size; the <a href="/guides/canister-filter/">canister filter guide</a> '
+                f'explains media and maintenance')
+    return f'<!--equiplinks:-->\n{out}.</p>\n<!--/equiplinks-->'
+
+
 def render_equipment(p):
     e = p["equipment"]
     return f"""<section class="ts-card equip" id="equipment">
@@ -387,6 +402,7 @@ def render_equipment(p):
 {p['equipment_intro_html']}
 <h3><span>🌀</span>Filter</h3>{e['filter']}
 <h3><span>🌡️</span>Heater</h3>{e['heater']}
+{render_equip_links(p['gallons'])}
 <div class="cta-row"><a class="btn btn-ghost" href="/tools/aquarium-equipment-calculator/">Size filter, heater &amp; light for your tank →</a> <a class="btn btn-ghost" href="/tools/aquarium-heater-calculator/">Size your heater →</a> <a class="btn btn-ghost" href="/tools/aquarium-weight-calculator/">Estimate filled weight →</a></div>
 <h3><span>💡</span>Lighting</h3>{e['lighting']}
 <h3><span>🪨</span>Substrate</h3>{e['substrate']}
@@ -459,6 +475,44 @@ def render_faq(p):
 </section>"""
 
 
+# Every live size page, in order. 75 and 125 gallon stay under /tanks/
+# (URLs are frozen); the rest live under /tank-sizes/.
+ALL_SIZES = [5, 10, 20, 29, 40, 50, 55, 75, 100, 125]
+SIZE_URL = {75: "/tanks/75-gallon-fish-tank/", 125: "/tanks/125-gallon-fish-tank/"}
+
+# Species tank-size calculators to surface on pages that have no
+# per-species "how many fit" table (keyed by gallons).
+SIZE_CALCS = {
+    55: [("Angelfish", "angelfish-tank-size"), ("Discus", "discus-fish-tank-size"), ("Oscar", "oscar-fish-tank-size"),
+         ("Goldfish", "goldfish-tank-size"), ("Rainbowfish", "rainbow-fish-tank-size"), ("Swordtail", "swordtail-fish-tank-size"),
+         ("Kribensis", "kribensis-tank-size"), ("Bristlenose pleco", "bristlenose-pleco-tank-size")],
+    100: [("Oscar", "oscar-fish-tank-size"), ("Discus", "discus-fish-tank-size"), ("Angelfish", "angelfish-tank-size"),
+          ("Goldfish", "goldfish-tank-size"), ("Tang", "tang-fish-tank-size"), ("Grouper", "grouper-fish-tank-size"),
+          ("Rainbowfish", "rainbow-fish-tank-size"), ("Koi", "koi-fish-tank-size")],
+}
+
+
+def size_url(g):
+    return SIZE_URL.get(g, f"/tank-sizes/{g}-gallon-fish-tank/")
+
+
+def render_size_nav(g):
+    """Marker block linking every size page (and species calculators on pages
+    without a species table). scripts/add_tank_size_nav.py patches live HTML
+    with the same output."""
+    items = " · ".join(
+        f"<strong>{x} gallon</strong>" if x == g else f'<a href="{size_url(x)}">{x} gallon</a>'
+        for x in ALL_SIZES)
+    out = f'<!--sizenav:-->\n<p class="size-nav" style="margin-top:14px"><strong>All tank sizes:</strong> {items}</p>'
+    calcs = SIZE_CALCS.get(g)
+    if calcs:
+        parts = [f'<a href="/calculators/{slug}/">{esc(n)} tank size calculator</a>' for n, slug in calcs]
+        links = ", ".join(parts[:-1]) + " and " + parts[-1]
+        out += (f'\n<p>Sizing a {g} gallon tank around one species? Check the {links}. '
+                f'Every species is listed on the <a href="/calculators/">tank size calculators</a> page.</p>')
+    return out + "\n<!--/sizenav-->"
+
+
 def render_compare(p):
     cards = "".join(
         f'<a class="cmp-card" href="{c["url"]}"><div class="g">{esc(c["title"])}</div><div class="d">{esc(c["dims"])}</div><p>{c["html"]}</p></a>'
@@ -468,6 +522,7 @@ def render_compare(p):
 <h2>Compare Other Aquarium Sizes</h2>
 {p['compare_intro_html']}
 <div class="cmp">{cards}</div>
+{render_size_nav(p['gallons'])}
 <p style="margin-top:14px">Browse every size in the <a href="/tanks/">fish tank size guide</a>, or enter your own dimensions in the <a href="/tools/aquarium-size-calculator/">aquarium volume calculator</a>.</p>
 </section>"""
 

@@ -112,7 +112,13 @@ try:
         HEALTH_HUBS = {l.strip() for l in _f if l.strip() and not l.startswith('#')}
 except OSError:
     HEALTH_HUBS = set()
-SIZES = [5, 10, 20, 29, 40, 50, 55, 100]
+SIZES = [5, 10, 20, 29, 40, 50, 55, 75, 100, 125]
+# 75 and 125 gallon still live under the /tanks/ hub (URLs are frozen).
+SIZE_URL = {75: '/tanks/75-gallon-fish-tank/', 125: '/tanks/125-gallon-fish-tank/'}
+
+
+def size_url(g):
+    return SIZE_URL.get(g, f'/tank-sizes/{g}-gallon-fish-tank/')
 COLDWATER = {'goldfish', 'koi', 'hillstream-loach', 'weather-loach'}
 
 
@@ -156,6 +162,8 @@ def build(html, a, b):
     m = re.search(r'Min\. Tank</td><td[^>]*>([\d,]+) gal', html)
     min_gal = int(m.group(1).replace(',', '')) if m else None
     links = []  # (href, anchor)
+    # Ignore this script's own earlier block, so a rerun is idempotent.
+    body = re.sub(re.escape(START) + r'.*?' + re.escape(END), '', html, flags=re.S)
 
     def add(href, anchor):
         if live(href) and href not in (h for h, _ in links):
@@ -176,7 +184,7 @@ def build(html, a, b):
             add(f'/guides/{path}/', anchors[pick % len(anchors)])
     for s, n in ((a, na), (b, nb)):
         if s in HEALTH_HUBS and f'/fish-health/fish/{s}' not in (h for h, _ in links) \
-                and f'href="/fish-health/fish/{s}"' not in html:
+                and f'href="/fish-health/fish/{s}"' not in body:
             links.append((f'/fish-health/fish/{s}', f'{n} health problems'))
     species_links = list(links)
     links.clear()
@@ -195,7 +203,7 @@ def build(html, a, b):
     out = [f'{START}\n<div class="card uplinks">\n  <h2>Plan a tank for {e(na)} and {e(nb)}</h2>']
     p = []
     if min_gal and tank:
-        size_a = f'<a href="/tank-sizes/{tank}-gallon-fish-tank/">{tank} gallon fish tank guide</a>'
+        size_a = f'<a href="{size_url(tank)}">{tank} gallon fish tank guide</a>'
         if tank == min_gal:
             p.append(f'This pair needs at least {min_gal} gallons. The {size_a} covers its dimensions, filled weight and stocking.')
         else:
@@ -237,7 +245,7 @@ def main():
         block = build(html, a, b)
         stats['pages'] += 1
         stats['links'] += block.count('<a href=')
-        stats['tank'] += block.count('/tank-sizes/')
+        stats['tank'] += block.count('-gallon-fish-tank/')
         stats['calc'] += block.count('/calculators/')
         stats['guide'] += block.count('/guides/')
         if START in html:
