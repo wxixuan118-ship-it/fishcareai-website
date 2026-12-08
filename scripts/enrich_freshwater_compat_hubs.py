@@ -324,7 +324,7 @@ def build(slug: str, text: str):
            f"add tank mates, choose from the top of the Use Caution list, go well above the minimum tank size and "
            f"have a spare tank ready.</p>")
         + (KOI_NOTE if slug == "koi" else "")
-        + f"<p>Use the <a href=\"/tools/stocking-calculator/\">stocking calculator</a> to check a full list "
+        + f"<p>Use the <a href=\"/tools/fish-tank-stocking-calculator/\">stocking calculator</a> to check a full list "
           f"against your tank size and filter.</p></section>"
     )
 
