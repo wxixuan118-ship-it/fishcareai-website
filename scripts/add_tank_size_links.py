@@ -3,10 +3,9 @@
 
     python3 scripts/add_tank_size_links.py [--dry-run]
 
-1. <!--sizenav:--> on every /tank-sizes/ page, in "Compare Other Aquarium
-   Sizes": an "All tank sizes" row, plus species tank-size calculator links on
-   pages without a per-species table. The /tanks/ 75 and 125 gallon pages
-   already list every size in their sidebar.
+1. <!--sizenav:--> on all 10 size pages, in "Compare Other Aquarium Sizes":
+   an "All tank sizes" row, plus species tank-size calculator links on pages
+   without a per-species table (SIZE_CALCS in the template).
 2. <!--equiplinks:--> in the equipment section of all 10 size pages: links to
    the fish tank filter, aquarium heater and (50 gal+) canister filter guides.
 3. In /guides/aquarium-heater/ (#size table) and /guides/fish-tank-filter/
@@ -18,7 +17,7 @@ data-pipeline/tank_sizes/template.py, so regenerated pages match.
 import os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'data-pipeline', 'tank_sizes'))
-from template import ALL_SIZES, SIZE_URL, render_size_nav, render_equip_links, size_url  # noqa: E402
+from template import ALL_SIZES, render_size_nav, render_equip_links, size_url  # noqa: E402
 
 DRY = '--dry-run' in sys.argv
 
@@ -46,21 +45,13 @@ def write(f, old, new):
 def size_pages():
     for g in ALL_SIZES:
         f = os.path.join(ROOT, size_url(g).strip('/'), 'index.html')
-        old = html = open(f, encoding='utf-8').read()
-        if g not in SIZE_URL:
-            html, ok = put(html, 'sizenav', render_size_nav(g), '<p style="margin-top:14px">Browse every size')
-            if not ok:
-                print('sizenav anchor missing:', f)
-            html, ok = put(html, 'equiplinks', render_equip_links(g),
-                           '<div class="cta-row"><a class="btn btn-ghost" href="/tools/aquarium-equipment-calculator/">')
-        else:  # old /tanks/ template: after the equipment table
-            html = block_re('equiplinks').sub('', html)
-            m = re.search(r'Equipment &amp; Setup Cost</h2>.*?</table>', html, re.S)
-            ok = bool(m)
-            if ok:
-                html = html[:m.end()] + '\n' + render_equip_links(g) + html[m.end():]
-        if not ok:
-            print('equiplinks anchor missing:', f)
+        old = open(f, encoding='utf-8').read()
+        html, ok1 = put(old, 'sizenav', render_size_nav(g), '<p style="margin-top:14px">Browse every size')
+        html, ok2 = put(html, 'equiplinks', render_equip_links(g),
+                        '<div class="cta-row"><a class="btn btn-ghost" href="/tools/aquarium-equipment-calculator/">')
+        if not (ok1 and ok2):
+            print('anchor missing, page left unchanged:', f)
+            continue
         write(f, old, html)
 
 

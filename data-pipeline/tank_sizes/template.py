@@ -1,5 +1,6 @@
 """
-Shared template for the /tank-sizes/ experiment pages.
+Shared template for the tank size pages (/tank-sizes/, plus 75 and 125 gallon
+under /tanks/ because live URLs are frozen).
 
 The information architecture (section order, headings pattern, schema) is
 identical across pages so it can later be scaled into a programmatic Tank Size
@@ -143,9 +144,9 @@ a:hover{text-decoration:underline}
 .ftb{color:rgba(255,255,255,.5);font-size:.78rem}
 """
 
-NAV_HTML = """<nav class="nb fishcare-global-nav" id="fishcare-global-navigation" aria-label="Main navigation"><a class="brand" href="/" aria-label="FishCare AI home"><img class="fishcare-logo-img" src="/assets/fishcare-logo.svg" alt="FishCare AI" width="142" height="36"></a><div class="nlinks" id="fishcare-nlinks"><a class="nl" href="/">Home</a><a class="nl" href="/guides/">Guides</a><a class="nl" href="/species">Encyclopedia</a><a class="nl" href="/compatibility/">Compatibility</a><a class="nl" href="/fish-health/">Fish Health</a><a class="nl" href="/identify/">Fish ID</a><a class="nl" href="/about/">About</a><a class="nl nl-app-btn" href="/app/">📱 App</a></div><button type="button" class="hbg" aria-label="Open navigation menu" aria-controls="fishcare-nlinks" aria-expanded="false"><span></span><span></span><span></span></button></nav>"""
+NAV_HTML = """<nav class="nb fishcare-global-nav" id="fishcare-global-navigation" aria-label="Main navigation"><a class="brand" href="/" aria-label="FishCare AI home"><img class="fishcare-logo-img" src="/assets/fishcare-logo.svg" alt="FishCare AI" width="142" height="36"></a><div class="nlinks" id="fishcare-nlinks"><a class="nl" href="/">Home</a><a class="nl" href="/tools/">Tools</a><a class="nl" href="/guides/">Guides</a><a class="nl" href="/species">Encyclopedia</a><a class="nl" href="/compatibility/">Compatibility</a><a class="nl" href="/fish-health">Fish Health</a><a class="nl" href="/identify/">Fish ID</a><a class="nl nl-app-btn" href="/app/">App</a><a class="nl" href="/about/">About</a></div><button type="button" class="hbg" aria-label="Open navigation menu" aria-controls="fishcare-nlinks" aria-expanded="false"><span></span><span></span><span></span></button></nav>"""
 
-FOOTER_HTML = """<footer class="ft"><div class="con"><div class="ftg"><div class="ftbr"><a class="logo" href="/" aria-label="FishCare AI home"><img class="fishcare-footer-logo-img" src="/assets/fishcare-logo.svg" alt="FishCare AI" width="158" height="40" loading="lazy"></a><p>Practical aquarium care guides, fish encyclopedia, and free tools for freshwater and saltwater fishkeepers.</p></div><div class="ftcol"><h3>Explore</h3><a href="/guides/">All Guides</a><a href="/species">Encyclopedia</a><a href="/compatibility/">Compatibility Guides</a><a href="/fish-health/">Fish Health</a><a href="/aquarium-fish-diseases/clownfish/">Clownfish Health Problems</a><a href="/identify/">Fish Identification</a><a href="/calculators/">Tank Size Calculators</a></div><div class="ftcol"><h3>Aquarium Tools</h3><a href="/tools/aquarium-size-calculator/">Tank Size Calculator</a><a href="/tools/fish-tank-stocking-calculator/">Stocking Calculator</a><a href="/tools/fish-compatibility-checker/">Compatibility Checker</a><a href="/tools/water-parameter-checker/">Water Parameter Checker</a><a href="/tools/betta-fish-water-parameters/">Betta Water Parameters</a><a href="/tools/fish-feeding-calculator/">Feeding Calculator</a><a href="/tools/aquarium-substrate-calculator/">Substrate Calculator</a><a href="/tools/aquarium-equipment-calculator/">Equipment Calculator</a><a href="/tools/aquarium-planner/">Aquarium Planner</a></div><div class="ftcol"><h3>Koi &amp; Pond Tools</h3><a href="/tools/koi-pond-calculator/">Koi Pond Calculator</a><a href="/tools/koi-pond-stocking-calculator/">Pond Stocking Calculator</a><a href="/tools/koi-feeding-calculator/">Koi Feeding Calculator</a><a href="/tools/koi-pond-liner-calculator/">Pond Liner Calculator</a><a href="/tools/koi-pond-pump-calculator/">Pond Pump Calculator</a><a href="/tools/koi-pond-salt-calculator/">Pond Salt Calculator</a></div><div class="ftcol"><h3>Company</h3><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms</a><a href="/editorial-policy/">Editorial Policy</a><a href="/resources/">Resources</a><a href="https://buymeacoffee.com/vikiyananw6">☕ Buy me a coffee</a></div></div><div class="ftb">© 2026 EverTrend LLC. FishCare AI is a product of EverTrend LLC. All rights reserved.</div><nav class="legal-links" aria-label="Legal and company information"><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/editorial-policy/">Editorial Policy</a><a href="/privacy/">Privacy</a><a href="/image-credits/">Image Credits</a></nav></div></footer>"""
+FOOTER_HTML = """<footer class="ft"><div class="con"><div class="ftg"><div class="ftbr"><a class="logo" href="/" aria-label="FishCare AI home"><img class="fishcare-footer-logo-img" src="/assets/fishcare-logo.svg" alt="FishCare AI" width="158" height="40" loading="lazy"></a><p>Practical aquarium care guides, fish encyclopedia, and free tools for freshwater and saltwater fishkeepers.</p></div><div class="ftcol"><h3>Explore</h3><a href="/guides/">All Guides</a><a href="/species">Encyclopedia</a><a href="/compatibility/">Compatibility Guides</a><a href="/fish-health">Fish Health</a><a href="/aquarium-fish-diseases/clownfish/">Clownfish Health Problems</a><a href="/identify/">Fish Identification</a><a href="/calculators/">Tank Size Calculators</a></div><div class="ftcol"><h3>Aquarium Tools</h3><a href="/tools/aquarium-size-calculator/">Tank Size Calculator</a><a href="/tools/fish-tank-stocking-calculator/">Stocking Calculator</a><a href="/tools/fish-compatibility-checker/">Compatibility Checker</a><a href="/tools/water-parameter-checker/">Water Parameter Checker</a><a href="/tools/betta-fish-water-parameters/">Betta Water Parameters</a><a href="/tools/fish-feeding-calculator/">Feeding Calculator</a><a href="/tools/aquarium-substrate-calculator/">Substrate Calculator</a><a href="/tools/aquarium-equipment-calculator/">Equipment Calculator</a><a href="/tools/aquarium-planner/">Aquarium Planner</a></div><div class="ftcol"><h3>Koi &amp; Pond Tools</h3><a href="/tools/koi-pond-calculator/">Koi Pond Calculator</a><a href="/tools/koi-pond-stocking-calculator/">Pond Stocking Calculator</a><a href="/tools/koi-feeding-calculator/">Koi Feeding Calculator</a><a href="/tools/koi-pond-liner-calculator/">Pond Liner Calculator</a><a href="/tools/koi-pond-pump-calculator/">Pond Pump Calculator</a><a href="/tools/koi-pond-salt-calculator/">Pond Salt Calculator</a></div><div class="ftcol"><h3>Company</h3><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms</a><a href="/editorial-policy/">Editorial Policy</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/disclaimer/">Disclaimer</a><a href="/resources/">Resources</a><a href="https://buymeacoffee.com/vikiyananw6">☕ Buy me a coffee</a></div></div><div class="ftb">© 2026 EverTrend LLC. FishCare AI is a product of EverTrend LLC. All rights reserved.</div><nav class="legal-links" aria-label="Legal and company information"><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/editorial-policy/">Editorial Policy</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a><a href="/image-credits/">Image Credits</a></nav></div></footer>"""
 
 SECTIONS = [
     ("glance", "At a glance"),
@@ -481,15 +482,9 @@ ALL_SIZES = [5, 10, 20, 29, 40, 50, 55, 75, 100, 125]
 SIZE_URL = {75: "/tanks/75-gallon-fish-tank/", 125: "/tanks/125-gallon-fish-tank/"}
 
 # Species tank-size calculators to surface on pages that have no
-# per-species "how many fit" table (keyed by gallons).
-SIZE_CALCS = {
-    55: [("Angelfish", "angelfish-tank-size"), ("Discus", "discus-fish-tank-size"), ("Oscar", "oscar-fish-tank-size"),
-         ("Goldfish", "goldfish-tank-size"), ("Rainbowfish", "rainbow-fish-tank-size"), ("Swordtail", "swordtail-fish-tank-size"),
-         ("Kribensis", "kribensis-tank-size"), ("Bristlenose pleco", "bristlenose-pleco-tank-size")],
-    100: [("Oscar", "oscar-fish-tank-size"), ("Discus", "discus-fish-tank-size"), ("Angelfish", "angelfish-tank-size"),
-          ("Goldfish", "goldfish-tank-size"), ("Tang", "tang-fish-tank-size"), ("Grouper", "grouper-fish-tank-size"),
-          ("Rainbowfish", "rainbow-fish-tank-size"), ("Koi", "koi-fish-tank-size")],
-}
+# per-species "how many fit" table, keyed by gallons. Empty since 55 and 100
+# gained species_calc tables on 2026-12-08; kept for future sizes.
+SIZE_CALCS = {}
 
 
 def size_url(g):
@@ -558,7 +553,7 @@ def render_sidebar(p):
 
 # ── Structured data ───────────────────────────────────────────────────────────
 def schema_blocks(p):
-    url = f"{SITE}/tank-sizes/{p['slug']}/"
+    url = SITE + size_url(p["gallons"])
     breadcrumb = {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
@@ -602,7 +597,7 @@ def schema_blocks(p):
 
 # ── Page assembly ─────────────────────────────────────────────────────────────
 def render_page(p):
-    url = f"{SITE}/tank-sizes/{p['slug']}/"
+    url = SITE + size_url(p["gallons"])
     g = p["gallons"]
     body = "\n".join([
         render_glance(p),
@@ -646,6 +641,7 @@ def render_page(p):
 <link rel="stylesheet" href="/assets/fishcare-glass-redesign.css?v=20260823-screenshot"/>
 <meta name="google-adsense-account" content="ca-pub-6697313643773879">
 <script defer src="/assets/site-compliance.js?v=20261207c"></script>
+<script defer src="/assets/app-cta.js?v=20261207c"></script>
 </head>
 <body>
 {NAV_HTML}

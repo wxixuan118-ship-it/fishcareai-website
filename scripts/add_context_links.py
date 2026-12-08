@@ -33,6 +33,8 @@ SOURCES = {
     'tank-sizes/50-gallon-fish-tank': ('Deciding between a 50 and a 55, or glass and acrylic at this size? See {0}.', [CHOOSE]),
     'tank-sizes/55-gallon-fish-tank': ('Buying new or used, glass or acrylic? See {0} before you choose a 55.', [CHOOSE]),
     'tank-sizes/100-gallon-fish-tank': ('At this size the stand, floor and glass thickness matter as much as the fish. See {0}.', [CHOOSE]),
+    'tanks/75-gallon-fish-tank': ('Choosing between a 75, a 55 and a 90 on the same stand, or buying used? See {0}.', [CHOOSE]),
+    'tanks/125-gallon-fish-tank': ('Buying a tank this heavy new or used, glass or acrylic? See {0} before you commit.', [CHOOSE]),
     'guides/fish-care-for-beginners': ('Starting a tank with your children? Our guide to {0} lists the safe, daily jobs kids can own.', [KIDS]),
     'guides/how-to-take-care-of-a-fish-in-a-bowl': ('If the bowl belongs to a child, {0} explains which jobs they can do and which need an adult.', [KIDS]),
     'calculators/angelfish-tank-size': ('Tank height matters because of fin span: see {0} for adult length, fin-to-fin height and growth speed, and {1} for feeding by age.', [ANGEL_SIZE, ANGEL_FOOD]),

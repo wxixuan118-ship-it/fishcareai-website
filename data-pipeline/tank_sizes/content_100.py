@@ -4,15 +4,15 @@
 PAGE = {
     "gallons": 100,
     "slug": "100-gallon-fish-tank",
-    "title": "100 Gallon Fish Tank: Dimensions, Setup & Stocking Guide",
-    "h1": "100 Gallon Fish Tank: Size, Setup, Stocking & Best Fish",
-    "meta_description": "Plan a 100 gallon fish tank with dimensions, weight, stocking ideas, compatible fish, filtration, heating and setup guidance from FishCareAI.",
+    "title": "100 Gallon Fish Tank: Dimensions (72x18x20), Weight & Fish",
+    "h1": "100 Gallon Fish Tank: Dimensions, Weight, Stocking & Best Fish",
+    "meta_description": "A standard 100 gallon fish tank is 72 × 18 × 20 in (183 × 46 × 51 cm), weighs about 190 lb empty and 1,200 lb filled, and holds 35–60 small community fish.",
     "date_published": "2026-09-12",
-    "date_modified": "2026-09-12",
-    "date_modified_human": "September 12, 2026",
+    "date_modified": "2026-12-08",
+    "date_modified_human": "December 8, 2026",
     "read_time": 16,
 
-    "intro_html": """<p>A 100 gallon fish tank holds about 100 US gallons (roughly 379 liters) and is a genuinely large home aquarium: the standard version is a 6-foot tank close to 72 × 18 × 20 inches that weighs well over half a ton once it is running. That scale opens options a 55 or 75 cannot offer — schools of twenty to thirty fish, groups of discus or angelfish, a single oscar or severum with companions, a Lake Malawi peacock community, and aquascapes with separate territories at each end.</p>
+    "intro_html": """<p><strong>A standard 100 gallon fish tank measures about 72 × 18 × 20 inches (183 × 46 × 51 cm), weighs roughly 190 lb (86 kg) empty and about 1,200 lb (545 kg) once filled with water, gravel and rock, and holds 35–60 small community fish — or one or two large cichlids with companions.</strong> It holds about 379 liters and is a genuinely large home aquarium. That scale opens options a 55 or 75 cannot offer — schools of twenty to thirty fish, groups of discus or angelfish, a single oscar or severum with companions, a Lake Malawi peacock community, and aquascapes with separate territories at each end.</p>
 <p>It also multiplies every practical demand. A 100 gallon aquarium needs a 6-foot aquarium-rated stand, a floor that can carry roughly 1,100–1,300 lb, 400 GPH or more of real filtration, 300–500 W of heating and 25-gallon water changes. And despite the volume, it is still not a home for every big fish: adult size, swimming behaviour, territory and bioload matter exactly as much at 100 gallons as at 20.</p>""",
 
     "glance": [
@@ -84,6 +84,22 @@ PAGE = {
 <li><strong>Does not work at any stocking:</strong> a silver arowana, a pacu, a red-tail catfish or an iridescent shark — 100 gallons is not large for fish that pass 2–3 feet.</li>
 </ul>
 <p>Model any combination in the <a href="/tools/aquarium-planner/">Aquarium Planner</a> to check adult sizes, group sizes and bioload, and use the results to size your filtration before you buy it.</p>""",
+
+    "species_calc_intro_html": """<p>The numbers below assume the species is the only fish in the tank and a standard 72 × 18 inch 100. Where a species calculator has a 100 gallon row, the numbers match it; the others sit between its 75 and 125 gallon rows. Mixing species shares the same budget, as in the plans further down.</p>""",
+    "species_calc": [
+        ("Oscar", "/species/oscar", "/calculators/oscar-fish-tank-size/", "1–2", "One comfortably; two only if raised together and evenly matched"),
+        ("Discus", "/species/discus", "/calculators/discus-fish-tank-size/", "8–10", "A settled group with room for a pair to form"),
+        ("Angelfish", "/species/angelfish", "/calculators/angelfish-tank-size/", "8–9", "A large group; pairs can claim separate ends"),
+        ("Fancy goldfish", "/species/goldfish", "/calculators/goldfish-tank-size/", "6–8 (or 4–5 comets)", "Cool water and heavy filtration; comets still do best in a pond"),
+        ("German blue ram", "/species/german-blue-ram", "/calculators/german-blue-ram-tank-size/", "9–10", "Several pairs, each with its own patch of floor"),
+        ("Tiger barb", "/species/tiger-barb", "/calculators/tiger-barb-tank-size/", "32–37", "A big school keeps nipping inside the group"),
+        ("Zebra danio", "/species/zebra-danio", "/calculators/zebra-danio-tank-size/", "50–57", "The 6-foot run suits a large, fast school"),
+        ("Cardinal tetra", "/species/cardinal-tetra", "/calculators/cardinal-tetra-tank-size/", "44–50", "A real shoal for a planted Amazon tank"),
+        ("Corydoras", "/species/bronze-cory", "/calculators/corydoras-tank-size/", "44–50", "Several species groups across a 72-inch floor"),
+        ("Molly", "/species/molly", "/calculators/molly-fish-tank-size/", "24–28", "Room for a large sailfin colony"),
+        ("Swordtail", "/species/swordtail", "/calculators/swordtail-fish-tank-size/", "22–24", "Many males can hold their own areas"),
+        ("Bristlenose pleco", "/species/bristlenose-pleco", "/calculators/bristlenose-pleco-tank-size/", "5–6", "Each needs its own driftwood and cave"),
+    ],
 
     "best_fish_intro_html": """<p>These species genuinely suit a 6-foot 100 gallon aquarium as adults — either because they need the swimming run, because they need a group size a smaller tank cannot hold, or because they are large-bodied centerpiece fish that need both depth and length. Group figures are minimums for normal behaviour, not stocking targets.</p>""",
     "best_fish": [
@@ -171,7 +187,7 @@ PAGE = {
         {"name": "Frontosa colony (borderline)", "url": "/species/frontosa-cichlid", "why": "Frontosa reach 10–14 inches and are kept in colonies of six or more. A 100 can house a young colony; adults are usually moved to a 125 or larger.", "better": "125–180 gallons for a full adult colony."},
         {"name": "Two or more oscars (borderline)", "url": "/species/oscar", "why": "A bonded pair can work in a 100; two random oscars often fight until one is injured, and there is no room for a third. The volume is not the issue — the number of territories is.", "better": "One oscar per 100; 125+ for a proven pair with companions."},
     ],
-    "avoid_after_html": """<p>A single adult <a href="/species/fahaka-puffer">fahaka puffer</a> (16–18 in) and a <a href="/species/flowerhorn-cichlid">flowerhorn</a> pair also fall into the debated zone; both are sometimes kept in 100s and more often recommended a 125 or larger. Our <a href="/guides/bala-shark-care-guide/">bala shark</a> and <a href="/guides/pleco-care-guide/">pleco</a> care guides discuss the trade-offs.</p>""",
+    "avoid_after_html": """<p>A single adult <a href="/species/fahaka-puffer">fahaka puffer</a> (16–18 in) and a <a href="/species/flowerhorn-cichlid">flowerhorn</a> pair also fall into the debated zone; both are sometimes kept in 100s and more often recommended a 125 or larger. Our <a href="/species/bala-shark">bala shark</a> and <a href="/guides/pleco-care-guide/">pleco</a> care guides discuss the trade-offs.</p>""",
 
     "setup_intro_html": """<p>Setting up a 100 gallon fish tank follows the standard freshwater sequence — see <a href="/guides/how-to-set-up-a-fish-tank/">how to set up a fish tank</a> — but the scale changes the logistics. A 6-foot tank is a two- or three-person lift, cannot be moved once wet, and takes hours rather than minutes to fill and to change water. Plan the delivery route before the tank arrives.</p>""",
     "setup_steps": [

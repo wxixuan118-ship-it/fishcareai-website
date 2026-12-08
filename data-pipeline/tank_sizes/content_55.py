@@ -4,15 +4,15 @@
 PAGE = {
     "gallons": 55,
     "slug": "55-gallon-fish-tank",
-    "title": "55 Gallon Fish Tank: Dimensions, Setup & Stocking Guide",
-    "h1": "55 Gallon Fish Tank: Size, Setup, Stocking & Best Fish",
-    "meta_description": "Plan a 55 gallon fish tank with dimensions, weight, stocking ideas, suitable fish, equipment and setup tips. Build a better aquarium with FishCareAI.",
+    "title": "55 Gallon Fish Tank: Dimensions (48x13x21), Weight & Best Fish",
+    "h1": "55 Gallon Fish Tank: Dimensions, Weight, Stocking & Best Fish",
+    "meta_description": "A standard 55 gallon fish tank is 48 × 13 × 21 in (122 × 33 × 53 cm), weighs about 80 lb empty and 600 lb filled, and holds 20–35 small community fish.",
     "date_published": "2026-09-12",
-    "date_modified": "2026-09-12",
-    "date_modified_human": "September 12, 2026",
+    "date_modified": "2026-12-08",
+    "date_modified_human": "December 8, 2026",
     "read_time": 14,
 
-    "intro_html": """<p>A 55 gallon fish tank holds about 55 US gallons (roughly 208 liters) and, in its standard form, is a 4-foot aquarium measuring close to 48 × 13 × 21 inches. In practical home-aquarium terms it sits at the top of the medium range: large enough for a proper community with a centerpiece species, one or two schools and a bottom-dwelling crew, yet light enough that an aquarium-rated stand on a normal floor handles it.</p>
+    "intro_html": """<p><strong>A standard 55 gallon fish tank measures about 48 × 13 × 21 inches (122 × 33 × 53 cm), weighs roughly 80 lb (36 kg) empty and about 600 lb (270 kg) once filled with water, gravel and rock, and comfortably holds 20–35 small community fish.</strong> It holds about 208 liters. In practical home-aquarium terms it sits at the top of the medium range: large enough for a proper community with a centerpiece species, one or two schools and a bottom-dwelling crew, yet light enough that an aquarium-rated stand on a normal floor handles it.</p>
 <p>The 48-inch length is what makes the 55 gallon aquarium so popular with schooling fish, angelfish and planted layouts. The narrow 13-inch front-to-back depth is the limitation people run into later, and it is the main reason a 55 suits slim, active or tall-bodied fish far better than bulky cichlids that need turning room.</p>""",
 
     "glance": [
@@ -82,10 +82,28 @@ PAGE = {
 </ul>
 <p>Treat every figure on this page as a planning estimate, then verify the specific combination — adult sizes, group minimums and bioload — with the <a href="/tools/aquarium-planner/">Aquarium Planner</a> before you buy.</p>""",
 
+    "species_calc_intro_html": """<p>The numbers below assume the species is the only fish in the tank and a standard 48 × 13 inch 55. They match the 55 gallon rows of each species calculator; mixing species shares the same budget, as in the plans further down.</p>""",
+    "species_calc": [
+        ("Angelfish", "/species/angelfish", "/calculators/angelfish-tank-size/", "4–5", "A small group or one pair with tank mates; the 21-inch height suits their fins"),
+        ("Discus", "/species/discus", "/calculators/discus-fish-tank-size/", "4–5", "The smallest workable adult group; a 75 is easier"),
+        ("Fancy goldfish", "/species/goldfish", "/calculators/goldfish-tank-size/", "3–4 (or 1–2 comets)", "Cool water and strong filtration; comets eventually want a pond"),
+        ("Oscar", "/species/oscar", "/calculators/oscar-fish-tank-size/", "Juvenile only", "Too narrow for an adult to turn; one adult needs a 75"),
+        ("German blue ram", "/species/german-blue-ram", "/calculators/german-blue-ram-tank-size/", "5", "Two pairs with separate territories, or one pair with a community"),
+        ("Kribensis", "/species/kribensis", "/calculators/kribensis-tank-size/", "2 (one pair)", "One pair per tank, with dither fish above"),
+        ("Honey gourami", "/species/honey-gourami", "/calculators/honey-gourami-tank-size/", "10–12", "A gentle surface group for a planted 55"),
+        ("Guppy", "/species/guppy", "/calculators/guppy-tank-size/", "27–31", "A breeding colony or an all-male display"),
+        ("Molly", "/species/molly", "/calculators/molly-fish-tank-size/", "13–15", "Room for sailfins to reach full size"),
+        ("Swordtail", "/species/swordtail", "/calculators/swordtail-fish-tank-size/", "12–14", "The 4-foot length suits these active livebearers"),
+        ("Zebra danio", "/species/zebra-danio", "/calculators/zebra-danio-tank-size/", "27–31", "A fast school that uses the full 48 inches"),
+        ("Harlequin rasbora", "/species/harlequin-rasbora", "/calculators/harlequin-rasbora-tank-size/", "28–32", "A large, tight school for a planted tank"),
+        ("Cardinal tetra", "/species/cardinal-tetra", "/calculators/cardinal-tetra-tank-size/", "23–26", "Soft, warm water; add to a mature tank"),
+        ("Bristlenose pleco", "/species/bristlenose-pleco", "/calculators/bristlenose-pleco-tank-size/", "3", "Each needs its own driftwood and cave"),
+    ],
+
     "best_fish_intro_html": """<p>These species genuinely suit a 55 gallon aquarium as adults: they either use the 4-foot length, sit comfortably in the 21-inch water column, or stay small enough that the 13-inch depth never becomes a problem. Group sizes are minimums for normal behaviour, not stocking targets.</p>""",
     "best_fish": [
         {"name": "Angelfish", "url": "/species/angelfish", "adult": "6 in long, up to 8–10 in tall", "group": "1 pair or 4–5 raised together", "temperament": "Semi-aggressive, territorial when breeding", "zone": "Mid-water",
-         "why": "The classic 55 gallon centerpiece. The 21-inch height gives their tall fins room, and the 4-foot length lets a small group establish space. See <a href=\"/guides/angelfish-in-55-gallon-tank/\">how many angelfish fit a 55</a>."},
+         "why": "The classic 55 gallon centerpiece. The 21-inch height gives their tall fins room, and the 4-foot length lets a small group establish space. The <a href=\"/calculators/angelfish-tank-size/\">angelfish tank size calculator</a> puts a 55 at four or five adults."},
         {"name": "Pearl gourami", "url": "/species/pearl-gourami", "adult": "4–5 in", "group": "1 male with 2–3 females, or a trio", "temperament": "Peaceful", "zone": "Upper and mid-water",
          "why": "A calm, hardy centerpiece for planted 55s that never bothers tetras or corys. Needs floating plants and gentle surface flow to feel secure."},
         {"name": "Bolivian ram", "url": "/species/bolivian-ram", "adult": "3–3.5 in", "group": "Pair, or 1 pair per 55", "temperament": "Peaceful dwarf cichlid", "zone": "Lower mid-water and floor",
@@ -105,7 +123,7 @@ PAGE = {
         {"name": "Kuhli loach", "url": "/species/kuhli-loach", "adult": "3–4 in", "group": "6 or more", "temperament": "Peaceful, nocturnal", "zone": "Floor",
          "why": "Eel-like scavengers that thread through plants and driftwood. Their slim bodies add almost no bioload, and a group makes them bolder."},
         {"name": "Bristlenose pleco", "url": "/species/bristlenose-pleco", "adult": "4–5 in", "group": "1 (or a pair)", "temperament": "Peaceful", "zone": "Glass, wood and floor",
-         "why": "The right pleco for a 55: stays under 5 inches, grazes algae and needs driftwood to rasp. The common pleco sold beside it does not belong here. See the <a href=\"/guides/bristlenose-pleco-care-guide/\">bristlenose care guide</a>."},
+         "why": "The right pleco for a 55: stays under 5 inches, grazes algae and needs driftwood to rasp. The common pleco sold beside it does not belong here. See the <a href=\"/species/bristlenose-pleco\">bristlenose care guide</a>."},
         {"name": "Platy", "url": "/species/platy", "adult": "2–2.5 in", "group": "6 or more (more females than males)", "temperament": "Peaceful", "zone": "Mid to upper water",
          "why": "The ideal beginner fish for a hard-water 55: colourful, active and forgiving. Plan for fry — a 55 absorbs them better than a 10 ever could."},
     ],
