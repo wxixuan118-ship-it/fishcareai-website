@@ -259,6 +259,8 @@
   var TOP_AD_SLOT = '2226097566';
   function insertTopAd() {
     if (document.querySelector('.fc-top-ad')) return;
+    // Desktop gets the header banner instead: one ad in the first screen.
+    if (window.innerWidth >= 1024) return;
     var main = document.querySelector('main');
     if (!main) return;
     var ps = main.querySelectorAll('p');
