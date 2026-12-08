@@ -167,10 +167,65 @@
     var bodyWords = (main.textContent || '').trim().split(/\s+/).filter(Boolean).length;
     if (bodyWords < 650) return;
     if (document.querySelector('script[src*="pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"]')) return;
+    setupAdLayout();
     loadScript(
       'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + ADSENSE_CLIENT,
       'fishcare-adsense', { crossorigin: 'anonymous' }
     );
+  }
+
+  // Ad layout. AdSense (Auto ads) is set to: bottom anchor, side rails, and a
+  // few in-page banners (max 6, 730px apart; no vignettes, multiplex or
+  // intent-driven links). In-page ads get a labelled, spaced-out slot so they
+  // read as a break between sections, not part of the text; unfilled slots
+  // collapse. The bottom anchor pushes the app bar and floating buttons up.
+  function setupAdLayout() {
+    if (document.getElementById('fishcare-ad-layout-css')) return;
+    var css = document.createElement('style');
+    css.id = 'fishcare-ad-layout-css';
+    var slot = '.google-auto-placed';
+    css.textContent =
+      ':root{--fc-anchor-h:0px}' +
+      slot + '{clear:both;display:block;width:100%;max-width:100%;box-sizing:border-box;position:relative;' +
+      'margin:2.75rem auto!important;padding:1.9rem 0 1.1rem!important;text-align:center;' +
+      'border-top:1px solid rgba(128,140,160,.22);border-bottom:1px solid rgba(128,140,160,.22)}' +
+      slot + '::before{content:"Advertisement";position:absolute;top:.65rem;left:0;right:0;' +
+      'font:600 10.5px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;' +
+      'letter-spacing:.12em;text-transform:uppercase;color:rgba(128,140,160,.9)}' +
+      slot + ' ins.adsbygoogle{margin:0 auto!important}' +
+      slot + ' ins.adsbygoogle:not([data-ad-status]){min-height:250px}' +
+      slot + ':has(ins.adsbygoogle[data-ad-status="unfilled"]){display:none!important}' +
+      '#fishcare-app-bar,#fishcare-fab,#fishcare-feedback.ffab-panel,#fc-consent{' +
+      'translate:0 calc(-1 * var(--fc-anchor-h));transition:translate .25s ease}' +
+      '@media print{' + slot + '{display:none!important}}';
+    document.head.appendChild(css);
+    trackAnchorAd();
+  }
+
+  function trackAnchorAd() {
+    if (!window.MutationObserver || !document.body) return;
+    var root = document.documentElement;
+    var last = -1, queued = false;
+    function measure() {
+      queued = false;
+      var h = 0;
+      var a = document.querySelector('ins.adsbygoogle[data-anchor-status="displayed"]');
+      if (a && a.getAttribute('data-anchor-shown') !== 'false') {
+        var r = a.getBoundingClientRect();
+        if (r.height > 0 && r.bottom >= window.innerHeight - 4) h = Math.round(r.height);
+      }
+      if (h !== last) { last = h; root.style.setProperty('--fc-anchor-h', h + 'px'); }
+    }
+    function schedule() {
+      if (queued) return;
+      queued = true;
+      (window.requestAnimationFrame || setTimeout)(measure);
+    }
+    new MutationObserver(schedule).observe(document.body, {
+      childList: true, subtree: true, attributes: true,
+      attributeFilter: ['data-anchor-status', 'data-anchor-shown', 'style']
+    });
+    window.addEventListener('resize', schedule);
   }
 
   // ── Consent management ────────────────────────────────────────────────────
