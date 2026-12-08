@@ -195,6 +195,7 @@
       slot + ' ins.adsbygoogle{margin:0 auto!important}' +
       slot + ' ins.adsbygoogle:not([data-ad-status]){min-height:250px}' +
       slot + ':has(ins.adsbygoogle[data-ad-status="unfilled"]){display:none!important}' +
+      'html.fc-left-rail #fishcare-app-bar.fcab-desktop{display:none!important}' +
       '#fishcare-app-bar,#fishcare-fab,#fishcare-feedback.ffab-panel,#fc-consent{' +
       'translate:0 calc(-1 * var(--fc-anchor-h));transition:translate .25s ease}' +
       '@media print{' + slot + '{display:none!important}}';
@@ -215,6 +216,15 @@
         if (r.height > 0 && r.bottom >= window.innerHeight - 4) h = Math.round(r.height);
       }
       if (h !== last) { last = h; root.style.setProperty('--fc-anchor-h', h + 'px'); }
+      // A displayed left side rail sits where the desktop QR card is.
+      var leftRail = false;
+      Array.prototype.forEach.call(document.querySelectorAll('ins.adsbygoogle'), function (el) {
+        if (el === a || leftRail) return;
+        var r = el.getBoundingClientRect();
+        if (r.height > 200 && r.width > 0 && r.left < 340 &&
+            getComputedStyle(el).position === 'fixed' && getComputedStyle(el).display !== 'none') leftRail = true;
+      });
+      root.classList.toggle('fc-left-rail', leftRail);
     }
     function schedule() {
       if (queued) return;
@@ -252,6 +262,7 @@
   function hideConsent() {
     var el = document.getElementById('fc-consent');
     if (el && el.parentNode) el.parentNode.removeChild(el);
+    document.documentElement.classList.remove('fc-consent-open');
   }
 
   // Site-banner choice: covers analytics and (outside TCF) ad signals.
@@ -319,18 +330,36 @@
     box.id = 'fc-consent';
     box.setAttribute('role', 'dialog');
     box.setAttribute('aria-label', 'Cookie consent');
-    box.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:640px;margin:0 auto;'
-      + 'background:#0f2233;color:#eafbff;border:1px solid rgba(255,255,255,.16);border-radius:14px;'
-      + 'padding:16px 18px;box-shadow:0 18px 40px rgba(0,0,0,.35);font:14px/1.5 system-ui,-apple-system,sans-serif';
-    box.innerHTML = '<p style="margin:0 0 12px">We use optional cookies for analytics and personalised ads. '
-      + 'You can accept or decline; declining keeps analytics cookies off and limits ads to non-personalised ones. '
-      + 'Read the <a href="/privacy/" style="color:#7fd6e8">privacy policy</a>.</p>'
-      + '<div style="display:flex;gap:10px;flex-wrap:wrap">'
-      + '<button type="button" data-consent="yes" style="flex:1 1 140px;padding:10px 16px;border-radius:10px;border:0;'
-      + 'background:#2bb3c9;color:#04222b;font-weight:700;cursor:pointer">Accept all</button>'
-      + '<button type="button" data-consent="no" style="flex:1 1 140px;padding:10px 16px;border-radius:10px;'
-      + 'border:1px solid rgba(255,255,255,.35);background:transparent;color:#eafbff;font-weight:600;cursor:pointer">Decline</button>'
+    // Compact: one short line plus two equal buttons. On phones it is a slim
+    // strip (~100px) instead of a card covering a third of the screen; from
+    // 761px wide the text and buttons sit on one row.
+    if (!document.getElementById('fc-consent-css')) {
+      var css = document.createElement('style');
+      css.id = 'fc-consent-css';
+      var c = '#fc-consent';
+      css.textContent =
+        c + '{position:fixed;left:10px;right:10px;bottom:10px;z-index:9999;max-width:620px;margin:0 auto;box-sizing:border-box;' +
+        'background:#0f2233;color:#eafbff;border:1px solid rgba(255,255,255,.16);border-radius:12px;' +
+        'padding:10px 12px;box-shadow:0 10px 30px rgba(0,0,0,.35);font:13px/1.4 system-ui,-apple-system,sans-serif;' +
+        'display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}' +
+        c + ' p{margin:0;flex:1 1 100%}' +
+        c + ' a{color:#7fd6e8}' +
+        c + ' .fcc-btns{display:flex;gap:8px;flex:1 1 100%}' +
+        c + ' button{flex:1 1 0;padding:8px 12px;border-radius:9px;font-family:inherit;font-size:13px;font-weight:600;line-height:1.2;cursor:pointer;margin:0}' +
+        c + ' [data-consent="yes"]{border:0;background:#2bb3c9;color:#04222b;font-weight:700}' +
+        c + ' [data-consent="no"]{border:1px solid rgba(255,255,255,.35);background:transparent;color:#eafbff}' +
+        '@media(min-width:761px){' + c + '{left:20px;right:20px;bottom:16px;padding:12px 14px;flex-wrap:nowrap}' +
+        c + ' p{flex:1 1 auto}' + c + ' .fcc-btns{flex:0 0 auto}' + c + ' button{flex:0 0 auto;padding:8px 16px}}' +
+        '@media print{' + c + '{display:none}}';
+      document.head.appendChild(css);
+    }
+    box.innerHTML = '<p>Optional cookies for analytics and personalised ads. '
+      + 'Decline keeps analytics off and ads non-personalised. <a href="/privacy/">Privacy</a></p>'
+      + '<div class="fcc-btns">'
+      + '<button type="button" data-consent="no">Decline</button>'
+      + '<button type="button" data-consent="yes">Accept all</button>'
       + '</div>';
+    document.documentElement.classList.add('fc-consent-open');
     box.addEventListener('click', function (e) {
       var btn = e.target && e.target.getAttribute && e.target.getAttribute('data-consent');
       if (btn === 'yes') recordConsent(true);
@@ -726,6 +755,10 @@
       'color:#fff;font:14px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;text-align:left;' +
       'transform:translateY(140%);transition:transform .35s ease}' +
       b + '.fcab-show{transform:translateY(0)}' +
+      b + '.fcab-show.fcab-tucked,html.fc-consent-open ' + b + '{transform:translateY(160%)}' +
+      'html.fcab-compact ' + b + ':not(.fcab-desktop) .fcab-sub{display:none}' +
+      'html.fcab-compact ' + b + ':not(.fcab-desktop){padding:7px 8px 7px 10px}' +
+      'html.fcab-compact ' + b + ':not(.fcab-desktop) .fcab-icon{width:32px;height:32px}' +
       b + ' *{box-sizing:border-box}' +
       b + ' .fcab-icon{width:38px;height:38px;border-radius:10px;flex:0 0 auto;display:block;background:#fff}' +
       b + ' .fcab-text{flex:1;min-width:0}' +
@@ -835,16 +868,43 @@
     // The card used to appear over the hero three seconds in, covering the
     // homepage search field. Show it only once the visitor has scrolled past
     // the hero, or immediately on pages too short to have a hero.
+    // Only one bottom prompt at a time: the bar waits until the consent box
+    // is answered (and hides if the consent box opens later). On pages with
+    // ads it appears later (a third of the way down, at most ~3 screens), and on phones it tucks
+    // away while the visitor scrolls down to read, coming back on scroll-up
+    // and near the end of the page, so bar + anchor ad don't cover the text.
+    var root = document.documentElement;
+    var adsPage = root.dataset.adsenseContent === 'true';
+    var mobile = platform !== 'desktop';
+    if (adsPage && mobile) root.classList.add('fcab-compact');
+    function threshold() {
+      if (!adsPage) return 400;
+      // A third of the way down, but never later than about three screens.
+      var depth = (root.scrollHeight - window.innerHeight) * 0.33;
+      return Math.max(400, Math.min(depth, window.innerHeight * 3));
+    }
     var shown = false;
     function maybeShow() {
       if (shown) return;
+      if (root.classList.contains('fc-consent-open')) {
+        setTimeout(maybeShow, 1000);
+        return;
+      }
       shown = true;
       show();
     }
+    var lastY = window.scrollY;
     window.addEventListener('scroll', function () {
-      if (window.scrollY > 400) maybeShow();
+      var y = window.scrollY;
+      if (y > threshold()) maybeShow();
+      var bar = shown && mobile && document.getElementById('fishcare-app-bar');
+      if (bar && Math.abs(y - lastY) > 12) {
+        var nearEnd = y + window.innerHeight > root.scrollHeight - 700;
+        bar.classList.toggle('fcab-tucked', y > lastY && !nearEnd);
+        lastY = y;
+      }
     }, { passive: true });
-    if (document.documentElement.scrollHeight <= window.innerHeight + 300) {
+    if (root.scrollHeight <= window.innerHeight + 300) {
       setTimeout(maybeShow, 4000);
     }
   }
