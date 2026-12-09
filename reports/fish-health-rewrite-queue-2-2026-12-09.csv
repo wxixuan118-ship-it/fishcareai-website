@@ -383,30 +383,30 @@ rank,tier,slug,species,symptom,impressions_28d,clicks_28d,ctr_pct,avg_position,p
 382,2,pacific-blue-tang-rubbing,pacific-blue-tang,rubbing,65,1,1.54,8.6,0,batch 38 (d4bce72)
 383,2,julii-cory-darting,julii-cory,darting,64,1,1.56,7.7,0,batch 38 (d4bce72)
 384,2,weather-loach-white-spots,weather-loach,white-spots,64,1,1.56,7.8,0,batch 38 (d4bce72)
-385,2,green-terror-cichlid-black-spots,green-terror-cichlid,black-spots,63,1,1.59,4.8,0,todo
-386,2,pearl-gourami-not-eating,pearl-gourami,not-eating,63,1,1.59,5.0,0,todo
-387,2,glass-catfish-white-spots,glass-catfish,white-spots,63,1,1.59,5.7,0,todo
-388,2,pygmy-cory-lethargic,pygmy-cory,lethargic,63,1,1.59,7.0,0,todo
-389,2,serpae-tetra-losing-color,serpae-tetra,losing-color,63,1,1.59,7.7,0,todo
-390,2,keyhole-cichlid-not-eating,keyhole-cichlid,not-eating,63,1,1.59,8.3,0,todo
-391,2,white-cloud-mountain-minnow-fuzzy-growth,white-cloud-mountain-minnow,fuzzy-growth,63,1,1.59,10.9,0,todo
-392,2,siamese-algae-eater-gasping,siamese-algae-eater,gasping,62,1,1.61,5.6,0,todo
-393,2,swordtail-gasping,swordtail,gasping,61,1,1.64,4.4,0,todo
-394,2,three-spot-gourami-torn-fins,three-spot-gourami,torn-fins,61,1,1.64,5.5,0,todo
-395,2,phoenix-rasbora-losing-color,phoenix-rasbora,losing-color,61,1,1.64,5.9,0,todo
-396,2,sterbas-cory-bloated,sterbas-cory,bloated,61,1,1.64,6.9,0,todo
-397,2,head-and-tail-light-tetra-swimming-sideways,head-and-tail-light-tetra,swimming-sideways,61,1,1.64,7.4,0,todo
-398,2,rainbow-shark-cloudy-eyes,rainbow-shark,cloudy-eyes,61,1,1.64,11.7,0,todo
-399,2,pygmy-cory-fuzzy-growth,pygmy-cory,fuzzy-growth,61,1,1.64,12.2,0,todo
-400,2,endlers-livebearer-black-spots,endlers-livebearer,black-spots,60,1,1.67,4.5,0,todo
-401,2,black-phantom-tetra-white-spots,black-phantom-tetra,white-spots,60,1,1.67,4.8,0,todo
-402,2,clown-loach-rubbing,clown-loach,rubbing,60,1,1.67,5.6,0,todo
-403,2,rummy-nose-tetra-black-spots,rummy-nose-tetra,black-spots,60,1,1.67,6.9,0,todo
-404,2,peacock-cichlid-black-spots,peacock-cichlid,black-spots,60,1,1.67,7.7,0,todo
-405,2,porcupine-puffer-aggressive,porcupine-puffer,aggressive,60,1,1.67,9.1,0,todo
-406,2,rainbow-fish-coughing,rainbow-fish,coughing,60,1,1.67,11.0,0,todo
-407,2,foxface-rabbitfish-bulging-eyes,foxface-rabbitfish,bulging-eyes,60,1,1.67,37.0,0,todo
-408,2,blue-dolphin-cichlid-black-spots,blue-dolphin-cichlid,black-spots,59,1,1.69,4.4,0,todo
+385,2,green-terror-cichlid-black-spots,green-terror-cichlid,black-spots,63,1,1.59,4.8,0,batch 39 (b6dc465)
+386,2,pearl-gourami-not-eating,pearl-gourami,not-eating,63,1,1.59,5.0,0,batch 39 (b6dc465)
+387,2,glass-catfish-white-spots,glass-catfish,white-spots,63,1,1.59,5.7,0,batch 39 (b6dc465)
+388,2,pygmy-cory-lethargic,pygmy-cory,lethargic,63,1,1.59,7.0,0,batch 39 (b6dc465)
+389,2,serpae-tetra-losing-color,serpae-tetra,losing-color,63,1,1.59,7.7,0,batch 39 (b6dc465)
+390,2,keyhole-cichlid-not-eating,keyhole-cichlid,not-eating,63,1,1.59,8.3,0,batch 39 (b6dc465)
+391,2,white-cloud-mountain-minnow-fuzzy-growth,white-cloud-mountain-minnow,fuzzy-growth,63,1,1.59,10.9,0,batch 39 (b6dc465)
+392,2,siamese-algae-eater-gasping,siamese-algae-eater,gasping,62,1,1.61,5.6,0,batch 39 (b6dc465)
+393,2,swordtail-gasping,swordtail,gasping,61,1,1.64,4.4,0,batch 39 (b6dc465)
+394,2,three-spot-gourami-torn-fins,three-spot-gourami,torn-fins,61,1,1.64,5.5,0,batch 39 (b6dc465)
+395,2,phoenix-rasbora-losing-color,phoenix-rasbora,losing-color,61,1,1.64,5.9,0,batch 39 (b6dc465)
+396,2,sterbas-cory-bloated,sterbas-cory,bloated,61,1,1.64,6.9,0,batch 39 (b6dc465)
+397,2,head-and-tail-light-tetra-swimming-sideways,head-and-tail-light-tetra,swimming-sideways,61,1,1.64,7.4,0,batch 39 (b6dc465)
+398,2,rainbow-shark-cloudy-eyes,rainbow-shark,cloudy-eyes,61,1,1.64,11.7,0,batch 39 (b6dc465)
+399,2,pygmy-cory-fuzzy-growth,pygmy-cory,fuzzy-growth,61,1,1.64,12.2,0,batch 39 (b6dc465)
+400,2,endlers-livebearer-black-spots,endlers-livebearer,black-spots,60,1,1.67,4.5,0,batch 39 (b6dc465)
+401,2,black-phantom-tetra-white-spots,black-phantom-tetra,white-spots,60,1,1.67,4.8,0,batch 39 (b6dc465)
+402,2,clown-loach-rubbing,clown-loach,rubbing,60,1,1.67,5.6,0,batch 39 (b6dc465)
+403,2,rummy-nose-tetra-black-spots,rummy-nose-tetra,black-spots,60,1,1.67,6.9,0,batch 39 (b6dc465)
+404,2,peacock-cichlid-black-spots,peacock-cichlid,black-spots,60,1,1.67,7.7,0,batch 39 (b6dc465)
+405,2,porcupine-puffer-aggressive,porcupine-puffer,aggressive,60,1,1.67,9.1,0,batch 39 (b6dc465)
+406,2,rainbow-fish-coughing,rainbow-fish,coughing,60,1,1.67,11.0,0,batch 39 (b6dc465)
+407,2,foxface-rabbitfish-bulging-eyes,foxface-rabbitfish,bulging-eyes,60,1,1.67,37.0,0,batch 39 (b6dc465)
+408,2,blue-dolphin-cichlid-black-spots,blue-dolphin-cichlid,black-spots,59,1,1.69,4.4,0,batch 39 (b6dc465)
 409,2,checkered-barb-aggressive,checkered-barb,aggressive,59,1,1.69,4.6,0,todo
 410,2,silver-dollar-jumping,silver-dollar,jumping,59,1,1.69,4.9,0,todo
 411,2,endlers-livebearer-lethargic,endlers-livebearer,lethargic,59,1,1.69,5.0,0,todo
