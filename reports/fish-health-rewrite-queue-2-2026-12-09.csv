@@ -143,30 +143,30 @@ rank,tier,slug,species,symptom,impressions_28d,clicks_28d,ctr_pct,avg_position,p
 142,1,endlers-livebearer-sinking,endlers-livebearer,sinking,125,3,2.4,6.6,0,batch 28 (ef29f52)
 143,1,glowlight-tetra-bloated,glowlight-tetra,bloated,84,2,2.38,5.8,0,batch 28 (ef29f52)
 144,1,ember-tetra-gasping,ember-tetra,gasping,84,2,2.38,6.3,0,batch 28 (ef29f52)
-145,1,royal-gramma-swimming-sideways,royal-gramma,swimming-sideways,85,2,2.35,5.3,0,todo
-146,1,congo-tetra-losing-color,congo-tetra,losing-color,85,2,2.35,6.4,0,todo
-147,1,tiger-barb-red-streaks,tiger-barb,red-streaks,128,3,2.34,5.2,0,todo
-148,1,foxface-rabbitfish-black-spots,foxface-rabbitfish,black-spots,129,3,2.33,6.2,0,todo
-149,1,bolivian-ram-swimming-sideways,bolivian-ram,swimming-sideways,86,2,2.33,4.9,0,todo
-150,1,peacock-cichlid-cloudy-eyes,peacock-cichlid,cloudy-eyes,86,2,2.33,5.8,0,todo
-151,1,tropheus-cichlid-bloated,tropheus-cichlid,bloated,87,2,2.3,5.7,0,todo
-152,1,mandarin-dragonet-aggressive,mandarin-dragonet,aggressive,87,2,2.3,6.0,0,todo
-153,1,dwarf-gourami-hiding,dwarf-gourami,hiding,87,2,2.3,7.3,0,todo
-154,1,rainbow-shark-floating,rainbow-shark,floating,88,2,2.27,5.4,0,todo
-155,1,black-ghost-knifefish-hiding,black-ghost-knifefish,hiding,88,2,2.27,5.5,0,todo
-156,1,silver-arowana-bloated,silver-arowana,bloated,135,3,2.22,5.0,0,todo
-157,1,silver-arowana-coughing,silver-arowana,coughing,91,2,2.2,5.1,0,todo
-158,1,celestial-pearl-danio-aggressive,celestial-pearl-danio,aggressive,137,3,2.19,5.5,0,todo
-159,1,fire-eel-white-spots,fire-eel,white-spots,92,2,2.17,4.6,0,todo
-160,1,rainbow-shark-sinking,rainbow-shark,sinking,92,2,2.17,5.5,0,todo
-161,1,senegal-bichir-bloated,senegal-bichir,bloated,92,2,2.17,6.0,0,todo
-162,1,pygmy-cory-bloated,pygmy-cory,bloated,92,2,2.17,6.0,0,todo
-163,1,black-skirt-tetra-hiding,black-skirt-tetra,hiding,92,2,2.17,6.2,0,todo
-164,1,rosy-barb-bloated,rosy-barb,bloated,96,2,2.08,3.2,0,todo
-165,1,sparkling-gourami-curled-body,sparkling-gourami,curled-body,97,2,2.06,6.2,0,todo
-166,1,peppered-cory-aggressive,peppered-cory,aggressive,97,2,2.06,6.4,0,todo
-167,1,rosy-barb-black-spots,rosy-barb,black-spots,98,2,2.04,5.6,0,todo
-168,1,blue-tang-black-spots,blue-tang,black-spots,99,2,2.02,4.7,0,todo
+145,1,royal-gramma-swimming-sideways,royal-gramma,swimming-sideways,85,2,2.35,5.3,0,batch 29 (bbb0f1e)
+146,1,congo-tetra-losing-color,congo-tetra,losing-color,85,2,2.35,6.4,0,batch 29 (bbb0f1e)
+147,1,tiger-barb-red-streaks,tiger-barb,red-streaks,128,3,2.34,5.2,0,batch 29 (bbb0f1e)
+148,1,foxface-rabbitfish-black-spots,foxface-rabbitfish,black-spots,129,3,2.33,6.2,0,batch 29 (bbb0f1e)
+149,1,bolivian-ram-swimming-sideways,bolivian-ram,swimming-sideways,86,2,2.33,4.9,0,batch 29 (bbb0f1e)
+150,1,peacock-cichlid-cloudy-eyes,peacock-cichlid,cloudy-eyes,86,2,2.33,5.8,0,batch 29 (bbb0f1e)
+151,1,tropheus-cichlid-bloated,tropheus-cichlid,bloated,87,2,2.3,5.7,0,batch 29 (bbb0f1e)
+152,1,mandarin-dragonet-aggressive,mandarin-dragonet,aggressive,87,2,2.3,6.0,0,batch 29 (bbb0f1e)
+153,1,dwarf-gourami-hiding,dwarf-gourami,hiding,87,2,2.3,7.3,0,batch 29 (bbb0f1e)
+154,1,rainbow-shark-floating,rainbow-shark,floating,88,2,2.27,5.4,0,batch 29 (bbb0f1e)
+155,1,black-ghost-knifefish-hiding,black-ghost-knifefish,hiding,88,2,2.27,5.5,0,batch 29 (bbb0f1e)
+156,1,silver-arowana-bloated,silver-arowana,bloated,135,3,2.22,5.0,0,batch 29 (bbb0f1e)
+157,1,silver-arowana-coughing,silver-arowana,coughing,91,2,2.2,5.1,0,batch 29 (bbb0f1e)
+158,1,celestial-pearl-danio-aggressive,celestial-pearl-danio,aggressive,137,3,2.19,5.5,0,batch 29 (bbb0f1e)
+159,1,fire-eel-white-spots,fire-eel,white-spots,92,2,2.17,4.6,0,batch 29 (bbb0f1e)
+160,1,rainbow-shark-sinking,rainbow-shark,sinking,92,2,2.17,5.5,0,batch 29 (bbb0f1e)
+161,1,senegal-bichir-bloated,senegal-bichir,bloated,92,2,2.17,6.0,0,batch 29 (bbb0f1e)
+162,1,pygmy-cory-bloated,pygmy-cory,bloated,92,2,2.17,6.0,0,batch 29 (bbb0f1e)
+163,1,black-skirt-tetra-hiding,black-skirt-tetra,hiding,92,2,2.17,6.2,0,batch 29 (bbb0f1e)
+164,1,rosy-barb-bloated,rosy-barb,bloated,96,2,2.08,3.2,0,batch 29 (bbb0f1e)
+165,1,sparkling-gourami-curled-body,sparkling-gourami,curled-body,97,2,2.06,6.2,0,batch 29 (bbb0f1e)
+166,1,peppered-cory-aggressive,peppered-cory,aggressive,97,2,2.06,6.4,0,batch 29 (bbb0f1e)
+167,1,rosy-barb-black-spots,rosy-barb,black-spots,98,2,2.04,5.6,0,batch 29 (bbb0f1e)
+168,1,blue-tang-black-spots,blue-tang,black-spots,99,2,2.02,4.7,0,batch 29 (bbb0f1e)
 169,1,denison-barb-aggressive,denison-barb,aggressive,99,2,2.02,5.4,0,todo
 170,1,lawnmower-blenny-aggressive,lawnmower-blenny,aggressive,99,2,2.02,6.7,0,todo
 171,1,clown-pleco-floating,clown-pleco,floating,99,2,2.02,7.0,0,todo
