@@ -335,30 +335,30 @@ rank,tier,slug,species,symptom,impressions_28d,clicks_28d,ctr_pct,avg_position,p
 334,2,white-cloud-mountain-minnow-spots-on-fins,white-cloud-mountain-minnow,spots-on-fins,79,1,1.27,8.4,0,batch 36 (1c9e6c1)
 335,2,six-line-wrasse-aggressive,six-line-wrasse,aggressive,79,1,1.27,9.8,0,batch 36 (1c9e6c1)
 336,2,thick-lipped-gourami-aggressive,thick-lipped-gourami,aggressive,78,1,1.28,5.7,0,batch 36 (1c9e6c1)
-337,2,black-neon-tetra-jumping,black-neon-tetra,jumping,78,1,1.28,9.4,0,todo
-338,2,swordtail-bloated,swordtail,bloated,77,1,1.3,4.0,0,todo
-339,2,otocinclus-sunken-belly,otocinclus,sunken-belly,77,1,1.3,4.9,0,todo
-340,2,zebra-danio-swimming-sideways,zebra-danio,swimming-sideways,77,1,1.3,5.0,0,todo
-341,2,giant-danio-hiding,giant-danio,hiding,77,1,1.3,5.6,0,todo
-342,2,bolivian-ram-lethargic,bolivian-ram,lethargic,77,1,1.3,7.6,0,todo
-343,2,foxface-rabbitfish-not-eating,foxface-rabbitfish,not-eating,76,1,1.32,4.0,0,todo
-344,2,silver-dollar-red-streaks,silver-dollar,red-streaks,76,1,1.32,5.0,0,todo
-345,2,jack-dempsey-losing-color,jack-dempsey,losing-color,76,1,1.32,5.4,0,todo
-346,2,cherry-barb-floating,cherry-barb,floating,76,1,1.32,6.2,0,todo
-347,2,bronze-cory-white-spots,bronze-cory,white-spots,75,1,1.33,5.1,0,todo
-348,2,ember-tetra-bloated,ember-tetra,bloated,75,1,1.33,5.3,0,todo
-349,2,naso-tang-swimming-sideways,naso-tang,swimming-sideways,75,1,1.33,6.6,0,todo
-350,2,severum-cichlid-fin-rot,severum-cichlid,fin-rot,75,1,1.33,7.1,0,todo
-351,2,foxface-rabbitfish-cloudy-eyes,foxface-rabbitfish,cloudy-eyes,75,1,1.33,9.6,0,todo
-352,2,glowlight-tetra-jumping,glowlight-tetra,jumping,74,1,1.35,5.6,0,todo
-353,2,siamese-algae-eater-bloated,siamese-algae-eater,bloated,74,1,1.35,6.3,0,todo
-354,2,black-neon-tetra-rapid-breathing,black-neon-tetra,rapid-breathing,74,1,1.35,10.1,0,todo
-355,2,upside-down-catfish-bulging-eyes,upside-down-catfish,bulging-eyes,74,1,1.35,22.0,0,todo
-356,2,jewel-cichlid-pale-color,jewel-cichlid,pale-color,73,1,1.37,4.8,0,todo
-357,2,powder-blue-tang-pale-color,powder-blue-tang,pale-color,73,1,1.37,5.5,0,todo
-358,2,sparkling-gourami-jumping,sparkling-gourami,jumping,73,1,1.37,6.4,0,todo
-359,2,swordtail-jumping,swordtail,jumping,73,1,1.37,7.3,0,todo
-360,2,peacock-cichlid-white-spots,peacock-cichlid,white-spots,72,1,1.39,6.8,0,todo
+337,2,black-neon-tetra-jumping,black-neon-tetra,jumping,78,1,1.28,9.4,0,batch 37 (6d75189)
+338,2,swordtail-bloated,swordtail,bloated,77,1,1.3,4.0,0,batch 37 (6d75189)
+339,2,otocinclus-sunken-belly,otocinclus,sunken-belly,77,1,1.3,4.9,0,batch 37 (6d75189)
+340,2,zebra-danio-swimming-sideways,zebra-danio,swimming-sideways,77,1,1.3,5.0,0,batch 37 (6d75189)
+341,2,giant-danio-hiding,giant-danio,hiding,77,1,1.3,5.6,0,batch 37 (6d75189)
+342,2,bolivian-ram-lethargic,bolivian-ram,lethargic,77,1,1.3,7.6,0,batch 37 (6d75189)
+343,2,foxface-rabbitfish-not-eating,foxface-rabbitfish,not-eating,76,1,1.32,4.0,0,batch 37 (6d75189)
+344,2,silver-dollar-red-streaks,silver-dollar,red-streaks,76,1,1.32,5.0,0,batch 37 (6d75189)
+345,2,jack-dempsey-losing-color,jack-dempsey,losing-color,76,1,1.32,5.4,0,batch 37 (6d75189)
+346,2,cherry-barb-floating,cherry-barb,floating,76,1,1.32,6.2,0,batch 37 (6d75189)
+347,2,bronze-cory-white-spots,bronze-cory,white-spots,75,1,1.33,5.1,0,batch 37 (6d75189)
+348,2,ember-tetra-bloated,ember-tetra,bloated,75,1,1.33,5.3,0,batch 37 (6d75189)
+349,2,naso-tang-swimming-sideways,naso-tang,swimming-sideways,75,1,1.33,6.6,0,batch 37 (6d75189)
+350,2,severum-cichlid-fin-rot,severum-cichlid,fin-rot,75,1,1.33,7.1,0,batch 37 (6d75189)
+351,2,foxface-rabbitfish-cloudy-eyes,foxface-rabbitfish,cloudy-eyes,75,1,1.33,9.6,0,batch 37 (6d75189)
+352,2,glowlight-tetra-jumping,glowlight-tetra,jumping,74,1,1.35,5.6,0,batch 37 (6d75189)
+353,2,siamese-algae-eater-bloated,siamese-algae-eater,bloated,74,1,1.35,6.3,0,batch 37 (6d75189)
+354,2,black-neon-tetra-rapid-breathing,black-neon-tetra,rapid-breathing,74,1,1.35,10.1,0,batch 37 (6d75189)
+355,2,upside-down-catfish-bulging-eyes,upside-down-catfish,bulging-eyes,74,1,1.35,22.0,0,batch 37 (6d75189)
+356,2,jewel-cichlid-pale-color,jewel-cichlid,pale-color,73,1,1.37,4.8,0,batch 37 (6d75189)
+357,2,powder-blue-tang-pale-color,powder-blue-tang,pale-color,73,1,1.37,5.5,0,batch 37 (6d75189)
+358,2,sparkling-gourami-jumping,sparkling-gourami,jumping,73,1,1.37,6.4,0,batch 37 (6d75189)
+359,2,swordtail-jumping,swordtail,jumping,73,1,1.37,7.3,0,batch 37 (6d75189)
+360,2,peacock-cichlid-white-spots,peacock-cichlid,white-spots,72,1,1.39,6.8,0,batch 37 (6d75189)
 361,2,pearl-danio-curled-body,pearl-danio,curled-body,72,1,1.39,7.1,0,todo
 362,2,denison-barb-pale-color,denison-barb,pale-color,70,1,1.43,3.7,0,todo
 363,2,glowlight-tetra-hiding,glowlight-tetra,hiding,70,1,1.43,6.2,0,todo
