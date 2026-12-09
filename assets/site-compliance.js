@@ -170,6 +170,7 @@
     setupAdLayout();
     insertHeaderAd();
     insertTopAd();
+    insertEndAd();
     // Some pages (the homepage) already include adsbygoogle.js in their HTML.
     if (document.querySelector('script[src*="pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"]')) return;
     loadScript(
@@ -179,8 +180,8 @@
   }
 
   // Ad layout. AdSense (Auto ads) is set to: bottom anchor, side rails, and a
-  // few in-page banners (max 6, 730px apart; no vignettes, multiplex or
-  // intent-driven links). In-page ads get a labelled, spaced-out slot so they
+  // few in-page banners (max 6, 730px apart; no vignettes, auto multiplex or
+  // intent-driven links; one manual multiplex closes long articles). In-page ads get a labelled, spaced-out slot so they
   // read as a break between sections, not part of the text; unfilled slots
   // collapse. The bottom anchor pushes the app bar and floating buttons up.
   function setupAdLayout() {
@@ -207,6 +208,13 @@
       '.fc-top-ad ins.adsbygoogle{display:inline-block;margin:0 auto;vertical-align:top}' +
       '.fc-top-ad:has(ins.adsbygoogle[data-ad-status="unfilled"]){display:none!important}' +
       '@media print{.fc-top-ad{display:none!important}}' +
+      '.fc-end-ad{clear:both;display:block;box-sizing:border-box;position:relative;width:100%;margin:3rem auto 1.5rem;' +
+      'padding:1.9rem 0 1rem;border-top:1px solid rgba(128,140,160,.22)}' +
+      '.fc-end-ad::before{content:"Sponsored";position:absolute;top:.65rem;left:0;right:0;text-align:center;' +
+      'font:600 10.5px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;' +
+      'letter-spacing:.12em;text-transform:uppercase;color:rgba(128,140,160,.9)}' +
+      '.fc-end-ad:has(ins.adsbygoogle[data-ad-status="unfilled"]){display:none!important}' +
+      '@media print{.fc-end-ad{display:none!important}}' +
       '.fc-header-ad{display:block;box-sizing:border-box;position:relative;width:100%;text-align:center;' +
       'padding:1.35rem 0 .75rem;margin:0;clear:both;border-bottom:1px solid rgba(128,140,160,.18)}' +
       '.fc-header-ad::before{content:"Advertisement";position:absolute;top:.4rem;left:0;right:0;' +
@@ -307,6 +315,24 @@
     box.innerHTML = '<ins class="adsbygoogle" style="display:inline-block;width:' + size[0] + 'px;height:' + size[1] + 'px"' +
       ' data-ad-client="' + ADSENSE_CLIENT + '" data-ad-slot="' + TOP_AD_SLOT + '" data-full-width-responsive="false"></ins>';
     target.parentNode.insertBefore(box, target.nextSibling);
+    (window.adsbygoogle = window.adsbygoogle || []).push({});
+  }
+
+  // End-of-article multiplex (ad unit "fishcareai-end-multiplex"): one grid
+  // of sponsored links as the last block of <main>, after the article, its
+  // FAQ and the site's own "Keep reading" links, so it only shows to readers
+  // who have finished. Long pages only, so it never sits near the top ad.
+  var END_AD_SLOT = '9006363997';
+  function insertEndAd() {
+    if (document.querySelector('.fc-end-ad')) return;
+    var main = document.querySelector('main');
+    if (!main) return;
+    if (main.getBoundingClientRect().height < window.innerHeight * 2.5) return;
+    var box = document.createElement('div');
+    box.className = 'fc-end-ad';
+    box.innerHTML = '<ins class="adsbygoogle" style="display:block" data-ad-format="autorelaxed"' +
+      ' data-ad-client="' + ADSENSE_CLIENT + '" data-ad-slot="' + END_AD_SLOT + '"></ins>';
+    main.appendChild(box);
     (window.adsbygoogle = window.adsbygoogle || []).push({});
   }
 
