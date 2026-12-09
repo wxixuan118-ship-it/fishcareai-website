@@ -359,30 +359,30 @@ rank,tier,slug,species,symptom,impressions_28d,clicks_28d,ctr_pct,avg_position,p
 358,2,sparkling-gourami-jumping,sparkling-gourami,jumping,73,1,1.37,6.4,0,batch 37 (6d75189)
 359,2,swordtail-jumping,swordtail,jumping,73,1,1.37,7.3,0,batch 37 (6d75189)
 360,2,peacock-cichlid-white-spots,peacock-cichlid,white-spots,72,1,1.39,6.8,0,batch 37 (6d75189)
-361,2,pearl-danio-curled-body,pearl-danio,curled-body,72,1,1.39,7.1,0,todo
-362,2,denison-barb-pale-color,denison-barb,pale-color,70,1,1.43,3.7,0,todo
-363,2,glowlight-tetra-hiding,glowlight-tetra,hiding,70,1,1.43,6.2,0,todo
-364,2,filament-barb-aggressive,filament-barb,aggressive,69,1,1.45,4.0,0,todo
-365,2,giant-gourami-lethargic,giant-gourami,lethargic,69,1,1.45,5.0,0,todo
-366,2,porcupine-puffer-not-eating,porcupine-puffer,not-eating,69,1,1.45,6.3,0,todo
-367,2,reticulated-hillstream-loach-jumping,reticulated-hillstream-loach,jumping,69,1,1.45,9.2,0,todo
-368,2,pygmy-cory-rubbing,pygmy-cory,rubbing,68,1,1.47,6.4,0,todo
-369,2,flame-angelfish-hiding,flame-angelfish,hiding,68,1,1.47,7.4,0,todo
-370,2,fairy-wrasse-hiding,fairy-wrasse,hiding,68,1,1.47,7.8,0,todo
-371,2,frontosa-cichlid-losing-color,frontosa-cichlid,losing-color,67,1,1.49,5.3,0,todo
-372,2,pearl-gourami-white-spots,pearl-gourami,white-spots,67,1,1.49,5.4,0,todo
-373,2,sterbai-cory-aggressive,sterbai-cory,aggressive,67,1,1.49,5.6,0,todo
-374,2,peacock-cichlid-not-eating,peacock-cichlid,not-eating,67,1,1.49,9.0,1,todo
-375,2,silver-dollar-not-eating,silver-dollar,not-eating,66,1,1.52,5.4,0,todo
-376,2,silver-arowana-lethargic,silver-arowana,lethargic,66,1,1.52,6.3,0,todo
-377,2,glowlight-tetra-spots-on-fins,glowlight-tetra,spots-on-fins,66,1,1.52,7.4,0,todo
-378,2,chili-rasbora-black-spots,chili-rasbora,black-spots,65,1,1.54,5.3,0,todo
-379,2,peppered-cory-cloudy-eyes,peppered-cory,cloudy-eyes,65,1,1.54,5.4,0,todo
-380,2,bolivian-ram-cloudy-eyes,bolivian-ram,cloudy-eyes,65,1,1.54,5.9,0,todo
-381,2,badis-jumping,badis,jumping,65,1,1.54,7.8,0,todo
-382,2,pacific-blue-tang-rubbing,pacific-blue-tang,rubbing,65,1,1.54,8.6,0,todo
-383,2,julii-cory-darting,julii-cory,darting,64,1,1.56,7.7,0,todo
-384,2,weather-loach-white-spots,weather-loach,white-spots,64,1,1.56,7.8,0,todo
+361,2,pearl-danio-curled-body,pearl-danio,curled-body,72,1,1.39,7.1,0,batch 38 (d4bce72)
+362,2,denison-barb-pale-color,denison-barb,pale-color,70,1,1.43,3.7,0,batch 38 (d4bce72)
+363,2,glowlight-tetra-hiding,glowlight-tetra,hiding,70,1,1.43,6.2,0,batch 38 (d4bce72)
+364,2,filament-barb-aggressive,filament-barb,aggressive,69,1,1.45,4.0,0,batch 38 (d4bce72)
+365,2,giant-gourami-lethargic,giant-gourami,lethargic,69,1,1.45,5.0,0,batch 38 (d4bce72)
+366,2,porcupine-puffer-not-eating,porcupine-puffer,not-eating,69,1,1.45,6.3,0,batch 38 (d4bce72)
+367,2,reticulated-hillstream-loach-jumping,reticulated-hillstream-loach,jumping,69,1,1.45,9.2,0,batch 38 (d4bce72)
+368,2,pygmy-cory-rubbing,pygmy-cory,rubbing,68,1,1.47,6.4,0,batch 38 (d4bce72)
+369,2,flame-angelfish-hiding,flame-angelfish,hiding,68,1,1.47,7.4,0,batch 38 (d4bce72)
+370,2,fairy-wrasse-hiding,fairy-wrasse,hiding,68,1,1.47,7.8,0,batch 38 (d4bce72)
+371,2,frontosa-cichlid-losing-color,frontosa-cichlid,losing-color,67,1,1.49,5.3,0,batch 38 (d4bce72)
+372,2,pearl-gourami-white-spots,pearl-gourami,white-spots,67,1,1.49,5.4,0,batch 38 (d4bce72)
+373,2,sterbai-cory-aggressive,sterbai-cory,aggressive,67,1,1.49,5.6,0,batch 38 (d4bce72)
+374,2,peacock-cichlid-not-eating,peacock-cichlid,not-eating,67,1,1.49,9.0,1,batch 38 (d4bce72)
+375,2,silver-dollar-not-eating,silver-dollar,not-eating,66,1,1.52,5.4,0,batch 38 (d4bce72)
+376,2,silver-arowana-lethargic,silver-arowana,lethargic,66,1,1.52,6.3,0,batch 38 (d4bce72)
+377,2,glowlight-tetra-spots-on-fins,glowlight-tetra,spots-on-fins,66,1,1.52,7.4,0,batch 38 (d4bce72)
+378,2,chili-rasbora-black-spots,chili-rasbora,black-spots,65,1,1.54,5.3,0,batch 38 (d4bce72)
+379,2,peppered-cory-cloudy-eyes,peppered-cory,cloudy-eyes,65,1,1.54,5.4,0,batch 38 (d4bce72)
+380,2,bolivian-ram-cloudy-eyes,bolivian-ram,cloudy-eyes,65,1,1.54,5.9,0,batch 38 (d4bce72)
+381,2,badis-jumping,badis,jumping,65,1,1.54,7.8,0,batch 38 (d4bce72)
+382,2,pacific-blue-tang-rubbing,pacific-blue-tang,rubbing,65,1,1.54,8.6,0,batch 38 (d4bce72)
+383,2,julii-cory-darting,julii-cory,darting,64,1,1.56,7.7,0,batch 38 (d4bce72)
+384,2,weather-loach-white-spots,weather-loach,white-spots,64,1,1.56,7.8,0,batch 38 (d4bce72)
 385,2,green-terror-cichlid-black-spots,green-terror-cichlid,black-spots,63,1,1.59,4.8,0,todo
 386,2,pearl-gourami-not-eating,pearl-gourami,not-eating,63,1,1.59,5.0,0,todo
 387,2,glass-catfish-white-spots,glass-catfish,white-spots,63,1,1.59,5.7,0,todo
