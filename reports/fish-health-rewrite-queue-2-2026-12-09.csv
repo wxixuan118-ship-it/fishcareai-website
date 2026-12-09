@@ -263,30 +263,30 @@ rank,tier,slug,species,symptom,impressions_28d,clicks_28d,ctr_pct,avg_position,p
 262,2,ember-tetra-rapid-breathing,ember-tetra,rapid-breathing,121,1,0.83,5.8,0,batch 33 (3157598)
 263,2,sparkling-gourami-losing-color,sparkling-gourami,losing-color,121,1,0.83,7.1,0,batch 33 (3157598)
 264,2,badis-bulging-eyes,badis,bulging-eyes,120,1,0.83,26.0,0,batch 33 (3157598)
-265,2,blood-parrot-cichlid-red-streaks,blood-parrot-cichlid,red-streaks,119,1,0.84,4.9,0,todo
-266,2,head-and-tail-light-tetra-black-spots,head-and-tail-light-tetra,black-spots,119,1,0.84,6.4,0,todo
-267,2,pristella-tetra-bulging-eyes,pristella-tetra,bulging-eyes,118,1,0.85,10.4,0,todo
-268,2,red-eye-tetra-aggressive,red-eye-tetra,aggressive,117,1,0.85,4.4,0,todo
-269,2,white-cloud-mountain-minnow-black-spots,white-cloud-mountain-minnow,black-spots,115,1,0.87,5.8,0,todo
-270,2,senegal-bichir-lethargic,senegal-bichir,lethargic,114,1,0.88,5.2,0,todo
-271,2,serpae-tetra-black-spots,serpae-tetra,black-spots,113,1,0.88,6.0,0,todo
-272,2,banggai-cardinalfish-aggressive,banggai-cardinalfish,aggressive,110,1,0.91,5.4,0,todo
-273,2,lyretail-anthias-white-spots,lyretail-anthias,white-spots,110,1,0.91,9.4,0,todo
-274,2,midas-cichlid-bulging-eyes,midas-cichlid,bulging-eyes,110,1,0.91,28.2,0,todo
-275,2,severum-cichlid-hiding,severum-cichlid,hiding,107,1,0.93,4.9,0,todo
-276,2,upside-down-catfish-pale-color,upside-down-catfish,pale-color,107,1,0.93,5.2,0,todo
-277,2,german-blue-ram-not-eating,german-blue-ram,not-eating,107,1,0.93,6.8,0,todo
-278,2,julii-cory-torn-fins,julii-cory,torn-fins,107,1,0.93,7.8,0,todo
-279,2,red-bellied-piranha-cloudy-eyes,red-bellied-piranha,cloudy-eyes,106,1,0.94,6.5,0,todo
-280,2,yellow-tang-spots-on-fins,yellow-tang,spots-on-fins,106,1,0.94,8.3,0,todo
-281,2,severum-cichlid-sinking,severum-cichlid,sinking,104,1,0.96,5.9,0,todo
-282,2,chinese-algae-eater-hiding,chinese-algae-eater,hiding,104,1,0.96,6.2,0,todo
-283,2,yoyo-loach-gasping,yoyo-loach,gasping,104,1,0.96,8.1,0,todo
-284,2,tiger-barb-not-eating,tiger-barb,not-eating,101,1,0.99,4.5,0,todo
-285,2,yellow-tang-bloated,yellow-tang,bloated,101,1,0.99,4.8,1,todo
-286,2,dwarf-puffer-pale-color,dwarf-puffer,pale-color,100,1,1.0,4.3,0,todo
-287,2,head-and-tail-light-tetra-red-streaks,head-and-tail-light-tetra,red-streaks,100,1,1.0,6.6,0,todo
-288,2,rainbow-fish-cloudy-eyes,rainbow-fish,cloudy-eyes,99,1,1.01,30.7,0,todo
+265,2,blood-parrot-cichlid-red-streaks,blood-parrot-cichlid,red-streaks,119,1,0.84,4.9,0,batch 34 (1847ed1)
+266,2,head-and-tail-light-tetra-black-spots,head-and-tail-light-tetra,black-spots,119,1,0.84,6.4,0,batch 34 (1847ed1)
+267,2,pristella-tetra-bulging-eyes,pristella-tetra,bulging-eyes,118,1,0.85,10.4,0,batch 34 (1847ed1)
+268,2,red-eye-tetra-aggressive,red-eye-tetra,aggressive,117,1,0.85,4.4,0,batch 34 (1847ed1)
+269,2,white-cloud-mountain-minnow-black-spots,white-cloud-mountain-minnow,black-spots,115,1,0.87,5.8,0,batch 34 (1847ed1)
+270,2,senegal-bichir-lethargic,senegal-bichir,lethargic,114,1,0.88,5.2,0,batch 34 (1847ed1)
+271,2,serpae-tetra-black-spots,serpae-tetra,black-spots,113,1,0.88,6.0,0,batch 34 (1847ed1)
+272,2,banggai-cardinalfish-aggressive,banggai-cardinalfish,aggressive,110,1,0.91,5.4,0,batch 34 (1847ed1)
+273,2,lyretail-anthias-white-spots,lyretail-anthias,white-spots,110,1,0.91,9.4,0,batch 34 (1847ed1)
+274,2,midas-cichlid-bulging-eyes,midas-cichlid,bulging-eyes,110,1,0.91,28.2,0,batch 34 (1847ed1)
+275,2,severum-cichlid-hiding,severum-cichlid,hiding,107,1,0.93,4.9,0,batch 34 (1847ed1)
+276,2,upside-down-catfish-pale-color,upside-down-catfish,pale-color,107,1,0.93,5.2,0,batch 34 (1847ed1)
+277,2,german-blue-ram-not-eating,german-blue-ram,not-eating,107,1,0.93,6.8,0,batch 34 (1847ed1)
+278,2,julii-cory-torn-fins,julii-cory,torn-fins,107,1,0.93,7.8,0,batch 34 (1847ed1)
+279,2,red-bellied-piranha-cloudy-eyes,red-bellied-piranha,cloudy-eyes,106,1,0.94,6.5,0,batch 34 (1847ed1)
+280,2,yellow-tang-spots-on-fins,yellow-tang,spots-on-fins,106,1,0.94,8.3,0,batch 34 (1847ed1)
+281,2,severum-cichlid-sinking,severum-cichlid,sinking,104,1,0.96,5.9,0,batch 34 (1847ed1)
+282,2,chinese-algae-eater-hiding,chinese-algae-eater,hiding,104,1,0.96,6.2,0,batch 34 (1847ed1)
+283,2,yoyo-loach-gasping,yoyo-loach,gasping,104,1,0.96,8.1,0,batch 34 (1847ed1)
+284,2,tiger-barb-not-eating,tiger-barb,not-eating,101,1,0.99,4.5,0,batch 34 (1847ed1)
+285,2,yellow-tang-bloated,yellow-tang,bloated,101,1,0.99,4.8,1,batch 34 (1847ed1)
+286,2,dwarf-puffer-pale-color,dwarf-puffer,pale-color,100,1,1.0,4.3,0,batch 34 (1847ed1)
+287,2,head-and-tail-light-tetra-red-streaks,head-and-tail-light-tetra,red-streaks,100,1,1.0,6.6,0,batch 34 (1847ed1)
+288,2,rainbow-fish-cloudy-eyes,rainbow-fish,cloudy-eyes,99,1,1.01,30.7,0,batch 34 (1847ed1)
 289,2,rope-fish-bulging-eyes,rope-fish,bulging-eyes,99,1,1.01,40.3,0,todo
 290,2,sparkling-gourami-pale-color,sparkling-gourami,pale-color,98,1,1.02,5.6,0,todo
 291,2,panda-cory-hiding,panda-cory,hiding,98,1,1.02,7.6,0,todo
