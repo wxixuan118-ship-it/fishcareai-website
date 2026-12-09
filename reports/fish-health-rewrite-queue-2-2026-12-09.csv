@@ -119,30 +119,30 @@ rank,tier,slug,species,symptom,impressions_28d,clicks_28d,ctr_pct,avg_position,p
 118,1,cherry-barb-sinking,cherry-barb,sinking,72,2,2.78,6.9,0,batch 27 (30890a7)
 119,1,cardinal-tetra-curled-body,cardinal-tetra,curled-body,73,2,2.74,4.4,0,batch 27 (30890a7)
 120,1,celestial-pearl-danio-sunken-belly,celestial-pearl-danio,sunken-belly,74,2,2.7,5.3,0,batch 27 (30890a7)
-121,1,white-cloud-mountain-minnow-white-spots,white-cloud-mountain-minnow,white-spots,112,3,2.68,5.2,0,todo
-122,1,rummy-nose-tetra-red-streaks,rummy-nose-tetra,red-streaks,113,3,2.65,6.9,0,todo
-123,1,pacific-blue-tang-hiding,pacific-blue-tang,hiding,76,2,2.63,6.6,0,todo
-124,1,jewel-cichlid-losing-color,jewel-cichlid,losing-color,115,3,2.61,5.5,0,todo
-125,1,silver-dollar-fuzzy-growth,silver-dollar,fuzzy-growth,78,2,2.56,5.3,0,todo
-126,1,six-line-wrasse-white-spots,six-line-wrasse,white-spots,78,2,2.56,5.6,0,todo
-127,1,blue-tang-bulging-eyes,blue-tang,bulging-eyes,118,3,2.54,7.3,0,todo
-128,1,rosy-barb-losing-color,rosy-barb,losing-color,79,2,2.53,4.3,0,todo
-129,1,pearl-gourami-red-streaks,pearl-gourami,red-streaks,79,2,2.53,5.3,0,todo
-130,1,rummy-nose-tetra-jumping,rummy-nose-tetra,jumping,79,2,2.53,5.4,0,todo
-131,1,pacu-not-eating,pacu,not-eating,120,3,2.5,4.1,0,todo
-132,1,clown-loach-hiding,clown-loach,hiding,80,2,2.5,5.8,0,todo
-133,1,german-blue-ram-swimming-sideways,german-blue-ram,swimming-sideways,80,2,2.5,6.0,0,todo
-134,1,severum-cichlid-bulging-eyes,severum-cichlid,bulging-eyes,80,2,2.5,7.1,0,todo
-135,1,otocinclus-darting,otocinclus,darting,81,2,2.47,4.9,0,todo
-136,1,jack-dempsey-darting,jack-dempsey,darting,81,2,2.47,5.3,0,todo
-137,1,foxface-rabbitfish-pale-color,foxface-rabbitfish,pale-color,82,2,2.44,5.9,0,todo
-138,1,black-phantom-tetra-aggressive,black-phantom-tetra,aggressive,124,3,2.42,5.4,0,todo
-139,1,siamese-algae-eater-not-eating,siamese-algae-eater,not-eating,83,2,2.41,5.2,0,todo
-140,1,pearl-gourami-bloated,pearl-gourami,bloated,83,2,2.41,6.6,0,todo
-141,1,pygmy-cory-rapid-breathing,pygmy-cory,rapid-breathing,83,2,2.41,8.9,0,todo
-142,1,endlers-livebearer-sinking,endlers-livebearer,sinking,125,3,2.4,6.6,0,todo
-143,1,glowlight-tetra-bloated,glowlight-tetra,bloated,84,2,2.38,5.8,0,todo
-144,1,ember-tetra-gasping,ember-tetra,gasping,84,2,2.38,6.3,0,todo
+121,1,white-cloud-mountain-minnow-white-spots,white-cloud-mountain-minnow,white-spots,112,3,2.68,5.2,0,batch 28 (ef29f52)
+122,1,rummy-nose-tetra-red-streaks,rummy-nose-tetra,red-streaks,113,3,2.65,6.9,0,batch 28 (ef29f52)
+123,1,pacific-blue-tang-hiding,pacific-blue-tang,hiding,76,2,2.63,6.6,0,batch 28 (ef29f52)
+124,1,jewel-cichlid-losing-color,jewel-cichlid,losing-color,115,3,2.61,5.5,0,batch 28 (ef29f52)
+125,1,silver-dollar-fuzzy-growth,silver-dollar,fuzzy-growth,78,2,2.56,5.3,0,batch 28 (ef29f52)
+126,1,six-line-wrasse-white-spots,six-line-wrasse,white-spots,78,2,2.56,5.6,0,batch 28 (ef29f52)
+127,1,blue-tang-bulging-eyes,blue-tang,bulging-eyes,118,3,2.54,7.3,0,batch 28 (ef29f52)
+128,1,rosy-barb-losing-color,rosy-barb,losing-color,79,2,2.53,4.3,0,batch 28 (ef29f52)
+129,1,pearl-gourami-red-streaks,pearl-gourami,red-streaks,79,2,2.53,5.3,0,batch 28 (ef29f52)
+130,1,rummy-nose-tetra-jumping,rummy-nose-tetra,jumping,79,2,2.53,5.4,0,batch 28 (ef29f52)
+131,1,pacu-not-eating,pacu,not-eating,120,3,2.5,4.1,0,batch 28 (ef29f52)
+132,1,clown-loach-hiding,clown-loach,hiding,80,2,2.5,5.8,0,batch 28 (ef29f52)
+133,1,german-blue-ram-swimming-sideways,german-blue-ram,swimming-sideways,80,2,2.5,6.0,0,batch 28 (ef29f52)
+134,1,severum-cichlid-bulging-eyes,severum-cichlid,bulging-eyes,80,2,2.5,7.1,0,batch 28 (ef29f52)
+135,1,otocinclus-darting,otocinclus,darting,81,2,2.47,4.9,0,batch 28 (ef29f52)
+136,1,jack-dempsey-darting,jack-dempsey,darting,81,2,2.47,5.3,0,batch 28 (ef29f52)
+137,1,foxface-rabbitfish-pale-color,foxface-rabbitfish,pale-color,82,2,2.44,5.9,0,batch 28 (ef29f52)
+138,1,black-phantom-tetra-aggressive,black-phantom-tetra,aggressive,124,3,2.42,5.4,0,batch 28 (ef29f52)
+139,1,siamese-algae-eater-not-eating,siamese-algae-eater,not-eating,83,2,2.41,5.2,0,batch 28 (ef29f52)
+140,1,pearl-gourami-bloated,pearl-gourami,bloated,83,2,2.41,6.6,0,batch 28 (ef29f52)
+141,1,pygmy-cory-rapid-breathing,pygmy-cory,rapid-breathing,83,2,2.41,8.9,0,batch 28 (ef29f52)
+142,1,endlers-livebearer-sinking,endlers-livebearer,sinking,125,3,2.4,6.6,0,batch 28 (ef29f52)
+143,1,glowlight-tetra-bloated,glowlight-tetra,bloated,84,2,2.38,5.8,0,batch 28 (ef29f52)
+144,1,ember-tetra-gasping,ember-tetra,gasping,84,2,2.38,6.3,0,batch 28 (ef29f52)
 145,1,royal-gramma-swimming-sideways,royal-gramma,swimming-sideways,85,2,2.35,5.3,0,todo
 146,1,congo-tetra-losing-color,congo-tetra,losing-color,85,2,2.35,6.4,0,todo
 147,1,tiger-barb-red-streaks,tiger-barb,red-streaks,128,3,2.34,5.2,0,todo
