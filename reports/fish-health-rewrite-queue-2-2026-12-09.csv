@@ -95,30 +95,30 @@ rank,tier,slug,species,symptom,impressions_28d,clicks_28d,ctr_pct,avg_position,p
 94,1,bala-shark-white-spots,bala-shark,white-spots,128,4,3.12,5.3,0,batch 26 (12becf1)
 95,1,peacock-cichlid-hiding,peacock-cichlid,hiding,64,2,3.12,3.9,0,batch 26 (12becf1)
 96,1,green-terror-cichlid-not-eating,green-terror-cichlid,not-eating,64,2,3.12,5.3,0,batch 26 (12becf1)
-97,1,glowlight-danio-jumping,glowlight-danio,jumping,64,2,3.12,6.5,0,todo
-98,1,chinese-algae-eater-rapid-breathing,chinese-algae-eater,rapid-breathing,64,2,3.12,10.4,0,todo
-99,1,jack-dempsey-gasping,jack-dempsey,gasping,65,2,3.08,3.8,0,todo
-100,1,convict-cichlid-hiding,convict-cichlid,hiding,65,2,3.08,4.1,0,todo
-101,1,white-cloud-mountain-minnow-bulging-eyes,white-cloud-mountain-minnow,bulging-eyes,66,2,3.03,5.3,0,todo
-102,1,fire-eel-darting,fire-eel,darting,66,2,3.03,6.0,0,todo
-103,1,otocinclus-red-streaks,otocinclus,red-streaks,67,2,2.99,4.9,0,todo
-104,1,foxface-rabbitfish-white-spots,foxface-rabbitfish,white-spots,67,2,2.99,8.9,0,todo
-105,1,peppered-cory-sunken-belly,peppered-cory,sunken-belly,101,3,2.97,6.4,0,todo
-106,1,rainbow-fish-gasping,rainbow-fish,gasping,101,3,2.97,7.0,0,todo
-107,1,reticulated-hillstream-loach-white-spots,reticulated-hillstream-loach,white-spots,68,2,2.94,6.4,0,todo
-108,1,sterbai-cory-hiding,sterbai-cory,hiding,103,3,2.91,6.8,0,todo
-109,1,julii-cory-bulging-eyes,julii-cory,bulging-eyes,69,2,2.9,10.4,0,todo
-110,1,pictus-catfish-bloated,pictus-catfish,bloated,104,3,2.88,4.9,0,todo
-111,1,zebra-danio-red-streaks,zebra-danio,red-streaks,105,3,2.86,4.8,0,todo
-112,1,fahaka-puffer-bloated,fahaka-puffer,bloated,70,2,2.86,5.1,0,todo
-113,1,german-blue-ram-gasping,german-blue-ram,gasping,70,2,2.86,5.7,0,todo
-114,1,electric-yellow-cichlid-losing-color,electric-yellow-cichlid,losing-color,70,2,2.86,7.0,0,todo
-115,1,white-cloud-mountain-minnow-fin-rot,white-cloud-mountain-minnow,fin-rot,71,2,2.82,6.0,0,todo
-116,1,giant-gourami-gasping,giant-gourami,gasping,71,2,2.82,7.8,0,todo
-117,1,ember-tetra-sinking,ember-tetra,sinking,72,2,2.78,5.7,0,todo
-118,1,cherry-barb-sinking,cherry-barb,sinking,72,2,2.78,6.9,0,todo
-119,1,cardinal-tetra-curled-body,cardinal-tetra,curled-body,73,2,2.74,4.4,0,todo
-120,1,celestial-pearl-danio-sunken-belly,celestial-pearl-danio,sunken-belly,74,2,2.7,5.3,0,todo
+97,1,glowlight-danio-jumping,glowlight-danio,jumping,64,2,3.12,6.5,0,batch 27 (30890a7)
+98,1,chinese-algae-eater-rapid-breathing,chinese-algae-eater,rapid-breathing,64,2,3.12,10.4,0,batch 27 (30890a7)
+99,1,jack-dempsey-gasping,jack-dempsey,gasping,65,2,3.08,3.8,0,batch 27 (30890a7)
+100,1,convict-cichlid-hiding,convict-cichlid,hiding,65,2,3.08,4.1,0,batch 27 (30890a7)
+101,1,white-cloud-mountain-minnow-bulging-eyes,white-cloud-mountain-minnow,bulging-eyes,66,2,3.03,5.3,0,batch 27 (30890a7)
+102,1,fire-eel-darting,fire-eel,darting,66,2,3.03,6.0,0,batch 27 (30890a7)
+103,1,otocinclus-red-streaks,otocinclus,red-streaks,67,2,2.99,4.9,0,batch 27 (30890a7)
+104,1,foxface-rabbitfish-white-spots,foxface-rabbitfish,white-spots,67,2,2.99,8.9,0,batch 27 (30890a7)
+105,1,peppered-cory-sunken-belly,peppered-cory,sunken-belly,101,3,2.97,6.4,0,batch 27 (30890a7)
+106,1,rainbow-fish-gasping,rainbow-fish,gasping,101,3,2.97,7.0,0,batch 27 (30890a7)
+107,1,reticulated-hillstream-loach-white-spots,reticulated-hillstream-loach,white-spots,68,2,2.94,6.4,0,batch 27 (30890a7)
+108,1,sterbai-cory-hiding,sterbai-cory,hiding,103,3,2.91,6.8,0,batch 27 (30890a7)
+109,1,julii-cory-bulging-eyes,julii-cory,bulging-eyes,69,2,2.9,10.4,0,batch 27 (30890a7)
+110,1,pictus-catfish-bloated,pictus-catfish,bloated,104,3,2.88,4.9,0,batch 27 (30890a7)
+111,1,zebra-danio-red-streaks,zebra-danio,red-streaks,105,3,2.86,4.8,0,batch 27 (30890a7)
+112,1,fahaka-puffer-bloated,fahaka-puffer,bloated,70,2,2.86,5.1,0,batch 27 (30890a7)
+113,1,german-blue-ram-gasping,german-blue-ram,gasping,70,2,2.86,5.7,0,batch 27 (30890a7)
+114,1,electric-yellow-cichlid-losing-color,electric-yellow-cichlid,losing-color,70,2,2.86,7.0,0,batch 27 (30890a7)
+115,1,white-cloud-mountain-minnow-fin-rot,white-cloud-mountain-minnow,fin-rot,71,2,2.82,6.0,0,batch 27 (30890a7)
+116,1,giant-gourami-gasping,giant-gourami,gasping,71,2,2.82,7.8,0,batch 27 (30890a7)
+117,1,ember-tetra-sinking,ember-tetra,sinking,72,2,2.78,5.7,0,batch 27 (30890a7)
+118,1,cherry-barb-sinking,cherry-barb,sinking,72,2,2.78,6.9,0,batch 27 (30890a7)
+119,1,cardinal-tetra-curled-body,cardinal-tetra,curled-body,73,2,2.74,4.4,0,batch 27 (30890a7)
+120,1,celestial-pearl-danio-sunken-belly,celestial-pearl-danio,sunken-belly,74,2,2.7,5.3,0,batch 27 (30890a7)
 121,1,white-cloud-mountain-minnow-white-spots,white-cloud-mountain-minnow,white-spots,112,3,2.68,5.2,0,todo
 122,1,rummy-nose-tetra-red-streaks,rummy-nose-tetra,red-streaks,113,3,2.65,6.9,0,todo
 123,1,pacific-blue-tang-hiding,pacific-blue-tang,hiding,76,2,2.63,6.6,0,todo
