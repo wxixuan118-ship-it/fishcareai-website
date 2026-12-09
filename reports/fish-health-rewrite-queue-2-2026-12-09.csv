@@ -167,30 +167,30 @@ rank,tier,slug,species,symptom,impressions_28d,clicks_28d,ctr_pct,avg_position,p
 166,1,peppered-cory-aggressive,peppered-cory,aggressive,97,2,2.06,6.4,0,batch 29 (bbb0f1e)
 167,1,rosy-barb-black-spots,rosy-barb,black-spots,98,2,2.04,5.6,0,batch 29 (bbb0f1e)
 168,1,blue-tang-black-spots,blue-tang,black-spots,99,2,2.02,4.7,0,batch 29 (bbb0f1e)
-169,1,denison-barb-aggressive,denison-barb,aggressive,99,2,2.02,5.4,0,todo
-170,1,lawnmower-blenny-aggressive,lawnmower-blenny,aggressive,99,2,2.02,6.7,0,todo
-171,1,clown-pleco-floating,clown-pleco,floating,99,2,2.02,7.0,0,todo
-172,1,cardinal-tetra-darting,cardinal-tetra,darting,100,2,2.0,5.3,0,todo
-173,1,panda-cory-losing-color,panda-cory,losing-color,100,2,2.0,6.1,0,todo
-174,1,german-blue-ram-rapid-breathing,german-blue-ram,rapid-breathing,100,2,2.0,6.8,0,todo
-175,1,severum-cichlid-pale-color,severum-cichlid,pale-color,101,2,1.98,5.2,0,todo
-176,1,red-phantom-tetra-spots-on-fins,red-phantom-tetra,spots-on-fins,101,2,1.98,6.4,0,todo
-177,1,fahaka-puffer-not-eating,fahaka-puffer,not-eating,102,2,1.96,5.7,0,todo
-178,1,red-bellied-piranha-not-eating,red-bellied-piranha,not-eating,104,2,1.92,4.9,0,todo
-179,1,glowlight-tetra-swimming-sideways,glowlight-tetra,swimming-sideways,104,2,1.92,6.4,0,todo
-180,1,ember-tetra-swimming-sideways,ember-tetra,swimming-sideways,106,2,1.89,5.4,0,todo
-181,1,red-bellied-piranha-aggressive,red-bellied-piranha,aggressive,106,2,1.89,5.5,0,todo
-182,1,cardinal-tetra-not-eating,cardinal-tetra,not-eating,106,2,1.89,6.7,0,todo
-183,1,clown-loach-cloudy-eyes,clown-loach,cloudy-eyes,108,2,1.85,4.2,0,todo
-184,1,blood-parrot-cichlid-not-eating,blood-parrot-cichlid,not-eating,109,2,1.83,5.4,0,todo
-185,1,black-skirt-tetra-aggressive,black-skirt-tetra,aggressive,109,2,1.83,6.1,0,todo
-186,1,electric-yellow-cichlid-black-spots,electric-yellow-cichlid,black-spots,109,2,1.83,6.3,0,todo
-187,1,dwarf-puffer-white-spots,dwarf-puffer,white-spots,109,2,1.83,6.5,0,todo
-188,1,dwarf-gourami-white-spots,dwarf-gourami,white-spots,112,2,1.79,6.7,0,todo
-189,1,clown-pleco-hiding,clown-pleco,hiding,113,2,1.77,7.0,0,todo
-190,1,otocinclus-jumping,otocinclus,jumping,119,2,1.68,5.3,0,todo
-191,1,panda-cory-white-spots,panda-cory,white-spots,122,2,1.64,7.0,0,todo
-192,1,clown-triggerfish-bulging-eyes,clown-triggerfish,bulging-eyes,123,2,1.63,12.3,0,todo
+169,1,denison-barb-aggressive,denison-barb,aggressive,99,2,2.02,5.4,0,batch 30 (89d82ed)
+170,1,lawnmower-blenny-aggressive,lawnmower-blenny,aggressive,99,2,2.02,6.7,0,batch 30 (89d82ed)
+171,1,clown-pleco-floating,clown-pleco,floating,99,2,2.02,7.0,0,batch 30 (89d82ed)
+172,1,cardinal-tetra-darting,cardinal-tetra,darting,100,2,2.0,5.3,0,batch 30 (89d82ed)
+173,1,panda-cory-losing-color,panda-cory,losing-color,100,2,2.0,6.1,0,batch 30 (89d82ed)
+174,1,german-blue-ram-rapid-breathing,german-blue-ram,rapid-breathing,100,2,2.0,6.8,0,batch 30 (89d82ed)
+175,1,severum-cichlid-pale-color,severum-cichlid,pale-color,101,2,1.98,5.2,0,batch 30 (89d82ed)
+176,1,red-phantom-tetra-spots-on-fins,red-phantom-tetra,spots-on-fins,101,2,1.98,6.4,0,batch 30 (89d82ed)
+177,1,fahaka-puffer-not-eating,fahaka-puffer,not-eating,102,2,1.96,5.7,0,batch 30 (89d82ed)
+178,1,red-bellied-piranha-not-eating,red-bellied-piranha,not-eating,104,2,1.92,4.9,0,batch 30 (89d82ed)
+179,1,glowlight-tetra-swimming-sideways,glowlight-tetra,swimming-sideways,104,2,1.92,6.4,0,batch 30 (89d82ed)
+180,1,ember-tetra-swimming-sideways,ember-tetra,swimming-sideways,106,2,1.89,5.4,0,batch 30 (89d82ed)
+181,1,red-bellied-piranha-aggressive,red-bellied-piranha,aggressive,106,2,1.89,5.5,0,batch 30 (89d82ed)
+182,1,cardinal-tetra-not-eating,cardinal-tetra,not-eating,106,2,1.89,6.7,0,batch 30 (89d82ed)
+183,1,clown-loach-cloudy-eyes,clown-loach,cloudy-eyes,108,2,1.85,4.2,0,batch 30 (89d82ed)
+184,1,blood-parrot-cichlid-not-eating,blood-parrot-cichlid,not-eating,109,2,1.83,5.4,0,batch 30 (89d82ed)
+185,1,black-skirt-tetra-aggressive,black-skirt-tetra,aggressive,109,2,1.83,6.1,0,batch 30 (89d82ed)
+186,1,electric-yellow-cichlid-black-spots,electric-yellow-cichlid,black-spots,109,2,1.83,6.3,0,batch 30 (89d82ed)
+187,1,dwarf-puffer-white-spots,dwarf-puffer,white-spots,109,2,1.83,6.5,0,batch 30 (89d82ed)
+188,1,dwarf-gourami-white-spots,dwarf-gourami,white-spots,112,2,1.79,6.7,0,batch 30 (89d82ed)
+189,1,clown-pleco-hiding,clown-pleco,hiding,113,2,1.77,7.0,0,batch 30 (89d82ed)
+190,1,otocinclus-jumping,otocinclus,jumping,119,2,1.68,5.3,0,batch 30 (89d82ed)
+191,1,panda-cory-white-spots,panda-cory,white-spots,122,2,1.64,7.0,0,batch 30 (89d82ed)
+192,1,clown-triggerfish-bulging-eyes,clown-triggerfish,bulging-eyes,123,2,1.63,12.3,0,batch 30 (89d82ed)
 193,1,white-cloud-mountain-minnow-sunken-belly,white-cloud-mountain-minnow,sunken-belly,128,2,1.56,7.6,0,todo
 194,1,hillstream-loach-jumping,hillstream-loach,jumping,132,2,1.52,7.0,0,todo
 195,1,pygmy-cory-aggressive,pygmy-cory,aggressive,134,2,1.49,7.6,0,todo
