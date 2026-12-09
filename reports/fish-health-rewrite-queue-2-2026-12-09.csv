@@ -191,30 +191,30 @@ rank,tier,slug,species,symptom,impressions_28d,clicks_28d,ctr_pct,avg_position,p
 190,1,otocinclus-jumping,otocinclus,jumping,119,2,1.68,5.3,0,batch 30 (89d82ed)
 191,1,panda-cory-white-spots,panda-cory,white-spots,122,2,1.64,7.0,0,batch 30 (89d82ed)
 192,1,clown-triggerfish-bulging-eyes,clown-triggerfish,bulging-eyes,123,2,1.63,12.3,0,batch 30 (89d82ed)
-193,1,white-cloud-mountain-minnow-sunken-belly,white-cloud-mountain-minnow,sunken-belly,128,2,1.56,7.6,0,todo
-194,1,hillstream-loach-jumping,hillstream-loach,jumping,132,2,1.52,7.0,0,todo
-195,1,pygmy-cory-aggressive,pygmy-cory,aggressive,134,2,1.49,7.6,0,todo
-196,1,firefish-goby-jumping,firefish-goby,jumping,137,2,1.46,7.6,0,todo
-197,1,clown-pleco-white-spots,clown-pleco,white-spots,138,2,1.45,5.5,0,todo
-198,1,yoyo-loach-swimming-sideways,yoyo-loach,swimming-sideways,139,2,1.44,6.5,0,todo
-199,2,silver-arowana-aggressive,silver-arowana,aggressive,557,1,0.18,6.7,0,todo
-200,2,black-ghost-knifefish-aggressive,black-ghost-knifefish,aggressive,482,1,0.21,4.6,0,todo
-201,2,pygmy-cory-floating,pygmy-cory,floating,446,1,0.22,7.1,0,todo
-202,2,pearl-gourami-aggressive,pearl-gourami,aggressive,347,1,0.29,7.1,0,todo
-203,2,giant-gourami-aggressive,giant-gourami,aggressive,340,1,0.29,5.4,0,todo
-204,2,dwarf-gourami-swimming-sideways,dwarf-gourami,swimming-sideways,319,1,0.31,5.6,0,todo
-205,2,three-spot-gourami-aggressive,three-spot-gourami,aggressive,282,1,0.35,5.9,0,todo
-206,2,silver-arowana-fin-rot,silver-arowana,fin-rot,253,1,0.4,6.4,0,todo
-207,2,dwarf-puffer-jumping,dwarf-puffer,jumping,252,1,0.4,6.7,0,todo
-208,2,yoyo-loach-losing-color,yoyo-loach,losing-color,249,1,0.4,6.1,0,todo
-209,2,jewel-cichlid-aggressive,jewel-cichlid,aggressive,246,1,0.41,5.1,0,todo
-210,2,silver-arowana-white-spots,silver-arowana,white-spots,237,1,0.42,7.0,0,todo
-211,2,dwarf-gourami-lethargic,dwarf-gourami,lethargic,228,1,0.44,6.4,0,todo
-212,2,dwarf-puffer-bloated,dwarf-puffer,bloated,221,1,0.45,5.1,0,todo
-213,2,green-terror-cichlid-sunken-belly,green-terror-cichlid,sunken-belly,216,1,0.46,8.7,0,todo
-214,2,sparkling-gourami-aggressive,sparkling-gourami,aggressive,206,1,0.49,8.3,0,todo
-215,2,rainbow-shark-swimming-sideways,rainbow-shark,swimming-sideways,203,1,0.49,5.9,0,todo
-216,2,bicolor-angelfish-bulging-eyes,bicolor-angelfish,bulging-eyes,202,1,0.5,17.9,0,todo
+193,1,white-cloud-mountain-minnow-sunken-belly,white-cloud-mountain-minnow,sunken-belly,128,2,1.56,7.6,0,batch 31 (3ce45d9)
+194,1,hillstream-loach-jumping,hillstream-loach,jumping,132,2,1.52,7.0,0,batch 31 (3ce45d9)
+195,1,pygmy-cory-aggressive,pygmy-cory,aggressive,134,2,1.49,7.6,0,batch 31 (3ce45d9)
+196,1,firefish-goby-jumping,firefish-goby,jumping,137,2,1.46,7.6,0,batch 31 (3ce45d9)
+197,1,clown-pleco-white-spots,clown-pleco,white-spots,138,2,1.45,5.5,0,batch 31 (3ce45d9)
+198,1,yoyo-loach-swimming-sideways,yoyo-loach,swimming-sideways,139,2,1.44,6.5,0,batch 31 (3ce45d9)
+199,2,silver-arowana-aggressive,silver-arowana,aggressive,557,1,0.18,6.7,0,batch 31 (3ce45d9)
+200,2,black-ghost-knifefish-aggressive,black-ghost-knifefish,aggressive,482,1,0.21,4.6,0,batch 31 (3ce45d9)
+201,2,pygmy-cory-floating,pygmy-cory,floating,446,1,0.22,7.1,0,batch 31 (3ce45d9)
+202,2,pearl-gourami-aggressive,pearl-gourami,aggressive,347,1,0.29,7.1,0,batch 31 (3ce45d9)
+203,2,giant-gourami-aggressive,giant-gourami,aggressive,340,1,0.29,5.4,0,batch 31 (3ce45d9)
+204,2,dwarf-gourami-swimming-sideways,dwarf-gourami,swimming-sideways,319,1,0.31,5.6,0,batch 31 (3ce45d9)
+205,2,three-spot-gourami-aggressive,three-spot-gourami,aggressive,282,1,0.35,5.9,0,batch 31 (3ce45d9)
+206,2,silver-arowana-fin-rot,silver-arowana,fin-rot,253,1,0.4,6.4,0,batch 31 (3ce45d9)
+207,2,dwarf-puffer-jumping,dwarf-puffer,jumping,252,1,0.4,6.7,0,batch 31 (3ce45d9)
+208,2,yoyo-loach-losing-color,yoyo-loach,losing-color,249,1,0.4,6.1,0,batch 31 (3ce45d9)
+209,2,jewel-cichlid-aggressive,jewel-cichlid,aggressive,246,1,0.41,5.1,0,batch 31 (3ce45d9)
+210,2,silver-arowana-white-spots,silver-arowana,white-spots,237,1,0.42,7.0,0,batch 31 (3ce45d9)
+211,2,dwarf-gourami-lethargic,dwarf-gourami,lethargic,228,1,0.44,6.4,0,batch 31 (3ce45d9)
+212,2,dwarf-puffer-bloated,dwarf-puffer,bloated,221,1,0.45,5.1,0,batch 31 (3ce45d9)
+213,2,green-terror-cichlid-sunken-belly,green-terror-cichlid,sunken-belly,216,1,0.46,8.7,0,batch 31 (3ce45d9)
+214,2,sparkling-gourami-aggressive,sparkling-gourami,aggressive,206,1,0.49,8.3,0,batch 31 (3ce45d9)
+215,2,rainbow-shark-swimming-sideways,rainbow-shark,swimming-sideways,203,1,0.49,5.9,0,batch 31 (3ce45d9)
+216,2,bicolor-angelfish-bulging-eyes,bicolor-angelfish,bulging-eyes,202,1,0.5,17.9,0,batch 31 (3ce45d9)
 217,2,black-neon-tetra-white-spots,black-neon-tetra,white-spots,195,1,0.51,8.2,2,todo
 218,2,kissing-gourami-aggressive,kissing-gourami,aggressive,192,1,0.52,6.9,0,todo
 219,2,black-neon-tetra-spots-on-fins,black-neon-tetra,spots-on-fins,191,1,0.52,7.5,0,todo
