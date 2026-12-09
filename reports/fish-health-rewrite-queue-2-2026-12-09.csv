@@ -47,30 +47,30 @@ rank,tier,slug,species,symptom,impressions_28d,clicks_28d,ctr_pct,avg_position,p
 46,1,celestial-pearl-danio-curled-body,celestial-pearl-danio,curled-body,74,3,4.05,5.6,0,batch 24 (7fb344b)
 47,1,severum-cichlid-cloudy-eyes,severum-cichlid,cloudy-eyes,50,2,4.0,3.7,0,batch 24 (7fb344b)
 48,1,peacock-bass-hiding,peacock-bass,hiding,50,2,4.0,4.5,0,batch 24 (7fb344b)
-49,1,emperor-angelfish-pale-color,emperor-angelfish,pale-color,50,2,4.0,4.8,0,todo
-50,1,rainbow-fish-white-spots,rainbow-fish,white-spots,50,2,4.0,4.8,0,todo
-51,1,emperor-angelfish-swimming-sideways,emperor-angelfish,swimming-sideways,50,2,4.0,7.1,0,todo
-52,1,fairy-wrasse-white-spots,fairy-wrasse,white-spots,50,2,4.0,8.2,0,todo
-53,1,pygmy-cory-white-spots,pygmy-cory,white-spots,76,3,3.95,5.9,0,todo
-54,1,severum-cichlid-darting,severum-cichlid,darting,76,3,3.95,7.0,0,todo
-55,1,white-cloud-mountain-minnow-swimming-sideways,white-cloud-mountain-minnow,swimming-sideways,51,2,3.92,7.4,0,todo
-56,1,peppered-cory-black-spots,peppered-cory,black-spots,51,2,3.92,7.5,0,todo
-57,1,ornate-bichir-curled-body,ornate-bichir,curled-body,77,3,3.9,5.3,0,todo
-58,1,giant-gourami-rapid-breathing,giant-gourami,rapid-breathing,52,2,3.85,5.3,0,todo
-59,1,tiger-barb-rapid-breathing,tiger-barb,rapid-breathing,52,2,3.85,5.9,0,todo
-60,1,lemon-tetra-pale-color,lemon-tetra,pale-color,52,2,3.85,6.0,0,todo
-61,1,endlers-livebearer-clamped-fins,endlers-livebearer,clamped-fins,52,2,3.85,6.4,0,todo
-62,1,lawnmower-blenny-rapid-breathing,lawnmower-blenny,rapid-breathing,79,3,3.8,5.1,0,todo
-63,1,black-neon-tetra-swimming-sideways,black-neon-tetra,swimming-sideways,53,2,3.77,5.4,0,todo
-64,1,red-eye-tetra-black-spots,red-eye-tetra,black-spots,53,2,3.77,6.0,0,todo
-65,1,emperor-angelfish-not-eating,emperor-angelfish,not-eating,80,3,3.75,6.4,0,todo
-66,1,peacock-bass-cloudy-eyes,peacock-bass,cloudy-eyes,54,2,3.7,4.6,0,todo
-67,1,denison-barb-white-spots,denison-barb,white-spots,54,2,3.7,4.6,0,todo
-68,1,kribensis-hiding,kribensis,hiding,54,2,3.7,5.4,0,todo
-69,1,glass-bloodfin-tetra-jumping,glass-bloodfin-tetra,jumping,54,2,3.7,7.5,0,todo
-70,1,gold-barb-white-spots,gold-barb,white-spots,54,2,3.7,13.2,0,todo
-71,1,weather-loach-bloated,weather-loach,bloated,55,2,3.64,4.2,0,todo
-72,1,silver-dollar-sinking,silver-dollar,sinking,55,2,3.64,7.0,0,todo
+49,1,emperor-angelfish-pale-color,emperor-angelfish,pale-color,50,2,4.0,4.8,0,batch 25 (7e5494f)
+50,1,rainbow-fish-white-spots,rainbow-fish,white-spots,50,2,4.0,4.8,0,batch 25 (7e5494f)
+51,1,emperor-angelfish-swimming-sideways,emperor-angelfish,swimming-sideways,50,2,4.0,7.1,0,batch 25 (7e5494f)
+52,1,fairy-wrasse-white-spots,fairy-wrasse,white-spots,50,2,4.0,8.2,0,batch 25 (7e5494f)
+53,1,pygmy-cory-white-spots,pygmy-cory,white-spots,76,3,3.95,5.9,0,batch 25 (7e5494f)
+54,1,severum-cichlid-darting,severum-cichlid,darting,76,3,3.95,7.0,0,batch 25 (7e5494f)
+55,1,white-cloud-mountain-minnow-swimming-sideways,white-cloud-mountain-minnow,swimming-sideways,51,2,3.92,7.4,0,batch 25 (7e5494f)
+56,1,peppered-cory-black-spots,peppered-cory,black-spots,51,2,3.92,7.5,0,batch 25 (7e5494f)
+57,1,ornate-bichir-curled-body,ornate-bichir,curled-body,77,3,3.9,5.3,0,batch 25 (7e5494f)
+58,1,giant-gourami-rapid-breathing,giant-gourami,rapid-breathing,52,2,3.85,5.3,0,batch 25 (7e5494f)
+59,1,tiger-barb-rapid-breathing,tiger-barb,rapid-breathing,52,2,3.85,5.9,0,batch 25 (7e5494f)
+60,1,lemon-tetra-pale-color,lemon-tetra,pale-color,52,2,3.85,6.0,0,batch 25 (7e5494f)
+61,1,endlers-livebearer-clamped-fins,endlers-livebearer,clamped-fins,52,2,3.85,6.4,0,batch 25 (7e5494f)
+62,1,lawnmower-blenny-rapid-breathing,lawnmower-blenny,rapid-breathing,79,3,3.8,5.1,0,batch 25 (7e5494f)
+63,1,black-neon-tetra-swimming-sideways,black-neon-tetra,swimming-sideways,53,2,3.77,5.4,0,batch 25 (7e5494f)
+64,1,red-eye-tetra-black-spots,red-eye-tetra,black-spots,53,2,3.77,6.0,0,batch 25 (7e5494f)
+65,1,emperor-angelfish-not-eating,emperor-angelfish,not-eating,80,3,3.75,6.4,0,batch 25 (7e5494f)
+66,1,peacock-bass-cloudy-eyes,peacock-bass,cloudy-eyes,54,2,3.7,4.6,0,batch 25 (7e5494f)
+67,1,denison-barb-white-spots,denison-barb,white-spots,54,2,3.7,4.6,0,batch 25 (7e5494f)
+68,1,kribensis-hiding,kribensis,hiding,54,2,3.7,5.4,0,batch 25 (7e5494f)
+69,1,glass-bloodfin-tetra-jumping,glass-bloodfin-tetra,jumping,54,2,3.7,7.5,0,batch 25 (7e5494f)
+70,1,gold-barb-white-spots,gold-barb,white-spots,54,2,3.7,13.2,0,batch 25 (7e5494f)
+71,1,weather-loach-bloated,weather-loach,bloated,55,2,3.64,4.2,0,batch 25 (7e5494f)
+72,1,silver-dollar-sinking,silver-dollar,sinking,55,2,3.64,7.0,0,batch 25 (7e5494f)
 73,1,clown-knifefish-black-spots,clown-knifefish,black-spots,55,2,3.64,8.0,0,todo
 74,1,purple-tang-losing-color,purple-tang,losing-color,83,3,3.61,5.3,0,todo
 75,1,severum-cichlid-bloated,severum-cichlid,bloated,84,3,3.57,5.0,0,todo
