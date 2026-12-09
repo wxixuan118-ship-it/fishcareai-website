@@ -23,30 +23,30 @@ rank,tier,slug,species,symptom,impressions_28d,clicks_28d,ctr_pct,avg_position,p
 22,1,tiger-barb-rubbing,tiger-barb,rubbing,59,3,5.08,6.5,0,batch 23 (d322de4)
 23,1,cherry-barb-torn-fins,cherry-barb,torn-fins,59,3,5.08,7.1,0,batch 23 (d322de4)
 24,1,yoyo-loach-bloated,yoyo-loach,bloated,119,6,5.04,4.7,0,batch 23 (d322de4)
-25,1,otocinclus-fuzzy-growth,otocinclus,fuzzy-growth,60,3,5.0,6.2,0,todo
-26,1,white-cloud-mountain-minnow-clamped-fins,white-cloud-mountain-minnow,clamped-fins,61,3,4.92,5.2,0,todo
-27,1,figure-eight-puffer-white-spots,figure-eight-puffer,white-spots,82,4,4.88,6.1,0,todo
-28,1,chili-rasbora-sunken-belly,chili-rasbora,sunken-belly,62,3,4.84,6.3,0,todo
-29,1,weather-loach-jumping,weather-loach,jumping,63,3,4.76,6.0,0,todo
-30,1,giant-gourami-red-streaks,giant-gourami,red-streaks,106,5,4.72,3.6,0,todo
-31,1,yoyo-loach-red-streaks,yoyo-loach,red-streaks,88,4,4.55,5.5,0,todo
-32,1,lyretail-anthias-bulging-eyes,lyretail-anthias,bulging-eyes,88,4,4.55,19.7,0,todo
-33,1,purple-tang-pale-color,purple-tang,pale-color,66,3,4.55,6.3,0,todo
-34,1,featherfin-catfish-bloated,featherfin-catfish,bloated,66,3,4.55,7.3,0,todo
-35,1,yoyo-loach-rapid-breathing,yoyo-loach,rapid-breathing,67,3,4.48,4.8,0,todo
-36,1,tinfoil-barb-red-streaks,tinfoil-barb,red-streaks,68,3,4.41,4.5,0,todo
-37,1,chinese-algae-eater-black-spots,chinese-algae-eater,black-spots,92,4,4.35,5.5,0,todo
-38,1,bala-shark-bloated,bala-shark,bloated,69,3,4.35,4.3,0,todo
-39,1,severum-cichlid-losing-color,severum-cichlid,losing-color,69,3,4.35,5.7,0,todo
-40,1,blue-tang-lethargic,blue-tang,lethargic,94,4,4.26,6.9,0,todo
-41,1,banggai-cardinalfish-not-eating,banggai-cardinalfish,not-eating,71,3,4.23,5.5,0,todo
-42,1,peppered-cory-white-spots,peppered-cory,white-spots,71,3,4.23,8.5,0,todo
-43,1,peacock-cichlid-bulging-eyes,peacock-cichlid,bulging-eyes,95,4,4.21,19.3,0,todo
-44,1,rope-fish-floating,rope-fish,floating,96,4,4.17,5.1,0,todo
-45,1,rainbow-shark-bloated,rainbow-shark,bloated,72,3,4.17,4.0,0,todo
-46,1,celestial-pearl-danio-curled-body,celestial-pearl-danio,curled-body,74,3,4.05,5.6,0,todo
-47,1,severum-cichlid-cloudy-eyes,severum-cichlid,cloudy-eyes,50,2,4.0,3.7,0,todo
-48,1,peacock-bass-hiding,peacock-bass,hiding,50,2,4.0,4.5,0,todo
+25,1,otocinclus-fuzzy-growth,otocinclus,fuzzy-growth,60,3,5.0,6.2,0,batch 24 (7fb344b)
+26,1,white-cloud-mountain-minnow-clamped-fins,white-cloud-mountain-minnow,clamped-fins,61,3,4.92,5.2,0,batch 24 (7fb344b)
+27,1,figure-eight-puffer-white-spots,figure-eight-puffer,white-spots,82,4,4.88,6.1,0,batch 24 (7fb344b)
+28,1,chili-rasbora-sunken-belly,chili-rasbora,sunken-belly,62,3,4.84,6.3,0,batch 24 (7fb344b)
+29,1,weather-loach-jumping,weather-loach,jumping,63,3,4.76,6.0,0,batch 24 (7fb344b)
+30,1,giant-gourami-red-streaks,giant-gourami,red-streaks,106,5,4.72,3.6,0,batch 24 (7fb344b)
+31,1,yoyo-loach-red-streaks,yoyo-loach,red-streaks,88,4,4.55,5.5,0,batch 24 (7fb344b)
+32,1,lyretail-anthias-bulging-eyes,lyretail-anthias,bulging-eyes,88,4,4.55,19.7,0,batch 24 (7fb344b)
+33,1,purple-tang-pale-color,purple-tang,pale-color,66,3,4.55,6.3,0,batch 24 (7fb344b)
+34,1,featherfin-catfish-bloated,featherfin-catfish,bloated,66,3,4.55,7.3,0,batch 24 (7fb344b)
+35,1,yoyo-loach-rapid-breathing,yoyo-loach,rapid-breathing,67,3,4.48,4.8,0,batch 24 (7fb344b)
+36,1,tinfoil-barb-red-streaks,tinfoil-barb,red-streaks,68,3,4.41,4.5,0,batch 24 (7fb344b)
+37,1,chinese-algae-eater-black-spots,chinese-algae-eater,black-spots,92,4,4.35,5.5,0,batch 24 (7fb344b)
+38,1,bala-shark-bloated,bala-shark,bloated,69,3,4.35,4.3,0,batch 24 (7fb344b)
+39,1,severum-cichlid-losing-color,severum-cichlid,losing-color,69,3,4.35,5.7,0,batch 24 (7fb344b)
+40,1,blue-tang-lethargic,blue-tang,lethargic,94,4,4.26,6.9,0,batch 24 (7fb344b)
+41,1,banggai-cardinalfish-not-eating,banggai-cardinalfish,not-eating,71,3,4.23,5.5,0,batch 24 (7fb344b)
+42,1,peppered-cory-white-spots,peppered-cory,white-spots,71,3,4.23,8.5,0,batch 24 (7fb344b)
+43,1,peacock-cichlid-bulging-eyes,peacock-cichlid,bulging-eyes,95,4,4.21,19.3,0,batch 24 (7fb344b)
+44,1,rope-fish-floating,rope-fish,floating,96,4,4.17,5.1,0,batch 24 (7fb344b)
+45,1,rainbow-shark-bloated,rainbow-shark,bloated,72,3,4.17,4.0,0,batch 24 (7fb344b)
+46,1,celestial-pearl-danio-curled-body,celestial-pearl-danio,curled-body,74,3,4.05,5.6,0,batch 24 (7fb344b)
+47,1,severum-cichlid-cloudy-eyes,severum-cichlid,cloudy-eyes,50,2,4.0,3.7,0,batch 24 (7fb344b)
+48,1,peacock-bass-hiding,peacock-bass,hiding,50,2,4.0,4.5,0,batch 24 (7fb344b)
 49,1,emperor-angelfish-pale-color,emperor-angelfish,pale-color,50,2,4.0,4.8,0,todo
 50,1,rainbow-fish-white-spots,rainbow-fish,white-spots,50,2,4.0,4.8,0,todo
 51,1,emperor-angelfish-swimming-sideways,emperor-angelfish,swimming-sideways,50,2,4.0,7.1,0,todo
