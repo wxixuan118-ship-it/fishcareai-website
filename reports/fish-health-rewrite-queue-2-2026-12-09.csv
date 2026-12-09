@@ -215,30 +215,30 @@ rank,tier,slug,species,symptom,impressions_28d,clicks_28d,ctr_pct,avg_position,p
 214,2,sparkling-gourami-aggressive,sparkling-gourami,aggressive,206,1,0.49,8.3,0,batch 31 (3ce45d9)
 215,2,rainbow-shark-swimming-sideways,rainbow-shark,swimming-sideways,203,1,0.49,5.9,0,batch 31 (3ce45d9)
 216,2,bicolor-angelfish-bulging-eyes,bicolor-angelfish,bulging-eyes,202,1,0.5,17.9,0,batch 31 (3ce45d9)
-217,2,black-neon-tetra-white-spots,black-neon-tetra,white-spots,195,1,0.51,8.2,2,todo
-218,2,kissing-gourami-aggressive,kissing-gourami,aggressive,192,1,0.52,6.9,0,todo
-219,2,black-neon-tetra-spots-on-fins,black-neon-tetra,spots-on-fins,191,1,0.52,7.5,0,todo
-220,2,senegal-bichir-not-eating,senegal-bichir,not-eating,190,1,0.53,5.6,0,todo
-221,2,pacu-aggressive,pacu,aggressive,189,1,0.53,4.4,0,todo
-222,2,peppered-cory-rapid-breathing,peppered-cory,rapid-breathing,189,1,0.53,6.7,0,todo
-223,2,sparkling-gourami-white-spots,sparkling-gourami,white-spots,186,1,0.54,7.2,0,todo
-224,2,rainbow-fish-bulging-eyes,rainbow-fish,bulging-eyes,178,1,0.56,36.8,0,todo
-225,2,panda-cory-fuzzy-growth,panda-cory,fuzzy-growth,175,1,0.57,6.7,0,todo
-226,2,frontosa-cichlid-aggressive,frontosa-cichlid,aggressive,173,1,0.58,6.1,0,todo
-227,2,blood-parrot-cichlid-hiding,blood-parrot-cichlid,hiding,171,1,0.58,5.7,0,todo
-228,2,ember-tetra-jumping,ember-tetra,jumping,170,1,0.59,7.9,0,todo
-229,2,weather-fish-darting,weather-fish,darting,170,1,0.59,8.6,0,todo
-230,2,clown-pleco-bloated,clown-pleco,bloated,169,1,0.59,6.1,0,todo
-231,2,cardinal-tetra-pale-color,cardinal-tetra,pale-color,169,1,0.59,7.9,0,todo
-232,2,dwarf-gourami-jumping,dwarf-gourami,jumping,162,1,0.62,5.6,0,todo
-233,2,swordtail-sinking,swordtail,sinking,158,1,0.63,6.5,0,todo
-234,2,black-neon-tetra-bulging-eyes,black-neon-tetra,bulging-eyes,153,1,0.65,7.8,0,todo
-235,2,buenos-aires-tetra-aggressive,buenos-aires-tetra,aggressive,152,1,0.66,5.5,0,todo
-236,2,black-skirt-tetra-losing-color,black-skirt-tetra,losing-color,151,1,0.66,6.1,0,todo
-237,2,peppered-cory-lethargic,peppered-cory,lethargic,151,1,0.66,6.5,0,todo
-238,2,ember-tetra-black-spots,ember-tetra,black-spots,150,1,0.67,5.4,0,todo
-239,2,sparkling-gourami-floating,sparkling-gourami,floating,149,1,0.67,5.8,0,todo
-240,2,betta-smaragdina-bulging-eyes,betta-smaragdina,bulging-eyes,149,1,0.67,23.6,0,todo
+217,2,black-neon-tetra-white-spots,black-neon-tetra,white-spots,195,1,0.51,8.2,2,batch 32 (59b9139)
+218,2,kissing-gourami-aggressive,kissing-gourami,aggressive,192,1,0.52,6.9,0,batch 32 (59b9139)
+219,2,black-neon-tetra-spots-on-fins,black-neon-tetra,spots-on-fins,191,1,0.52,7.5,0,batch 32 (59b9139)
+220,2,senegal-bichir-not-eating,senegal-bichir,not-eating,190,1,0.53,5.6,0,batch 32 (59b9139)
+221,2,pacu-aggressive,pacu,aggressive,189,1,0.53,4.4,0,batch 32 (59b9139)
+222,2,peppered-cory-rapid-breathing,peppered-cory,rapid-breathing,189,1,0.53,6.7,0,batch 32 (59b9139)
+223,2,sparkling-gourami-white-spots,sparkling-gourami,white-spots,186,1,0.54,7.2,0,batch 32 (59b9139)
+224,2,rainbow-fish-bulging-eyes,rainbow-fish,bulging-eyes,178,1,0.56,36.8,0,batch 32 (59b9139)
+225,2,panda-cory-fuzzy-growth,panda-cory,fuzzy-growth,175,1,0.57,6.7,0,batch 32 (59b9139)
+226,2,frontosa-cichlid-aggressive,frontosa-cichlid,aggressive,173,1,0.58,6.1,0,batch 32 (59b9139)
+227,2,blood-parrot-cichlid-hiding,blood-parrot-cichlid,hiding,171,1,0.58,5.7,0,batch 32 (59b9139)
+228,2,ember-tetra-jumping,ember-tetra,jumping,170,1,0.59,7.9,0,batch 32 (59b9139)
+229,2,weather-fish-darting,weather-fish,darting,170,1,0.59,8.6,0,batch 32 (59b9139)
+230,2,clown-pleco-bloated,clown-pleco,bloated,169,1,0.59,6.1,0,batch 32 (59b9139)
+231,2,cardinal-tetra-pale-color,cardinal-tetra,pale-color,169,1,0.59,7.9,0,batch 32 (59b9139)
+232,2,dwarf-gourami-jumping,dwarf-gourami,jumping,162,1,0.62,5.6,0,batch 32 (59b9139)
+233,2,swordtail-sinking,swordtail,sinking,158,1,0.63,6.5,0,batch 32 (59b9139)
+234,2,black-neon-tetra-bulging-eyes,black-neon-tetra,bulging-eyes,153,1,0.65,7.8,0,batch 32 (59b9139)
+235,2,buenos-aires-tetra-aggressive,buenos-aires-tetra,aggressive,152,1,0.66,5.5,0,batch 32 (59b9139)
+236,2,black-skirt-tetra-losing-color,black-skirt-tetra,losing-color,151,1,0.66,6.1,0,batch 32 (59b9139)
+237,2,peppered-cory-lethargic,peppered-cory,lethargic,151,1,0.66,6.5,0,batch 32 (59b9139)
+238,2,ember-tetra-black-spots,ember-tetra,black-spots,150,1,0.67,5.4,0,batch 32 (59b9139)
+239,2,sparkling-gourami-floating,sparkling-gourami,floating,149,1,0.67,5.8,0,batch 32 (59b9139)
+240,2,betta-smaragdina-bulging-eyes,betta-smaragdina,bulging-eyes,149,1,0.67,23.6,0,batch 32 (59b9139)
 241,2,bolivian-ram-losing-color,bolivian-ram,losing-color,148,1,0.68,6.7,0,todo
 242,2,silver-arowana-missing-scales,silver-arowana,missing-scales,146,1,0.68,7.5,0,todo
 243,2,rainbow-shark-white-spots,rainbow-shark,white-spots,145,1,0.69,8.1,0,todo
