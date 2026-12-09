@@ -1,28 +1,28 @@
 rank,tier,slug,species,symptom,impressions_28d,clicks_28d,ctr_pct,avg_position,phantom_health_problems_28d,status
-1,1,jewel-cichlid-bloated,jewel-cichlid,bloated,51,5,9.8,7.4,0,todo
-2,1,kribensis-bulging-eyes,kribensis,bulging-eyes,62,5,8.06,12.3,0,todo
-3,1,clown-knifefish-white-spots,clown-knifefish,white-spots,51,4,7.84,8.1,0,todo
-4,1,serpae-tetra-pale-color,serpae-tetra,pale-color,79,6,7.59,5.4,0,todo
-5,1,clown-loach-bloated,clown-loach,bloated,121,9,7.44,5.5,0,todo
-6,1,otocinclus-rapid-breathing,otocinclus,rapid-breathing,75,5,6.67,4.9,0,todo
-7,1,red-eye-tetra-fuzzy-growth,red-eye-tetra,fuzzy-growth,60,4,6.67,6.2,0,todo
-8,1,emperor-angelfish-losing-color,emperor-angelfish,losing-color,61,4,6.56,6.5,0,todo
-9,1,silver-dollar-bloated,silver-dollar,bloated,78,5,6.41,4.2,0,todo
-10,1,tailspot-blenny-bloated,tailspot-blenny,bloated,66,4,6.06,3.1,0,todo
-11,1,coral-beauty-aggressive,coral-beauty,aggressive,66,4,6.06,6.2,0,todo
-12,1,senegal-bichir-fin-rot,senegal-bichir,fin-rot,50,3,6.0,4.9,0,todo
-13,1,congo-tetra-bloated,congo-tetra,bloated,67,4,5.97,5.4,0,todo
-14,1,julii-cory-pale-color,julii-cory,pale-color,51,3,5.88,5.3,0,todo
-15,1,severum-cichlid-not-eating,severum-cichlid,not-eating,53,3,5.66,3.6,0,todo
-16,1,mandarin-dragonet-jumping,mandarin-dragonet,jumping,73,4,5.48,5.4,0,todo
-17,1,congo-tetra-white-spots,congo-tetra,white-spots,92,5,5.43,4.7,0,todo
-18,1,senegal-bichir-cloudy-eyes,senegal-bichir,cloudy-eyes,74,4,5.41,4.9,0,todo
-19,1,rummy-nose-tetra-fuzzy-growth,rummy-nose-tetra,fuzzy-growth,57,3,5.26,5.1,0,todo
-20,1,glass-catfish-curled-body,glass-catfish,curled-body,58,3,5.17,5.8,0,todo
-21,1,red-eye-tetra-sinking,red-eye-tetra,sinking,59,3,5.08,4.4,0,todo
-22,1,tiger-barb-rubbing,tiger-barb,rubbing,59,3,5.08,6.5,0,todo
-23,1,cherry-barb-torn-fins,cherry-barb,torn-fins,59,3,5.08,7.1,0,todo
-24,1,yoyo-loach-bloated,yoyo-loach,bloated,119,6,5.04,4.7,0,todo
+1,1,jewel-cichlid-bloated,jewel-cichlid,bloated,51,5,9.8,7.4,0,batch 23 (d322de4)
+2,1,kribensis-bulging-eyes,kribensis,bulging-eyes,62,5,8.06,12.3,0,batch 23 (d322de4)
+3,1,clown-knifefish-white-spots,clown-knifefish,white-spots,51,4,7.84,8.1,0,batch 23 (d322de4)
+4,1,serpae-tetra-pale-color,serpae-tetra,pale-color,79,6,7.59,5.4,0,batch 23 (d322de4)
+5,1,clown-loach-bloated,clown-loach,bloated,121,9,7.44,5.5,0,batch 23 (d322de4)
+6,1,otocinclus-rapid-breathing,otocinclus,rapid-breathing,75,5,6.67,4.9,0,batch 23 (d322de4)
+7,1,red-eye-tetra-fuzzy-growth,red-eye-tetra,fuzzy-growth,60,4,6.67,6.2,0,batch 23 (d322de4)
+8,1,emperor-angelfish-losing-color,emperor-angelfish,losing-color,61,4,6.56,6.5,0,batch 23 (d322de4)
+9,1,silver-dollar-bloated,silver-dollar,bloated,78,5,6.41,4.2,0,batch 23 (d322de4)
+10,1,tailspot-blenny-bloated,tailspot-blenny,bloated,66,4,6.06,3.1,0,batch 23 (d322de4)
+11,1,coral-beauty-aggressive,coral-beauty,aggressive,66,4,6.06,6.2,0,batch 23 (d322de4)
+12,1,senegal-bichir-fin-rot,senegal-bichir,fin-rot,50,3,6.0,4.9,0,batch 23 (d322de4)
+13,1,congo-tetra-bloated,congo-tetra,bloated,67,4,5.97,5.4,0,batch 23 (d322de4)
+14,1,julii-cory-pale-color,julii-cory,pale-color,51,3,5.88,5.3,0,batch 23 (d322de4)
+15,1,severum-cichlid-not-eating,severum-cichlid,not-eating,53,3,5.66,3.6,0,batch 23 (d322de4)
+16,1,mandarin-dragonet-jumping,mandarin-dragonet,jumping,73,4,5.48,5.4,0,batch 23 (d322de4)
+17,1,congo-tetra-white-spots,congo-tetra,white-spots,92,5,5.43,4.7,0,batch 23 (d322de4)
+18,1,senegal-bichir-cloudy-eyes,senegal-bichir,cloudy-eyes,74,4,5.41,4.9,0,batch 23 (d322de4)
+19,1,rummy-nose-tetra-fuzzy-growth,rummy-nose-tetra,fuzzy-growth,57,3,5.26,5.1,0,batch 23 (d322de4)
+20,1,glass-catfish-curled-body,glass-catfish,curled-body,58,3,5.17,5.8,0,batch 23 (d322de4)
+21,1,red-eye-tetra-sinking,red-eye-tetra,sinking,59,3,5.08,4.4,0,batch 23 (d322de4)
+22,1,tiger-barb-rubbing,tiger-barb,rubbing,59,3,5.08,6.5,0,batch 23 (d322de4)
+23,1,cherry-barb-torn-fins,cherry-barb,torn-fins,59,3,5.08,7.1,0,batch 23 (d322de4)
+24,1,yoyo-loach-bloated,yoyo-loach,bloated,119,6,5.04,4.7,0,batch 23 (d322de4)
 25,1,otocinclus-fuzzy-growth,otocinclus,fuzzy-growth,60,3,5.0,6.2,0,todo
 26,1,white-cloud-mountain-minnow-clamped-fins,white-cloud-mountain-minnow,clamped-fins,61,3,4.92,5.2,0,todo
 27,1,figure-eight-puffer-white-spots,figure-eight-puffer,white-spots,82,4,4.88,6.1,0,todo
