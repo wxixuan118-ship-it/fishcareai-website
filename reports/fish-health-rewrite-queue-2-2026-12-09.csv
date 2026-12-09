@@ -239,30 +239,30 @@ rank,tier,slug,species,symptom,impressions_28d,clicks_28d,ctr_pct,avg_position,p
 238,2,ember-tetra-black-spots,ember-tetra,black-spots,150,1,0.67,5.4,0,batch 32 (59b9139)
 239,2,sparkling-gourami-floating,sparkling-gourami,floating,149,1,0.67,5.8,0,batch 32 (59b9139)
 240,2,betta-smaragdina-bulging-eyes,betta-smaragdina,bulging-eyes,149,1,0.67,23.6,0,batch 32 (59b9139)
-241,2,bolivian-ram-losing-color,bolivian-ram,losing-color,148,1,0.68,6.7,0,todo
-242,2,silver-arowana-missing-scales,silver-arowana,missing-scales,146,1,0.68,7.5,0,todo
-243,2,rainbow-shark-white-spots,rainbow-shark,white-spots,145,1,0.69,8.1,0,todo
-244,2,silver-arowana-torn-fins,silver-arowana,torn-fins,142,1,0.7,5.7,0,todo
-245,2,german-blue-ram-hiding,german-blue-ram,hiding,141,1,0.71,4.8,0,todo
-246,2,endlers-livebearer-aggressive,endlers-livebearer,aggressive,141,1,0.71,5.8,0,todo
-247,2,siamese-algae-eater-losing-color,siamese-algae-eater,losing-color,140,1,0.71,5.9,0,todo
-248,2,peppered-cory-pale-color,peppered-cory,pale-color,139,1,0.72,6.0,0,todo
-249,2,cherry-barb-swimming-sideways,cherry-barb,swimming-sideways,138,1,0.72,5.4,0,todo
-250,2,yoyo-loach-aggressive,yoyo-loach,aggressive,138,1,0.72,5.6,0,todo
-251,2,orchid-dottyback-aggressive,orchid-dottyback,aggressive,138,1,0.72,9.1,0,todo
-252,2,ornate-bichir-swimming-sideways,ornate-bichir,swimming-sideways,137,1,0.73,6.3,0,todo
-253,2,gold-barb-aggressive,gold-barb,aggressive,137,1,0.73,6.6,0,todo
-254,2,pictus-catfish-hiding,pictus-catfish,hiding,136,1,0.74,5.3,0,todo
-255,2,chili-rasbora-aggressive,chili-rasbora,aggressive,130,1,0.77,6.4,0,todo
-256,2,otocinclus-aggressive,otocinclus,aggressive,125,1,0.8,6.0,0,todo
-257,2,pygmy-cory-losing-color,pygmy-cory,losing-color,125,1,0.8,6.2,0,todo
-258,2,watchman-goby-pale-color,watchman-goby,pale-color,125,1,0.8,6.9,0,todo
-259,2,black-skirt-tetra-pale-color,black-skirt-tetra,pale-color,123,1,0.81,5.1,0,todo
-260,2,silver-arowana-rapid-breathing,silver-arowana,rapid-breathing,123,1,0.81,6.3,0,todo
-261,2,chili-rasbora-white-spots,chili-rasbora,white-spots,121,1,0.83,5.2,0,todo
-262,2,ember-tetra-rapid-breathing,ember-tetra,rapid-breathing,121,1,0.83,5.8,0,todo
-263,2,sparkling-gourami-losing-color,sparkling-gourami,losing-color,121,1,0.83,7.1,0,todo
-264,2,badis-bulging-eyes,badis,bulging-eyes,120,1,0.83,26.0,0,todo
+241,2,bolivian-ram-losing-color,bolivian-ram,losing-color,148,1,0.68,6.7,0,batch 33 (3157598)
+242,2,silver-arowana-missing-scales,silver-arowana,missing-scales,146,1,0.68,7.5,0,batch 33 (3157598)
+243,2,rainbow-shark-white-spots,rainbow-shark,white-spots,145,1,0.69,8.1,0,batch 33 (3157598)
+244,2,silver-arowana-torn-fins,silver-arowana,torn-fins,142,1,0.7,5.7,0,batch 33 (3157598)
+245,2,german-blue-ram-hiding,german-blue-ram,hiding,141,1,0.71,4.8,0,batch 33 (3157598)
+246,2,endlers-livebearer-aggressive,endlers-livebearer,aggressive,141,1,0.71,5.8,0,batch 33 (3157598)
+247,2,siamese-algae-eater-losing-color,siamese-algae-eater,losing-color,140,1,0.71,5.9,0,batch 33 (3157598)
+248,2,peppered-cory-pale-color,peppered-cory,pale-color,139,1,0.72,6.0,0,batch 33 (3157598)
+249,2,cherry-barb-swimming-sideways,cherry-barb,swimming-sideways,138,1,0.72,5.4,0,batch 33 (3157598)
+250,2,yoyo-loach-aggressive,yoyo-loach,aggressive,138,1,0.72,5.6,0,batch 33 (3157598)
+251,2,orchid-dottyback-aggressive,orchid-dottyback,aggressive,138,1,0.72,9.1,0,batch 33 (3157598)
+252,2,ornate-bichir-swimming-sideways,ornate-bichir,swimming-sideways,137,1,0.73,6.3,0,batch 33 (3157598)
+253,2,gold-barb-aggressive,gold-barb,aggressive,137,1,0.73,6.6,0,batch 33 (3157598)
+254,2,pictus-catfish-hiding,pictus-catfish,hiding,136,1,0.74,5.3,0,batch 33 (3157598)
+255,2,chili-rasbora-aggressive,chili-rasbora,aggressive,130,1,0.77,6.4,0,batch 33 (3157598)
+256,2,otocinclus-aggressive,otocinclus,aggressive,125,1,0.8,6.0,0,batch 33 (3157598)
+257,2,pygmy-cory-losing-color,pygmy-cory,losing-color,125,1,0.8,6.2,0,batch 33 (3157598)
+258,2,watchman-goby-pale-color,watchman-goby,pale-color,125,1,0.8,6.9,0,batch 33 (3157598)
+259,2,black-skirt-tetra-pale-color,black-skirt-tetra,pale-color,123,1,0.81,5.1,0,batch 33 (3157598)
+260,2,silver-arowana-rapid-breathing,silver-arowana,rapid-breathing,123,1,0.81,6.3,0,batch 33 (3157598)
+261,2,chili-rasbora-white-spots,chili-rasbora,white-spots,121,1,0.83,5.2,0,batch 33 (3157598)
+262,2,ember-tetra-rapid-breathing,ember-tetra,rapid-breathing,121,1,0.83,5.8,0,batch 33 (3157598)
+263,2,sparkling-gourami-losing-color,sparkling-gourami,losing-color,121,1,0.83,7.1,0,batch 33 (3157598)
+264,2,badis-bulging-eyes,badis,bulging-eyes,120,1,0.83,26.0,0,batch 33 (3157598)
 265,2,blood-parrot-cichlid-red-streaks,blood-parrot-cichlid,red-streaks,119,1,0.84,4.9,0,todo
 266,2,head-and-tail-light-tetra-black-spots,head-and-tail-light-tetra,black-spots,119,1,0.84,6.4,0,todo
 267,2,pristella-tetra-bulging-eyes,pristella-tetra,bulging-eyes,118,1,0.85,10.4,0,todo
