@@ -311,30 +311,30 @@ rank,tier,slug,species,symptom,impressions_28d,clicks_28d,ctr_pct,avg_position,p
 310,2,porcupine-puffer-white-spots,porcupine-puffer,white-spots,86,1,1.16,5.6,0,batch 35 (99f1cd9)
 311,2,silver-dollar-fin-rot,silver-dollar,fin-rot,86,1,1.16,6.1,0,batch 35 (99f1cd9)
 312,2,x-ray-tetra-red-streaks,x-ray-tetra,red-streaks,85,1,1.18,5.2,0,batch 35 (99f1cd9)
-313,2,bolivian-ram-hiding,bolivian-ram,hiding,85,1,1.18,6.4,0,todo
-314,2,glowlight-tetra-gasping,glowlight-tetra,gasping,85,1,1.18,6.7,0,todo
-315,2,panda-cory-cloudy-eyes,panda-cory,cloudy-eyes,85,1,1.18,6.8,0,todo
-316,2,silver-dollar-spots-on-fins,silver-dollar,spots-on-fins,85,1,1.18,8.2,0,todo
-317,2,foxface-rabbitfish-aggressive,foxface-rabbitfish,aggressive,84,1,1.19,5.0,0,todo
-318,2,watchman-goby-aggressive,watchman-goby,aggressive,84,1,1.19,6.3,0,todo
-319,2,julii-cory-clamped-fins,julii-cory,clamped-fins,84,1,1.19,6.8,0,todo
-320,2,sailfin-molly-jumping,sailfin-molly,jumping,84,1,1.19,7.8,0,todo
-321,2,siamese-algae-eater-lethargic,siamese-algae-eater,lethargic,82,1,1.22,6.0,0,todo
-322,2,french-angelfish-losing-color,french-angelfish,losing-color,82,1,1.22,6.2,54,todo
-323,2,celestial-pearl-danio-pale-color,celestial-pearl-danio,pale-color,81,1,1.23,5.4,0,todo
-324,2,rainbow-fish-curled-body,rainbow-fish,curled-body,81,1,1.23,8.6,0,todo
-325,2,croaking-gourami-not-eating,croaking-gourami,not-eating,81,1,1.23,8.6,0,todo
-326,2,senegal-bichir-losing-color,senegal-bichir,losing-color,80,1,1.25,5.3,0,todo
-327,2,clown-killifish-losing-color,clown-killifish,losing-color,80,1,1.25,6.0,0,todo
-328,2,midas-blenny-aggressive,midas-blenny,aggressive,80,1,1.25,8.0,0,todo
-329,2,black-skirt-tetra-red-streaks,black-skirt-tetra,red-streaks,79,1,1.27,4.7,0,todo
-330,2,pearl-gourami-gasping,pearl-gourami,gasping,79,1,1.27,5.6,0,todo
-331,2,congo-tetra-swimming-sideways,congo-tetra,swimming-sideways,79,1,1.27,6.2,0,todo
-332,2,peacock-cichlid-pale-color,peacock-cichlid,pale-color,79,1,1.27,7.2,0,todo
-333,2,head-and-tail-light-tetra-bloated,head-and-tail-light-tetra,bloated,79,1,1.27,7.7,0,todo
-334,2,white-cloud-mountain-minnow-spots-on-fins,white-cloud-mountain-minnow,spots-on-fins,79,1,1.27,8.4,0,todo
-335,2,six-line-wrasse-aggressive,six-line-wrasse,aggressive,79,1,1.27,9.8,0,todo
-336,2,thick-lipped-gourami-aggressive,thick-lipped-gourami,aggressive,78,1,1.28,5.7,0,todo
+313,2,bolivian-ram-hiding,bolivian-ram,hiding,85,1,1.18,6.4,0,batch 36 (1c9e6c1)
+314,2,glowlight-tetra-gasping,glowlight-tetra,gasping,85,1,1.18,6.7,0,batch 36 (1c9e6c1)
+315,2,panda-cory-cloudy-eyes,panda-cory,cloudy-eyes,85,1,1.18,6.8,0,batch 36 (1c9e6c1)
+316,2,silver-dollar-spots-on-fins,silver-dollar,spots-on-fins,85,1,1.18,8.2,0,batch 36 (1c9e6c1)
+317,2,foxface-rabbitfish-aggressive,foxface-rabbitfish,aggressive,84,1,1.19,5.0,0,batch 36 (1c9e6c1)
+318,2,watchman-goby-aggressive,watchman-goby,aggressive,84,1,1.19,6.3,0,batch 36 (1c9e6c1)
+319,2,julii-cory-clamped-fins,julii-cory,clamped-fins,84,1,1.19,6.8,0,batch 36 (1c9e6c1)
+320,2,sailfin-molly-jumping,sailfin-molly,jumping,84,1,1.19,7.8,0,batch 36 (1c9e6c1)
+321,2,siamese-algae-eater-lethargic,siamese-algae-eater,lethargic,82,1,1.22,6.0,0,batch 36 (1c9e6c1)
+322,2,french-angelfish-losing-color,french-angelfish,losing-color,82,1,1.22,6.2,54,batch 36 (1c9e6c1)
+323,2,celestial-pearl-danio-pale-color,celestial-pearl-danio,pale-color,81,1,1.23,5.4,0,batch 36 (1c9e6c1)
+324,2,rainbow-fish-curled-body,rainbow-fish,curled-body,81,1,1.23,8.6,0,batch 36 (1c9e6c1)
+325,2,croaking-gourami-not-eating,croaking-gourami,not-eating,81,1,1.23,8.6,0,batch 36 (1c9e6c1)
+326,2,senegal-bichir-losing-color,senegal-bichir,losing-color,80,1,1.25,5.3,0,batch 36 (1c9e6c1)
+327,2,clown-killifish-losing-color,clown-killifish,losing-color,80,1,1.25,6.0,0,batch 36 (1c9e6c1)
+328,2,midas-blenny-aggressive,midas-blenny,aggressive,80,1,1.25,8.0,0,batch 36 (1c9e6c1)
+329,2,black-skirt-tetra-red-streaks,black-skirt-tetra,red-streaks,79,1,1.27,4.7,0,batch 36 (1c9e6c1)
+330,2,pearl-gourami-gasping,pearl-gourami,gasping,79,1,1.27,5.6,0,batch 36 (1c9e6c1)
+331,2,congo-tetra-swimming-sideways,congo-tetra,swimming-sideways,79,1,1.27,6.2,0,batch 36 (1c9e6c1)
+332,2,peacock-cichlid-pale-color,peacock-cichlid,pale-color,79,1,1.27,7.2,0,batch 36 (1c9e6c1)
+333,2,head-and-tail-light-tetra-bloated,head-and-tail-light-tetra,bloated,79,1,1.27,7.7,0,batch 36 (1c9e6c1)
+334,2,white-cloud-mountain-minnow-spots-on-fins,white-cloud-mountain-minnow,spots-on-fins,79,1,1.27,8.4,0,batch 36 (1c9e6c1)
+335,2,six-line-wrasse-aggressive,six-line-wrasse,aggressive,79,1,1.27,9.8,0,batch 36 (1c9e6c1)
+336,2,thick-lipped-gourami-aggressive,thick-lipped-gourami,aggressive,78,1,1.28,5.7,0,batch 36 (1c9e6c1)
 337,2,black-neon-tetra-jumping,black-neon-tetra,jumping,78,1,1.28,9.4,0,todo
 338,2,swordtail-bloated,swordtail,bloated,77,1,1.3,4.0,0,todo
 339,2,otocinclus-sunken-belly,otocinclus,sunken-belly,77,1,1.3,4.9,0,todo
