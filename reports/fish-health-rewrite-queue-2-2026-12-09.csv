@@ -287,30 +287,30 @@ rank,tier,slug,species,symptom,impressions_28d,clicks_28d,ctr_pct,avg_position,p
 286,2,dwarf-puffer-pale-color,dwarf-puffer,pale-color,100,1,1.0,4.3,0,batch 34 (1847ed1)
 287,2,head-and-tail-light-tetra-red-streaks,head-and-tail-light-tetra,red-streaks,100,1,1.0,6.6,0,batch 34 (1847ed1)
 288,2,rainbow-fish-cloudy-eyes,rainbow-fish,cloudy-eyes,99,1,1.01,30.7,0,batch 34 (1847ed1)
-289,2,rope-fish-bulging-eyes,rope-fish,bulging-eyes,99,1,1.01,40.3,0,todo
-290,2,sparkling-gourami-pale-color,sparkling-gourami,pale-color,98,1,1.02,5.6,0,todo
-291,2,panda-cory-hiding,panda-cory,hiding,98,1,1.02,7.6,0,todo
-292,2,lyretail-anthias-hiding,lyretail-anthias,hiding,96,1,1.04,5.4,0,todo
-293,2,white-cloud-mountain-minnow-losing-color,white-cloud-mountain-minnow,losing-color,96,1,1.04,5.6,0,todo
-294,2,blue-tang-rapid-breathing,blue-tang,rapid-breathing,96,1,1.04,5.7,0,todo
-295,2,chinese-algae-eater-pale-color,chinese-algae-eater,pale-color,95,1,1.05,6.2,0,todo
-296,2,silver-arowana-fuzzy-growth,silver-arowana,fuzzy-growth,95,1,1.05,8.7,0,todo
-297,2,pictus-catfish-black-spots,pictus-catfish,black-spots,95,1,1.05,9.8,0,todo
-298,2,pictus-catfish-gasping,pictus-catfish,gasping,94,1,1.06,5.4,0,todo
-299,2,chinese-algae-eater-floating,chinese-algae-eater,floating,94,1,1.06,6.4,0,todo
-300,2,upside-down-catfish-losing-color,upside-down-catfish,losing-color,94,1,1.06,7.3,0,todo
-301,2,dwarf-chain-loach-aggressive,dwarf-chain-loach,aggressive,93,1,1.08,4.8,0,todo
-302,2,clown-loach-not-eating,clown-loach,not-eating,93,1,1.08,6.0,0,todo
-303,2,rainbow-fish-jumping,rainbow-fish,jumping,93,1,1.08,7.2,0,todo
-304,2,german-blue-ram-losing-color,german-blue-ram,losing-color,90,1,1.11,6.1,0,todo
-305,2,chili-rasbora-bloated,chili-rasbora,bloated,90,1,1.11,6.7,0,todo
-306,2,giant-gourami-bulging-eyes,giant-gourami,bulging-eyes,90,1,1.11,7.7,0,todo
-307,2,jack-dempsey-hiding,jack-dempsey,hiding,89,1,1.12,5.6,0,todo
-308,2,lionfish-cloudy-eyes,lionfish,cloudy-eyes,89,1,1.12,14.5,0,todo
-309,2,blood-parrot-cichlid-rubbing,blood-parrot-cichlid,rubbing,86,1,1.16,4.4,0,todo
-310,2,porcupine-puffer-white-spots,porcupine-puffer,white-spots,86,1,1.16,5.6,0,todo
-311,2,silver-dollar-fin-rot,silver-dollar,fin-rot,86,1,1.16,6.1,0,todo
-312,2,x-ray-tetra-red-streaks,x-ray-tetra,red-streaks,85,1,1.18,5.2,0,todo
+289,2,rope-fish-bulging-eyes,rope-fish,bulging-eyes,99,1,1.01,40.3,0,batch 35 (99f1cd9)
+290,2,sparkling-gourami-pale-color,sparkling-gourami,pale-color,98,1,1.02,5.6,0,batch 35 (99f1cd9)
+291,2,panda-cory-hiding,panda-cory,hiding,98,1,1.02,7.6,0,batch 35 (99f1cd9)
+292,2,lyretail-anthias-hiding,lyretail-anthias,hiding,96,1,1.04,5.4,0,batch 35 (99f1cd9)
+293,2,white-cloud-mountain-minnow-losing-color,white-cloud-mountain-minnow,losing-color,96,1,1.04,5.6,0,batch 35 (99f1cd9)
+294,2,blue-tang-rapid-breathing,blue-tang,rapid-breathing,96,1,1.04,5.7,0,batch 35 (99f1cd9)
+295,2,chinese-algae-eater-pale-color,chinese-algae-eater,pale-color,95,1,1.05,6.2,0,batch 35 (99f1cd9)
+296,2,silver-arowana-fuzzy-growth,silver-arowana,fuzzy-growth,95,1,1.05,8.7,0,batch 35 (99f1cd9)
+297,2,pictus-catfish-black-spots,pictus-catfish,black-spots,95,1,1.05,9.8,0,batch 35 (99f1cd9)
+298,2,pictus-catfish-gasping,pictus-catfish,gasping,94,1,1.06,5.4,0,batch 35 (99f1cd9)
+299,2,chinese-algae-eater-floating,chinese-algae-eater,floating,94,1,1.06,6.4,0,batch 35 (99f1cd9)
+300,2,upside-down-catfish-losing-color,upside-down-catfish,losing-color,94,1,1.06,7.3,0,batch 35 (99f1cd9)
+301,2,dwarf-chain-loach-aggressive,dwarf-chain-loach,aggressive,93,1,1.08,4.8,0,batch 35 (99f1cd9)
+302,2,clown-loach-not-eating,clown-loach,not-eating,93,1,1.08,6.0,0,batch 35 (99f1cd9)
+303,2,rainbow-fish-jumping,rainbow-fish,jumping,93,1,1.08,7.2,0,batch 35 (99f1cd9)
+304,2,german-blue-ram-losing-color,german-blue-ram,losing-color,90,1,1.11,6.1,0,batch 35 (99f1cd9)
+305,2,chili-rasbora-bloated,chili-rasbora,bloated,90,1,1.11,6.7,0,batch 35 (99f1cd9)
+306,2,giant-gourami-bulging-eyes,giant-gourami,bulging-eyes,90,1,1.11,7.7,0,batch 35 (99f1cd9)
+307,2,jack-dempsey-hiding,jack-dempsey,hiding,89,1,1.12,5.6,0,batch 35 (99f1cd9)
+308,2,lionfish-cloudy-eyes,lionfish,cloudy-eyes,89,1,1.12,14.5,0,batch 35 (99f1cd9)
+309,2,blood-parrot-cichlid-rubbing,blood-parrot-cichlid,rubbing,86,1,1.16,4.4,0,batch 35 (99f1cd9)
+310,2,porcupine-puffer-white-spots,porcupine-puffer,white-spots,86,1,1.16,5.6,0,batch 35 (99f1cd9)
+311,2,silver-dollar-fin-rot,silver-dollar,fin-rot,86,1,1.16,6.1,0,batch 35 (99f1cd9)
+312,2,x-ray-tetra-red-streaks,x-ray-tetra,red-streaks,85,1,1.18,5.2,0,batch 35 (99f1cd9)
 313,2,bolivian-ram-hiding,bolivian-ram,hiding,85,1,1.18,6.4,0,todo
 314,2,glowlight-tetra-gasping,glowlight-tetra,gasping,85,1,1.18,6.7,0,todo
 315,2,panda-cory-cloudy-eyes,panda-cory,cloudy-eyes,85,1,1.18,6.8,0,todo
