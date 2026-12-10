@@ -1,0 +1,419 @@
+{
+ "pages": 950,
+ "pairs": 450775,
+ "cross_family_pairs": 377825,
+ "cross": {
+  "structure": {
+   "p50": 0.075,
+   "p95": 0.149,
+   "p99": 0.267,
+   "p995": 0.339
+  },
+  "outline": {
+   "p50": 0,
+   "p95": 0,
+   "p99": 0.045,
+   "p995": 0.053
+  },
+  "tfidf": {
+   "p50": 0.04,
+   "p95": 0.103,
+   "p99": 0.17,
+   "p995": 0.201
+  },
+  "template": {
+   "p50": 0,
+   "p95": 0.009,
+   "p99": 0.013,
+   "p995": 0.018
+  }
+ },
+ "families": [
+  {
+   "family": "/species/*",
+   "pages": 265,
+   "words_median": 938,
+   "structure": 0.838,
+   "outline": 0.857,
+   "tfidf": 0.2,
+   "template": 0.651,
+   "max_sibling_template_median": 0.771
+  },
+  {
+   "family": "/fish-health/fish/*",
+   "pages": 252,
+   "words_median": 1499,
+   "structure": 1,
+   "outline": 0.714,
+   "tfidf": 0.473,
+   "template": 0.616,
+   "max_sibling_template_median": 0.887
+  },
+  {
+   "family": "/compatibility/{species}",
+   "pages": 91,
+   "words_median": 1938,
+   "structure": 1,
+   "outline": 1,
+   "tfidf": 0.73,
+   "template": 0.72,
+   "max_sibling_template_median": 0.881
+  },
+  {
+   "family": "/guides/*",
+   "pages": 43,
+   "words_median": 1690,
+   "structure": 0.169,
+   "outline": 0,
+   "tfidf": 0.099,
+   "template": 0.004,
+   "max_sibling_template_median": 0.028
+  },
+  {
+   "family": "/calculators/*-tank-size",
+   "pages": 33,
+   "words_median": 986,
+   "structure": 0.476,
+   "outline": 0.176,
+   "tfidf": 0.374,
+   "template": 0.194,
+   "max_sibling_template_median": 0.5
+  },
+  {
+   "family": "/guides/puffer-fish-care/*",
+   "pages": 20,
+   "words_median": 991,
+   "structure": 0.404,
+   "outline": 0.077,
+   "tfidf": 0.168,
+   "template": 0.002,
+   "max_sibling_template_median": 0.025
+  },
+  {
+   "family": "/identify/*",
+   "pages": 19,
+   "words_median": 1474,
+   "structure": 0.587,
+   "outline": 0,
+   "tfidf": 0.221,
+   "template": 0.034,
+   "max_sibling_template_median": 0.106
+  },
+  {
+   "family": "/tools/*",
+   "pages": 18,
+   "words_median": 1333,
+   "structure": 0.091,
+   "outline": 0,
+   "tfidf": 0.097,
+   "template": 0,
+   "max_sibling_template_median": 0.024
+  },
+  {
+   "family": "/guides/grouper-fish-care/*",
+   "pages": 11,
+   "words_median": 1289,
+   "structure": 0.479,
+   "outline": 0.077,
+   "tfidf": 0.206,
+   "template": 0.009,
+   "max_sibling_template_median": 0.022
+  },
+  {
+   "family": "/guides/snakehead-fish-care/*",
+   "pages": 10,
+   "words_median": 1278,
+   "structure": 0.4,
+   "outline": 0.069,
+   "tfidf": 0.233,
+   "template": 0.001,
+   "max_sibling_template_median": 0.007
+  },
+  {
+   "family": "/guides/tang-fish-care/*",
+   "pages": 10,
+   "words_median": 1354,
+   "structure": 0.481,
+   "outline": 0.077,
+   "tfidf": 0.199,
+   "template": 0.007,
+   "max_sibling_template_median": 0.016
+  },
+  {
+   "family": "/guides/parrot-fish-care/*",
+   "pages": 9,
+   "words_median": 1145,
+   "structure": 0.424,
+   "outline": 0.08,
+   "tfidf": 0.153,
+   "template": 0.002,
+   "max_sibling_template_median": 0.007
+  },
+  {
+   "family": "/tank-sizes/N-gallon-fish-tank",
+   "pages": 8,
+   "words_median": 5424,
+   "structure": 0.967,
+   "outline": 0.483,
+   "tfidf": 0.541,
+   "template": 0.167,
+   "max_sibling_template_median": 0.265
+  },
+  {
+   "family": "/aquarium-fish-diseases/*",
+   "pages": 7,
+   "words_median": 1580,
+   "structure": 0.173,
+   "outline": 0.045,
+   "tfidf": 0.556,
+   "template": 0.124,
+   "max_sibling_template_median": 0.612
+  },
+  {
+   "family": "/amphibians/axolotl/*",
+   "pages": 6,
+   "words_median": 3236,
+   "structure": 0.974,
+   "outline": 0.045,
+   "tfidf": 0.371,
+   "template": 0.039,
+   "max_sibling_template_median": 0.04
+  },
+  {
+   "family": "/guides/{x}-fish-care",
+   "pages": 5,
+   "words_median": 2824,
+   "structure": 0.072,
+   "outline": 0.017,
+   "tfidf": 0.18,
+   "template": 0.011,
+   "max_sibling_template_median": 0.018
+  },
+  {
+   "family": "/wiki/{x}",
+   "pages": 5,
+   "words_median": 924,
+   "structure": 0.988,
+   "outline": 0.818,
+   "tfidf": 0.25,
+   "template": 0.098,
+   "max_sibling_template_median": 0.104
+  },
+  {
+   "family": "/guides/{x}-care",
+   "pages": 4,
+   "words_median": 2144,
+   "structure": 0.163,
+   "outline": 0.077,
+   "tfidf": 0.139,
+   "template": 0.014,
+   "max_sibling_template_median": 0.015
+  },
+  {
+   "family": "/wiki/*",
+   "pages": 4,
+   "words_median": 1520,
+   "structure": 0.057,
+   "outline": 0,
+   "tfidf": 0.026,
+   "template": 0,
+   "max_sibling_template_median": 0.002
+  },
+  {
+   "family": "/guides/{x}-care/types",
+   "pages": 3,
+   "words_median": 2373,
+   "structure": 0.061,
+   "outline": 0.019,
+   "tfidf": 0.065,
+   "template": 0.003,
+   "max_sibling_template_median": 0.011
+  },
+  {
+   "family": "/guides/{x}-fish-care/breeding",
+   "pages": 3,
+   "words_median": 1139,
+   "structure": 0.12,
+   "outline": 0.107,
+   "tfidf": 0.258,
+   "template": 0.005,
+   "max_sibling_template_median": 0.013
+  },
+  {
+   "family": "/guides/{x}-fish-care/diseases",
+   "pages": 3,
+   "words_median": 1538,
+   "structure": 0.077,
+   "outline": 0.071,
+   "tfidf": 0.236,
+   "template": 0.025,
+   "max_sibling_template_median": 0.054
+  },
+  {
+   "family": "/guides/{x}-fish-care/tank-mates",
+   "pages": 3,
+   "words_median": 1101,
+   "structure": 0.141,
+   "outline": 0.045,
+   "tfidf": 0.137,
+   "template": 0.004,
+   "max_sibling_template_median": 0.015
+  },
+  {
+   "family": "/aquascaping/*",
+   "pages": 2,
+   "words_median": 1791,
+   "structure": 0.437,
+   "outline": 0.103,
+   "tfidf": 0.362,
+   "template": 0.074,
+   "max_sibling_template_median": 0.074
+  },
+  {
+   "family": "/guides/{x}-care/feeding",
+   "pages": 2,
+   "words_median": 951,
+   "structure": 0.073,
+   "outline": 0.074,
+   "tfidf": 0.17,
+   "template": 0.005,
+   "max_sibling_template_median": 0.005
+  },
+  {
+   "family": "/guides/{x}-care/tank-mates",
+   "pages": 2,
+   "words_median": 1305,
+   "structure": 0.162,
+   "outline": 0.036,
+   "tfidf": 0.195,
+   "template": 0.012,
+   "max_sibling_template_median": 0.012
+  },
+  {
+   "family": "/guides/{x}-care/tank-setup",
+   "pages": 2,
+   "words_median": 902,
+   "structure": 0.078,
+   "outline": 0.074,
+   "tfidf": 0.11,
+   "template": 0.016,
+   "max_sibling_template_median": 0.016
+  },
+  {
+   "family": "/guides/{x}-fish-care/food",
+   "pages": 2,
+   "words_median": 1049,
+   "structure": 0.106,
+   "outline": 0.061,
+   "tfidf": 0.214,
+   "template": 0.014,
+   "max_sibling_template_median": 0.014
+  },
+  {
+   "family": "/guides/{x}-fish-care/tank-size",
+   "pages": 2,
+   "words_median": 1117,
+   "structure": 0.15,
+   "outline": 0.08,
+   "tfidf": 0.221,
+   "template": 0.014,
+   "max_sibling_template_median": 0.014
+  },
+  {
+   "family": "/guides/{x}-care/breeding",
+   "pages": 2,
+   "words_median": 1358,
+   "structure": 0.028,
+   "outline": 0,
+   "tfidf": 0.231,
+   "template": 0.002,
+   "max_sibling_template_median": 0.002
+  },
+  {
+   "family": "/guides/{x}-care/water-parameters",
+   "pages": 2,
+   "words_median": 929,
+   "structure": 0.092,
+   "outline": 0,
+   "tfidf": 0.073,
+   "template": 0.001,
+   "max_sibling_template_median": 0.001
+  },
+  {
+   "family": "/guides/{x}-fish-care/male-vs-female",
+   "pages": 2,
+   "words_median": 850,
+   "structure": 0.211,
+   "outline": 0.037,
+   "tfidf": 0.206,
+   "template": 0.005,
+   "max_sibling_template_median": 0.005
+  },
+  {
+   "family": "/guides/{x}-fish-care/lifespan",
+   "pages": 2,
+   "words_median": 828,
+   "structure": 0.212,
+   "outline": 0.042,
+   "tfidf": 0.144,
+   "template": 0.006,
+   "max_sibling_template_median": 0.006
+  },
+  {
+   "family": "/guides/{x}-fish-care/size-growth",
+   "pages": 2,
+   "words_median": 975,
+   "structure": 0.238,
+   "outline": 0.107,
+   "tfidf": 0.257,
+   "template": 0.02,
+   "max_sibling_template_median": 0.02
+  },
+  {
+   "family": "/guides/{x}-fish-care/types",
+   "pages": 2,
+   "words_median": 1173,
+   "structure": 0.258,
+   "outline": 0.033,
+   "tfidf": 0.099,
+   "template": 0.003,
+   "max_sibling_template_median": 0.003
+  },
+  {
+   "family": "/guides/{x}-fish-care/water-parameters",
+   "pages": 2,
+   "words_median": 1242,
+   "structure": 0.187,
+   "outline": 0.2,
+   "tfidf": 0.286,
+   "template": 0.012,
+   "max_sibling_template_median": 0.012
+  },
+  {
+   "family": "/guides/puffer-fish-care/{x}",
+   "pages": 2,
+   "words_median": 895,
+   "structure": 0.583,
+   "outline": 0.107,
+   "tfidf": 0.128,
+   "template": 0.029,
+   "max_sibling_template_median": 0.029
+  },
+  {
+   "family": "/tanks/N-gallon-fish-tank",
+   "pages": 2,
+   "words_median": 6323,
+   "structure": 1,
+   "outline": 0.5,
+   "tfidf": 0.684,
+   "template": 0.265,
+   "max_sibling_template_median": 0.265
+  }
+ ],
+ "saved_pairs": 61429,
+ "saved_floor": {
+  "template": 0.3,
+  "tfidf": 0.25,
+  "outline": 0.6
+ }
+}

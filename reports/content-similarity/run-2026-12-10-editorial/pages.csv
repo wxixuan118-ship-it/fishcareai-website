@@ -1,0 +1,951 @@
+route,family,indexable,words,closest_sibling,sibling_template,closest_page,closest_tfidf,clicks,impressions,position,top_queries,action
+/about,/about,true,416,,0,/contact,0.242,,,,,
+/affiliate-disclosure,/affiliate-disclosure,true,477,,0,/about,0.224,,,,,
+/,/,true,921,,0,/guides/what-kind-of-water-for-fish-tank,0.477,,,,,
+/amphibians/axolotl,/amphibians/*,true,3171,,0,/amphibians/axolotl/diseases,0.471,,,,,
+/amphibians/axolotl/diet,/amphibians/axolotl/*,true,3275,/amphibians/axolotl/tank-size,0.039,/amphibians/axolotl/diseases,0.413,,,,,
+/amphibians/axolotl/lifespan,/amphibians/axolotl/*,true,3232,/amphibians/axolotl/tank-setup,0.04,/amphibians/axolotl,0.455,,,,,
+/amphibians/axolotl/diseases,/amphibians/axolotl/*,true,3437,/amphibians/axolotl/water-parameters,0.04,/amphibians/axolotl,0.471,,,,,
+/amphibians/axolotl/tank-setup,/amphibians/axolotl/*,true,3227,/amphibians/axolotl/tank-size,0.041,/amphibians/axolotl/tank-size,0.469,,,,,
+/aquarium-fish-diseases/angelfish-diseases,/aquarium-fish-diseases/*,true,2540,/aquarium-fish-diseases/discus-diseases,0.329,/aquarium-fish-diseases/discus-diseases,0.656,,,,,
+/app,/app,true,2720,,0,/tools/aquarium-log,0.317,,,,,
+/amphibians/axolotl/water-parameters,/amphibians/axolotl/*,true,3245,/amphibians/axolotl/tank-setup,0.041,/amphibians/axolotl,0.463,,,,,
+/aquarium-fish-diseases/clownfish,/aquarium-fish-diseases/*,true,2577,/aquarium-fish-diseases/tomato-clownfish-diseases,0.156,/aquarium-fish-diseases/percula-clownfish-diseases,0.619,,,,,
+/amphibians/axolotl/tank-size,/amphibians/axolotl/*,true,3236,/amphibians/axolotl/tank-setup,0.041,/amphibians/axolotl/tank-setup,0.469,,,,,
+/aquarium-fish-diseases/maroon-clownfish-diseases,/aquarium-fish-diseases/*,true,1446,/aquarium-fish-diseases/tomato-clownfish-diseases,0.631,/aquarium-fish-diseases/percula-clownfish-diseases,0.788,,,,,
+/aquarium-fish-diseases/discus-diseases,/aquarium-fish-diseases/*,true,2510,/aquarium-fish-diseases/angelfish-diseases,0.329,/aquarium-fish-diseases/angelfish-diseases,0.656,,,,,
+/aquarium-fish-diseases/ocellaris-clownfish-diseases,/aquarium-fish-diseases/*,true,1580,/aquarium-fish-diseases/maroon-clownfish-diseases,0.612,/aquarium-fish-diseases/percula-clownfish-diseases,0.781,,,,,
+/aquarium-fish-diseases/percula-clownfish-diseases,/aquarium-fish-diseases/*,true,1489,/aquarium-fish-diseases/maroon-clownfish-diseases,0.626,/aquarium-fish-diseases/maroon-clownfish-diseases,0.788,,,,,
+/aquarium-fish-diseases/tomato-clownfish-diseases,/aquarium-fish-diseases/*,true,1480,/aquarium-fish-diseases/maroon-clownfish-diseases,0.631,/aquarium-fish-diseases/percula-clownfish-diseases,0.766,,,,,
+/aquascaping/hardscape,/aquascaping/*,true,1816,/aquascaping/iwagumi,0.074,/aquascaping/iwagumi,0.362,,,,,
+/aquascaping,/aquascaping,true,2040,,0,/aquascaping/iwagumi,0.493,,,,,
+/aquascaping/iwagumi,/aquascaping/*,true,1791,/aquascaping/hardscape,0.074,/aquascaping,0.493,,,,,
+/calculators,/calculators,true,1267,,0,/calculators/angelfish-tank-size,0.213,,,,,
+/calculators/bristlenose-pleco-tank-size,/calculators/*-tank-size,true,945,/calculators/german-blue-ram-tank-size,0.507,/calculators/cherry-barb-tank-size,0.674,,,,,
+/calculators/angelfish-tank-size,/calculators/*-tank-size,true,1663,/calculators/discus-fish-tank-size,0.251,/calculators/discus-fish-tank-size,0.482,,,,,
+/calculators/cardinal-tetra-tank-size,/calculators/*-tank-size,true,1010,/calculators/otocinclus-tank-size,0.51,/calculators/german-blue-ram-tank-size,0.706,,,,,
+/calculators/cherry-barb-tank-size,/calculators/*-tank-size,true,939,/calculators/kuhli-loach-tank-size,0.531,/calculators/tiger-barb-tank-size,0.751,,,,,
+/calculators/cherry-shrimp-tank-size,/calculators/*-tank-size,true,959,/calculators/corydoras-tank-size,0.534,/calculators/neon-tetra-tank-size,0.603,,,,,
+/calculators/betta-fish-tank-size,/calculators/*-tank-size,true,1301,/calculators/goldfish-tank-size,0.227,/calculators/guppy-tank-size,0.385,,,,,
+/calculators/clownfish-tank-size,/calculators/*-tank-size,true,949,/calculators/german-blue-ram-tank-size,0.474,/calculators/bristlenose-pleco-tank-size,0.654,,,,,
+/calculators/discus-fish-tank-size,/calculators/*-tank-size,true,1313,/calculators/oscar-fish-tank-size,0.258,/calculators/angelfish-tank-size,0.482,,,,,
+/calculators/corydoras-tank-size,/calculators/*-tank-size,true,988,/calculators/otocinclus-tank-size,0.565,/calculators/pygmy-corydoras-tank-size,0.725,,,,,
+/calculators/dwarf-gourami-tank-size,/calculators/*-tank-size,true,940,/calculators/bristlenose-pleco-tank-size,0.505,/calculators/honey-gourami-tank-size,0.778,,,,,
+/calculators/ember-tetra-tank-size,/calculators/*-tank-size,true,983,/calculators/pygmy-corydoras-tank-size,0.521,/calculators/pygmy-corydoras-tank-size,0.64,,,,,
+/calculators/endlers-livebearer-tank-size,/calculators/*-tank-size,true,947,/calculators/cherry-barb-tank-size,0.494,/calculators/platy-fish-tank-size,0.6,,,,,
+/calculators/german-blue-ram-tank-size,/calculators/*-tank-size,true,966,/calculators/kribensis-tank-size,0.511,/calculators/cardinal-tetra-tank-size,0.706,,,,,
+/calculators/goldfish-tank-size,/calculators/*-tank-size,true,1399,/calculators/betta-fish-tank-size,0.227,/calculators/discus-fish-tank-size,0.378,,,,,
+/calculators/grouper-fish-tank-size,/calculators/*-tank-size,true,1193,/calculators/rainbow-fish-tank-size,0.173,/guides/grouper-fish-care/tank-size,0.529,,,,,
+/calculators/guppy-tank-size,/calculators/*-tank-size,true,1963,/calculators/platy-fish-tank-size,0.276,/calculators/platy-fish-tank-size,0.598,,,,,
+/calculators/honey-gourami-tank-size,/calculators/*-tank-size,true,967,/calculators/harlequin-rasbora-tank-size,0.5,/calculators/dwarf-gourami-tank-size,0.778,,,,,
+/calculators/harlequin-rasbora-tank-size,/calculators/*-tank-size,true,975,/calculators/otocinclus-tank-size,0.527,/calculators/cherry-barb-tank-size,0.645,,,,,
+/calculators/koi-fish-tank-size,/calculators/*-tank-size,true,1344,/calculators/oscar-fish-tank-size,0.177,/tools/koi-pond-stocking-calculator,0.346,,,,,
+/calculators/kuhli-loach-tank-size,/calculators/*-tank-size,true,956,/calculators/corydoras-tank-size,0.533,/calculators/cherry-barb-tank-size,0.63,,,,,
+/calculators/kribensis-tank-size,/calculators/*-tank-size,true,928,/calculators/german-blue-ram-tank-size,0.511,/calculators/german-blue-ram-tank-size,0.605,,,,,
+/calculators/molly-fish-tank-size,/calculators/*-tank-size,true,1437,/calculators/swordtail-fish-tank-size,0.323,/calculators/guppy-tank-size,0.521,,,,,
+/calculators/neon-tetra-tank-size,/calculators/*-tank-size,true,1050,/calculators/cherry-barb-tank-size,0.501,/calculators/cardinal-tetra-tank-size,0.675,,,,,
+/calculators/otocinclus-tank-size,/calculators/*-tank-size,true,940,/calculators/pygmy-corydoras-tank-size,0.567,/calculators/bristlenose-pleco-tank-size,0.602,,,,,
+/calculators/oscar-fish-tank-size,/calculators/*-tank-size,true,1322,/calculators/discus-fish-tank-size,0.258,/calculators/discus-fish-tank-size,0.441,,,,,
+/calculators/platy-fish-tank-size,/calculators/*-tank-size,true,958,/calculators/otocinclus-tank-size,0.493,/calculators/dwarf-gourami-tank-size,0.611,,,,,
+/calculators/pygmy-corydoras-tank-size,/calculators/*-tank-size,true,969,/calculators/otocinclus-tank-size,0.567,/calculators/corydoras-tank-size,0.725,,,,,
+/calculators/rainbow-fish-tank-size,/calculators/*-tank-size,true,1167,/calculators/grouper-fish-tank-size,0.173,/guides/rainbow-fish-care/tank-size,0.507,,,,,
+/calculators/swordtail-fish-tank-size,/calculators/*-tank-size,true,1454,/calculators/molly-fish-tank-size,0.323,/calculators/platy-fish-tank-size,0.523,,,,,
+/calculators/tang-fish-tank-size,/calculators/*-tank-size,true,1251,/calculators/rainbow-fish-tank-size,0.166,/guides/tang-fish-care/tank-size,0.589,,,,,
+/calculators/white-cloud-minnow-tank-size,/calculators/*-tank-size,true,973,/calculators/otocinclus-tank-size,0.531,/calculators/neon-tetra-tank-size,0.64,,,,,
+/calculators/tiger-barb-tank-size,/calculators/*-tank-size,true,986,/calculators/cherry-barb-tank-size,0.528,/calculators/cherry-barb-tank-size,0.751,,,,,
+/compatibility,/compatibility,true,718,,0,/tools/fish-compatibility-checker,0.494,,,,,
+/calculators/zebra-danio-tank-size,/calculators/*-tank-size,true,1412,/calculators/discus-fish-tank-size,0.218,/calculators/angelfish-tank-size,0.445,,,,,
+/compatibility/betta-fish,/compatibility/{species},true,837,/compatibility/electric-yellow-cichlid,0.3,/compatibility/black-ghost-knifefish,0.715,,,,,
+/compatibility/angelfish,/compatibility/{species},true,1858,/compatibility/african-butterfly-fish,0.851,/compatibility/african-butterfly-fish,0.875,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/black-ghost-knifefish,/compatibility/{species},true,769,/compatibility/electric-yellow-cichlid,0.45,/compatibility/electric-yellow-cichlid,0.778,,,,,
+/compatibility/black-neon-tetra,/compatibility/{species},true,2079,/compatibility/lemon-tetra,0.931,/compatibility/lemon-tetra,0.952,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/african-butterfly-fish,/compatibility/{species},true,2192,/compatibility/angelfish,0.851,/compatibility/angelfish,0.875,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/black-ruby-barb,/compatibility/{species},true,2052,/compatibility/lemon-tetra,0.927,/compatibility/black-neon-tetra,0.898,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/blue-tang,/compatibility/{species},true,929,/compatibility/yellow-tang,0.154,/compatibility/yellow-tang,0.64,,,,,
+/compatibility/bolivian-ram,/compatibility/{species},true,2082,/compatibility/giant-danio,0.881,/compatibility/red-eye-tetra,0.876,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/black-phantom-tetra,/compatibility/{species},true,2028,/compatibility/diamond-tetra,0.908,/compatibility/cardinal-tetra,0.898,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/bristlenose-pleco,/compatibility/{species},true,1959,/compatibility/rainbow-shark,0.894,/compatibility/clown-pleco,0.872,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/bosemans-rainbowfish,/compatibility/{species},true,2049,/compatibility/rosy-barb,0.856,/compatibility/zebra-pleco,0.819,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/cherry-barb,/compatibility/{species},true,1874,/compatibility/threadfin-rainbowfish,0.922,/compatibility/congo-tetra,0.892,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/chili-rasbora,/compatibility/{species},true,1831,/compatibility/cardinal-tetra,0.891,/compatibility/black-phantom-tetra,0.86,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/cherry-shrimp,/compatibility/{species},true,1779,/compatibility/nerite-snail,0.859,/compatibility/nerite-snail,0.852,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/clown-loach,/compatibility/{species},true,1763,/compatibility/moonlight-gourami,0.831,/compatibility/moonlight-gourami,0.827,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/clown-pleco,/compatibility/{species},true,1945,/compatibility/kuhli-loach,0.892,/compatibility/neon-rainbowfish,0.894,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/clown-knifefish,/compatibility/{species},true,2051,/compatibility/silver-arowana,0.865,/compatibility/silver-arowana,0.878,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/cardinal-tetra,/compatibility/{species},true,1898,/compatibility/ember-tetra,0.913,/compatibility/black-phantom-tetra,0.898,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/congo-tetra,/compatibility/{species},true,1939,/compatibility/glowlight-danio,0.921,/compatibility/neon-rainbowfish,0.916,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/coral-beauty,/compatibility/{species},true,876,/compatibility/flame-angelfish,0.216,/compatibility/flame-angelfish,0.751,,,,,
+/compatibility/corydoras,/compatibility/{species},true,1921,/compatibility/swordtail,0.717,/compatibility/zebra-loach,0.906,,,,,
+/compatibility/diamond-tetra,/compatibility/{species},true,1964,/compatibility/glowlight-tetra,0.911,/compatibility/black-phantom-tetra,0.883,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/denison-barb,/compatibility/{species},true,1983,/compatibility/rosy-barb,0.901,/compatibility/rosy-barb,0.872,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/discus,/compatibility/{species},true,1929,/compatibility/clown-loach,0.805,/compatibility/bosemans-rainbowfish,0.811,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/dwarf-gourami,/compatibility/{species},true,1938,/compatibility/giant-danio,0.883,/compatibility/giant-danio,0.842,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/dwarf-chain-loach,/compatibility/{species},true,2079,/compatibility/lemon-tetra,0.907,/compatibility/black-ruby-barb,0.896,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/ember-tetra,/compatibility/{species},true,1900,/compatibility/cardinal-tetra,0.913,/compatibility/cardinal-tetra,0.883,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/electric-yellow-cichlid,/compatibility/{species},true,755,/compatibility/zebra-pleco,0.525,/compatibility/black-ghost-knifefish,0.778,,,,,
+/compatibility/firefish-goby,/compatibility/{species},true,855,/compatibility/watchman-goby,0.156,/compatibility/watchman-goby,0.564,,,,,
+/compatibility/fire-eel,/compatibility/{species},true,1992,/compatibility/senegal-bichir,0.792,/compatibility/senegal-bichir,0.855,,,,,
+/compatibility/flame-angelfish,/compatibility/{species},true,849,/compatibility/coral-beauty,0.216,/compatibility/coral-beauty,0.751,,,,,
+/compatibility/frontosa-cichlid,/compatibility/{species},true,2045,/compatibility/severum-cichlid,0.81,/compatibility/peacock-cichlid,0.835,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/glass-catfish,/compatibility/{species},true,1921,/compatibility/chili-rasbora,0.888,/compatibility/black-phantom-tetra,0.864,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/giant-danio,/compatibility/{species},true,1996,/compatibility/rainbow-shark,0.892,/compatibility/yoyo-loach,0.883,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/glowlight-danio,/compatibility/{species},true,1946,/compatibility/congo-tetra,0.921,/compatibility/glowlight-tetra,0.894,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/foxface-rabbitfish,/compatibility/{species},true,817,/compatibility/yellow-tang,0.188,/compatibility/blue-tang,0.537,,,,,
+/compatibility/glowlight-tetra,/compatibility/{species},true,1959,/compatibility/black-ruby-barb,0.924,/compatibility/black-neon-tetra,0.916,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/green-terror-cichlid,/compatibility/{species},true,785,/compatibility/electric-yellow-cichlid,0.425,/compatibility/electric-yellow-cichlid,0.747,,,,,
+/compatibility/goldfish,/compatibility/{species},true,1447,/compatibility/electric-yellow-cichlid,0.438,/compatibility/betta-fish,0.471,,,,,
+/compatibility/harlequin-rasbora,/compatibility/{species},true,1933,/compatibility/otocinclus,0.938,/compatibility/otocinclus,0.908,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/hillstream-loach,/compatibility/{species},true,2050,/compatibility/kuhli-loach,0.918,/compatibility/julii-cory,0.862,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/guppy,/compatibility/{species},true,1660,/compatibility/black-phantom-tetra,0.84,/compatibility/platy,0.832,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/keyhole-cichlid,/compatibility/{species},true,1914,/compatibility/congo-tetra,0.91,/compatibility/sterbai-cory,0.878,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/jewel-cichlid,/compatibility/{species},true,2011,/compatibility/texas-cichlid,0.836,/compatibility/texas-cichlid,0.854,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/honey-gourami,/compatibility/{species},true,1872,/compatibility/harlequin-rasbora,0.907,/compatibility/sparkling-gourami,0.887,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/julii-cory,/compatibility/{species},true,1919,/compatibility/black-ruby-barb,0.887,/compatibility/black-neon-tetra,0.906,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/kuhli-loach,/compatibility/{species},true,1975,/compatibility/panda-cory,0.923,/compatibility/clown-pleco,0.866,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/koi,/compatibility/{species},true,1647,/compatibility/chili-rasbora,0.719,/compatibility/severum-cichlid,0.794,,,,,
+/compatibility/lionfish,/compatibility/{species},true,867,/compatibility/foxface-rabbitfish,0.126,/compatibility/foxface-rabbitfish,0.521,,,,,
+/compatibility/molly,/compatibility/{species},true,1831,/compatibility/ember-tetra,0.872,/compatibility/platy,0.842,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/moonlight-gourami,/compatibility/{species},true,2016,/compatibility/bristlenose-pleco,0.843,/compatibility/three-spot-gourami,0.868,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/lemon-tetra,/compatibility/{species},true,1972,/compatibility/black-neon-tetra,0.931,/compatibility/black-neon-tetra,0.952,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/neon-rainbowfish,/compatibility/{species},true,1960,/compatibility/congo-tetra,0.913,/compatibility/congo-tetra,0.916,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/neon-tetra,/compatibility/{species},true,1829,/compatibility/harlequin-rasbora,0.881,/compatibility/otocinclus,0.852,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/mystery-snail,/compatibility/{species},true,1749,/compatibility/nerite-snail,0.856,/compatibility/nerite-snail,0.818,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/otocinclus,/compatibility/{species},true,1845,/compatibility/harlequin-rasbora,0.938,/compatibility/x-ray-tetra,0.913,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/oscar,/compatibility/{species},true,1741,/compatibility/clown-knifefish,0.829,/compatibility/jewel-cichlid,0.793,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/pajama-cardinalfish,/compatibility/{species},true,892,/compatibility/royal-gramma,0.158,/compatibility/royal-gramma,0.563,,,,,
+/compatibility/panda-cory,/compatibility/{species},true,1990,/compatibility/kuhli-loach,0.923,/compatibility/otocinclus,0.902,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/nerite-snail,/compatibility/{species},true,1727,/compatibility/cherry-shrimp,0.859,/compatibility/cherry-shrimp,0.852,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/pea-puffer,/compatibility/{species},true,1751,/compatibility/chili-rasbora,0.805,/compatibility/ember-tetra,0.778,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/pearl-danio,/compatibility/{species},true,2027,/compatibility/otocinclus,0.905,/compatibility/harlequin-rasbora,0.9,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/peacock-cichlid,/compatibility/{species},true,2056,/compatibility/severum-cichlid,0.838,/compatibility/molly,0.839,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/platy,/compatibility/{species},true,1802,/compatibility/swordtail,0.906,/compatibility/swordtail,0.853,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/percula-clownfish,/compatibility/{species},true,871,/compatibility/firefish-goby,0.139,/compatibility/blue-tang,0.522,,,,,
+/compatibility/peppered-cory,/compatibility/{species},true,1946,/compatibility/kuhli-loach,0.887,/compatibility/corydoras,0.892,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/pygmy-corydoras,/compatibility/{species},true,1894,/compatibility/otocinclus,0.914,/compatibility/pearl-danio,0.884,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/red-eye-tetra,/compatibility/{species},true,2177,/compatibility/tiger-barb,0.898,/compatibility/tiger-barb,0.886,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/rainbow-shark,/compatibility/{species},true,1929,/compatibility/bristlenose-pleco,0.894,/compatibility/yoyo-loach,0.879,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/senegal-bichir,/compatibility/{species},true,1976,/compatibility/angelfish,0.803,/compatibility/fire-eel,0.855,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/serpae-tetra,/compatibility/{species},true,2041,/compatibility/lemon-tetra,0.912,/compatibility/red-eye-tetra,0.88,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/royal-gramma,/compatibility/{species},true,900,/compatibility/watchman-goby,0.167,/compatibility/pajama-cardinalfish,0.563,,,,,
+/compatibility/severum-cichlid,/compatibility/{species},true,2030,/compatibility/peacock-cichlid,0.838,/compatibility/peacock-cichlid,0.827,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/silver-arowana,/compatibility/{species},true,2114,/compatibility/clown-knifefish,0.865,/compatibility/clown-knifefish,0.878,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/rosy-barb,/compatibility/{species},true,2085,/compatibility/denison-barb,0.901,/compatibility/denison-barb,0.872,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/sparkling-gourami,/compatibility/{species},true,1963,/compatibility/x-ray-tetra,0.937,/compatibility/otocinclus,0.912,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/silver-dollar,/compatibility/{species},true,1967,/compatibility/kuhli-loach,0.897,/compatibility/moonlight-gourami,0.86,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/texas-cichlid,/compatibility/{species},true,2062,/compatibility/jewel-cichlid,0.836,/compatibility/jewel-cichlid,0.854,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/sterbai-cory,/compatibility/{species},true,1994,/compatibility/kuhli-loach,0.901,/compatibility/keyhole-cichlid,0.878,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/swordtail,/compatibility/{species},true,1779,/compatibility/platy,0.906,/compatibility/platy,0.853,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/three-spot-gourami,/compatibility/{species},true,2123,/compatibility/rainbow-shark,0.838,/compatibility/moonlight-gourami,0.868,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/threadfin-rainbowfish,/compatibility/{species},true,1956,/compatibility/cherry-barb,0.922,/compatibility/neon-rainbowfish,0.899,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/tiger-barb,/compatibility/{species},true,2036,/compatibility/red-eye-tetra,0.898,/compatibility/red-eye-tetra,0.886,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/x-ray-tetra,/compatibility/{species},true,2075,/compatibility/sparkling-gourami,0.937,/compatibility/otocinclus,0.913,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/weather-loach,/compatibility/{species},true,1828,/compatibility/bosemans-rainbowfish,0.842,/compatibility/clown-loach,0.804,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/yellow-tang,/compatibility/{species},true,888,/compatibility/foxface-rabbitfish,0.188,/compatibility/blue-tang,0.64,,,,,
+/compatibility/yoyo-loach,/compatibility/{species},true,1944,/compatibility/kuhli-loach,0.883,/compatibility/giant-danio,0.883,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/watchman-goby,/compatibility/{species},true,834,/compatibility/royal-gramma,0.167,/compatibility/firefish-goby,0.564,,,,,
+/compatibility/zebra-pleco,/compatibility/{species},true,2090,/compatibility/bolivian-ram,0.879,/compatibility/red-eye-tetra,0.868,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/zebra-loach,/compatibility/{species},true,1952,/compatibility/julii-cory,0.879,/compatibility/corydoras,0.906,,,,,模板复制：待 Search Console 定重写还是合并
+/compatibility/zebra-danio,/compatibility/{species},true,1927,/compatibility/swordtail,0.888,/compatibility/corydoras,0.893,,,,,模板复制：待 Search Console 定重写还是合并
+/contact,/contact,true,125,,0,/about,0.242,,,,,
+/disclaimer,/disclaimer,true,530,,0,/guides/ich-treatment,0.153,,,,,
+/editorial-policy,/editorial-policy,true,619,,0,/about,0.181,,,,,
+/fish-health/fish/adolfo-cory,/fish-health/fish/*,true,1374,/fish-health/fish/guppy,0.808,/fish-health/fish/panda-cory,0.631,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/african-butterfly-fish,/fish-health/fish/*,true,1654,/fish-health/fish/guppy,0.872,/fish-health/fish/otocinclus,0.571,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/altolamprologus,/fish-health/fish/*,true,1665,/fish-health/fish/guppy,0.865,/fish-health/fish/lemon-tetra,0.575,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/achilles-tang,/fish-health/fish/*,true,1434,/fish-health/fish/guppy,0.854,/fish-health/fish/powder-blue-tang,0.629,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/american-flagfish,/fish-health/fish/*,true,1465,/fish-health/fish/guppy,0.896,/fish-health/fish/otocinclus,0.534,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/angelfish,/fish-health/fish/*,true,1099,/fish-health/fish/guppy,0.86,/fish-health/fish/betta-fish,0.725,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health,/fish-health,true,4853,,0,/species,0.669,,,,,
+/fish-health/fish/archer-fish,/fish-health/fish/*,true,1732,/fish-health/fish/guppy,0.86,/fish-health/fish/black-ruby-barb,0.526,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/arc-eye-hawkfish,/fish-health/fish/*,true,1715,/fish-health/fish/guppy,0.822,/fish-health/fish/longnose-hawkfish,0.514,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/asian-stone-catfish,/fish-health/fish/*,true,1574,/fish-health/fish/guppy,0.868,/fish-health/fish/threadfin-rainbowfish,0.514,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/australian-rainbowfish,/fish-health/fish/*,true,1570,/fish-health/fish/guppy,0.875,/fish-health/fish/neon-rainbowfish,0.64,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/badis,/fish-health/fish/*,true,1523,/fish-health/fish/guppy,0.904,/fish-health/fish/red-phantom-tetra,0.558,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/banggai-cardinalfish,/fish-health/fish/*,true,1385,/fish-health/fish/guppy,0.859,/fish-health/fish/pajama-cardinalfish,0.597,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/bala-shark,/fish-health/fish/*,true,1370,/fish-health/fish/guppy,0.911,/fish-health/fish/rainbow-shark,0.645,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/betta-fish,/fish-health/fish/*,true,1028,/fish-health/fish/guppy,0.968,/fish-health/fish/guppy,0.764,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/betta-smaragdina,/fish-health/fish/*,true,1684,/fish-health/fish/guppy,0.877,/fish-health/fish/betta-fish,0.572,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/betta-imbellis,/fish-health/fish/*,true,1702,/fish-health/fish/guppy,0.868,/fish-health/fish/betta-fish,0.544,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/black-neon-tetra,/fish-health/fish/*,true,1176,/fish-health/fish/guppy,0.938,/fish-health/fish/neon-tetra,0.769,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/black-ghost-knifefish,/fish-health/fish/*,true,1528,/fish-health/fish/guppy,0.888,/fish-health/fish/otocinclus,0.589,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/bicolor-angelfish,/fish-health/fish/*,true,1646,/fish-health/fish/guppy,0.845,/fish-health/fish/serpae-tetra,0.612,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/black-phantom-tetra,/fish-health/fish/*,true,1585,/fish-health/fish/guppy,0.889,/fish-health/fish/red-phantom-tetra,0.755,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/black-skirt-tetra,/fish-health/fish/*,true,1401,/fish-health/fish/guppy,0.889,/fish-health/fish/red-eye-tetra,0.648,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/black-ruby-barb,/fish-health/fish/*,true,1522,/fish-health/fish/guppy,0.889,/fish-health/fish/cherry-barb,0.695,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/blood-parrot-cichlid,/fish-health/fish/*,true,1099,/fish-health/fish/guppy,0.956,/fish-health/fish/betta-fish,0.66,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/blind-cave-tetra,/fish-health/fish/*,true,1719,/fish-health/fish/guppy,0.878,/fish-health/fish/serpae-tetra,0.576,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/blue-damselfish,/fish-health/fish/*,true,1919,/fish-health/fish/guppy,0.845,/fish-health/fish/yellowtail-damselfish,0.59,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/blue-dolphin-cichlid,/fish-health/fish/*,true,2028,/fish-health/fish/guppy,0.878,/fish-health/fish/blue-danio,0.552,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/blue-danio,/fish-health/fish/*,true,2338,/fish-health/fish/guppy,0.901,/fish-health/fish/blue-dolphin-cichlid,0.552,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/blue-gularis-killifish,/fish-health/fish/*,true,1704,/fish-health/fish/guppy,0.883,/fish-health/fish/steel-blue-killifish,0.645,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/boesemans-rainbowfish,/fish-health/fish/*,true,1690,/fish-health/fish/guppy,0.797,/fish-health/fish/bosemans-rainbowfish,0.732,,,,,
+/fish-health/fish/blue-tang,/fish-health/fish/*,true,1299,/fish-health/fish/guppy,0.862,/fish-health/fish/pacific-blue-tang,0.7,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/bristlenose-pleco,/fish-health/fish/*,true,1258,/fish-health/fish/guppy,0.907,/fish-health/fish/common-pleco,0.69,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/bosemans-rainbowfish,/fish-health/fish/*,true,1596,/fish-health/fish/guppy,0.819,/fish-health/fish/boesemans-rainbowfish,0.732,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/bronze-cory,/fish-health/fish/*,true,1481,/fish-health/fish/guppy,0.9,/fish-health/fish/panda-cory,0.636,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/bolivian-ram,/fish-health/fish/*,true,1089,/fish-health/fish/guppy,0.918,/fish-health/fish/german-blue-ram,0.683,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/buenos-aires-tetra,/fish-health/fish/*,true,1657,/fish-health/fish/guppy,0.887,/fish-health/fish/diamond-tetra,0.578,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/celebes-rainbowfish,/fish-health/fish/*,true,1785,/fish-health/fish/guppy,0.879,/fish-health/fish/serpae-tetra,0.561,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/cardinal-tetra,/fish-health/fish/*,true,1100,/fish-health/fish/guppy,0.949,/fish-health/fish/neon-tetra,0.743,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/celestial-pearl-danio,/fish-health/fish/*,true,1345,/fish-health/fish/guppy,0.917,/fish-health/fish/pearl-danio,0.703,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/chalk-bass,/fish-health/fish/*,true,1681,/fish-health/fish/guppy,0.84,/fish-health/fish/peacock-bass,0.525,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/checkerboard-cichlid,/fish-health/fish/*,true,1595,/fish-health/fish/guppy,0.878,/fish-health/fish/frontosa-cichlid,0.651,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/checkered-barb,/fish-health/fish/*,true,1522,/fish-health/fish/guppy,0.887,/fish-health/fish/black-ruby-barb,0.641,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/cherry-barb,/fish-health/fish/*,true,1160,/fish-health/fish/guppy,0.923,/fish-health/fish/tiger-barb,0.726,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/chili-rasbora,/fish-health/fish/*,true,1099,/fish-health/fish/guppy,0.951,/fish-health/fish/harlequin-rasbora,0.678,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/chinese-algae-eater,/fish-health/fish/*,true,1349,/fish-health/fish/guppy,0.926,/fish-health/fish/siamese-algae-eater,0.597,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/chocolate-gourami,/fish-health/fish/*,true,1499,/fish-health/fish/guppy,0.893,/fish-health/fish/chocolate-cichlid,0.668,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/chocolate-cichlid,/fish-health/fish/*,true,1610,/fish-health/fish/guppy,0.887,/fish-health/fish/chocolate-gourami,0.668,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/cleaner-wrasse,/fish-health/fish/*,true,1493,/fish-health/fish/guppy,0.856,/fish-health/fish/leopard-wrasse,0.589,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/clown-killifish,/fish-health/fish/*,true,1270,/fish-health/fish/guppy,0.91,/fish-health/fish/gardneri-killifish,0.579,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/clown-barb,/fish-health/fish/*,true,1704,/fish-health/fish/guppy,0.875,/fish-health/fish/denison-barb,0.686,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/clown-knifefish,/fish-health/fish/*,true,1543,/fish-health/fish/guppy,0.889,/fish-health/fish/clown-pleco,0.604,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/clown-pleco,/fish-health/fish/*,true,1440,/fish-health/fish/guppy,0.893,/fish-health/fish/bristlenose-pleco,0.684,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/clown-rasbora,/fish-health/fish/*,true,1777,/fish-health/fish/guppy,0.875,/fish-health/fish/otocinclus,0.635,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/clown-triggerfish,/fish-health/fish/*,true,1611,/fish-health/fish/guppy,0.865,/fish-health/fish/red-phantom-tetra,0.541,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/clown-loach,/fish-health/fish/*,true,1245,/fish-health/fish/guppy,0.932,/fish-health/fish/betta-fish,0.633,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/cockatoo-cichlid,/fish-health/fish/*,true,1477,/fish-health/fish/guppy,0.888,/fish-health/fish/electric-yellow-cichlid,0.575,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/columbian-tetra,/fish-health/fish/*,true,1408,/fish-health/fish/guppy,0.828,/fish-health/fish/red-eye-tetra,0.625,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/common-hatchetfish,/fish-health/fish/*,true,1688,/fish-health/fish/guppy,0.878,/fish-health/fish/marbled-hatchetfish,0.585,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/common-pleco,/fish-health/fish/*,true,1091,/fish-health/fish/guppy,0.955,/fish-health/fish/neon-tetra,0.726,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/congo-tetra,/fish-health/fish/*,true,1506,/fish-health/fish/guppy,0.909,/fish-health/fish/lemon-tetra,0.665,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/convict-cichlid,/fish-health/fish/*,true,1433,/fish-health/fish/guppy,0.9,/fish-health/fish/peacock-cichlid,0.598,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/coral-beauty,/fish-health/fish/*,true,1299,/fish-health/fish/guppy,0.883,/fish-health/fish/betta-fish,0.599,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/cuckoo-catfish,/fish-health/fish/*,true,1543,/fish-health/fish/guppy,0.888,/fish-health/fish/lemon-tetra,0.56,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/croaking-gourami,/fish-health/fish/*,true,1328,/fish-health/fish/guppy,0.927,/fish-health/fish/sparkling-gourami,0.633,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/daffodil-cichlid,/fish-health/fish/*,true,1794,/fish-health/fish/guppy,0.875,/fish-health/fish/peacock-cichlid,0.616,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/denison-barb,/fish-health/fish/*,true,1366,/fish-health/fish/guppy,0.895,/fish-health/fish/rosy-barb,0.722,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/diamond-tetra,/fish-health/fish/*,true,1462,/fish-health/fish/guppy,0.894,/fish-health/fish/red-eye-tetra,0.727,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/dwarf-chain-loach,/fish-health/fish/*,true,1328,/fish-health/fish/guppy,0.932,/fish-health/fish/weather-loach,0.664,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/discus,/fish-health/fish/*,true,1014,/fish-health/fish/guppy,0.963,/fish-health/fish/betta-fish,0.75,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/dwarf-puffer,/fish-health/fish/*,true,1603,/fish-health/fish/guppy,0.903,/fish-health/fish/figure-eight-puffer,0.627,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/dwarf-gourami,/fish-health/fish/*,true,1100,/fish-health/fish/guppy,0.948,/fish-health/fish/honey-gourami,0.739,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/eartheater-cichlid,/fish-health/fish/*,true,1694,/fish-health/fish/guppy,0.864,/fish-health/fish/electric-yellow-cichlid,0.555,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/electric-yellow-cichlid,/fish-health/fish/*,true,1456,/fish-health/fish/guppy,0.875,/fish-health/fish/frontosa-cichlid,0.687,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/eastern-rainbowfish,/fish-health/fish/*,true,1716,/fish-health/fish/guppy,0.86,/fish-health/fish/neon-rainbowfish,0.634,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/elephant-nose-fish,/fish-health/fish/*,true,1558,/fish-health/fish/guppy,0.864,/fish-health/fish/otocinclus,0.493,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/ember-tetra,/fish-health/fish/*,true,1153,/fish-health/fish/guppy,0.928,/fish-health/fish/neon-tetra,0.775,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/endlers-livebearer,/fish-health/fish/*,true,1162,/fish-health/fish/guppy,0.827,/fish-health/fish/betta-fish,0.625,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/emerald-catfish,/fish-health/fish/*,true,1693,/fish-health/fish/guppy,0.85,/fish-health/fish/betta-fish,0.574,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/emperor-angelfish,/fish-health/fish/*,true,1517,/fish-health/fish/guppy,0.837,/fish-health/fish/goldfish,0.602,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/fahaka-puffer,/fish-health/fish/*,true,1621,/fish-health/fish/guppy,0.889,/fish-health/fish/figure-eight-puffer,0.599,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/featherfin-catfish,/fish-health/fish/*,true,1497,/fish-health/fish/guppy,0.894,/fish-health/fish/betta-fish,0.55,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/fairy-cichlid,/fish-health/fish/*,true,1667,/fish-health/fish/guppy,0.864,/fish-health/fish/electric-yellow-cichlid,0.591,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/figure-eight-puffer,/fish-health/fish/*,true,1332,/fish-health/fish/guppy,0.911,/fish-health/fish/otocinclus,0.628,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/fire-eel,/fish-health/fish/*,true,1441,/fish-health/fish/guppy,0.906,/fish-health/fish/otocinclus,0.578,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/firefish-goby,/fish-health/fish/*,true,1446,/fish-health/fish/guppy,0.872,/fish-health/fish/purple-firefish,0.604,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/fairy-wrasse,/fish-health/fish/*,true,1423,/fish-health/fish/guppy,0.803,/species/fairy-wrasse,0.546,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/filament-barb,/fish-health/fish/*,true,1656,/fish-health/fish/guppy,0.878,/fish-health/fish/denison-barb,0.584,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/fireline-devario,/fish-health/fish/*,true,1756,/fish-health/fish/guppy,0.875,/fish-health/fish/red-phantom-tetra,0.544,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/firemouth-cichlid,/fish-health/fish/*,true,1460,/fish-health/fish/guppy,0.89,/fish-health/fish/electric-yellow-cichlid,0.592,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/flowerhorn-cichlid,/fish-health/fish/*,true,1239,/fish-health/fish/guppy,0.934,/fish-health/fish/otocinclus,0.61,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/flame-angelfish,/fish-health/fish/*,true,1724,/fish-health/fish/guppy,0.832,/fish-health/fish/lemon-tetra,0.573,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/forktail-rainbowfish,/fish-health/fish/*,true,1516,/fish-health/fish/guppy,0.901,/fish-health/fish/forktail-blue-eye,0.767,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/forktail-blue-eye,/fish-health/fish/*,true,1608,/fish-health/fish/guppy,0.801,/fish-health/fish/forktail-rainbowfish,0.767,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/four-eyed-fish,/fish-health/fish/*,true,1645,/fish-health/fish/guppy,0.873,/fish-health/fish/lemon-tetra,0.558,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/frontosa-cichlid,/fish-health/fish/*,true,1289,/fish-health/fish/guppy,0.92,/fish-health/fish/otocinclus,0.713,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/french-angelfish,/fish-health/fish/*,true,1652,/fish-health/fish/guppy,0.826,/fish-health/fish/lemon-tetra,0.575,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/foxface-rabbitfish,/fish-health/fish/*,true,1516,/fish-health/fish/guppy,0.868,/fish-health/fish/betta-fish,0.511,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/gardneri-killifish,/fish-health/fish/*,true,1387,/fish-health/fish/guppy,0.898,/fish-health/fish/steel-blue-killifish,0.701,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/garnet-tetra,/fish-health/fish/*,true,1546,/fish-health/fish/guppy,0.883,/fish-health/fish/serpae-tetra,0.598,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/german-blue-ram,/fish-health/fish/*,true,1107,/fish-health/fish/guppy,0.922,/fish-health/fish/bolivian-ram,0.683,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/gertrudae-rainbowfish,/fish-health/fish/*,true,1515,/fish-health/fish/guppy,0.826,/fish-health/fish/betta-fish,0.604,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/giant-danio,/fish-health/fish/*,true,1310,/fish-health/fish/guppy,0.918,/fish-health/fish/pearl-danio,0.666,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/giant-gourami,/fish-health/fish/*,true,1378,/fish-health/fish/guppy,0.916,/fish-health/fish/sparkling-gourami,0.686,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/glass-bloodfin-tetra,/fish-health/fish/*,true,1543,/fish-health/fish/guppy,0.906,/fish-health/fish/red-eye-tetra,0.6,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/glowlight-danio,/fish-health/fish/*,true,1558,/fish-health/fish/guppy,0.9,/fish-health/fish/glowlight-tetra,0.636,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/glowlight-tetra,/fish-health/fish/*,true,1160,/fish-health/fish/guppy,0.943,/fish-health/fish/neon-tetra,0.73,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/gold-barb,/fish-health/fish/*,true,1225,/fish-health/fish/guppy,0.914,/fish-health/fish/cherry-barb,0.706,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/glass-catfish,/fish-health/fish/*,true,1323,/fish-health/fish/guppy,0.924,/fish-health/fish/neon-tetra,0.599,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/gold-nugget-pleco,/fish-health/fish/*,true,1585,/fish-health/fish/guppy,0.887,/fish-health/fish/common-pleco,0.61,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/green-terror-cichlid,/fish-health/fish/*,true,1402,/fish-health/fish/guppy,0.898,/fish-health/fish/betta-fish,0.649,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/goldfish,/fish-health/fish/*,true,1158,/fish-health/fish/guppy,0.954,/fish-health/fish/betta-fish,0.711,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/guppy,/fish-health/fish/*,true,829,/fish-health/fish/molly,0.972,/fish-health/fish/betta-fish,0.764,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/harlequin-rasbora,/fish-health/fish/*,true,943,/fish-health/fish/guppy,0.968,/fish-health/fish/guppy,0.734,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/halfbeak,/fish-health/fish/*,true,1595,/fish-health/fish/guppy,0.811,/species/halfbeak,0.54,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/head-and-tail-light-tetra,/fish-health/fish/*,true,1719,/fish-health/fish/guppy,0.881,/fish-health/fish/glowlight-tetra,0.606,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/hillstream-loach,/fish-health/fish/*,true,1126,/fish-health/fish/guppy,0.943,/fish-health/fish/betta-fish,0.61,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/honey-gourami,/fish-health/fish/*,true,1019,/fish-health/fish/guppy,0.957,/fish-health/fish/dwarf-gourami,0.739,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/horseface-loach,/fish-health/fish/*,true,1613,/fish-health/fish/guppy,0.873,/fish-health/fish/weather-loach,0.582,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/jack-dempsey,/fish-health/fish/*,true,1286,/fish-health/fish/guppy,0.921,/fish-health/fish/betta-fish,0.555,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/julidochromis,/fish-health/fish/*,true,1658,/fish-health/fish/guppy,0.868,/fish-health/fish/lemon-tetra,0.551,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/jewel-cichlid,/fish-health/fish/*,true,1246,/fish-health/fish/guppy,0.923,/fish-health/fish/otocinclus,0.635,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/julii-cory,/fish-health/fish/*,true,1325,/fish-health/fish/guppy,0.909,/fish-health/fish/pygmy-cory,0.722,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/keyhole-cichlid,/fish-health/fish/*,true,1590,/fish-health/fish/guppy,0.883,/fish-health/fish/frontosa-cichlid,0.664,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/kigoma-cichlid,/fish-health/fish/*,true,1760,/fish-health/fish/guppy,0.875,/fish-health/fish/keyhole-cichlid,0.604,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/kissing-gourami,/fish-health/fish/*,true,1388,/fish-health/fish/guppy,0.911,/fish-health/fish/dwarf-gourami,0.595,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/koi,/fish-health/fish/*,true,1098,/fish-health/fish/guppy,0.933,/fish-health/fish/betta-fish,0.689,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/koran-angelfish,/fish-health/fish/*,true,1707,/fish-health/fish/guppy,0.837,/fish-health/fish/angelfish,0.575,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/kole-tang,/fish-health/fish/*,true,1611,/fish-health/fish/guppy,0.845,/fish-health/fish/blue-tang,0.598,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/kuhli-loach,/fish-health/fish/*,true,1111,/fish-health/fish/guppy,0.948,/fish-health/fish/betta-fish,0.651,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/kribensis,/fish-health/fish/*,true,1250,/fish-health/fish/guppy,0.923,/fish-health/fish/betta-fish,0.65,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/laetacara-araguaiae,/fish-health/fish/*,true,1335,/fish-health/fish/guppy,0.826,/species/laetacara-araguaiae,0.521,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/lambchop-rasbora,/fish-health/fish/*,true,1597,/fish-health/fish/guppy,0.9,/fish-health/fish/harlequin-rasbora,0.552,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/lawnmower-blenny,/fish-health/fish/*,true,1528,/fish-health/fish/guppy,0.868,/fish-health/fish/midas-blenny,0.58,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/leleupi-cichlid,/fish-health/fish/*,true,1709,/fish-health/fish/guppy,0.878,/fish-health/fish/frontosa-cichlid,0.589,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/lemon-tetra,/fish-health/fish/*,true,1644,/fish-health/fish/guppy,0.881,/fish-health/fish/diamond-tetra,0.72,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/leopard-pleco,/fish-health/fish/*,true,1636,/fish-health/fish/guppy,0.892,/fish-health/fish/common-pleco,0.628,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/leopard-wrasse,/fish-health/fish/*,true,1587,/fish-health/fish/guppy,0.847,/fish-health/fish/cleaner-wrasse,0.589,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/licorice-gourami,/fish-health/fish/*,true,1708,/fish-health/fish/guppy,0.892,/fish-health/fish/dwarf-gourami,0.585,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/lionfish,/fish-health/fish/*,true,1576,/fish-health/fish/guppy,0.845,/fish-health/fish/otocinclus,0.587,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/longnose-hawkfish,/fish-health/fish/*,true,1639,/fish-health/fish/guppy,0.843,/fish-health/fish/arc-eye-hawkfish,0.514,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/lyretail-killifish,/fish-health/fish/*,true,1531,/fish-health/fish/guppy,0.905,/fish-health/fish/blue-gularis-killifish,0.578,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/lyretail-anthias,/fish-health/fish/*,true,1354,/fish-health/fish/guppy,0.893,/fish-health/fish/otocinclus,0.506,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/longspine-cardinalfish,/fish-health/fish/*,true,1757,/fish-health/fish/guppy,0.837,/fish-health/fish/pajama-cardinalfish,0.555,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/mandarin-dragonet,/fish-health/fish/*,true,1474,/fish-health/fish/guppy,0.867,/species/mandarin-dragonet,0.552,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/marbled-hatchetfish,/fish-health/fish/*,true,1677,/fish-health/fish/guppy,0.892,/fish-health/fish/common-hatchetfish,0.585,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/midas-cichlid,/fish-health/fish/*,true,1722,/fish-health/fish/guppy,0.892,/fish-health/fish/midas-blenny,0.593,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/molly,/fish-health/fish/*,true,948,/fish-health/fish/guppy,0.972,/fish-health/fish/guppy,0.749,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/midas-blenny,/fish-health/fish/*,true,1395,/fish-health/fish/guppy,0.875,/fish-health/fish/tailspot-blenny,0.67,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/moonlight-gourami,/fish-health/fish/*,true,1584,/fish-health/fish/guppy,0.906,/fish-health/fish/dwarf-gourami,0.656,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/moorish-idol,/fish-health/fish/*,true,1545,/fish-health/fish/guppy,0.857,/species/moorish-idol,0.494,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/mystery-wrasse,/fish-health/fish/*,true,1575,/fish-health/fish/guppy,0.868,/fish-health/fish/six-line-wrasse,0.649,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/naso-tang,/fish-health/fish/*,true,1617,/fish-health/fish/guppy,0.849,/fish-health/fish/kole-tang,0.578,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/neon-rainbowfish,/fish-health/fish/*,true,1651,/fish-health/fish/guppy,0.875,/fish-health/fish/red-phantom-tetra,0.661,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/neon-tetra,/fish-health/fish/*,true,1027,/fish-health/fish/guppy,0.959,/fish-health/fish/ember-tetra,0.775,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/niger-triggerfish,/fish-health/fish/*,true,1514,/fish-health/fish/guppy,0.854,/fish-health/fish/clown-triggerfish,0.535,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/odessa-barb,/fish-health/fish/*,true,1450,/fish-health/fish/guppy,0.892,/fish-health/fish/black-ruby-barb,0.623,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/ornate-bichir,/fish-health/fish/*,true,1460,/fish-health/fish/guppy,0.87,/fish-health/fish/senegal-bichir,0.629,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/orchid-dottyback,/fish-health/fish/*,true,1498,/fish-health/fish/guppy,0.845,/species/orchid-dottyback,0.528,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/oscar,/fish-health/fish/*,true,1003,/fish-health/fish/guppy,0.945,/fish-health/fish/discus,0.712,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/pacific-blue-tang,/fish-health/fish/*,true,1456,/fish-health/fish/guppy,0.856,/fish-health/fish/blue-tang,0.7,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/pajama-cardinalfish,/fish-health/fish/*,true,1381,/fish-health/fish/guppy,0.867,/fish-health/fish/banggai-cardinalfish,0.597,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/pacu,/fish-health/fish/*,true,1373,/fish-health/fish/guppy,0.894,/fish-health/fish/betta-fish,0.507,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/otocinclus,/fish-health/fish/*,true,1269,/fish-health/fish/guppy,0.906,/fish-health/fish/frontosa-cichlid,0.713,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/pakistani-loach,/fish-health/fish/*,true,1601,/fish-health/fish/guppy,0.904,/fish-health/fish/weather-loach,0.587,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/panda-cory,/fish-health/fish/*,true,1345,/fish-health/fish/guppy,0.9,/fish-health/fish/pygmy-cory,0.73,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/panda-loach,/fish-health/fish/*,true,1784,/fish-health/fish/guppy,0.875,/fish-health/fish/weather-loach,0.592,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/paradise-fish,/fish-health/fish/*,true,1530,/fish-health/fish/guppy,0.9,/fish-health/fish/glowlight-tetra,0.546,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/payara,/fish-health/fish/*,true,1573,/fish-health/fish/guppy,0.903,/fish-health/fish/serpae-tetra,0.543,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/peacock-cichlid,/fish-health/fish/*,true,1408,/fish-health/fish/guppy,0.884,/fish-health/fish/keyhole-cichlid,0.663,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/peacock-bass,/fish-health/fish/*,true,1548,/fish-health/fish/guppy,0.889,/fish-health/fish/peacock-cichlid,0.612,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/peacock-spiny-eel,/fish-health/fish/*,true,1437,/fish-health/fish/guppy,0.893,/fish-health/fish/peacock-cichlid,0.56,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/pearl-danio,/fish-health/fish/*,true,1429,/fish-health/fish/guppy,0.901,/fish-health/fish/celestial-pearl-danio,0.703,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/penguin-tetra,/fish-health/fish/*,true,1619,/fish-health/fish/guppy,0.883,/fish-health/fish/serpae-tetra,0.607,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/pearl-gourami,/fish-health/fish/*,true,1168,/fish-health/fish/guppy,0.943,/fish-health/fish/platy,0.62,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/peppered-cory,/fish-health/fish/*,true,1256,/fish-health/fish/guppy,0.931,/fish-health/fish/pygmy-cory,0.71,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/phoenix-rasbora,/fish-health/fish/*,true,1584,/fish-health/fish/guppy,0.894,/fish-health/fish/clown-rasbora,0.567,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/pictus-catfish,/fish-health/fish/*,true,1486,/fish-health/fish/guppy,0.9,/fish-health/fish/otocinclus,0.592,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/pike-livebearer,/fish-health/fish/*,true,1716,/fish-health/fish/guppy,0.879,/fish-health/fish/threadfin-rainbowfish,0.561,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/platy,/fish-health/fish/*,true,1081,/fish-health/fish/guppy,0.948,/fish-health/fish/betta-fish,0.741,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/port-cichlid,/fish-health/fish/*,true,1775,/fish-health/fish/guppy,0.875,/fish-health/fish/peacock-cichlid,0.563,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/porcupine-puffer,/fish-health/fish/*,true,1504,/fish-health/fish/guppy,0.845,/fish-health/fish/dwarf-puffer,0.592,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/powder-blue-tang,/fish-health/fish/*,true,1385,/fish-health/fish/guppy,0.873,/fish-health/fish/achilles-tang,0.629,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/pristella-tetra,/fish-health/fish/*,true,1506,/fish-health/fish/guppy,0.887,/fish-health/fish/x-ray-tetra,0.683,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/purple-firefish,/fish-health/fish/*,true,1364,/fish-health/fish/guppy,0.876,/fish-health/fish/firefish-goby,0.604,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/purple-tang,/fish-health/fish/*,true,1459,/fish-health/fish/guppy,0.856,/fish-health/fish/yellow-tang,0.639,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/pygmy-cory,/fish-health/fish/*,true,1110,/fish-health/fish/guppy,0.928,/fish-health/fish/panda-cory,0.73,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/rachows-notho,/fish-health/fish/*,true,1790,/fish-health/fish/guppy,0.793,/fish-health/fish/rachov-notho,0.542,,,,,
+/fish-health/fish/rachov-notho,/fish-health/fish/*,true,1716,/fish-health/fish/guppy,0.793,/fish-health/fish/rachows-notho,0.542,,,,,
+/fish-health/fish/rainbow-fish,/fish-health/fish/*,true,1322,/fish-health/fish/guppy,0.927,/fish-health/fish/betta-fish,0.658,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/rainbow-cichlid,/fish-health/fish/*,true,1651,/fish-health/fish/guppy,0.9,/fish-health/fish/peacock-cichlid,0.59,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/rainbow-shark,/fish-health/fish/*,true,1241,/fish-health/fish/guppy,0.922,/fish-health/fish/bala-shark,0.645,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/red-empress-cichlid,/fish-health/fish/*,true,1679,/fish-health/fish/guppy,0.875,/fish-health/fish/electric-yellow-cichlid,0.59,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/red-phantom-tetra,/fish-health/fish/*,true,1728,/fish-health/fish/guppy,0.878,/fish-health/fish/black-phantom-tetra,0.755,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/red-eye-tetra,/fish-health/fish/*,true,1430,/fish-health/fish/guppy,0.924,/fish-health/fish/diamond-tetra,0.727,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/red-bellied-piranha,/fish-health/fish/*,true,1486,/fish-health/fish/guppy,0.803,/fish-health/fish/otocinclus,0.491,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/red-terror-cichlid,/fish-health/fish/*,true,1850,/fish-health/fish/guppy,0.875,/fish-health/fish/green-terror-cichlid,0.606,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/reticulated-hillstream-loach,/fish-health/fish/*,true,1433,/fish-health/fish/guppy,0.91,/fish-health/fish/weather-loach,0.568,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/rope-fish,/fish-health/fish/*,true,1474,/fish-health/fish/guppy,0.911,/fish-health/fish/betta-fish,0.546,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/rosy-barb,/fish-health/fish/*,true,1155,/fish-health/fish/guppy,0.937,/fish-health/fish/denison-barb,0.722,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/royal-gramma,/fish-health/fish/*,true,1292,/fish-health/fish/guppy,0.862,/fish-health/fish/royal-pleco,0.578,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/royal-pleco,/fish-health/fish/*,true,1544,/fish-health/fish/guppy,0.883,/fish-health/fish/clown-pleco,0.642,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/rubber-lip-pleco,/fish-health/fish/*,true,1469,/fish-health/fish/guppy,0.894,/fish-health/fish/clown-pleco,0.541,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/sailfin-molly,/fish-health/fish/*,true,1479,/fish-health/fish/guppy,0.912,/fish-health/fish/molly,0.694,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/rummy-nose-tetra,/fish-health/fish/*,true,1258,/fish-health/fish/guppy,0.928,/fish-health/fish/neon-tetra,0.616,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/salt-and-pepper-cory,/fish-health/fish/*,true,1803,/fish-health/fish/guppy,0.873,/fish-health/fish/sterbai-cory,0.616,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/scissortail-rasbora,/fish-health/fish/*,true,1587,/fish-health/fish/guppy,0.887,/fish-health/fish/clown-rasbora,0.566,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/senegal-bichir,/fish-health/fish/*,true,1341,/fish-health/fish/guppy,0.926,/fish-health/fish/ornate-bichir,0.629,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/serpae-tetra,/fish-health/fish/*,true,1636,/fish-health/fish/guppy,0.883,/fish-health/fish/lemon-tetra,0.719,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/severum-cichlid,/fish-health/fish/*,true,1180,/fish-health/fish/guppy,0.924,/fish-health/fish/neon-tetra,0.68,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/siamese-algae-eater,/fish-health/fish/*,true,1272,/fish-health/fish/guppy,0.923,/fish-health/fish/chinese-algae-eater,0.597,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/silver-arowana,/fish-health/fish/*,true,1151,/fish-health/fish/guppy,0.933,/fish-health/fish/betta-fish,0.635,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/silver-dollar,/fish-health/fish/*,true,1272,/fish-health/fish/guppy,0.916,/fish-health/fish/black-phantom-tetra,0.553,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/six-line-wrasse,/fish-health/fish/*,true,1418,/fish-health/fish/guppy,0.864,/fish-health/fish/mystery-wrasse,0.649,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/snowflake-moray,/fish-health/fish/*,true,1560,/fish-health/fish/guppy,0.842,/fish-health/fish/otocinclus,0.444,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/skunk-loach,/fish-health/fish/*,true,1739,/fish-health/fish/guppy,0.875,/fish-health/fish/dwarf-chain-loach,0.567,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/spanish-hogfish,/fish-health/fish/*,true,1693,/fish-health/fish/guppy,0.831,/fish-health/fish/serpae-tetra,0.532,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/spanner-barb,/fish-health/fish/*,true,1638,/fish-health/fish/guppy,0.886,/fish-health/fish/black-ruby-barb,0.596,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/sparkling-gourami,/fish-health/fish/*,true,1164,/fish-health/fish/guppy,0.944,/fish-health/fish/dwarf-gourami,0.731,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/spotted-headstander,/fish-health/fish/*,true,1758,/fish-health/fish/guppy,0.875,/fish-health/fish/striped-headstander,0.63,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/sterbai-cory,/fish-health/fish/*,true,1398,/fish-health/fish/guppy,0.921,/fish-health/fish/panda-cory,0.714,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/steel-blue-killifish,/fish-health/fish/*,true,1741,/fish-health/fish/guppy,0.878,/fish-health/fish/gardneri-killifish,0.701,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/sterbas-cory,/fish-health/fish/*,true,1662,/fish-health/fish/guppy,0.821,/fish-health/fish/sterbai-cory,0.616,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/striped-panchax,/fish-health/fish/*,true,1586,/fish-health/fish/guppy,0.892,/fish-health/fish/serpae-tetra,0.516,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/striped-headstander,/fish-health/fish/*,true,1760,/fish-health/fish/guppy,0.865,/fish-health/fish/spotted-headstander,0.63,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/striped-raphael-catfish,/fish-health/fish/*,true,1547,/fish-health/fish/guppy,0.887,/fish-health/fish/otocinclus,0.517,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/swordtail,/fish-health/fish/*,true,1236,/fish-health/fish/guppy,0.856,/fish-health/fish/platy,0.658,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/tailspot-blenny,/fish-health/fish/*,true,1483,/fish-health/fish/guppy,0.871,/fish-health/fish/midas-blenny,0.67,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/texas-cichlid,/fish-health/fish/*,true,1836,/fish-health/fish/guppy,0.875,/fish-health/fish/peacock-cichlid,0.598,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/thick-lipped-gourami,/fish-health/fish/*,true,1693,/fish-health/fish/guppy,0.878,/fish-health/fish/dwarf-gourami,0.586,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/threadfin-rainbowfish,/fish-health/fish/*,true,1457,/fish-health/fish/guppy,0.898,/fish-health/fish/neon-rainbowfish,0.654,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/three-spot-gourami,/fish-health/fish/*,true,1365,/fish-health/fish/guppy,0.825,/fish-health/fish/sparkling-gourami,0.672,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/tinfoil-barb,/fish-health/fish/*,true,1483,/fish-health/fish/guppy,0.895,/fish-health/fish/denison-barb,0.607,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/tiger-barb,/fish-health/fish/*,true,1226,/fish-health/fish/guppy,0.914,/fish-health/fish/cherry-barb,0.726,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/tropheus-cichlid,/fish-health/fish/*,true,1577,/fish-health/fish/guppy,0.892,/fish-health/fish/electric-yellow-cichlid,0.608,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/turquoise-rainbowfish,/fish-health/fish/*,true,1660,/fish-health/fish/guppy,0.834,/fish-health/fish/neon-rainbowfish,0.636,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/twig-catfish,/fish-health/fish/*,true,1713,/fish-health/fish/guppy,0.875,/fish-health/fish/lemon-tetra,0.537,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/tire-track-eel,/fish-health/fish/*,true,1325,/fish-health/fish/guppy,0.927,/fish-health/fish/fire-eel,0.567,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/uaru-cichlid,/fish-health/fish/*,true,1782,/fish-health/fish/guppy,0.86,/fish-health/fish/peacock-cichlid,0.57,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/upside-down-catfish,/fish-health/fish/*,true,1377,/fish-health/fish/guppy,0.872,/fish-health/fish/cuckoo-catfish,0.549,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/valentini-puffer,/fish-health/fish/*,true,1425,/fish-health/fish/guppy,0.882,/fish-health/fish/dwarf-puffer,0.601,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/variatus-platy,/fish-health/fish/*,true,1482,/fish-health/fish/guppy,0.893,/fish-health/fish/platy,0.638,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/venustus-cichlid,/fish-health/fish/*,true,1536,/fish-health/fish/guppy,0.889,/fish-health/fish/frontosa-cichlid,0.59,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/watchman-goby,/fish-health/fish/*,true,1519,/fish-health/fish/guppy,0.854,/fish-health/fish/otocinclus,0.495,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/weather-fish,/fish-health/fish/*,true,1486,/fish-health/fish/guppy,0.9,/fish-health/fish/weather-loach,0.64,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/weather-loach,/fish-health/fish/*,true,1477,/fish-health/fish/guppy,0.901,/fish-health/fish/dwarf-chain-loach,0.664,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/white-cloud-mountain-minnow,/fish-health/fish/*,true,1154,/fish-health/fish/guppy,0.928,/fish-health/fish/betta-fish,0.57,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/x-ray-tetra,/fish-health/fish/*,true,1587,/fish-health/fish/guppy,0.82,/fish-health/fish/pristella-tetra,0.683,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/yellowtail-damselfish,/fish-health/fish/*,true,1610,/fish-health/fish/guppy,0.845,/fish-health/fish/blue-damselfish,0.59,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/yellow-tang,/fish-health/fish/*,true,1461,/fish-health/fish/guppy,0.882,/fish-health/fish/purple-tang,0.639,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/yoyo-loach,/fish-health/fish/*,true,1167,/fish-health/fish/guppy,0.935,/fish-health/fish/betta-fish,0.647,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/zebra-danio,/fish-health/fish/*,true,1593,/fish-health/fish/guppy,0.803,/fish-health/fish/black-ruby-barb,0.589,,,,,模板复制：待 Search Console 定重写还是合并
+/fish-health/fish/zebra-loach,/fish-health/fish/*,true,1810,/fish-health/fish/guppy,0.875,/fish-health/fish/yoyo-loach,0.616,,,,,模板复制：待 Search Console 定重写还是合并
+/guides/algae-eater-fish,/guides/*,true,2008,/guides/black-beard-algae,0.008,/guides/algae-eater-fish/siamese-algae-eaters,0.384,,,,,
+/fish-health/fish/zebra-pleco,/fish-health/fish/*,true,1664,/fish-health/fish/guppy,0.868,/fish-health/fish/clown-pleco,0.659,,,,,模板复制：待 Search Console 定重写还是合并
+/guides,/guides,true,2594,,0,/guides/fish-care-for-beginners,0.281,,,,,
+/guides/algae-eater-fish/siamese-algae-eaters,/guides/algae-eater-fish/*,true,1478,,0,/guides/algae-eater-fish,0.384,,,,,
+/guides/angelfish-care,/guides/{x}-care,true,4473,/guides/betta-fish-care,0.024,/guides/discus-fish-care-requirements,0.331,,,,,
+/guides/angelfish-tank-mates,/guides/{x}-tank-mates,true,1185,,0,/guides/rainbow-fish-care/tank-mates,0.302,,,,,
+/guides/api-master-test-kit,/guides/*,true,1965,/guides/cloudy-aquarium-water,0.01,/guides/aquarium-water-parameters,0.313,,,,,
+/guides/aquarium-chiller,/guides/*,true,1478,/guides/aquarium-heater,0.013,/tools/aquarium-heater-calculator,0.211,,,,,
+/guides/aquarium-plant-care,/guides/*,true,1534,/guides/how-to-cycle-a-fish-tank,0.007,/guides/discus-aquascape,0.315,,,,,
+/guides/aquarium-heater,/guides/*,true,2502,/guides/aquarium-chiller,0.013,/guides/betta-fish-care/temperature,0.382,,,,,
+/guides/aquarium-water-parameters,/guides/*,true,3602,/guides/how-to-cycle-a-fish-tank,0.028,/tools/betta-fish-water-parameters,0.325,,,,,
+/guides/best-freshwater-fish-for-beginners,/guides/*,true,2174,/guides/how-to-take-care-of-a-fish-in-a-bowl,0.066,/guides/swordtail-fish-care-and-breeding,0.308,,,,,
+/guides/betta-fish-care/feeding,/guides/{x}-care/feeding,true,1598,/guides/goldfish-care/feeding,0.005,/guides/discus-fish-care/food,0.29,,,,,
+/guides/betta-fish-care/male-vs-female,/guides/{x}-care/male-vs-female,true,2337,,0,/guides/betta-fish-care/types,0.256,,,,,
+/guides/betta-fish-care/tank-mates,/guides/{x}-care/tank-mates,true,2053,/guides/rainbow-fish-care/tank-mates,0.012,/calculators/betta-fish-tank-size,0.282,,,,,
+/guides/betta-fish-care,/guides/{x}-care,true,3658,/guides/angelfish-care,0.024,/guides/fish-care-for-beginners,0.28,,,,,
+/guides/betta-fish-care/tank-setup,/guides/{x}-care/tank-setup,true,1683,/guides/goldfish-care/tank-setup,0.016,/guides/betta-fish-care/temperature,0.289,,,,,
+/guides/betta-fish-care/temperature,/guides/{x}-care/temperature,true,2272,,0,/guides/aquarium-heater,0.382,,,,,
+/guides/betta-fish-care/types,/guides/{x}-care/types,true,2493,/guides/rainbow-fish-care/types,0.011,/guides/betta-fish-care/male-vs-female,0.256,,,,,
+/guides/black-beard-algae,/guides/*,true,1868,/guides/how-to-get-rid-of-algae-in-fish-tank,0.008,/guides/how-to-get-rid-of-algae-in-fish-tank,0.435,,,,,
+/guides/black-spot-disease,/guides/*,true,1541,/guides/pop-eye-treatment,0.105,/guides/cloudy-eye-treatment,0.276,,,,,
+/guides/canister-filter,/guides/*,true,2407,/guides/fish-tank-filter,0.009,/guides/fish-tank-filter,0.408,,,,,
+/guides/cloudy-aquarium-water,/guides/*,true,1774,/guides/how-to-lower-ammonia-in-aquarium,0.018,/guides/new-tank-syndrome,0.287,,,,,
+/guides/cloudy-eye-treatment,/guides/*,true,1502,/guides/pop-eye-treatment,0.222,/guides/fin-rot-treatment,0.525,,,,,
+/guides/corydoras-care-guide,/guides/{x}-care-guide,true,2880,,0,/guides/guppy-fish-care,0.293,,,,,
+/guides/clownfish-care-guide,/guides/*,true,2722,/guides/tang-fish-care,0.009,/guides/guppy-fish-care,0.314,,,,,
+/guides/discus-aquascape,/guides/{x}-aquascape,true,1089,,0,/guides/aquarium-plant-care,0.315,,,,,
+/guides/discus-fish-care/beginners,/guides/{x}-fish-care/beginners,true,1046,,0,/guides/discus-fish-care-requirements,0.277,,,,,
+/guides/discus-fish-care/breeding,/guides/{x}-fish-care/breeding,true,1139,/guides/oscar-fish-care/breeding,0.013,/guides/oscar-fish-care/breeding,0.258,,,,,
+/guides/discus-fish-care-requirements,/guides/{x}-fish-care-requirements,true,3164,,0,/guides/angelfish-care,0.331,,,,,
+/guides/discus-fish-care/diseases,/guides/{x}-fish-care/diseases,true,1228,/guides/koi-fish-care/diseases,0.054,/aquarium-fish-diseases/discus-diseases,0.293,,,,,
+/guides/discus-fish-care/food,/guides/{x}-fish-care/food,true,1049,/guides/oscar-fish-care/food,0.014,/guides/betta-fish-care/feeding,0.29,,,,,
+/guides/discus-fish-care/tank-mates,/guides/{x}-fish-care/tank-mates,true,921,/guides/oscar-fish-care/tank-mates,0.015,/guides/discus-fish-care-requirements,0.238,,,,,
+/guides/discus-fish-care/requirements,/guides/{x}-fish-care/requirements,true,1214,,0,/guides/discus-fish-care-requirements,0.292,,,,,
+/guides/discus-fish-care/tank-size,/guides/{x}-fish-care/tank-size,true,1117,/guides/oscar-fish-care/tank-size,0.014,/calculators/angelfish-tank-size,0.296,,,,,
+/guides/fish-care-chart,/guides/*,true,913,/guides/how-to-take-care-of-a-fish-for-kids,0.071,/guides/best-freshwater-fish-for-beginners,0.267,,,,,
+/guides/fish-care-kit,/guides/*,true,805,/guides/fish-care-chart,0.038,/guides/fish-care-for-beginners,0.205,,,,,
+/guides/fin-rot-treatment,/guides/*,true,1509,/guides/cloudy-eye-treatment,0.146,/guides/cloudy-eye-treatment,0.525,,,,,
+/guides/fish-care-for-beginners,/guides/*,true,5622,/guides/what-kind-of-water-for-fish-tank,0.031,/guides/how-to-set-up-a-fish-tank,0.367,,,,,
+/guides/fish-tank-filter,/guides/*,true,1602,/guides/pond-filter,0.012,/guides/canister-filter,0.408,,,,,
+/guides/goldfish-care/behaviour,/guides/{x}-care/behaviour,true,886,,0,/guides/goldfish-care/not-eating,0.262,,,,,
+/guides/fish-tank-water,/guides/*,true,1479,/guides/how-to-prepare-water-for-fish-tank,0.014,/guides/what-kind-of-water-for-fish-tank,0.295,,,,,
+/guides/goldfish-care,/guides/{x}-care,true,1097,/guides/rainbow-fish-care,0.015,/guides/telescope-goldfish-care,0.236,,,,,
+/guides/goldfish-care/bloating-dropsy,/guides/{x}-care/bloating-dropsy,true,943,,0,/guides/goldfish-care/injuries,0.271,,,,,
+/guides/goldfish-care/bottom-sitting,/guides/{x}-care/bottom-sitting,true,918,,0,/guides/goldfish-care/gasping,0.266,,,,,
+/guides/goldfish-care/breeding,/guides/{x}-care/breeding,true,1358,/guides/rainbow-fish-care/breeding,0.002,/guides/telescope-goldfish-care/breeding,0.414,,,,,
+/guides/goldfish-care/feeding,/guides/{x}-care/feeding,true,951,/guides/betta-fish-care/feeding,0.005,/guides/telescope-goldfish-care/feeding,0.273,,,,,
+/guides/goldfish-care/gasping,/guides/{x}-care/gasping,true,908,,0,/guides/goldfish-care/bottom-sitting,0.266,,,,,
+/guides/goldfish-care/lifespan,/guides/{x}-care/lifespan,true,604,,0,/guides/telescope-goldfish-care/lifespan,0.287,,,,,
+/guides/goldfish-care/not-eating,/guides/{x}-care/not-eating,true,908,,0,/guides/goldfish-care/behaviour,0.262,,,,,
+/guides/goldfish-care/injuries,/guides/{x}-care/injuries,true,902,,0,/guides/goldfish-care/bloating-dropsy,0.271,,,,,
+/guides/goldfish-care/pond,/guides/{x}-care/pond,true,886,,0,/guides/goldfish-care/water-parameters,0.21,,,,,
+/guides/goldfish-care/size-growth,/guides/{x}-care/size-growth,true,897,,0,/guides/telescope-goldfish-care/size-growth,0.297,,,,,
+/guides/goldfish-care/spots-colour,/guides/{x}-care/spots-colour,true,1197,,0,/guides/telescope-goldfish-care/diseases,0.23,,,,,
+/guides/goldfish-care/swim-bladder,/guides/{x}-care/swim-bladder,true,1222,,0,/guides/telescope-goldfish-care/swim-bladder,0.319,,,,,
+/guides/goldfish-care/tank-setup,/guides/{x}-care/tank-setup,true,902,/guides/betta-fish-care/tank-setup,0.016,/guides/goldfish-care/water-parameters,0.265,,,,,
+/guides/goldfish-care/types,/guides/{x}-care/types,true,2373,/guides/betta-fish-care/types,0.003,/species/goldfish,0.322,,,,,
+/guides/goldfish-care/water-parameters,/guides/{x}-care/water-parameters,true,929,/guides/rainbow-fish-care/water-parameters,0.001,/guides/telescope-goldfish-care/water-parameters,0.335,,,,,
+/guides/grouper-fish-care,/guides/*,true,1977,/guides/tang-fish-care,0.021,/guides/grouper-fish-care/miniatus,0.526,,,,,
+/guides/grouper-fish-care/behavior,/guides/grouper-fish-care/*,true,1350,/guides/grouper-fish-care/food,0.022,/guides/grouper-fish-care,0.264,,,,,
+/guides/grouper-fish-care/food,/guides/grouper-fish-care/*,true,2240,/guides/grouper-fish-care/behavior,0.022,/guides/grouper-fish-care/miniatus,0.382,,,,,
+/guides/grouper-fish-care/breeding,/guides/grouper-fish-care/*,true,1343,/guides/grouper-fish-care/panther,0.013,/guides/tang-fish-care/breeding,0.488,,,,,
+/guides/grouper-fish-care/diseases,/guides/grouper-fish-care/*,true,1553,/guides/grouper-fish-care/size-lifespan,0.014,/guides/tang-fish-care/diseases,0.469,,,,,
+/guides/grouper-fish-care/miniatus,/guides/grouper-fish-care/*,true,1191,/guides/grouper-fish-care/panther,0.099,/guides/grouper-fish-care,0.526,,,,,
+/guides/grouper-fish-care/panther,/guides/grouper-fish-care/*,true,1208,/guides/grouper-fish-care/miniatus,0.099,/guides/grouper-fish-care,0.492,,,,,
+/guides/grouper-fish-care/size-lifespan,/guides/grouper-fish-care/*,true,1191,/guides/grouper-fish-care/panther,0.021,/guides/grouper-fish-care/tank-size,0.479,,,,,
+/guides/grouper-fish-care/tank-mates,/guides/grouper-fish-care/*,true,1289,/guides/grouper-fish-care/tank-size,0.02,/guides/grouper-fish-care,0.384,,,,,
+/guides/grouper-fish-care/types,/guides/grouper-fish-care/*,true,1283,/guides/grouper-fish-care/tank-size,0.03,/guides/grouper-fish-care/tank-size,0.57,,,,,
+/guides/grouper-fish-care/tank-size,/guides/grouper-fish-care/*,true,1296,/guides/grouper-fish-care/miniatus,0.031,/guides/grouper-fish-care/types,0.57,,,,,
+/guides/grouper-fish-care/water-parameters,/guides/grouper-fish-care/*,true,1275,/guides/grouper-fish-care/miniatus,0.024,/guides/tang-fish-care/water-parameters,0.372,,,,,
+/guides/how-big-do-angelfish-get,/guides/how-big-do-{x}-get,true,886,,0,/guides/angelfish-care,0.263,,,,,
+/guides/guppy-fish-care,/guides/{x}-fish-care,true,4075,/guides/zebra-danio-fish-care,0.016,/guides/molly-fish-care,0.416,,,,,
+/guides/how-long-do-betta-fish-live,/guides/how-long-do-{x}-live,true,1463,,0,/guides/betta-fish-care,0.271,,,,,
+/guides/how-to-cycle-a-fish-tank,/guides/*,true,1835,/guides/new-tank-syndrome,0.055,/tools/aquarium-cycle-tracker,0.452,,,,,
+/guides/how-to-choose-an-aquarium,/guides/*,true,2174,/guides/how-to-take-care-of-a-fish-in-a-bowl,0.027,/tank-sizes/20-gallon-fish-tank,0.307,,,,,
+/guides/how-to-get-rid-of-algae-in-fish-tank,/guides/*,true,1735,/guides/how-to-prepare-water-for-fish-tank,0.013,/guides/black-beard-algae,0.435,,,,,
+/guides/how-to-lower-ammonia-in-aquarium,/guides/*,true,1819,/guides/how-to-lower-nitrates-in-aquarium,0.032,/guides/new-tank-syndrome,0.422,,,,,
+/guides/how-to-lower-nitrates-in-aquarium,/guides/*,true,2223,/guides/how-to-lower-ammonia-in-aquarium,0.032,/guides/how-to-lower-ammonia-in-aquarium,0.339,,,,,
+/guides/how-to-prepare-water-for-fish-tank,/guides/*,true,937,/guides/what-kind-of-water-for-fish-tank,0.613,/guides/what-kind-of-water-for-fish-tank,0.666,,,,,
+/guides/how-to-take-care-of-a-fish-for-kids,/guides/*,true,858,/guides/fish-care-chart,0.071,/guides/fish-care-for-beginners,0.194,,,,,
+/guides/how-to-take-care-of-a-fish-in-a-bowl,/guides/*,true,723,/guides/how-to-take-care-of-fish-without-oxygen,0.148,/guides/what-kind-of-water-for-fish-tank,0.359,,,,,
+/guides/how-to-set-up-a-fish-tank,/guides/*,true,2939,/guides/how-to-prepare-water-for-fish-tank,0.076,/guides/fish-care-for-beginners,0.367,,,,,
+/guides/how-to-take-care-of-fish-without-oxygen,/guides/*,true,733,/guides/how-to-take-care-of-a-fish-in-a-bowl,0.148,/guides/how-to-take-care-of-a-fish-in-a-bowl,0.318,,,,,
+/guides/ich-treatment,/guides/*,true,1618,/guides/fin-rot-treatment,0.09,/guides/fin-rot-treatment,0.331,,,,,
+/guides/koi-fish-care/breeding,/guides/{x}-fish-care/breeding,true,1010,/guides/oscar-fish-care/breeding,0.005,/guides/rainbow-fish-care/breeding,0.304,,,,,
+/guides/koi-fish-care,/guides/{x}-fish-care,true,2399,/guides/oscar-fish-care,0.064,/guides/oscar-fish-care,0.234,,,,,
+/guides/koi-fish-care/diseases,/guides/{x}-fish-care/diseases,true,1538,/guides/discus-fish-care/diseases,0.054,/guides/oscar-fish-care/diseases,0.236,,,,,
+/guides/koi-fish-care/feeding,/guides/{x}-fish-care/feeding,true,1478,,0,/tools/koi-feeding-calculator,0.361,,,,,
+/guides/koi-fish-care/male-vs-female,/guides/{x}-fish-care/male-vs-female,true,850,/guides/oscar-fish-care/male-vs-female,0.005,/guides/telescope-goldfish-care/breeding,0.215,,,,,
+/guides/koi-fish-care/lifespan,/guides/{x}-fish-care/lifespan,true,828,/guides/oscar-fish-care/lifespan,0.006,/guides/koi-fish-care/size-growth,0.238,,,,,
+/guides/koi-fish-care/size-growth,/guides/{x}-fish-care/size-growth,true,975,/guides/oscar-fish-care/size-growth,0.02,/guides/oscar-fish-care/size-growth,0.257,,,,,
+/guides/koi-fish-care/pond-setup,/guides/{x}-fish-care/pond-setup,true,1550,,0,/tools/koi-pond-calculator,0.364,,,,,
+/guides/koi-fish-care/types,/guides/{x}-fish-care/types,true,1173,/guides/oscar-fish-care/types,0.003,/guides/koi-fish-care,0.232,,,,,
+/guides/koi-fish-care/tank-mates,/guides/{x}-fish-care/tank-mates,true,1101,/guides/oscar-fish-care/tank-mates,0.004,/compatibility/goldfish,0.266,,,,,
+/guides/koi-fish-tank,/guides/{x}-fish-tank,true,2321,,0,/guides/fish-care-for-beginners,0.266,,,,,
+/guides/koi-fish-care/water-parameters,/guides/{x}-fish-care/water-parameters,true,1242,/guides/oscar-fish-care/water-parameters,0.012,/guides/oscar-fish-care/water-parameters,0.286,,,,,
+/guides/koi-pond-filter,/guides/{x}-pond-filter,true,2977,,0,/guides/pond-filter,0.409,,,,,
+/guides/molly-fish-care,/guides/{x}-fish-care,true,3482,/guides/zebra-danio-fish-care,0.018,/guides/guppy-fish-care,0.416,,,,,
+/guides/oscar-fish-care/behavior,/guides/{x}-fish-care/behavior,true,1254,,0,/guides/puffer-fish-care/behavior,0.2,,,,,
+/guides/oscar-fish-care/breeding,/guides/{x}-fish-care/breeding,true,1416,/guides/discus-fish-care/breeding,0.013,/guides/parrot-fish-care/breeding,0.356,,,,,
+/guides/oscar-fish-care,/guides/{x}-fish-care,true,2076,/guides/koi-fish-care,0.064,/guides/betta-fish-care,0.264,,,,,
+/guides/new-tank-syndrome,/guides/*,true,1967,/guides/how-to-cycle-a-fish-tank,0.055,/guides/how-to-lower-ammonia-in-aquarium,0.422,,,,,
+/guides/oscar-fish-care/diseases,/guides/{x}-fish-care/diseases,true,1636,/guides/discus-fish-care/diseases,0.025,/aquarium-fish-diseases/discus-diseases,0.327,,,,,
+/guides/oscar-fish-care/color-change,/guides/{x}-fish-care/color-change,true,1116,,0,/guides/parrot-fish-care/black-spots,0.304,,,,,
+/guides/oscar-fish-care/food,/guides/{x}-fish-care/food,true,1349,/guides/discus-fish-care/food,0.014,/guides/parrot-fish-care/food,0.331,,,,,
+/guides/oscar-fish-care/hole-in-the-head,/guides/{x}-fish-care/hole-in-the-head,true,1291,,0,/guides/oscar-fish-care/diseases,0.292,,,,,
+/guides/oscar-fish-care/male-vs-female,/guides/{x}-fish-care/male-vs-female,true,1111,/guides/koi-fish-care/male-vs-female,0.005,/guides/snakehead-fish-care/male-vs-female,0.271,,,,,
+/guides/oscar-fish-care/not-eating,/guides/{x}-fish-care/not-eating,true,1417,,0,/guides/puffer-fish-care/not-eating,0.293,,,,,
+/guides/oscar-fish-care/lifespan,/guides/{x}-fish-care/lifespan,true,1253,/guides/koi-fish-care/lifespan,0.006,/guides/oscar-fish-care/size-growth,0.307,,,,,
+/guides/oscar-fish-care/size-growth,/guides/{x}-fish-care/size-growth,true,1576,/guides/koi-fish-care/size-growth,0.02,/guides/parrot-fish-care/size-growth,0.311,,,,,
+/guides/oscar-fish-care/tank-size,/guides/{x}-fish-care/tank-size,true,1410,/guides/discus-fish-care/tank-size,0.014,/calculators/oscar-fish-tank-size,0.27,,,,,
+/guides/oscar-fish-care/swimming-problems,/guides/{x}-fish-care/swimming-problems,true,1373,,0,/guides/puffer-fish-care/swimming-problems,0.384,,,,,
+/guides/oscar-fish-care/tank-mates,/guides/{x}-fish-care/tank-mates,true,1598,/guides/discus-fish-care/tank-mates,0.015,/guides/parrot-fish-care/tank-mates,0.36,,,,,
+/guides/oscar-fish-care/water-parameters,/guides/{x}-fish-care/water-parameters,true,1374,/guides/koi-fish-care/water-parameters,0.012,/tools/betta-fish-water-parameters,0.299,,,,,
+/guides/oscar-fish-care/types,/guides/{x}-fish-care/types,true,1466,/guides/koi-fish-care/types,0.003,/guides/oscar-fish-care/color-change,0.299,,,,,
+/guides/oscar-fish-care/white-spots,/guides/{x}-fish-care/white-spots,true,1130,,0,/guides/oscar-fish-care/diseases,0.291,,,,,
+/guides/parrot-fish-care,/guides/*,true,1761,/guides/snakehead-fish-care,0.014,/species/blood-parrot-cichlid,0.318,,,,,
+/guides/parrot-fish-care/black-spots,/guides/parrot-fish-care/*,true,1145,/guides/parrot-fish-care/lifespan,0.013,/guides/oscar-fish-care/color-change,0.304,,,,,
+/guides/parrot-fish-care/lifespan,/guides/parrot-fish-care/*,true,881,/guides/parrot-fish-care/black-spots,0.013,/guides/parrot-fish-care/size-growth,0.299,,,,,
+/guides/parrot-fish-care/breeding,/guides/parrot-fish-care/*,true,1134,/guides/parrot-fish-care/lifespan,0.006,/guides/oscar-fish-care/breeding,0.356,,,,,
+/guides/parrot-fish-care/food,/guides/parrot-fish-care/*,true,1145,/guides/parrot-fish-care/types,0.004,/guides/oscar-fish-care/food,0.331,,,,,
+/guides/parrot-fish-care/size-growth,/guides/parrot-fish-care/*,true,996,/guides/parrot-fish-care/lifespan,0.005,/guides/oscar-fish-care/size-growth,0.311,,,,,
+/guides/parrot-fish-care/tank-mates,/guides/parrot-fish-care/*,true,1152,/guides/parrot-fish-care/types,0.003,/guides/oscar-fish-care/tank-mates,0.36,,,,,
+/guides/parrot-fish-care/types,/guides/parrot-fish-care/*,true,1148,/guides/parrot-fish-care/lifespan,0.008,/identify/parrot-fish,0.342,,,,,
+/guides/parrot-fish-care/tank-size,/guides/parrot-fish-care/*,true,1267,/guides/parrot-fish-care/water-parameters,0.007,/guides/oscar-fish-care/tank-size,0.258,,,,,
+/guides/parrot-fish-care/water-parameters,/guides/parrot-fish-care/*,true,1024,/guides/parrot-fish-care/tank-size,0.007,/guides/oscar-fish-care/water-parameters,0.26,,,,,
+/guides/pleco-care-guide,/guides/*,true,684,/guides/fish-care-for-beginners,0.027,/guides/algae-eater-fish,0.28,,,,,
+/guides/pond-filter,/guides/*,true,1406,/guides/fish-tank-filter,0.012,/guides/koi-pond-filter,0.409,,,,,
+/guides/puffer-fish-care,/guides/*,true,1575,/guides/snakehead-fish-care,0.009,/guides/puffer-fish-care/freshwater,0.395,,,,,
+/guides/puffer-fish-care/amazon-puffer,/guides/puffer-fish-care/*,true,879,/guides/puffer-fish-care/mbu-puffer,0.026,/guides/puffer-fish-care/freshwater,0.296,,,,,
+/guides/pop-eye-treatment,/guides/*,true,1690,/guides/cloudy-eye-treatment,0.222,/guides/cloudy-eye-treatment,0.515,,,,,
+/guides/puffer-fish-care/behavior,/guides/puffer-fish-care/*,true,975,/guides/puffer-fish-care/not-eating,0.009,/guides/oscar-fish-care/behavior,0.2,,,,,
+/guides/puffer-fish-care/breeding,/guides/puffer-fish-care/*,true,990,/guides/puffer-fish-care/mbu-puffer,0.004,/guides/puffer-fish-care/pea-puffer,0.377,,,,,
+/guides/puffer-fish-care/color-change,/guides/puffer-fish-care/*,true,870,/guides/puffer-fish-care/behavior,0.008,/guides/oscar-fish-care/color-change,0.259,,,,,
+/guides/puffer-fish-care/diseases,/guides/puffer-fish-care/*,true,1176,/guides/puffer-fish-care/not-eating,0.06,/guides/oscar-fish-care/diseases,0.296,,,,,
+/guides/puffer-fish-care/fahaka-puffer,/guides/puffer-fish-care/{x},true,895,/guides/puffer-fish-care/pea-puffer,0.029,/guides/puffer-fish-care/mbu-puffer,0.412,,,,,
+/guides/puffer-fish-care/figure-8-puffer,/guides/puffer-fish-care/figure-N-puffer,true,988,,0,/guides/puffer-fish-care/green-spotted-puffer,0.461,,,,,
+/guides/puffer-fish-care/food,/guides/puffer-fish-care/*,true,1080,/guides/puffer-fish-care/teeth,0.01,/guides/puffer-fish-care/teeth,0.365,,,,,
+/guides/puffer-fish-care/freshwater,/guides/puffer-fish-care/*,true,1168,/guides/puffer-fish-care/water-parameters,0.028,/guides/puffer-fish-care/tank-size,0.428,,,,,
+/guides/puffer-fish-care/green-spotted-puffer,/guides/puffer-fish-care/*,true,962,/guides/puffer-fish-care/size-growth,0.025,/guides/puffer-fish-care/figure-8-puffer,0.461,,,,,
+/guides/puffer-fish-care/lifespan,/guides/puffer-fish-care/*,true,818,/guides/puffer-fish-care/green-spotted-puffer,0.011,/guides/puffer-fish-care/size-growth,0.377,,,,,
+/guides/puffer-fish-care/mbu-puffer,/guides/puffer-fish-care/*,true,877,/guides/puffer-fish-care/amazon-puffer,0.026,/guides/puffer-fish-care/fahaka-puffer,0.412,,,,,
+/guides/puffer-fish-care/not-eating,/guides/puffer-fish-care/*,true,991,/guides/puffer-fish-care/swimming-problems,0.072,/guides/oscar-fish-care/not-eating,0.293,,,,,
+/guides/puffer-fish-care/puffing-up,/guides/puffer-fish-care/*,true,1109,/guides/puffer-fish-care/swimming-problems,0.098,/guides/puffer-fish-care/swimming-problems,0.336,,,,,
+/guides/puffer-fish-care/pea-puffer,/guides/puffer-fish-care/{x},true,1356,/guides/puffer-fish-care/fahaka-puffer,0.029,/guides/puffer-fish-care/breeding,0.377,,,,,
+/guides/puffer-fish-care/saltwater,/guides/puffer-fish-care/*,true,967,/guides/puffer-fish-care/diseases,0.042,/guides/puffer-fish-care/food,0.283,,,,,
+/guides/puffer-fish-care/swimming-problems,/guides/puffer-fish-care/*,true,997,/guides/puffer-fish-care/puffing-up,0.098,/guides/oscar-fish-care/swimming-problems,0.384,,,,,
+/guides/puffer-fish-care/size-growth,/guides/puffer-fish-care/*,true,982,/guides/puffer-fish-care/green-spotted-puffer,0.025,/guides/puffer-fish-care/lifespan,0.377,,,,,
+/guides/puffer-fish-care/tank-mates,/guides/puffer-fish-care/*,true,1004,/guides/puffer-fish-care/food,0.005,/guides/puffer-fish-care/freshwater,0.342,,,,,
+/guides/puffer-fish-care/tank-size,/guides/puffer-fish-care/*,true,1108,/guides/puffer-fish-care/green-spotted-puffer,0.02,/guides/puffer-fish-care/freshwater,0.428,,,,,
+/guides/puffer-fish-care/teeth,/guides/puffer-fish-care/*,true,1145,/guides/puffer-fish-care/amazon-puffer,0.01,/guides/puffer-fish-care/food,0.365,,,,,
+/guides/puffer-fish-care/types,/guides/puffer-fish-care/*,true,1290,/guides/puffer-fish-care/saltwater,0.026,/guides/puffer-fish-care/freshwater,0.355,,,,,
+/guides/puffer-fish-care/water-parameters,/guides/puffer-fish-care/*,true,1060,/guides/puffer-fish-care/freshwater,0.028,/guides/puffer-fish-care/green-spotted-puffer,0.348,,,,,
+/guides/rainbow-fish-care,/guides/{x}-care,true,2144,/guides/goldfish-care,0.015,/guides/rainbow-fish-care/boesemani,0.464,,,,,
+/guides/rainbow-fish-care/behavior,/guides/{x}-care/behavior,true,1354,,0,/guides/rainbow-fish-care,0.267,,,,,
+/guides/rainbow-fish-care/boesemani,/guides/{x}-care/boesemani,true,1295,,0,/guides/rainbow-fish-care,0.464,,,,,
+/guides/rainbow-fish-care/breeding,/guides/{x}-care/breeding,true,1449,/guides/goldfish-care/breeding,0.002,/guides/rainbow-fish-care/boesemani,0.349,,,,,
+/guides/rainbow-fish-care/dwarf-neon,/guides/{x}-care/dwarf-neon,true,1325,,0,/guides/rainbow-fish-care/boesemani,0.412,,,,,
+/guides/rainbow-fish-care/diseases,/guides/{x}-care/diseases,true,1622,,0,/aquarium-fish-diseases/discus-diseases,0.284,,,,,
+/guides/rainbow-fish-care/food,/guides/{x}-care/food,true,1293,,0,/guides/rainbow-fish-care,0.31,,,,,
+/guides/rainbow-fish-care/size-lifespan,/guides/{x}-care/size-lifespan,true,1128,,0,/guides/rainbow-fish-care/tank-size,0.426,,,,,
+/guides/rainbow-fish-care/tank-size,/guides/{x}-care/tank-size,true,1329,,0,/calculators/rainbow-fish-tank-size,0.507,,,,,
+/guides/rainbow-fish-care/tank-mates,/guides/{x}-care/tank-mates,true,1305,/guides/betta-fish-care/tank-mates,0.012,/guides/angelfish-tank-mates,0.302,,,,,
+/guides/rainbow-fish-care/types,/guides/{x}-care/types,true,1361,/guides/betta-fish-care/types,0.011,/guides/rainbow-fish-care/tank-size,0.483,,,,,
+/guides/reef-tank-salinity,/guides/*,true,986,/guides/saltwater-fish-quarantine,0.012,/guides/tang-fish-care/water-parameters,0.303,,,,,
+/guides/saltwater-fish-quarantine,/guides/*,true,1329,/guides/saltwater-ich-treatment,0.05,/guides/saltwater-ich-treatment,0.371,,,,,
+/guides/rainbow-fish-care/water-parameters,/guides/{x}-care/water-parameters,true,1294,/guides/goldfish-care/water-parameters,0.001,/guides/rainbow-fish-care,0.296,,,,,
+/guides/snakehead-fish-care,/guides/*,true,2541,/guides/parrot-fish-care,0.014,/wiki/snakehead-fish,0.476,,,,,
+/guides/snakehead-fish-care/breeding,/guides/snakehead-fish-care/*,true,1299,/guides/snakehead-fish-care/water-parameters,0.009,/guides/snakehead-fish-care,0.301,,,,,
+/guides/saltwater-ich-treatment,/guides/*,true,1350,/guides/saltwater-fish-quarantine,0.05,/guides/saltwater-fish-quarantine,0.371,,,,,
+/guides/snakehead-fish-care/diseases,/guides/snakehead-fish-care/*,true,1855,/guides/snakehead-fish-care/lifespan,0.006,/guides/oscar-fish-care/diseases,0.287,,,,,
+/guides/snakehead-fish-care/feeding,/guides/snakehead-fish-care/*,true,1278,/guides/snakehead-fish-care/diseases,0.001,/guides/grouper-fish-care/food,0.307,,,,,
+/guides/snakehead-fish-care/lifespan,/guides/snakehead-fish-care/*,true,1136,/guides/snakehead-fish-care/tank-size,0.007,/guides/snakehead-fish-care/water-parameters,0.375,,,,,
+/guides/snakehead-fish-care/male-vs-female,/guides/snakehead-fish-care/*,true,1073,/guides/snakehead-fish-care/breeding,0.002,/guides/snakehead-fish-care/breeding,0.271,,,,,
+/guides/snakehead-fish-care/size-growth,/guides/snakehead-fish-care/*,true,996,/guides/snakehead-fish-care/tank-size,0.009,/guides/snakehead-fish-care/types,0.398,,,,,
+/guides/snakehead-fish-care/tank-mates,/guides/snakehead-fish-care/*,true,1280,/guides/snakehead-fish-care/lifespan,0.004,/guides/snakehead-fish-care,0.316,,,,,
+/guides/snakehead-fish-care/tank-size,/guides/snakehead-fish-care/*,true,1540,/guides/snakehead-fish-care/size-growth,0.009,/guides/snakehead-fish-care,0.355,,,,,
+/guides/snakehead-fish-care/types,/guides/snakehead-fish-care/*,true,1607,/guides/snakehead-fish-care/size-growth,0.007,/guides/snakehead-fish-care/size-growth,0.398,,,,,
+/guides/snakehead-fish-care/water-parameters,/guides/snakehead-fish-care/*,true,1221,/guides/snakehead-fish-care/breeding,0.009,/guides/snakehead-fish-care/lifespan,0.375,,,,,
+/guides/swordtail-fish-care-and-breeding,/guides/{x}-fish-care-and-breeding,true,2195,,0,/guides/best-freshwater-fish-for-beginners,0.308,,,,,
+/guides/tang-fish-care,/guides/*,true,2198,/guides/grouper-fish-care,0.021,/guides/tang-fish-care/types,0.426,,,,,
+/guides/tang-fish-care/behavior,/guides/tang-fish-care/*,true,1400,/guides/tang-fish-care/tank-mates,0.016,/guides/tang-fish-care,0.304,,,,,
+/guides/tang-fish-care/breeding,/guides/tang-fish-care/*,true,1270,/guides/tang-fish-care/size-growth,0.007,/guides/grouper-fish-care/breeding,0.488,,,,,
+/guides/tang-fish-care/food,/guides/tang-fish-care/*,true,1371,/guides/tang-fish-care/tank-mates,0.018,/guides/tang-fish-care,0.322,,,,,
+/guides/tang-fish-care/diseases,/guides/tang-fish-care/*,true,1846,/guides/tang-fish-care/types,0.008,/guides/grouper-fish-care/diseases,0.469,,,,,
+/guides/tang-fish-care/lifespan,/guides/tang-fish-care/*,true,1113,/guides/tang-fish-care/behavior,0.013,/guides/tang-fish-care,0.348,,,,,
+/guides/tang-fish-care/tank-size,/guides/tang-fish-care/*,true,1354,/guides/tang-fish-care/size-growth,0.016,/calculators/tang-fish-tank-size,0.589,,,,,
+/guides/tang-fish-care/size-growth,/guides/tang-fish-care/*,true,1076,/guides/tang-fish-care/water-parameters,0.017,/calculators/tang-fish-tank-size,0.461,,,,,
+/guides/tang-fish-care/tank-mates,/guides/tang-fish-care/*,true,1246,/guides/tang-fish-care/food,0.018,/compatibility/yellow-tang,0.407,,,,,
+/guides/tang-fish-care/types,/guides/tang-fish-care/*,true,1383,/guides/tang-fish-care/size-growth,0.01,/guides/tang-fish-care/size-growth,0.46,,,,,
+/guides/tang-fish-care/water-parameters,/guides/tang-fish-care/*,true,1416,/guides/tang-fish-care/size-growth,0.017,/guides/grouper-fish-care/water-parameters,0.372,,,,,
+/guides/telescope-goldfish-care,/guides/telescope-{x}-care,true,821,,0,/guides/telescope-goldfish-care/tank-size,0.306,,,,,
+/guides/telescope-goldfish-care/breeding,/guides/telescope-{x}-care/breeding,true,1710,,0,/guides/goldfish-care/breeding,0.414,,,,,
+/guides/telescope-goldfish-care/color-change,/guides/telescope-{x}-care/color-change,true,961,,0,/guides/telescope-goldfish-care/types,0.287,,,,,
+/guides/telescope-goldfish-care/diseases,/guides/telescope-{x}-care/diseases,true,1653,,0,/guides/telescope-goldfish-care/swim-bladder,0.27,,,,,
+/guides/telescope-goldfish-care/eye-problems,/guides/telescope-{x}-care/eye-problems,true,1376,,0,/guides/telescope-goldfish-care/diseases,0.255,,,,,
+/guides/telescope-goldfish-care/feeding,/guides/telescope-{x}-care/feeding,true,1609,,0,/guides/telescope-goldfish-care/not-eating,0.359,,,,,
+/guides/telescope-goldfish-care/lifespan,/guides/telescope-{x}-care/lifespan,true,977,,0,/guides/goldfish-care/lifespan,0.287,,,,,
+/guides/telescope-goldfish-care/not-eating,/guides/telescope-{x}-care/not-eating,true,1541,,0,/guides/telescope-goldfish-care/feeding,0.359,,,,,
+/guides/telescope-goldfish-care/size-growth,/guides/telescope-{x}-care/size-growth,true,924,,0,/guides/goldfish-care/size-growth,0.297,,,,,
+/guides/telescope-goldfish-care/swim-bladder,/guides/telescope-{x}-care/swim-bladder,true,1633,,0,/guides/goldfish-care/swim-bladder,0.319,,,,,
+/guides/telescope-goldfish-care/tank-mates,/guides/telescope-{x}-care/tank-mates,true,855,,0,/compatibility/goldfish,0.301,,,,,
+/guides/telescope-goldfish-care/tank-size,/guides/telescope-{x}-care/tank-size,true,1633,,0,/guides/telescope-goldfish-care,0.306,,,,,
+/guides/telescope-goldfish-care/types,/guides/telescope-{x}-care/types,true,980,,0,/guides/telescope-goldfish-care/color-change,0.287,,,,,
+/guides/telescope-goldfish-care/water-parameters,/guides/telescope-{x}-care/water-parameters,true,1018,,0,/guides/goldfish-care/water-parameters,0.335,,,,,
+/guides/what-kind-of-water-for-fish-tank,/guides/*,true,831,/guides/how-to-prepare-water-for-fish-tank,0.613,/guides/how-to-prepare-water-for-fish-tank,0.666,,,,,
+/guides/what-do-angelfish-eat,/guides/what-do-{x}-eat,true,884,,0,/guides/discus-fish-care/food,0.259,,,,,
+/guides/zebra-danio-fish-care,/guides/{x}-fish-care,true,2824,/guides/molly-fish-care,0.018,/guides/guppy-fish-care,0.349,,,,,
+/identify,/identify,true,1049,,0,/identify/fish-identification-chart,0.347,,,,,
+/identify/angelfish-identification,/identify/{x}-identification,true,1749,,0,/identify/reef-fish-identification,0.382,,,,,
+/identify/bass-identification,/identify/*,true,1493,/identify/texas-fish-identification,0.106,/identify/texas-fish-identification,0.461,,,,,
+/identify/california-fish-identification,/identify/*,true,1673,/identify/bass-identification,0.077,/identify/bass-identification,0.395,,,,,
+/identify/butterfly-fish,/identify/*,true,1004,/identify/reef-fish-identification,0.123,/identify/reef-fish-identification,0.46,,,,,
+/identify/caribbean-fish-identification,/identify/*,true,1292,/identify/reef-fish-identification,0.129,/identify/reef-fish-identification,0.499,,,,,
+/identify/catfish-identification,/identify/*,true,1426,/identify/texas-fish-identification,0.087,/identify/great-lakes-fish-identification,0.327,,,,,
+/identify/freshwater-fish-identification,/identify/*,true,1720,/identify/fish-identification-chart,0.172,/identify/fish-identification-chart,0.548,,,,,
+/identify/florida-fish-identification,/identify/*,true,1352,/identify/gulf-of-mexico-fish-identification,0.382,/identify/gulf-of-mexico-fish-identification,0.713,,,,,
+/identify/fish-identification-chart,/identify/*,true,2255,/identify/freshwater-fish-identification,0.172,/identify/freshwater-fish-identification,0.548,,,,,
+/identify/great-lakes-fish-identification,/identify/*,true,1886,/identify/trout-identification,0.079,/identify/freshwater-fish-identification,0.448,,,,,
+/identify/gulf-of-mexico-fish-identification,/identify/*,true,1345,/identify/florida-fish-identification,0.382,/identify/florida-fish-identification,0.713,,,,,
+/identify/parrot-fish,/identify/*,true,1028,/identify/butterfly-fish,0.089,/identify/reef-fish-identification,0.398,,,,,
+/identify/hawaii-fish-identification,/identify/*,true,1810,/identify/reef-fish-identification,0.044,/identify/reef-fish-identification,0.409,,,,,
+/identify/reef-fish-identification,/identify/*,true,2198,/identify/caribbean-fish-identification,0.129,/identify/caribbean-fish-identification,0.499,,,,,
+/identify/salmon-identification,/identify/*,true,995,/identify/freshwater-fish-identification,0.075,/identify/trout-identification,0.387,,,,,
+/identify/saltwater-fish-identification,/identify/*,true,1452,/identify/florida-fish-identification,0.129,/identify/florida-fish-identification,0.583,,,,,
+/identify/shark-identification,/identify/*,true,1607,/identify/california-fish-identification,0.049,/identify/gulf-of-mexico-fish-identification,0.271,,,,,
+/identify/trout-identification,/identify/*,true,1468,/identify/great-lakes-fish-identification,0.079,/identify/salmon-identification,0.387,,,,,
+/identify/texas-fish-identification,/identify/*,true,1920,/identify/bass-identification,0.106,/identify/bass-identification,0.461,,,,,
+/identify/sunfish-identification,/identify/*,true,1474,/identify/texas-fish-identification,0.071,/identify/texas-fish-identification,0.449,,,,,
+/image-credits,/image-credits,true,7982,,0,/identify/fish-identification-chart,0.312,,,,,
+/privacy,/privacy,true,1537,,0,/support,0.271,,,,,
+/resources,/resources,true,870,,0,/editorial-policy,0.117,,,,,
+/species/achilles-tang,/species/*,true,2096,/species/harlequin-rasbora,0.02,/guides/tang-fish-care,0.227,,,,,
+/species/adolfo-cory,/species/*,true,900,/species/blue-damselfish,0.671,/species/sterbai-cory,0.53,,,,,
+/species/african-butterfly-fish,/species/*,true,963,/species/electric-yellow-cichlid,0.744,/species/port-cichlid,0.371,,,,,
+/species/altolamprologus,/species/*,true,924,/species/uaru-cichlid,0.761,/species/blue-dolphin-cichlid,0.47,,,,,
+/species/altum-angelfish,/species/*,true,1436,/species/flying-fox,0.028,/guides/angelfish-care,0.239,,,,,
+/species/angelfish,/species/*,true,2124,/species/bronze-cory,0.015,/guides/angelfish-care,0.247,,,,,
+/species/american-flagfish,/species/*,true,937,/species/pictus-catfish,0.731,/fish-health/fish/american-flagfish,0.486,,,,,
+/species,/species,true,2176,,0,/fish-health,0.669,,,,,
+/species/arc-eye-hawkfish,/species/*,true,907,/species/orchid-dottyback,0.744,/species/longnose-hawkfish,0.523,,,,,
+/species/archer-fish,/species/*,true,1419,/species/giant-gourami,0.038,/species/mudskipper,0.229,,,,,
+/species/asian-stone-catfish,/species/*,true,934,/species/eartheater-cichlid,0.749,/fish-health/fish/asian-stone-catfish,0.491,,,,,
+/species/badis,/species/*,true,1357,/species/congo-tetra,0.044,/species/honey-gourami,0.186,,,,,
+/species/australian-rainbowfish,/species/*,true,911,/species/uaru-cichlid,0.757,/species/neon-rainbowfish,0.597,,,,,
+/species/bala-shark,/species/*,true,837,/species/white-cloud-mountain-minnow,0.859,/species/rainbow-shark,0.465,,,,,模板复制：待 Search Console 定重写还是合并
+/species/banggai-cardinalfish,/species/*,true,975,/species/pacific-blue-tang,0.774,/species/longspine-cardinalfish,0.455,,,,,
+/species/betta-fish,/species/*,true,1466,/species/honey-gourami,0.049,/species/honey-gourami,0.276,,,,,
+/species/betta-imbellis,/species/*,true,951,/species/pearl-gourami,0.751,/species/betta-smaragdina,0.512,,,,,
+/species/betta-smaragdina,/species/*,true,920,/species/pearl-gourami,0.761,/species/betta-imbellis,0.512,,,,,
+/species/bicolor-angelfish,/species/*,true,945,/species/koran-angelfish,0.799,/species/flame-angelfish,0.664,,,,,
+/species/black-ghost-knifefish,/species/*,true,975,/species/firemouth-cichlid,0.748,/species/clown-knifefish,0.446,,,,,
+/species/black-neon-tetra,/species/*,true,1835,/species/orange-chromide,0.043,/species/pristella-tetra,0.231,,,,,
+/species/black-phantom-tetra,/species/*,true,976,/species/penguin-tetra,0.789,/species/lemon-tetra,0.589,,,,,
+/species/black-ruby-barb,/species/*,true,957,/species/cherry-barb,0.798,/species/rosy-barb,0.598,,,,,
+/species/black-skirt-tetra,/species/*,true,1034,/species/white-cloud-mountain-minnow,0.787,/species/serpae-tetra,0.432,,,,,
+/species/blind-cave-tetra,/species/*,true,1378,/species/pristella-tetra,0.039,/fish-health/fish/blind-cave-tetra,0.19,,,,,
+/species/blood-parrot-cichlid,/species/*,true,842,/species/flowerhorn-cichlid,0.849,/species/midas-cichlid,0.499,,,,,模板复制：待 Search Console 定重写还是合并
+/species/blue-damselfish,/species/*,true,865,/species/yellowtail-damselfish,0.801,/species/yellowtail-damselfish,0.682,,,,,模板复制：待 Search Console 定重写还是合并
+/species/blue-danio,/species/*,true,938,/species/pearl-gourami,0.779,/species/pearl-danio,0.592,,,,,
+/species/blue-dolphin-cichlid,/species/*,true,927,/species/leleupi-cichlid,0.793,/species/chocolate-cichlid,0.51,,,,,
+/species/blue-gularis-killifish,/species/*,true,947,/species/gardneri-killifish,0.796,/species/steel-blue-killifish,0.689,,,,,
+/species/blue-tang,/species/*,true,915,/species/yellow-tang,0.768,/species/yellow-tang,0.588,,,,,
+/species/bolivian-ram,/species/*,true,1938,/species/keyhole-cichlid,0.053,/species/keyhole-cichlid,0.297,,,,,
+/species/boesemans-rainbowfish,/species/*,true,1009,/species/eastern-rainbowfish,0.725,/species/bosemans-rainbowfish,0.544,,,,,
+/species/bosemans-rainbowfish,/species/*,true,920,/species/pearl-gourami,0.684,/species/neon-rainbowfish,0.56,,,,,
+/species/bronze-cory,/species/*,true,2109,/species/harlequin-rasbora,0.032,/species/kuhli-loach,0.236,,,,,
+/species/bristlenose-pleco,/species/*,true,1245,/species/iridescent-shark,0.049,/species/bolivian-ram,0.179,,,,,
+/species/buenos-aires-tetra,/species/*,true,968,/species/cherry-barb,0.753,/species/black-phantom-tetra,0.543,,,,,
+/species/cardinal-tetra,/species/*,true,1039,/species/rummy-nose-tetra,0.787,/species/red-eye-tetra,0.383,,,,,
+/species/celebes-rainbowfish,/species/*,true,929,/species/pictus-catfish,0.743,/fish-health/fish/celebes-rainbowfish,0.402,,,,,
+/species/celestial-pearl-danio,/species/*,true,847,/species/rummy-nose-tetra,0.855,/species/pearl-danio,0.45,,,,,模板复制：待 Search Console 定重写还是合并
+/species/chalk-bass,/species/*,true,929,/species/blue-damselfish,0.762,/fish-health/fish/chalk-bass,0.475,,,,,
+/species/checkerboard-cichlid,/species/*,true,919,/species/chocolate-cichlid,0.801,/species/chocolate-cichlid,0.534,,,,,模板复制：待 Search Console 定重写还是合并
+/species/checkered-barb,/species/*,true,912,/species/gold-barb,0.78,/species/clown-barb,0.48,,,,,
+/species/cherry-barb,/species/*,true,850,/species/tiger-barb,0.857,/species/black-ruby-barb,0.436,,,,,模板复制：待 Search Console 定重写还是合并
+/species/chili-rasbora,/species/*,true,967,/species/rainbow-shark,0.788,/species/phoenix-rasbora,0.582,,,,,
+/species/chinese-algae-eater,/species/*,true,976,/species/kissing-gourami,0.782,/fish-health/fish/chinese-algae-eater,0.405,,,,,
+/species/chocolate-cichlid,/species/*,true,924,/species/checkerboard-cichlid,0.801,/species/checkerboard-cichlid,0.534,,,,,模板复制：待 Search Console 定重写还是合并
+/species/chocolate-gourami,/species/*,true,894,/species/pearl-gourami,0.762,/species/betta-imbellis,0.468,,,,,
+/species/cleaner-wrasse,/species/*,true,928,/species/blue-damselfish,0.788,/species/leopard-wrasse,0.551,,,,,
+/species/clown-killifish,/species/*,true,893,/species/convict-cichlid,0.783,/species/gardneri-killifish,0.631,,,,,
+/species/clown-barb,/species/*,true,955,/species/cherry-barb,0.771,/species/black-ruby-barb,0.533,,,,,
+/species/clown-loach,/species/*,true,1020,/species/celestial-pearl-danio,0.787,/species/weather-loach,0.339,,,,,
+/species/clown-knifefish,/species/*,true,927,/species/lionfish,0.747,/species/black-ghost-knifefish,0.446,,,,,
+/species/clown-rasbora,/species/*,true,974,/species/cherry-barb,0.771,/species/scissortail-rasbora,0.501,,,,,
+/species/clown-pleco,/species/*,true,925,/species/firemouth-cichlid,0.788,/species/zebra-pleco,0.516,,,,,
+/species/clown-triggerfish,/species/*,true,907,/species/moorish-idol,0.782,/species/niger-triggerfish,0.526,,,,,
+/species/cockatoo-cichlid,/species/*,true,978,/species/german-blue-ram,0.777,/species/german-blue-ram,0.382,,,,,
+/species/columbian-tetra,/species/*,true,921,/species/pearl-gourami,0.683,/species/buenos-aires-tetra,0.45,,,,,
+/species/common-pleco,/species/*,true,979,/species/leopard-pleco,0.799,/species/leopard-pleco,0.506,,,,,
+/species/common-hatchetfish,/species/*,true,900,/species/red-terror-cichlid,0.751,/species/marbled-hatchetfish,0.496,,,,,
+/species/congo-tetra,/species/*,true,1174,/species/honey-gourami,0.061,/species/bolivian-ram,0.251,,,,,
+/species/convict-cichlid,/species/*,true,802,/species/firemouth-cichlid,0.84,/species/blood-parrot-cichlid,0.368,,,,,模板复制：待 Search Console 定重写还是合并
+/species/coral-beauty,/species/*,true,934,/species/rainbow-shark,0.786,/species/flame-angelfish,0.704,,,,,
+/species/croaking-gourami,/species/*,true,956,/species/pearl-gourami,0.787,/species/sparkling-gourami,0.519,,,,,
+/species/cuckoo-catfish,/species/*,true,887,/species/port-cichlid,0.772,/fish-health/fish/cuckoo-catfish,0.465,,,,,
+/species/daffodil-cichlid,/species/*,true,865,/species/firemouth-cichlid,0.786,/species/leleupi-cichlid,0.539,,,,,
+/species/denison-barb,/species/*,true,978,/species/spanner-barb,0.775,/species/black-ruby-barb,0.493,,,,,
+/species/demasoni,/species/*,true,1366,/species/motoro-stingray,0.052,/species/orange-chromide,0.203,,,,,
+/species/diamond-tetra,/species/*,true,971,/species/cherry-barb,0.798,/species/red-eye-tetra,0.618,,,,,
+/species/discus,/species/*,true,1002,/species/cardinal-tetra,0.778,/species/oscar,0.368,,,,,
+/species/dwarf-chain-loach,/species/*,true,980,/species/rainbow-shark,0.775,/species/skunk-loach,0.439,,,,,
+/species/dwarf-gourami,/species/*,true,1857,/species/harlequin-rasbora,0.033,/wiki/honey-gourami,0.291,,,,,
+/species/dwarf-puffer,/species/*,true,909,/species/pearl-gourami,0.774,/species/valentini-puffer,0.467,,,,,
+/species/eartheater-cichlid,/species/*,true,905,/species/uaru-cichlid,0.766,/fish-health/fish/eartheater-cichlid,0.451,,,,,
+/species/eastern-rainbowfish,/species/*,true,967,/species/black-skirt-tetra,0.756,/species/rainbow-fish,0.519,,,,,
+/species/elephant-nose-fish,/species/*,true,926,/species/firemouth-cichlid,0.724,/fish-health/fish/elephant-nose-fish,0.49,,,,,
+/species/electric-yellow-cichlid,/species/*,true,954,/species/uaru-cichlid,0.752,/species/frontosa-cichlid,0.469,,,,,
+/species/ember-tetra,/species/*,true,1066,/species/rummy-nose-tetra,0.641,/species/lemon-tetra,0.423,,,,,
+/species/emerald-catfish,/species/*,true,1259,/species/congo-tetra,0.057,/fish-health/fish/emerald-catfish,0.211,,,,,
+/species/endlers-livebearer,/species/*,true,824,/species/celestial-pearl-danio,0.713,/species/sailfin-molly,0.463,,,,,
+/species/emperor-angelfish,/species/*,true,905,/species/eartheater-cichlid,0.74,/species/koran-angelfish,0.613,,,,,
+/species/fairy-cichlid,/species/*,true,1815,/species/congo-tetra,0.053,/species/daffodil-cichlid,0.303,,,,,
+/species/fahaka-puffer,/species/*,true,942,/species/convict-cichlid,0.752,/species/figure-eight-puffer,0.479,,,,,
+/species/fairy-wrasse,/species/*,true,916,/species/blue-damselfish,0.694,/fish-health/fish/fairy-wrasse,0.546,,,,,
+/species/figure-eight-puffer,/species/*,true,953,/species/pearl-gourami,0.767,/species/fahaka-puffer,0.479,,,,,
+/species/filament-barb,/species/*,true,942,/species/blue-dolphin-cichlid,0.759,/fish-health/fish/filament-barb,0.422,,,,,
+/species/featherfin-catfish,/species/*,true,1051,/species/firemouth-cichlid,0.655,/species/cuckoo-catfish,0.389,,,,,
+/species/firefish-goby,/species/*,true,944,/species/rainbow-shark,0.769,/species/purple-firefish,0.707,,,,,
+/species/fire-eel,/species/*,true,943,/species/rainbow-shark,0.776,/species/tire-track-eel,0.552,,,,,
+/species/fireline-devario,/species/*,true,978,/species/checkered-barb,0.777,/species/giant-danio,0.534,,,,,
+/species/firemouth-cichlid,/species/*,true,803,/species/convict-cichlid,0.84,/species/blood-parrot-cichlid,0.381,,,,,模板复制：待 Search Console 定重写还是合并
+/species/flame-angelfish,/species/*,true,946,/species/koran-angelfish,0.783,/species/coral-beauty,0.704,,,,,
+/species/flying-fox,/species/*,true,1564,/species/iridescent-shark,0.059,/guides/algae-eater-fish/siamese-algae-eaters,0.363,,,,,
+/species/flowerhorn-cichlid,/species/*,true,802,/species/blood-parrot-cichlid,0.849,/species/port-cichlid,0.445,,,,,模板复制：待 Search Console 定重写还是合并
+/species/forktail-blue-eye,/species/*,true,1262,/species/congo-tetra,0.034,/species/forktail-rainbowfish,0.289,,,,,
+/species/forktail-rainbowfish,/species/*,true,906,/species/pearl-gourami,0.781,/species/gertrudae-rainbowfish,0.588,,,,,
+/species/four-eyed-fish,/species/*,true,1451,/species/congo-tetra,0.026,/species/mudskipper,0.234,,,,,
+/species/french-angelfish,/species/*,true,961,/species/blue-damselfish,0.74,/species/koran-angelfish,0.556,,,,,
+/species/foxface-rabbitfish,/species/*,true,889,/species/firefish-goby,0.764,/fish-health/fish/foxface-rabbitfish,0.486,,,,,
+/species/gardneri-killifish,/species/*,true,886,/species/blue-gularis-killifish,0.796,/species/steel-blue-killifish,0.787,,,,,
+/species/frontosa-cichlid,/species/*,true,925,/species/rainbow-shark,0.783,/species/blue-dolphin-cichlid,0.472,,,,,
+/species/garnet-tetra,/species/*,true,952,/species/cherry-barb,0.762,/species/head-and-tail-light-tetra,0.587,,,,,
+/species/gertrudae-rainbowfish,/species/*,true,931,/species/pearl-gourami,0.682,/species/forktail-rainbowfish,0.588,,,,,
+/species/german-blue-ram,/species/*,true,970,/species/firemouth-cichlid,0.779,/species/cockatoo-cichlid,0.382,,,,,
+/species/giant-gourami,/species/*,true,1870,/species/iridescent-shark,0.054,/species/iridescent-shark,0.262,,,,,
+/species/glass-bloodfin-tetra,/species/*,true,980,/species/rummy-nose-tetra,0.785,/fish-health/fish/glass-bloodfin-tetra,0.427,,,,,
+/species/glowlight-danio,/species/*,true,976,/species/celestial-pearl-danio,0.779,/species/pearl-danio,0.51,,,,,
+/species/giant-danio,/species/*,true,972,/species/rainbow-shark,0.788,/species/fireline-devario,0.534,,,,,
+/species/glowlight-tetra,/species/*,true,936,/species/pearl-gourami,0.789,/species/garnet-tetra,0.506,,,,,
+/species/glass-catfish,/species/*,true,990,/species/pictus-catfish,0.764,/species/pearl-danio,0.376,,,,,
+/species/gold-barb,/species/*,true,904,/species/chocolate-cichlid,0.782,/species/spanner-barb,0.6,,,,,
+/species/goldfish,/species/*,true,1402,/species/congo-tetra,0.038,/guides/goldfish-care/types,0.322,,,,,
+/species/golden-orfe,/species/*,true,1416,/species/emerald-catfish,0.029,/calculators/koi-fish-tank-size,0.185,,,,,
+/species/green-terror-cichlid,/species/*,true,948,/species/red-terror-cichlid,0.778,/species/red-terror-cichlid,0.493,,,,,
+/species/gold-nugget-pleco,/species/*,true,933,/species/leleupi-cichlid,0.77,/species/zebra-pleco,0.464,,,,,
+/species/guppy,/species/*,true,2135,/species/harlequin-rasbora,0.043,/species/platy,0.296,,,,,
+/species/halfbeak,/species/*,true,871,/species/firemouth-cichlid,0.694,/fish-health/fish/halfbeak,0.54,,,,,
+/species/harlequin-rasbora,/species/*,true,1808,/species/guppy,0.043,/species/kuhli-loach,0.234,,,,,
+/species/head-and-tail-light-tetra,/species/*,true,992,/species/convict-cichlid,0.783,/species/garnet-tetra,0.587,,,,,
+/species/horseface-loach,/species/*,true,898,/species/leleupi-cichlid,0.774,/fish-health/fish/horseface-loach,0.463,,,,,
+/species/hillstream-loach,/species/*,true,968,/species/pearl-gourami,0.775,/species/panda-loach,0.404,,,,,
+/species/honey-gourami,/species/*,true,1320,/species/congo-tetra,0.061,/species/three-spot-gourami,0.332,,,,,
+/species/jack-dempsey,/species/*,true,940,/species/flowerhorn-cichlid,0.799,/fish-health/fish/jack-dempsey,0.387,,,,,
+/species/iridescent-shark,/species/*,true,1750,/species/motoro-stingray,0.064,/species/giant-gourami,0.262,,,,,
+/species/julidochromis,/species/*,true,893,/species/red-empress-cichlid,0.782,/species/blue-dolphin-cichlid,0.434,,,,,
+/species/jewel-cichlid,/species/*,true,908,/species/rainbow-shark,0.783,/species/severum-cichlid,0.447,,,,,
+/species/julii-cory,/species/*,true,947,/species/convict-cichlid,0.776,/species/sterbai-cory,0.628,,,,,
+/species/kigoma-cichlid,/species/*,true,921,/species/convict-cichlid,0.764,/species/tropheus-cichlid,0.536,,,,,
+/species/keyhole-cichlid,/species/*,true,1494,/species/bolivian-ram,0.053,/species/bolivian-ram,0.297,,,,,
+/species/kissing-gourami,/species/*,true,934,/species/siamese-algae-eater,0.794,/fish-health/fish/kissing-gourami,0.36,,,,,
+/species/koi,/species/*,true,979,/species/firemouth-cichlid,0.769,/species/pearl-danio,0.298,,,,,
+/species/kole-tang,/species/*,true,923,/species/blue-damselfish,0.773,/species/blue-tang,0.523,,,,,
+/species/kribensis,/species/*,true,938,/species/pearl-gourami,0.798,/species/checkerboard-cichlid,0.321,,,,,
+/species/kuhli-loach,/species/*,true,2038,/species/harlequin-rasbora,0.034,/species/bronze-cory,0.236,,,,,
+/species/koran-angelfish,/species/*,true,892,/species/bicolor-angelfish,0.799,/species/emperor-angelfish,0.613,,,,,
+/species/laetacara-araguaiae,/species/*,true,893,/species/leleupi-cichlid,0.678,/fish-health/fish/laetacara-araguaiae,0.521,,,,,
+/species/lambchop-rasbora,/species/*,true,922,/species/pearl-gourami,0.779,/fish-health/fish/lambchop-rasbora,0.47,,,,,
+/species/lemon-tetra,/species/*,true,952,/species/cherry-barb,0.798,/species/black-phantom-tetra,0.589,,,,,
+/species/lawnmower-blenny,/species/*,true,933,/species/moorish-idol,0.772,/species/midas-blenny,0.582,,,,,
+/species/leleupi-cichlid,/species/*,true,889,/species/chocolate-cichlid,0.797,/species/daffodil-cichlid,0.539,,,,,
+/species/leopard-pleco,/species/*,true,962,/species/common-pleco,0.799,/species/common-pleco,0.506,,,,,
+/species/leopard-wrasse,/species/*,true,904,/species/blue-damselfish,0.773,/species/mystery-wrasse,0.552,,,,,
+/species/licorice-gourami,/species/*,true,926,/species/pearl-gourami,0.798,/fish-health/fish/licorice-gourami,0.435,,,,,
+/species/longspine-cardinalfish,/species/*,true,895,/species/blue-damselfish,0.783,/species/pajama-cardinalfish,0.515,,,,,
+/species/lyretail-anthias,/species/*,true,915,/species/moorish-idol,0.772,/fish-health/fish/lyretail-anthias,0.494,,,,,
+/species/lionfish,/species/*,true,856,/species/flame-angelfish,0.763,/species/peacock-bass,0.329,,,,,
+/species/longnose-hawkfish,/species/*,true,953,/species/firemouth-cichlid,0.769,/species/arc-eye-hawkfish,0.523,,,,,
+/species/lyretail-killifish,/species/*,true,923,/species/pearl-gourami,0.793,/species/clown-killifish,0.579,,,,,
+/species/mandarin-dragonet,/species/*,true,916,/species/moorish-idol,0.772,/fish-health/fish/mandarin-dragonet,0.552,,,,,
+/species/maroon-clownfish,/species/*,true,846,/species/tomato-clownfish,0.707,/species/tomato-clownfish,0.532,,,,,
+/species/midas-blenny,/species/*,true,932,/species/moorish-idol,0.774,/species/tailspot-blenny,0.695,,,,,
+/species/marbled-hatchetfish,/species/*,true,922,/species/celestial-pearl-danio,0.767,/species/common-hatchetfish,0.496,,,,,
+/species/molly,/species/*,true,1290,/species/honey-gourami,0.057,/guides/molly-fish-care,0.311,,,,,
+/species/midas-cichlid,/species/*,true,892,/species/pearl-gourami,0.789,/species/blood-parrot-cichlid,0.499,,,,,
+/species/moonlight-gourami,/species/*,true,953,/species/pearl-gourami,0.794,/species/pearl-gourami,0.538,,,,,
+/species/moorish-idol,/species/*,true,790,/species/flowerhorn-cichlid,0.816,/fish-health/fish/moorish-idol,0.494,,,,,模板复制：待 Search Console 定重写还是合并
+/species/mudskipper,/species/*,true,1667,/species/demasoni,0.032,/species/four-eyed-fish,0.234,,,,,
+/species/motoro-stingray,/species/*,true,1713,/species/iridescent-shark,0.064,/species/iridescent-shark,0.188,,,,,
+/species/mystery-wrasse,/species/*,true,919,/species/flowerhorn-cichlid,0.768,/species/six-line-wrasse,0.649,,,,,
+/species/neon-tetra,/species/*,true,2032,/species/harlequin-rasbora,0.027,/species/harlequin-rasbora,0.222,,,,,
+/species/neon-rainbowfish,/species/*,true,962,/species/leleupi-cichlid,0.761,/species/australian-rainbowfish,0.597,,,,,
+/species/niger-triggerfish,/species/*,true,932,/species/red-terror-cichlid,0.741,/species/clown-triggerfish,0.526,,,,,
+/species/ocellaris-clownfish,/species/*,true,897,/species/true-percula-clownfish,0.765,/species/true-percula-clownfish,0.623,,,,,
+/species/naso-tang,/species/*,true,977,/species/blue-damselfish,0.777,/species/kole-tang,0.522,,,,,
+/species/odessa-barb,/species/*,true,926,/species/tinfoil-barb,0.751,/species/rosy-barb,0.58,,,,,
+/species/orange-chromide,/species/*,true,1374,/species/black-neon-tetra,0.043,/species/mudskipper,0.207,,,,,
+/species/orchid-dottyback,/species/*,true,920,/species/koran-angelfish,0.747,/fish-health/fish/orchid-dottyback,0.528,,,,,
+/species/oscar,/species/*,true,978,/species/rainbow-shark,0.744,/species/discus,0.368,,,,,
+/species/otocinclus,/species/*,true,2189,/species/harlequin-rasbora,0.028,/species/bronze-cory,0.231,,,,,
+/species/ornate-bichir,/species/*,true,887,/species/senegal-bichir,0.713,/species/senegal-bichir,0.646,,,,,
+/species/pacific-blue-tang,/species/*,true,1001,/species/banggai-cardinalfish,0.774,/species/blue-tang,0.492,,,,,
+/species/pajama-cardinalfish,/species/*,true,957,/species/blue-damselfish,0.771,/species/longspine-cardinalfish,0.515,,,,,
+/species/pacu,/species/*,true,860,/species/blue-damselfish,0.755,/species/red-bellied-piranha,0.401,,,,,
+/species/pakistani-loach,/species/*,true,956,/species/pearl-gourami,0.785,/species/yoyo-loach,0.576,,,,,
+/species/panda-cory,/species/*,true,942,/species/blue-damselfish,0.761,/species/julii-cory,0.565,,,,,
+/species/panda-loach,/species/*,true,875,/species/spotted-headstander,0.768,/species/hillstream-loach,0.404,,,,,
+/species/paradise-fish,/species/*,true,932,/species/pearl-gourami,0.798,/fish-health/fish/paradise-fish,0.405,,,,,
+/species/peacock-spiny-eel,/species/*,true,1212,/species/motoro-stingray,0.042,/fish-health/fish/peacock-spiny-eel,0.219,,,,,
+/species/payara,/species/*,true,839,/species/moorish-idol,0.775,/fish-health/fish/payara,0.426,,,,,
+/species/peacock-bass,/species/*,true,946,/species/firemouth-cichlid,0.763,/species/red-terror-cichlid,0.399,,,,,
+/species/peacock-cichlid,/species/*,true,941,/species/convict-cichlid,0.76,/species/blue-dolphin-cichlid,0.439,,,,,
+/species/pearl-danio,/species/*,true,947,/species/convict-cichlid,0.767,/species/blue-danio,0.592,,,,,
+/species/penguin-tetra,/species/*,true,917,/species/black-phantom-tetra,0.789,/species/black-phantom-tetra,0.484,,,,,
+/species/pearl-gourami,/species/*,true,800,/species/rainbow-shark,0.838,/species/moonlight-gourami,0.538,,,,,模板复制：待 Search Console 定重写还是合并
+/species/peppered-cory,/species/*,true,977,/species/sterbai-cory,0.779,/species/sterbai-cory,0.595,,,,,
+/species/percula-clownfish,/species/*,true,859,/species/tomato-clownfish,0.697,/species/tomato-clownfish,0.618,,,,,
+/species/phoenix-rasbora,/species/*,true,966,/species/celestial-pearl-danio,0.783,/species/chili-rasbora,0.582,,,,,
+/species/pike-livebearer,/species/*,true,922,/species/convict-cichlid,0.758,/species/endlers-livebearer,0.414,,,,,
+/species/pictus-catfish,/species/*,true,813,/species/rummy-nose-tetra,0.847,/fish-health/fish/pictus-catfish,0.372,,,,,模板复制：待 Search Console 定重写还是合并
+/species/platy,/species/*,true,2139,/species/harlequin-rasbora,0.03,/species/guppy,0.296,,,,,
+/species/port-cichlid,/species/*,true,915,/species/checkerboard-cichlid,0.788,/species/flowerhorn-cichlid,0.445,,,,,
+/species/porcupine-puffer,/species/*,true,876,/species/firemouth-cichlid,0.755,/fish-health/fish/porcupine-puffer,0.355,,,,,
+/species/pristella-tetra,/species/*,true,1271,/species/honey-gourami,0.045,/wiki/glofish,0.271,,,,,
+/species/powder-blue-tang,/species/*,true,1008,/species/moorish-idol,0.774,/species/blue-tang,0.505,,,,,
+/species/purple-tang,/species/*,true,879,/species/blue-damselfish,0.795,/species/yellow-tang,0.56,,,,,
+/species/purple-firefish,/species/*,true,931,/species/moorish-idol,0.772,/species/firefish-goby,0.707,,,,,
+/species/pygmy-cory,/species/*,true,906,/species/convict-cichlid,0.775,/species/julii-cory,0.622,,,,,
+/species/rachov-notho,/species/*,true,918,/species/cherry-barb,0.668,/species/clown-killifish,0.474,,,,,
+/species/rainbow-cichlid,/species/*,true,922,/species/pearl-gourami,0.786,/species/blue-dolphin-cichlid,0.474,,,,,
+/species/rainbow-fish,/species/*,true,853,/species/rummy-nose-tetra,0.825,/species/australian-rainbowfish,0.522,,,,,模板复制：待 Search Console 定重写还是合并
+/species/rachows-notho,/species/*,true,987,/species/german-blue-ram,0.678,/species/rachov-notho,0.466,,,,,
+/species/rainbow-shark,/species/*,true,832,/species/pearl-gourami,0.838,/species/bala-shark,0.465,,,,,模板复制：待 Search Console 定重写还是合并
+/species/red-bellied-piranha,/species/*,true,906,/species/firemouth-cichlid,0.673,/fish-health/fish/red-bellied-piranha,0.434,,,,,
+/species/red-empress-cichlid,/species/*,true,919,/species/leleupi-cichlid,0.788,/species/blue-dolphin-cichlid,0.449,,,,,
+/species/red-eye-tetra,/species/*,true,976,/species/rainbow-shark,0.783,/species/diamond-tetra,0.618,,,,,
+/species/red-terror-cichlid,/species/*,true,879,/species/green-terror-cichlid,0.778,/species/green-terror-cichlid,0.493,,,,,
+/species/rope-fish,/species/*,true,881,/species/flowerhorn-cichlid,0.788,/species/senegal-bichir,0.398,,,,,
+/species/red-phantom-tetra,/species/*,true,991,/species/cherry-barb,0.762,/species/black-phantom-tetra,0.576,,,,,
+/species/reticulated-hillstream-loach,/species/*,true,950,/species/pearl-gourami,0.789,/fish-health/fish/reticulated-hillstream-loach,0.46,,,,,
+/species/rosy-barb,/species/*,true,956,/species/rainbow-shark,0.788,/species/black-ruby-barb,0.598,,,,,
+/species/royal-gramma,/species/*,true,967,/species/firemouth-cichlid,0.764,/fish-health/fish/royal-gramma,0.437,,,,,
+/species/rubber-lip-pleco,/species/*,true,933,/species/gardneri-killifish,0.771,/fish-health/fish/rubber-lip-pleco,0.483,,,,,
+/species/royal-pleco,/species/*,true,923,/species/firemouth-cichlid,0.779,/species/clown-pleco,0.43,,,,,
+/species/rummy-nose-tetra,/species/*,true,862,/species/celestial-pearl-danio,0.855,/species/garnet-tetra,0.486,,,,,模板复制：待 Search Console 定重写还是合并
+/species/sailfin-molly,/species/*,true,913,/species/pearl-gourami,0.795,/species/endlers-livebearer,0.463,,,,,
+/species/senegal-bichir,/species/*,true,932,/species/rainbow-shark,0.786,/species/ornate-bichir,0.646,,,,,
+/species/salt-and-pepper-cory,/species/*,true,987,/species/horseface-loach,0.767,/species/sterbai-cory,0.505,,,,,
+/species/scissortail-rasbora,/species/*,true,931,/species/gardneri-killifish,0.77,/species/clown-rasbora,0.501,,,,,
+/species/serpae-tetra,/species/*,true,951,/species/black-phantom-tetra,0.77,/species/black-phantom-tetra,0.568,,,,,
+/species/severum-cichlid,/species/*,true,974,/species/convict-cichlid,0.787,/species/midas-cichlid,0.46,,,,,
+/species/siamese-algae-eater,/species/*,true,974,/species/kissing-gourami,0.794,/species/reticulated-hillstream-loach,0.421,,,,,
+/species/silver-dollar,/species/*,true,944,/species/rainbow-shark,0.783,/species/red-eye-tetra,0.498,,,,,
+/species/silver-arowana,/species/*,true,927,/species/moorish-idol,0.768,/fish-health/fish/silver-arowana,0.384,,,,,
+/species/six-line-wrasse,/species/*,true,944,/species/firemouth-cichlid,0.78,/species/mystery-wrasse,0.649,,,,,
+/species/skunk-loach,/species/*,true,942,/species/leleupi-cichlid,0.773,/species/yoyo-loach,0.532,,,,,
+/species/snowflake-moray,/species/*,true,889,/species/moorish-idol,0.747,/fish-health/fish/snowflake-moray,0.431,,,,,
+/species/spanner-barb,/species/*,true,906,/species/denison-barb,0.775,/species/gold-barb,0.6,,,,,
+/species/spanish-hogfish,/species/*,true,918,/species/blue-damselfish,0.758,/species/leopard-wrasse,0.481,,,,,
+/species/sparkling-gourami,/species/*,true,979,/species/pearl-gourami,0.798,/species/croaking-gourami,0.519,,,,,
+/species/spotted-headstander,/species/*,true,897,/species/panda-loach,0.768,/species/striped-headstander,0.591,,,,,
+/species/steel-blue-killifish,/species/*,true,899,/species/gardneri-killifish,0.78,/species/gardneri-killifish,0.787,,,,,
+/species/sterbai-cory,/species/*,true,918,/species/pearl-gourami,0.779,/species/julii-cory,0.628,,,,,
+/species/sterbas-cory,/species/*,true,984,/species/celestial-pearl-danio,0.702,/species/sterbai-cory,0.45,,,,,
+/species/striped-headstander,/species/*,true,871,/species/spotted-headstander,0.766,/species/spotted-headstander,0.591,,,,,
+/species/striped-panchax,/species/*,true,906,/species/pearl-gourami,0.763,/fish-health/fish/striped-panchax,0.512,,,,,
+/species/striped-raphael-catfish,/species/*,true,938,/species/leleupi-cichlid,0.75,/fish-health/fish/striped-raphael-catfish,0.48,,,,,
+/species/swordtail,/species/*,true,1109,/species/pearl-gourami,0.598,/species/variatus-platy,0.418,,,,,
+/species/tailspot-blenny,/species/*,true,904,/species/moorish-idol,0.772,/species/midas-blenny,0.695,,,,,
+/species/texas-cichlid,/species/*,true,981,/species/convict-cichlid,0.76,/species/green-terror-cichlid,0.443,,,,,
+/species/three-spot-gourami,/species/*,true,1430,/species/emerald-catfish,0.055,/species/honey-gourami,0.332,,,,,
+/species/thick-lipped-gourami,/species/*,true,938,/species/leleupi-cichlid,0.768,/fish-health/fish/thick-lipped-gourami,0.46,,,,,
+/species/threadfin-rainbowfish,/species/*,true,942,/species/rainbow-shark,0.783,/species/bosemans-rainbowfish,0.517,,,,,
+/species/tiger-barb,/species/*,true,871,/species/white-cloud-mountain-minnow,0.867,/species/black-ruby-barb,0.43,,,,,模板复制：待 Search Console 定重写还是合并
+/species/tinfoil-barb,/species/*,true,895,/species/pearl-gourami,0.789,/species/rosy-barb,0.421,,,,,
+/species/tomato-clownfish,/species/*,true,840,/species/maroon-clownfish,0.707,/species/percula-clownfish,0.618,,,,,
+/species/tropheus-cichlid,/species/*,true,880,/species/pearl-gourami,0.786,/species/kigoma-cichlid,0.536,,,,,
+/species/tire-track-eel,/species/*,true,983,/species/flowerhorn-cichlid,0.776,/species/fire-eel,0.552,,,,,
+/species/true-percula-clownfish,/species/*,true,901,/species/ocellaris-clownfish,0.765,/species/ocellaris-clownfish,0.623,,,,,
+/species/turquoise-rainbowfish,/species/*,true,891,/species/checkerboard-cichlid,0.764,/species/neon-rainbowfish,0.531,,,,,
+/species/twig-catfish,/species/*,true,933,/species/red-terror-cichlid,0.761,/fish-health/fish/twig-catfish,0.481,,,,,
+/species/uaru-cichlid,/species/*,true,883,/species/eartheater-cichlid,0.766,/species/checkerboard-cichlid,0.443,,,,,
+/species/upside-down-catfish,/species/*,true,1371,/species/blind-cave-tetra,0.033,/species/congo-tetra,0.231,,,,,
+/species/valentini-puffer,/species/*,true,911,/species/moorish-idol,0.772,/species/dwarf-puffer,0.467,,,,,
+/species/variatus-platy,/species/*,true,891,/species/convict-cichlid,0.783,/species/swordtail,0.418,,,,,
+/species/watchman-goby,/species/*,true,933,/species/blue-damselfish,0.774,/species/firefish-goby,0.599,,,,,
+/species/venustus-cichlid,/species/*,true,860,/species/pearl-gourami,0.789,/species/rainbow-cichlid,0.432,,,,,
+/species/weather-fish,/species/*,true,895,/species/pearl-gourami,0.778,/species/weather-loach,0.517,,,,,
+/species/weather-loach,/species/*,true,952,/species/rainbow-shark,0.783,/species/weather-fish,0.517,,,,,
+/species/white-cloud-mountain-minnow,/species/*,true,873,/species/tiger-barb,0.867,/species/celestial-pearl-danio,0.386,,,,,模板复制：待 Search Console 定重写还是合并
+/species/x-ray-tetra,/species/*,true,1002,/species/pearl-gourami,0.678,/species/diamond-tetra,0.472,,,,,
+/species/yellowtail-damselfish,/species/*,true,896,/species/blue-damselfish,0.801,/species/blue-damselfish,0.682,,,,,模板复制：待 Search Console 定重写还是合并
+/species/yellow-tang,/species/*,true,943,/species/rainbow-shark,0.786,/species/blue-tang,0.588,,,,,
+/species/yoyo-loach,/species/*,true,975,/species/rainbow-shark,0.778,/species/pakistani-loach,0.576,,,,,
+/support,/support,true,229,,0,/privacy,0.271,,,,,
+/species/zebra-loach,/species/*,true,1323,/species/honey-gourami,0.051,/species/flying-fox,0.302,,,,,
+/species/zebra-danio,/species/*,true,1989,/species/harlequin-rasbora,0.034,/guides/zebra-danio-fish-care,0.241,,,,,
+/species/zebra-pleco,/species/*,true,938,/species/rainbow-shark,0.755,/species/clown-pleco,0.516,,,,,
+/tank-sizes/10-gallon-fish-tank,/tank-sizes/N-gallon-fish-tank,true,6525,/tank-sizes/5-gallon-fish-tank,0.265,/tank-sizes/5-gallon-fish-tank,0.647,,,,,
+/tank-sizes/100-gallon-fish-tank,/tank-sizes/N-gallon-fish-tank,true,8330,/tank-sizes/5-gallon-fish-tank,0.167,/tanks/75-gallon-fish-tank,0.603,,,,,
+/tank-sizes/20-gallon-fish-tank,/tank-sizes/N-gallon-fish-tank,true,5424,/tank-sizes/29-gallon-fish-tank,0.296,/tank-sizes/29-gallon-fish-tank,0.675,,,,,
+/tank-sizes/29-gallon-fish-tank,/tank-sizes/N-gallon-fish-tank,true,4792,/tank-sizes/40-gallon-fish-tank,0.32,/tank-sizes/20-gallon-fish-tank,0.675,,,,,
+/tank-sizes/40-gallon-fish-tank,/tank-sizes/N-gallon-fish-tank,true,4957,/tank-sizes/29-gallon-fish-tank,0.32,/tank-sizes/29-gallon-fish-tank,0.672,,,,,
+/tank-sizes/5-gallon-fish-tank,/tank-sizes/N-gallon-fish-tank,true,3882,/tank-sizes/10-gallon-fish-tank,0.265,/tank-sizes/10-gallon-fish-tank,0.647,,,,,
+/tank-sizes/50-gallon-fish-tank,/tank-sizes/N-gallon-fish-tank,true,7408,/tank-sizes/40-gallon-fish-tank,0.221,/tanks/75-gallon-fish-tank,0.578,,,,,
+/tanks,/tanks,true,746,,0,/calculators/angelfish-tank-size,0.233,,,,,
+/tank-sizes/55-gallon-fish-tank,/tank-sizes/N-gallon-fish-tank,true,7014,/tank-sizes/5-gallon-fish-tank,0.163,/tanks/75-gallon-fish-tank,0.614,,,,,
+/terms,/terms,true,613,,0,/support,0.27,,,,,
+/tools,/tools,true,683,,0,/tools/fishkeeping-quiz,0.228,,,,,
+/tanks/125-gallon-fish-tank,/tanks/N-gallon-fish-tank,true,6323,/tanks/75-gallon-fish-tank,0.265,/tanks/75-gallon-fish-tank,0.684,,,,,
+/tanks/75-gallon-fish-tank,/tanks/N-gallon-fish-tank,true,6880,/tanks/125-gallon-fish-tank,0.265,/tanks/125-gallon-fish-tank,0.684,,,,,
+/tools/aquarium-cycle-tracker,/tools/*,true,969,/tools/is-my-tank-ready-for-fish,0.02,/guides/how-to-cycle-a-fish-tank,0.452,,,,,
+/tools/aquarium-heater-calculator,/tools/*,true,1906,/tools/aquarium-weight-calculator,0.119,/guides/aquarium-heater,0.336,,,,,
+/tools/aquarium-equipment-calculator,/tools/*,true,2339,/tools/aquarium-weight-calculator,0.116,/tools/aquarium-heater-calculator,0.212,,,,,
+/tools/aquarium-log,/tools/*,true,1011,/tools/fishkeeping-quiz,0.028,/tools/aquarium-cycle-tracker,0.33,,,,,
+/tools/aquarium-weight-calculator,/tools/*,true,894,/tools/aquarium-heater-calculator,0.119,/tanks/125-gallon-fish-tank,0.257,,,,,
+/tools/aquarium-size-calculator,/tools/*,true,2284,/tools/aquarium-weight-calculator,0.116,/tools/aquarium-substrate-calculator,0.269,,,,,
+/tools/aquarium-substrate-calculator,/tools/*,true,3207,/tools/aquarium-weight-calculator,0.119,/tools/aquarium-size-calculator,0.269,,,,,
+/tools/aquarium-planner,/tools/*,true,1725,/tools/aquarium-equipment-calculator,0.001,/guides/fish-care-for-beginners,0.255,,,,,
+/tools/fish-feeding-calculator,/tools/*,true,2065,/tools/aquarium-equipment-calculator,0.006,/guides/discus-fish-care/food,0.275,,,,,
+/tools/betta-fish-water-parameters,/tools/{x}-water-parameters,true,2453,,0,/tools/water-parameter-checker,0.357,,,,,
+/tools/fish-symptom-checker,/tools/*,true,1333,/tools/fish-treatment-planner,0.024,/app,0.3,,,,,
+/tools/fish-compatibility-checker,/tools/*,true,7751,/tools/aquarium-log,0.001,/compatibility/electric-yellow-cichlid,0.515,,,,,
+/tools/fish-treatment-planner,/tools/*,true,969,/tools/fish-symptom-checker,0.024,/guides/fin-rot-treatment,0.373,,,,,
+/tools/fishkeeping-quiz,/tools/*,true,220,/tools/aquarium-log,0.028,/tools/which-fish-should-i-get,0.263,,,,,
+/tools/fish-tank-stocking-calculator,/tools/*,true,2866,/tools/aquarium-weight-calculator,0.109,/tools/koi-pond-stocking-calculator,0.355,,,,,
+/tools/is-my-tank-ready-for-fish,/tools/*,true,261,/tools/aquarium-cycle-tracker,0.02,/tools/aquarium-cycle-tracker,0.256,,,,,
+/tools/koi-pond-calculator,/tools/{x}-pond-calculator,true,2598,,0,/guides/koi-fish-care/pond-setup,0.364,,,,,
+/tools/koi-feeding-calculator,/tools/{x}-feeding-calculator,true,2720,,0,/guides/koi-fish-care/feeding,0.361,,,,,
+/tools/koi-pond-liner-calculator,/tools/{x}-pond-liner-calculator,true,2055,,0,/tools/koi-pond-calculator,0.299,,,,,
+/tools/koi-pond-pump-calculator,/tools/{x}-pond-pump-calculator,true,2747,,0,/guides/koi-pond-filter,0.32,,,,,
+/tools/koi-pond-salt-calculator,/tools/{x}-pond-salt-calculator,true,2428,,0,/tools/koi-pond-stocking-calculator,0.223,,,,,
+/tools/water-parameter-checker,/tools/*,true,2146,/tools/fish-symptom-checker,0.002,/tools/betta-fish-water-parameters,0.357,,,,,
+/tools/koi-pond-stocking-calculator,/tools/{x}-pond-stocking-calculator,true,2318,,0,/tools/fish-tank-stocking-calculator,0.355,,,,,
+/tools/water-change-schedule,/tools/*,true,788,/tools/fish-treatment-planner,0.016,/tools/aquarium-log,0.31,,,,,
+/tools/which-fish-should-i-get,/tools/*,true,277,/tools/fishkeeping-quiz,0.014,/tools/fishkeeping-quiz,0.263,,,,,
+/wiki/black-moor-goldfish,/wiki/black-moor-{x},true,1039,,0,/wiki/comet-goldfish,0.358,,,,,
+/wiki/comet-goldfish,/wiki/comet-{x},true,1015,,0,/wiki/black-moor-goldfish,0.358,,,,,
+/wiki/chili-rasbora,/wiki/{x},true,982,/wiki/honey-gourami,0.096,/wiki/ember-tetra,0.359,,,,,
+/wiki/dragon-stone,/wiki/*,true,1875,/wiki/hair-algae,0.002,/aquascaping/hardscape,0.334,,,,,
+/wiki/ember-tetra,/wiki/{x},true,889,/wiki/honey-gourami,0.11,/wiki/chili-rasbora,0.359,,,,,
+/wiki/glofish,/wiki/*,true,963,/wiki/snakehead-fish,0.008,/species/pristella-tetra,0.271,,,,,
+/wiki/hair-algae,/wiki/*,true,1520,/wiki/dragon-stone,0.002,/guides/aquarium-plant-care,0.302,,,,,
+/wiki/honey-gourami,/wiki/{x},true,911,/wiki/ember-tetra,0.11,/species/honey-gourami,0.31,,,,,
+/wiki/pea-puffer,/wiki/{x},true,1018,/wiki/ember-tetra,0.099,/guides/puffer-fish-care/pea-puffer,0.315,,,,,
+/wiki/snakehead-fish,/wiki/*,true,1534,/wiki/glofish,0.008,/guides/snakehead-fish-care,0.476,,,,,
+/wiki/pygmy-corydoras,/wiki/{x},true,924,/wiki/honey-gourami,0.104,/wiki/ember-tetra,0.293,,,,,
