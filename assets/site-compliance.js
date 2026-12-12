@@ -197,7 +197,10 @@
       slot + '::before{content:"Advertisement";position:absolute;top:.65rem;left:0;right:0;' +
       'font:600 10.5px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;' +
       'letter-spacing:.12em;text-transform:uppercase;color:rgba(128,140,160,.9)}' +
-      slot + ' ins.adsbygoogle{margin:0 auto!important}' +
+      // Vertical margins only: on phones Google gives full-width ads a negative
+      // left margin to line them up with the screen. Overriding it pushed the ad
+      // past the right edge and made the page scroll sideways.
+      slot + ' ins.adsbygoogle{margin-top:0!important;margin-bottom:0!important}' +
       slot + ' ins.adsbygoogle:not([data-ad-status]){min-height:250px}' +
       slot + ':has(ins.adsbygoogle[data-ad-status="unfilled"]){display:none!important}' +
       '.fc-top-ad{clear:both;display:block;box-sizing:border-box;position:relative;text-align:center;margin:1.5rem auto 1.75rem;' +
