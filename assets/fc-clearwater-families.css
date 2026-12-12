@@ -101,3 +101,24 @@ html.cw-misc body :is(.hero,.guide-hero,.wiki-hero) :is(h2,h3){color:#fff!import
 }
 html.cw-vars body .group h2,html.cw-vars body .group h3{color:var(--cw-ink)}
 html.cw-vars body .group>p{color:var(--cw-ink-2)}
+
+/* ---------- fixes from the gradient-aware audit (2026-12-12) ---------- */
+/* guides hub: FAQ rows were dark gradient panels under dark text */
+html.cw-misc body .fc-faq details{background:#fff!important;border:1px solid var(--cw-line)!important;box-shadow:var(--cw-sh)}
+html.cw-misc body .fc-faq summary{color:var(--cw-ink)!important}
+html.cw-misc body .fc-faq summary::after{color:var(--cw-s)!important}
+html.cw-misc body .fc-faq details>p{color:var(--cw-ink-2)!important}
+/* wiki hub: hero subtitle inherited the page's body text colour */
+html.cw-misc body .wiki-hero p,html.cw-misc body .wiki-hero{color:#fff!important}
+/* calculators: the quick chart and answer sit inside the dark title band */
+html.cw-vars body .hero .quick-chart h2,html.cw-vars body .hero .answer,html.cw-vars body .hero .answer :is(p,strong,b),
+html.cw-vars body .hero>p,html.cw-vars body .hero>p :is(strong,b){color:#fff}
+html.cw-vars body .hero .quick-chart>p,html.cw-vars body .hero .quick-chart small{color:rgba(255,255,255,.8)}
+html.cw-vars body .hero [style*="var(--text)"],html.cw-vars body .hero [style*="var(--text)"] :is(strong,b){color:#fff!important}
+/* bright fills that white text could not pass on (older than the theme) */
+html:is(.cw-static,.cw-diseases,.cw-misc,.cw-gold) body .cta-box{background:linear-gradient(135deg,var(--cw-navy),var(--cw-s))!important}
+html.cw-misc body .btn.alt{background:var(--cw-s)!important;color:#fff!important}
+html.cw-misc body .fact span{color:var(--cw-mu)!important}
+html:is(.cw-static,.cw-diseases,.cw-misc,.cw-gold) body .cta-box{background:linear-gradient(135deg,var(--cw-navy),#0B6B63)!important}
+html:is(.cw-static,.cw-diseases,.cw-misc,.cw-gold) body .cta-box p{color:#fff!important}
+html.cw-misc body .wiki-search button{background:#B4540F!important}
