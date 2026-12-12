@@ -1,0 +1,103 @@
+/* FishCare AI — Clearwater for page families whose own CSS is dark (2026-12-12).
+   Loaded after fc-clearwater.css. Every rule is scoped by the family class that
+   scripts/apply_clearwater.py puts on <html>. */
+
+/* ---------- shared: light surface, dark ink ---------- */
+html:is(.cw-vars,.cw-static,.cw-diseases,.cw-gold) body{background:var(--cw-foam)!important;color:var(--cw-ink-2)!important}
+
+/* ---------- cw-vars: calculators and guides themed through --bg/--panel/--text ---------- */
+html.cw-vars:root{
+  --bg:var(--cw-foam);--panel:#FFFFFF;--panel2:var(--cw-sky);--text:var(--cw-ink);--muted:var(--cw-mu);
+  --line:var(--cw-line);--cyan:var(--cw-s);--aqua:var(--cw-p);--blue:var(--cw-p);--warm:#B4540F;--gold:#B4540F;
+  --mint:var(--cw-s);--violet:#5B4BC4;--orange:#B4540F;--ink:var(--cw-ink);
+}
+html.cw-vars body{font-family:var(--cw-sans)}
+html.cw-vars body .hero{padding-left:max(20px,calc((100% - var(--max,1180px))/2));padding-right:max(20px,calc((100% - var(--max,1180px))/2))}
+html.cw-vars body .hero,html.cw-vars body .hero :is(h1,p,span,strong,li,div){color:#fff}
+html.cw-vars body .hero p{color:rgba(255,255,255,.84)}
+html.cw-vars body .hero :is(.bc,.bc a,.bc span){color:rgba(255,255,255,.7)}
+html.cw-vars body .hero a{color:#BFEFFF}
+
+/* ---------- cw-static: static species + fish-health pages (fish-health-static.css) ---------- */
+html.cw-static:root{
+  --p:var(--cw-p);--pl:var(--cw-p-hi);--pd:var(--cw-navy);--s:var(--cw-s);--bg:var(--cw-foam);--tx:var(--cw-ink);
+  --mu:var(--cw-ink-2);--bd:var(--cw-line);--card-bg:#FFFFFF;--a:#B4540F;--ad:#8A4B08;
+}
+
+/* ---------- cw-diseases: aquarium-fish-diseases hubs (inline dark CSS) ---------- */
+html.cw-diseases body :is(h1,h2,h3,dt,strong){color:var(--cw-ink)}
+html.cw-diseases body :is(p,li,dd,td){color:var(--cw-ink-2)}
+html.cw-diseases body main a{color:var(--cw-p)}
+html.cw-diseases body :is(.search,.card,.notice,.results){background:#fff!important;border-color:var(--cw-line)!important;box-shadow:var(--cw-sh)}
+html.cw-diseases body .notice{border-left:4px solid var(--cw-s-hi)!important;background:var(--cw-sky)!important;box-shadow:none}
+html.cw-diseases body input{background:#fff;color:var(--cw-ink);border-color:var(--cw-line-2)}
+html.cw-diseases body .result:hover,html.cw-diseases body .result[aria-selected=true]{background:var(--cw-sky)}
+html.cw-diseases body .card h3{color:var(--cw-ink)}
+html.cw-diseases body .count{color:var(--cw-mu)}
+
+/* ---------- cw-vars detail: the calculator template's hard-coded light-on-dark ---------- */
+html.cw-vars body :is(.calc,.specs,.card,.quick-chart,.hub-card,.note-box,.link-btn,.res-box) :is(h2,h3,strong,th,dd,.val,.ttl),
+html.cw-vars body :is(.faq-q,.hc-name,.stepper span,.tab.act,.tank-select),
+html.cw-vars body .specs td:last-child,html.cw-vars body .card td:first-child,
+html.cw-vars body .hc-row span:last-child,html.cw-vars body .quick-chart td:last-child{color:var(--cw-ink)}
+html.cw-vars body :is(.calc,.specs,.card,.hub-card){box-shadow:var(--cw-sh)}
+html.cw-vars body .tabs{background:var(--cw-sky)}
+html.cw-vars body .tab.act{background:#fff;box-shadow:0 1px 3px rgba(11,34,56,.16)}
+html.cw-vars body :is(.stepper,.tank-select,.hc-detail){background:var(--cw-foam);border:1px solid var(--cw-line)}
+html.cw-vars body .quick-chart dl>div,html.cw-vars body .quick-chart table{background:#fff;border:1px solid var(--cw-line)}
+html.cw-vars body .quick-chart tr.hl td{background:rgba(24,169,153,.12)}
+html.cw-vars body .res-box.min{background:#FFF4E6;border-color:#F0C08A}
+html.cw-vars body .res-box.rec{background:#E6F7F3;border-color:#9AD9CD}
+html.cw-vars body .note-box{background:var(--cw-sky)}
+html.cw-vars body .link-btn.guide{background:#EEF6FB;border-color:var(--cw-line-2)}
+html.cw-vars body .link-btn.wiki{background:#EAF7F3;border-color:#B9E3DA}
+html.cw-vars body .link-btn :is(div,span,small){color:var(--cw-mu)}
+html.cw-vars body .link-btn .ttl{color:var(--cw-ink)}
+html.cw-vars body .hub-card:hover{box-shadow:0 2px 4px rgba(11,34,56,.06),0 14px 32px rgba(11,34,56,.1)}
+html.cw-vars body :is(h1,h2){font-family:var(--cw-serif);font-weight:600}
+
+/* ---------- cw-static detail (fish-health-static.css hard-codes dark panels) ---------- */
+html.cw-static body :is(.qf-card,.toc-card){background:#fff;border:1px solid var(--cw-line);box-shadow:var(--cw-sh)}
+html.cw-static body .qf-head{background:var(--cw-sky);color:var(--cw-ink);border-bottom:1px solid var(--cw-line)}
+html.cw-static body .qf-table tr:not(:last-child) td{border-bottom:1px solid var(--cw-line)}
+html.cw-static body .qf-table tr:nth-child(even) td{background:var(--cw-foam)!important}
+html.cw-static body .qf-table td:first-child{color:var(--cw-ink)!important}
+html.cw-static body .qf-table td:last-child,html.cw-static body .qf-table td em{color:var(--cw-ink-2)!important}
+html.cw-static body .toc-card :is(h3,h4){color:var(--cw-mu)}
+html.cw-static body .toc-card a{color:var(--cw-ink-2)}
+html.cw-static body .toc-card a:hover{color:var(--cw-p)}
+html.cw-static body .ptbl{border:1px solid var(--cw-line)}
+html.cw-static body .ptbl th{background:var(--cw-sky)!important;color:var(--cw-ink)!important;border-bottom:1px solid var(--cw-line-2)}
+html.cw-static body .ptbl td{background:#fff!important;color:var(--cw-ink-2)!important;border-bottom:1px solid var(--cw-line)}
+html.cw-static body .ptbl tr:nth-child(even) td{background:var(--cw-foam)!important}
+html.cw-static body .ptbl td:first-child{color:var(--cw-ink)!important}
+html.cw-static body :is(.guide-links a:hover,.fqq:hover,.related-health-card:hover){background:var(--cw-sky)}
+html.cw-static body .cta-box{background:linear-gradient(135deg,var(--cw-navy),var(--cw-s))}
+html.cw-static body .cta-box .btn{color:var(--cw-navy)}
+
+/* ---------- cw-diseases detail ---------- */
+html.cw-diseases body .hero h1{color:var(--cw-ink)}
+html.cw-diseases body .hero{background:none;border:0;padding:35px 0 22px}
+html.cw-diseases body .hero p{color:var(--cw-ink-2)}
+html.cw-diseases body .params :is(th,td){border-bottom:1px solid var(--cw-line);color:var(--cw-ink-2)}
+html.cw-diseases body .params th{color:var(--cw-ink)}
+html.cw-diseases body .profile dt{color:var(--cw-ink)}
+html.cw-diseases body .profile dd{color:var(--cw-ink-2)}
+html.cw-diseases body .crumb,html.cw-diseases body .crumb a{color:var(--cw-mu)}
+html.cw-vars body .quick-chart :is(td,dd){color:var(--cw-ink)}
+html.cw-vars body .quick-chart :is(th,dt){color:var(--cw-mu)}
+html.cw-vars body .res-box.rec .label{color:#0B6B63}
+html.cw-vars body .res-box.min .label{color:#8A4B08}
+html.cw-vars body .link-btn :is(div,span,small){color:var(--cw-mu)!important}
+html.cw-vars body .link-btn .ttl,html.cw-vars body .link-btn [style*="#fff"]{color:var(--cw-ink)!important}
+
+/* ---------- cw-misc: audited one-off pages that need only these fixes ---------- */
+html.cw-misc body main :is(h2,h3),html.cw-misc body article :is(h2,h3),html.cw-misc body .fc-related h2{color:var(--cw-ink)!important}
+html.cw-misc body .source,html.cw-misc body .source *{color:var(--cw-mu)!important}
+html.cw-misc body .sizelink a,html.cw-misc body a.sizelink{color:var(--cw-p)!important}
+html.cw-misc body :is(.hero,.guide-hero,.wiki-hero) :is(h2,h3){color:#fff!important}
+@media(max-width:720px){
+  html:is(.cw-misc,.cw-vars,.cw-static,.cw-diseases,.cw-gold) body main table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+}
+html.cw-vars body .group h2,html.cw-vars body .group h3{color:var(--cw-ink)}
+html.cw-vars body .group>p{color:var(--cw-ink-2)}
