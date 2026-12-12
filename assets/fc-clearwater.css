@@ -1,0 +1,280 @@
+/* FishCare AI — "Clearwater" theme, 2026-12-12
+   Replaces fishcare-glass-redesign.css on pages whose own CSS is light
+   (scripts/apply_clearwater.py swaps the <link>; fonts are loaded by that same block). One rule set for every static template:
+   deep-navy chrome (nav, hero band, footer) + a light reading surface, using the
+   homepage's type pairing (Fraunces headings, Plus Jakarta Sans text).
+   Selectors are prefixed `html body` so they win over each page's inline <style>
+   regardless of where the <link> sits in <head>. */
+
+html:root{
+  /* Clearwater tokens (same values as the homepage) */
+  --cw-ink:#0B2238; --cw-ink-2:#2E4A63; --cw-mu:#56708A;
+  --cw-deep:#051A2C; --cw-navy:#0B2E4F;
+  --cw-p:#0F6FA8; --cw-p-hi:#1687C7; --cw-s:#0E8077; --cw-s-hi:#18A999;
+  --cw-foam:#F4F9FB; --cw-sky:#E7F4FB; --cw-card:#FFFFFF;
+  --cw-line:#DCE8EF; --cw-line-2:#C7DDE9; --cw-warn:#B4540F;
+  --cw-r:16px; --cw-r-sm:10px;
+  --cw-sh:0 1px 2px rgba(11,34,56,.05),0 8px 24px rgba(11,34,56,.06);
+  --cw-serif:'Fraunces',Georgia,'Times New Roman',serif;
+  --cw-sans:'Plus Jakarta Sans',-apple-system,'Segoe UI',Arial,sans-serif;
+  --cw-measure:760px; --cw-wide:1120px;
+
+  /* Re-point every legacy per-page variable at the tokens */
+  --p:var(--cw-p); --pl:var(--cw-p-hi); --pd:var(--cw-navy);
+  --s:var(--cw-s); --bg:var(--cw-foam); --tx:var(--cw-ink);
+  --mu:var(--cw-ink-2); --bd:var(--cw-line);
+  /* names the old glass theme exposed; some inline rules still read them */
+  --fc-glass:var(--cw-card); --fc-glass-strong:var(--cw-card);
+  --fc-line:var(--cw-line); --fc-ink:var(--cw-ink); --fc-muted:var(--cw-ink-2);
+  --fc-cyan:var(--cw-p); --fc-mint:var(--cw-s);
+}
+
+/* ---------- Base ---------- */
+html{background:var(--cw-foam);scroll-behavior:auto}
+html body{
+  background:var(--cw-foam);color:var(--cw-ink-2);
+  font-family:var(--cw-sans);line-height:1.65;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+html body h1,html body h2{
+  font-family:var(--cw-serif);font-weight:600;letter-spacing:-.012em;
+  text-wrap:balance;
+}
+html body h1{line-height:1.12}
+html body h2{line-height:1.2}
+html body h3,html body h4{font-family:var(--cw-sans);font-weight:700;letter-spacing:-.005em}
+html body main :is(p,li,td,dd,figcaption) a:not([class]),
+html body article :is(p,li,td,dd,figcaption) a:not([class]),
+html body .hub :is(p,li,td) a:not([class]){
+  color:var(--cw-p);text-decoration:underline;
+  text-decoration-color:rgba(15,111,168,.35);text-underline-offset:3px;
+}
+html body main :is(p,li,td,dd,figcaption) a:not([class]):hover{text-decoration-color:currentColor}
+/* a link that wraps a whole card is not body copy */
+html body .guide-list a,html body .guide-list a *,html body .guide-links a,html body .otp a{text-decoration:none!important}
+html body :focus-visible{outline:3px solid var(--cw-s-hi);outline-offset:2px;border-radius:4px}
+
+/* ---------- Hero band: one pattern for every template ---------- */
+html body .hero,
+html body .guide-hero,
+html body .guide-photo-hero,
+html body .sp-hero,
+html body .wiki-hero{
+  background:
+    radial-gradient(900px 380px at 88% -10%,rgba(24,169,153,.22),transparent 60%),
+    linear-gradient(165deg,var(--cw-deep) 0%,var(--cw-navy) 78%,#0D3D63 100%);
+  color:#fff;min-height:0;display:block;
+  padding:clamp(36px,5vw,60px) 22px clamp(30px,4vw,48px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+/* stock photo behind every guide title is retired: it fought the H1 for contrast */
+html body .guide-hero::before,html body .guide-hero::after{display:none!important}
+html body .guide-photo-hero .hero-photo{opacity:.22}
+html body .hero .con,
+html body .guide-hero .con,
+html body .guide-photo-hero .con{
+  max-width:var(--cw-wide);background:none;border:0;box-shadow:none;
+  -webkit-backdrop-filter:none;backdrop-filter:none;padding:0;border-radius:0;
+}
+html body .hero h1,
+html body .guide-hero h1,
+html body .guide-photo-hero h1{
+  color:#fff;font-size:clamp(1.9rem,4.2vw,3rem);max-width:22ch;margin:6px 0 14px;
+}
+html body .hero p,html body .guide-photo-hero .lede{
+  color:rgba(255,255,255,.84);font-size:1.06rem;line-height:1.65;max-width:62ch;
+}
+html body .hero .tag,
+html body .guide-hero .tag,
+html body .guide-photo-hero .tag{
+  background:rgba(24,169,153,.16);color:#8FE6DA;border:1px solid rgba(143,230,218,.28);
+  font-size:.7rem;font-weight:700;letter-spacing:.08em;padding:4px 12px;border-radius:99px;
+}
+html body .breadcrumb,html body .crumbs,html body .fc-crumbs{font-size:.8rem;color:rgba(255,255,255,.6)}
+html body .breadcrumb a,html body .crumbs a,html body main .breadcrumb a:not([class]),html body main .crumbs a:not([class]){color:rgba(255,255,255,.82);text-decoration:none}
+html body main .hero :is(p,li) a:not([class]),html body main .guide-hero :is(p,li) a:not([class]),html body main .guide-photo-hero :is(p,li) a:not([class]){color:#BFEFFF;text-decoration-color:rgba(191,239,255,.4)}
+html body .breadcrumb a:hover,html body .crumbs a:hover{color:#fff;text-decoration:underline}
+html body .guide-meta{color:rgba(255,255,255,.72);font-size:.84rem;gap:6px 18px}
+html body nav.fc-crumbs{background:var(--cw-deep);border:0;margin:0}
+html body nav.fc-crumbs a{color:rgba(255,255,255,.82)}
+
+/* ---------- Reading column ---------- */
+html body .guide-content{
+  max-width:calc(var(--cw-measure) + 44px);background:none;border:0;box-shadow:none;
+  -webkit-backdrop-filter:none;backdrop-filter:none;border-radius:0;
+  margin-top:8px;margin-bottom:64px;padding:32px 22px;
+}
+html body .guide-content p,
+html body .guide-content li,
+html body .card p,html body .card li,
+html body .fc-prose p,html body .fc-prose li,
+html body .hub>p,html body .hg-lede{
+  font-size:1.0625rem;line-height:1.75;color:var(--cw-ink-2);
+}
+html body .guide-content h2{
+  color:var(--cw-ink);font-size:clamp(1.5rem,3vw,1.9rem);
+  margin:48px 0 14px;padding-top:28px;border-top:1px solid var(--cw-line);
+}
+html body .guide-content h3{color:var(--cw-ink);font-size:1.18rem;margin:28px 0 8px}
+html body .guide-content strong{color:var(--cw-ink)}
+
+/* ---------- Surfaces: cards, callouts, TOC ---------- */
+html body .card,
+html body .hg-card,
+html body .otp,
+html body nav.otp,
+html body .guide-links a,
+html body .guide-list a,
+html body .tool-cta,
+html body .guide-note,
+html body .fc-answer{
+  background:var(--cw-card)!important;border:1px solid var(--cw-line)!important;
+  border-radius:var(--cw-r);box-shadow:var(--cw-sh);
+  -webkit-backdrop-filter:none;backdrop-filter:none;color:var(--cw-ink-2);
+}
+html body .card:hover{transform:none;box-shadow:var(--cw-sh)}
+html body a.card:hover,html body .guide-list a:hover,html body .guide-links a:hover{
+  border-color:var(--cw-line-2)!important;box-shadow:0 2px 4px rgba(11,34,56,.06),0 14px 32px rgba(11,34,56,.1);
+}
+html body .card h2,html body .card h3,html body .hg-card h2,html body .hg-card h3{color:var(--cw-ink)}
+html body .card h2{font-size:1.3rem}
+html body .guide-content .callout{
+  background:var(--cw-sky)!important;border:0;border-left:4px solid var(--cw-s-hi);
+  border-radius:var(--cw-r-sm)!important;box-shadow:none;padding:18px 20px;
+}
+html body .guide-content .callout-ok{border-left-color:#27AE60}
+html body .otp-t{color:var(--cw-mu);letter-spacing:.08em}
+html body .otp a{color:var(--cw-ink-2);font-size:.92rem}
+html body .otp a:hover{color:var(--cw-p);border-left-color:var(--cw-s-hi)}
+html body .guide-list a,html body .guide-links a{color:var(--cw-ink)}
+html body .guide-list a span,html body .guide-list a small,html body .guide-list a p{color:var(--cw-ink-2)}
+
+html body .fc-answer h2{color:var(--cw-s)!important;font-family:var(--cw-sans);letter-spacing:.08em}
+html body .fc-answer p,html body .guide-note,html body .guide-note p{color:var(--cw-ink-2)!important}
+html body .fc-jump a{background:var(--cw-card)!important;color:var(--cw-ink)!important;border:1px solid var(--cw-line-2)!important;text-decoration:none!important}
+html body .fc-jump a:hover{border-color:var(--cw-s-hi)!important;color:var(--cw-s)!important}
+html body .guide-index{background:var(--cw-foam)}
+html body .breadcrumb,html body .crumbs{color:var(--cw-mu)}
+html body .breadcrumb a,html body .crumbs a{color:var(--cw-p)!important;text-decoration:none!important}
+html body :is(.hero,.guide-hero,.guide-photo-hero,.sp-hero,.wiki-hero) :is(.breadcrumb,.crumbs){color:rgba(255,255,255,.6)}
+html body :is(.hero,.guide-hero,.guide-photo-hero,.sp-hero,.wiki-hero) :is(.breadcrumb,.crumbs) a,
+html body nav.fc-crumbs a{color:rgba(255,255,255,.82)!important;text-decoration:none!important}
+
+/* blocks whose inline CSS was written for the dark theme (with !important) */
+html body .fc-section>h2,html body .fc-section h3,
+html body .fc-intro h2,html body .fc-faq h2,html body .fc-faq h3{color:var(--cw-ink)!important}
+html body .fc-section>p,html body .fc-intro p,html body .fc-prose p,html body .fc-prose li,
+html body .fc-faq p,html body .fc-meta{color:var(--cw-ink-2)!important}
+html body .fc-section a:not([class]),html body .fc-prose a,html body .fc-linklist a,html body .fc-jump a{color:var(--cw-p)!important}
+
+/* ---------- Tables ---------- */
+html body .ptbl,html body .cmp-table,html body .setup-table,html body .qf-table,html body .fc-table{
+  width:100%;border-collapse:separate;border-spacing:0;font-size:.95rem;
+  background:var(--cw-card);border:1px solid var(--cw-line);
+  border-radius:var(--cw-r-sm)!important;box-shadow:none;overflow:hidden;
+}
+html body .ptbl th,html body .cmp-table th,html body .setup-table th,html body .fc-table th{
+  background:var(--cw-sky)!important;color:var(--cw-ink)!important;font-weight:700;text-align:left;
+  padding:11px 14px;border-bottom:1px solid var(--cw-line-2);
+}
+html body .ptbl td,html body .cmp-table td,html body .setup-table td,html body .fc-table td{
+  padding:11px 14px;border-bottom:1px solid var(--cw-line);color:var(--cw-ink-2)!important;
+  background:transparent!important;
+}
+html body .ptbl tr:last-child td,html body .cmp-table tr:last-child td,html body .fc-table tr:last-child td{border-bottom:0}
+html body .ptbl td:first-child,html body .cmp-table td:first-child{color:var(--cw-ink)!important;font-weight:600}
+
+/* ---------- Buttons ---------- */
+html body .btn.bp,html body .fc-btn,html body .tool-cta a,html body a.bp{
+  background:var(--cw-s);color:#fff!important;border:0;border-radius:99px;
+  font-weight:700;padding:11px 22px;text-decoration:none;box-shadow:none;
+}
+html body .btn.bp:hover,html body .fc-btn:hover,html body .tool-cta a:hover{background:#0B6B63;transform:none}
+html body .fc-btn.fc-alt{background:transparent;color:var(--cw-p)!important;border:1.5px solid var(--cw-line-2)}
+
+/* ---------- Figures ---------- */
+html body .guide-content figure,html body .aimg{border-radius:var(--cw-r);overflow:hidden;border:1px solid var(--cw-line);background:var(--cw-card)}
+html body .guide-content figcaption{font-size:.86rem;color:var(--cw-mu);padding:10px 14px;position:static}
+
+/* leaderboard now sits under the title band, on the reading surface */
+html body .fc-header-ad{background:transparent!important;border-bottom:1px solid var(--cw-line)!important}
+
+/* ---------- Ad slots: quiet frame that matches the page ---------- */
+html body .google-auto-placed,html body .fc-end-ad,html body [class*="fc-ad"]{
+  background:transparent!important;border-color:var(--cw-line)!important;color:var(--cw-mu);
+}
+
+/* ---------- Mobile ---------- */
+@media(max-width:720px){
+  html body .otp ol{columns:1}
+  html body .guide-content{padding:22px 18px}
+  html body .guide-content p,html body .guide-content li{font-size:1.03rem}
+  html body .hero h1,html body .guide-hero h1,html body .guide-photo-hero h1{max-width:none}
+}
+@media(prefers-reduced-motion:reduce){html body *{transition:none!important;animation:none!important}}
+
+/* ---------- Contrast fixes found by the automated audit ---------- */
+/* shop-links.css and a few inline blocks hard-code light-on-dark text */
+html body .shop-links,html body .shop-links strong,html body .sl-heading,html body .sl-heading p,
+html body .sl-note strong{color:var(--cw-ink)!important}
+html body .shop-links span,html body .sl-note,html body .sl-note p{color:var(--cw-ink-2)!important}
+html body .shop-links a,html body .sl-note a{color:var(--cw-p)!important}
+html body .shop-links{background:var(--cw-card)!important;border:1px solid var(--cw-line)!important;border-radius:var(--cw-r)}
+html body .fc-prose strong,html body .fc-section strong,html body .fc-faq strong{color:var(--cw-ink)!important}
+/* amber "caution" as text fails AA on white (2.2:1): keep the hue, darken the ink */
+html:root{--wn:#B4540F}
+html body .hero .verdict-chip,html body .verdict-chip{color:#fff}
+html body .verdict-chip[style*="F39C12"],html body .verdict-chip[style*="f39c12"]{background:#B4540F!important}
+html body .score-bar-fg[style*="F39C12"],html body .score-bar-fg[style*="f39c12"]{background:#F39C12!important}
+html body main [style*="color:#F39C12"],html body main [style*="color: #F39C12"],
+html body main [style*="color:var(--wn)"]{color:#B4540F!important}
+html body .level-badge.badge-intermediate{color:#8A4B08!important}
+html:root{--er:#C0392B}
+html body [style*="color:#F39C12"],html body [style*="color: #F39C12"]{color:#B4540F!important}
+html body [style*="color:#E74C3C"],html body [style*="color: #E74C3C"]{color:#C0392B!important}
+html body .hero [style*="color:#F39C12"]{color:#FFC46B!important}
+html body .hero [style*="color:#E74C3C"]{color:#FF9B8F!important}
+html body table.fc-table tr td,html body table.fc-table tr td:first-child{color:var(--cw-ink-2)!important}
+html body table.fc-table tr td:first-child{color:var(--cw-ink)!important;font-weight:600}
+/* shop-links.css themes itself through custom properties at id-level specificity */
+html body :is(#sl,.shop-links){
+  --sl-line:var(--cw-line);--sl-text:var(--cw-ink);--sl-muted:var(--cw-mu);--sl-accent:var(--cw-p);
+  background:var(--cw-card)!important;
+}
+html:root{--ok:#1B7F4B}
+html body [style*="color:#27AE60"],html body [style*="color: #27AE60"]{color:#1B7F4B!important}
+html body .hero [style*="color:#27AE60"]{color:#7FE3AC!important}
+
+/* ---------- Fixes from the 181-template audit ---------- */
+html:root{--a:#B4540F;--ad:#8A4B08}
+html body .verdict-chip[style*="27AE60"],html body .verdict[style*="27AE60"]{background:#1B7F4B!important}
+html body .verdict-chip[style*="E74C3C"],html body .verdict[style*="E74C3C"]{background:#C0392B!important}
+html body .verdict[style*="F39C12"]{background:#B4540F!important}
+html body main figure figcaption,html body article figure figcaption,html body figure.fig figcaption,
+html body .info-fig figcaption,html body .cycle-fig figcaption{color:var(--cw-ink-2)!important}
+html body main .note,html body .card .note,html body .hub .note{color:var(--cw-ink-2)!important}
+html body :is(#sl,.sl-note){--sl-line:var(--cw-line);--sl-text:var(--cw-ink);--sl-muted:var(--cw-mu);--sl-accent:var(--cw-p)}
+html body :is(#sl,.sl-note),html body :is(#sl,.sl-note) p{color:var(--cw-mu)!important}
+html body :is(#sl,.sl-note) a{color:var(--cw-p)!important}
+html body .wc-source,html body .wc-source small,html body .upd,html body .upd p{color:var(--cw-mu)!important}
+html body .diff-badge{color:var(--cw-ink)!important}
+html body .v-wn,html body .badge.b-med{color:#8A4B08!important}
+html body:has(.guide-hero) .artc .fig figcaption,html body .artc .fig figcaption{color:var(--cw-ink-2)!important}
+html body :is(#sl,.sl-table)>p.sl-note,html body :is(#sl,.sl-table) p.sl-note{color:var(--cw-mu)!important}
+html body :is(#sl,.sl-table)>p.sl-note a,html body :is(#sl,.sl-table) p.sl-note a{color:var(--cw-p)!important}
+html body :is(#sl,.sl-table) p.sl-note strong{color:var(--cw-ink)!important}
+/* .verdict pills are amber by class on a few pair pages */
+html body span.verdict:not([style]){background:#B4540F}
+/* ---------- Mobile: nothing may be wider than the viewport ---------- */
+@media(max-width:720px){
+  html body .ptbl,html body .cmp-table,html body .setup-table,html body .qf-table,html body .fc-table{
+    display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:.88rem;
+  }
+  html body .ptbl th,html body .ptbl td,html body .cmp-table th,html body .cmp-table td,
+  html body .setup-table th,html body .setup-table td,html body .fc-table th,html body .fc-table td{padding:9px 10px}
+  html body .card,html body .hg-card,html body .artc,html body .guide-content,html body .layout>*,html body main>*{
+    min-width:0;max-width:100%;box-sizing:border-box;
+  }
+  html body .card p,html body .card li,html body .artc p,html body .artc li,html body a.badge,html body .badge{overflow-wrap:anywhere}
+  html body a.badge{white-space:normal}
+}
