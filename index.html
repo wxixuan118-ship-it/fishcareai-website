@@ -786,6 +786,7 @@ footer.ft.fc-footer .ftb.badge-rail-wrap{display:flex;align-items:center;gap:10p
 <script defer src="/assets/app-cta.js?v=20261207c"></script>
 <link rel="stylesheet" href="/assets/engage.css?v=20261207e">
 <!--i18n:--><meta property="og:locale" content="en_US"/><!--/i18n-->
+<link rel="stylesheet" href="/assets/fc-home.css?v=20261212">
 </head>
 <body>
 
@@ -813,7 +814,6 @@ footer.ft.fc-footer .ftb.badge-rail-wrap{display:flex;align-items:center;gap:10p
 <span id="contact"></span>
 <div id="page-home">
 <!--prerender:start-->
-
 <!-- HERO -->
 <section class="hero seohero">
   <div class="con hero-grid">
@@ -822,10 +822,16 @@ footer.ft.fc-footer .ftb.badge-rail-wrap{display:flex;align-items:center;gap:10p
       <h1><span>FishCare AI:</span> Aquarium Care Guides, Fish Encyclopedia &amp; Free Aquarium Tools</h1>
       <p class="hero-lede">Find practical answers for fish care, algae control, shrimp and snail care, tank setup, water quality, feeding, compatibility, and aquarium decoration.</p>
       <div class="hsrch">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
         <input id="sq" placeholder="Search fish, diseases, tank setup..." onkeydown="if(event.key==='Enter'){event.preventDefault();searchHome()}">
         <button onclick="searchHome()">Search →</button>
       </div>
+      <ul class="hero-tasks" aria-label="Common tasks">
+        <li><a href="/fish-health"><b>My fish looks sick</b><span>Symptoms &amp; treatment</span></a></li>
+        <li><a href="/compatibility/"><b>Can they live together?</b><span>3,189 pair checks</span></a></li>
+        <li><a href="/calculators/"><b>What size tank?</b><span>Stocking calculators</span></a></li>
+        <li><a href="/identify/"><b>What fish is this?</b><span>Identify from a photo</span></a></li>
+      </ul>
       <div class="hstats">
         <div class="hstat"><strong>257</strong><span>Species Profiles</span></div><div class="hstat"><strong>15</strong><span>Free Tools</span></div><div class="hstat"><strong>80+</strong><span>Care Guides</span></div><div class="hstat"><strong>Weekly</strong><span>Updates</span></div>
       </div>
@@ -837,9 +843,147 @@ footer.ft.fc-footer .ftb.badge-rail-wrap{display:flex;align-items:center;gap:10p
       <img class="c4" src="/assets/freshwater-fish-care-hero-optimized.jpg" alt="" width="840" height="300">
     </div>
   </div>
-  <svg class="hero-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 40c160 26 320 30 480 14S800 6 960 10s320 34 480 30v30H0z"/></svg>
+  <svg class="hero-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 40c160 26 320 30 480 14S800 6 960 10s320 34 480 30v30H0z"></path></svg>
 </section>
-
+<!-- EIGHT WAYS -->
+<section class="cw-start sec ways">
+  <div class="con">
+    <div class="sh"><div class="tag">Everything on FishCare AI</div><h2>Eight ways to get aquarium help</h2><p>Whether you need a care guide, a species profile, a tank mate check, a tank size, a health answer, fish identification, or a free planning tool — start here.</p></div>
+    <div class="bento">
+      <a href="/tools/aquarium-size-calculator/" class="way"><div class="ti">🛠️</div><h3>Tools</h3><p>Five free interactive tools: Tank Size Calculator, Compatibility Checker, Water Parameter Checker, Feeding Calculator, and Aquarium Planner. Get specific answers for your tank in seconds.</p><span class="go">Open Tools →</span></a>
+      <a href="guides/" class="way"><div class="ti">📚</div><h3>Guides</h3><p>80+ in-depth care guides covering species setup, tank cycling, water quality, algae control, feeding, and decoration. Written for beginners and experienced keepers.</p><span class="go">Browse Guides →</span></a>
+      <a href="/species" class="way"><div class="ti">🔬</div><h3>Encyclopedia</h3><p>Detailed profiles for 257 freshwater and marine species — tank size, water parameters, diet, compatibility, breeding notes, and care difficulty at a glance.</p><span class="go">Explore Species →</span></a>
+      <a href="/fish-health" class="way"><div class="ti">🏥</div><h3>Fish Health</h3><p>7,700+ fish health articles covering symptoms, diseases, treatments, and prevention for freshwater species. Find answers when your fish shows visible signs of illness.</p><span class="go">Search Fish Health →</span></a>
+      <a href="/compatibility/" class="way"><div class="ti">🐟</div><h3>Compatibility Guides</h3><p>4,000+ tank mate guides answering whether two fish can live together, with temperament, size, temperature and setup notes for each pair.</p><span class="go">Find Tank Mates →</span></a>
+      <a href="/calculators/" class="way"><div class="ti">📏</div><h3>Tank Size Calculators</h3><p>Species-specific calculators for guppies, bettas, goldfish, oscars, zebra danios and more — see how many gallons your fish need or how many fit your tank.</p><span class="go">Size Your Tank →</span></a>
+      <a href="/identify/" class="way"><div class="ti">🔍</div><h3>Fish Identification</h3><p>AI-powered fish identification across 257 species. Upload a photo or browse an interactive visual embedding space to identify any fish by appearance.</p><span class="go">Try Fish ID →</span></a>
+      <a href="/app/" class="way"><div class="ti">📱</div><h3>App</h3><p>FishCare AI for iPhone, iPad and Android — homes for freshwater, reef and koi pond keepers, health checks, a cycle coach, test-strip reading, care reminders and 14 calculators. Your first tank is free.</p><span class="go">Get the App →</span></a>
+    </div>
+  </div>
+</section>
+<div class="cw-band cw-tools">
+<!-- TOOLS -->
+<section class="cw-lead sec" style="padding-top:0">
+  <div class="con">
+    <div class="sh"><div class="tag">Free Tools</div><h2>Tools that support better aquarium decisions</h2><p>Use the interactive tools when a care guide is not enough. They help with tank size, compatibility, water safety, feeding portions, and first tank planning.</p></div>
+    <div class="tools2">
+      <div class="tool"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"></rect><path d="M3 10c3 1.5 6 1.5 9 0s6-1.5 9 0"></path></svg></div><h3>Tank Size Calculator</h3><p>Estimate minimum aquarium size from fish species, count, adult size and activity level.</p><a class="btn bp bsm" href="/tools/aquarium-size-calculator/">Open Tool →</a></div>
+      <div class="tool"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12c2.5-4 6-5 9-2.5L14 12l-3 2.5C8 17 4.5 16 2 12z"></path><path d="M22 12c-1.5-2.5-3.5-3-5.5-1.5L15 12l1.5 1.5c2 1.5 4 1 5.5-1.5z"></path></svg></div><h3>Compatibility Checker</h3><p>Select multiple fish and check whether they can safely share an aquarium.</p><a class="btn bp bsm" href="/tools/fish-compatibility-checker/">Open Tool →</a></div>
+      <div class="tool"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"></path></svg></div><h3>Water Parameter Checker</h3><p>Enter pH, ammonia, nitrite, nitrate, temperature and hardness for a quick health score.</p><a class="btn bp bsm" href="/tools/water-parameter-checker/">Open Tool →</a></div>
+      <div class="tool"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"></circle><path d="M12 8v4l2.5 2.5"></path></svg></div><h3>Feeding Calculator</h3><p>Estimate daily food portions and feeding frequency without overfeeding.</p><a class="btn bp bsm" href="/tools/fish-feeding-calculator/">Open Tool →</a></div>
+      <div class="tool"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"></rect><path d="M8 9h8M8 13h8M8 17h5"></path></svg></div><h3>Aquarium Planner</h3><p>Plan tank type, stocking level, equipment and setup priorities.</p><a class="btn bp bsm" href="/tools/aquarium-planner/">Open Tool →</a></div>
+      <div class="tool feature">
+        <div class="ti">🔬</div>
+        <h3>Fish Identification</h3>
+        <p>Explore 257 fish species in an interactive 3D embedding space. Identify species by visual similarity and compare up to 5 fish side-by-side with AI-powered recognition.</p>
+        <a class="btn bsm" href="/identify/">Open Fish ID →</a>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- CALCULATORS -->
+<section class="cw-sub sec" id="calculators" style="padding-top:0">
+  <div class="con">
+    <div class="sh"><div class="tag">Calculators</div><h2>Fish tank size calculators</h2><p>Enter how many fish you want, or the tank you already own, and get a species-specific answer in gallons and litres.</p></div>
+    <div class="tools2">
+      <div class="tool"><div class="ti">🐠</div><h3>Guppy tank size</h3><p>How many guppies per gallon? A 20-gallon tank holds 10–12; a 10-gallon holds 5–6.</p><a class="btn bp bsm" href="/calculators/guppy-tank-size/">Guppy tank size calculator →</a></div>
+      <div class="tool"><div class="ti">🐟</div><h3>Molly tank size</h3><p>How many mollies fit in your tank, from short-fin to sailfin varieties.</p><a class="btn bp bsm" href="/calculators/molly-fish-tank-size/">Molly fish tank size calculator →</a></div>
+      <div class="tool"><div class="ti">🐡</div><h3>Angelfish tank size</h3><p>What size tank angelfish need, sized for their tall bodies and pairs.</p><a class="btn bp bsm" href="/calculators/angelfish-tank-size/">Angelfish tank size calculator →</a></div>
+      <div class="tool"><div class="ti">📏</div><h3>All species</h3><p>Betta, goldfish, oscar, discus, koi, swordtail, zebra danio and more.</p><a class="btn bsm" href="/calculators/">All tank size calculators →</a></div>
+    </div>
+  </div>
+</section>
+</div>
+<div class="cw-band cw-problems">
+<!-- CHOOSE A PATH -->
+<section class="cw-lead sec paths">
+  <div class="con">
+    <div class="sh"><div class="tag">Choose a Path</div><h2>Start with the problem you need to solve</h2><p>Set up a first tank, compare species, prepare essential supplies or respond to an urgent water-quality problem.</p></div>
+    <div class="path-grid">
+      <div class="path" style="--photo:url('/assets/encyclopedia/real/guppy-wikimedia-real.jpg')"><div class="path-body"><h3>Beginner Fish Care</h3><p>Start with tank setup, cycling, feeding, water changes, and a weekly checklist before buying more fish.</p><p><a title="fish care for beginners" href="guides/fish-care-for-beginners/">fish care for beginners</a></p></div></div>
+      <div class="path" style="--photo:url('/assets/freshwater-fish-care-hero-optimized.jpg')"><div class="path-body"><h3>Freshwater Species Care</h3><p>Compare species needs before choosing fish, tank mates, temperature, group size, or adult tank size.</p><p><a title="fish care chart" href="guides/fish-care-chart/">fish care chart</a> · <a title="betta fish care" href="guides/betta-fish-care/">betta fish care</a> · <a title="molly fish care" href="guides/molly-fish-care/">molly fish care</a></p></div></div>
+      <div class="path" style="--photo:url('/assets/encyclopedia/real/siamese-algae-eater-wikimedia-real.jpg')"><div class="path-body"><h3>Algae and Plant Balance</h3><p>Identify brown algae, hair algae, black beard algae, green water, and cyanobacteria before choosing a fix.</p><p><a title="how to get rid of algae in a fish tank" href="/guides/how-to-get-rid-of-algae-in-fish-tank/">brown algae and diatoms</a> · <a title="hair algae aquarium guide" href="/wiki/hair-algae/">hair algae</a> · <a title="black beard algae guide" href="/guides/black-beard-algae/">black beard algae</a></p></div></div>
+      <div class="path" style="--photo:url('/assets/encyclopedia/real/corydoras-wikimedia-real.jpg')"><div class="path-body"><h3>Shrimp, Snails and Amphibians</h3><p>Add cleanup crew and special-care animals with better planning for water stability, food, hiding places, and tank mates.</p><p><a title="cherry shrimp tank mates" href="/compatibility/cherry-shrimp/">cherry shrimp</a> · <a title="nerite snail tank mates" href="/compatibility/nerite-snail/">nerite snail</a> · <a title="axolotl care guide" href="/amphibians/axolotl/">axolotl</a></p></div></div>
+      <div class="path" style="--photo:url('/assets/encyclopedia/real/clownfish-wikimedia-real.jpg')"><div class="path-body"><h3>Freshwater and Marine Decoration</h3><p>Choose substrate, driftwood, stones, live plants, reef sand, and live rock with water chemistry and livestock safety in mind.</p><p><a title="aquarium hardscape guide" href="/aquascaping/hardscape/">driftwood and hardscape</a> · <a title="aquarium substrate calculator" href="/tools/aquarium-substrate-calculator/">sand and substrate</a> · <a title="dragon stone aquascaping guide" href="/wiki/dragon-stone/">dragon stone</a></p></div></div>
+    </div>
+  </div>
+</section>
+<!-- PRACTICAL GUIDES -->
+<section class="cw-sub sec">
+  <div class="con">
+    <div class="sh"><div class="tag">Practical Guides</div><h2>Answers for everyday aquarium care</h2><p>Use these focused guides when you need a quick comparison, a beginner routine, safer bowl care or a checklist of essential supplies.</p></div>
+    <div class="qgrid">
+      <a title="Fish care chart" class="qcard" href="guides/fish-care-chart/"><h3>Fish care chart</h3><p>Compare tank size, temperature, feeding, and difficulty.</p></a><a title="Fish care for beginners" class="qcard" href="guides/fish-care-for-beginners/"><h3>Fish care for beginners</h3><p>Simple first aquarium steps for new fishkeepers.</p></a><a title="How to take care of a fish for kids" class="qcard" href="guides/how-to-take-care-of-a-fish-for-kids/"><h3>How to take care of a fish for kids</h3><p>Kid-friendly care tasks with adult supervision.</p></a><a title="Fish care kit" class="qcard" href="guides/fish-care-kit/"><h3>Fish care kit</h3><p>What supplies beginners should keep ready at home.</p></a><a title="How to take care of a fish in a bowl" class="qcard" href="guides/how-to-take-care-of-a-fish-in-a-bowl/"><h3>How to take care of a fish in a bowl</h3><p>Safe bowl care and better long-term alternatives.</p></a>
+    </div>
+  </div>
+</section>
+</div>
+<div class="cw-band cw-fish">
+<!-- SPECIES -->
+<section class="cw-lead sec species species-showcase">
+  <div class="con">
+    <div class="sh"><div class="tag">Species Guides</div><h2>Know what each fish really needs</h2><p>Compare space, water, diet, social behavior and long-term care before choosing fish for your aquarium or pond.</p></div>
+    <div class="kgrid">
+      <a title="Betta Fish care guide" class="kcard" href="guides/betta-fish-care/"><img class="kcard-img" src="/assets/encyclopedia/real/betta-fish-wikimedia-real.jpg" alt="Real Betta fish swimming in a freshwater aquarium" loading="lazy" width="420" height="260"><div class="kcard-body"><h3>Betta Fish</h3><p>A heated, cycled aquarium with gentle flow, clean water and resting places near the surface helps bettas stay active and healthy.</p><p class="kcard-meta">Tank size · water · feeding</p></div></a><a title="Molly Fish care guide" class="kcard" href="guides/molly-fish-care/"><img class="kcard-img" src="/assets/encyclopedia/real/molly-fish-wikimedia-real.jpg" alt="Real Molly fish in freshwater" loading="lazy" width="420" height="260"><div class="kcard-body"><h3>Molly Fish</h3><p>Mollies do best in stable, mineral-rich water with enough swimming room, plant cover and a plan for fast-growing fry.</p><p class="kcard-meta">Varieties · breeding · tank mates</p></div></a><a title="Swordtail Fish care guide" class="kcard" href="guides/swordtail-fish-care-and-breeding/"><img class="kcard-img" src="/assets/encyclopedia/real/swordtail-wikimedia-real.jpg" alt="Real Swordtail fish swimming in freshwater" loading="lazy" width="420" height="260"><div class="kcard-body"><h3>Swordtail Fish</h3><p>Active swordtails need a long aquarium, a secure lid and a female-heavy group that reduces persistent chasing.</p><p class="kcard-meta">Group ratio · fry · feeding</p></div></a><a title="Koi care guide" class="kcard" href="guides/koi-fish-care/"><img class="kcard-img" src="/assets/encyclopedia/real/koi-fish-wikimedia-real.jpg" alt="Real Koi fish in a pond" loading="lazy" width="420" height="260"><div class="kcard-body"><h3>Koi</h3><p>Koi are long-lived pond fish that need strong biological filtration, steady oxygen and seasonal care as they grow.</p><p class="kcard-meta">Pond size · filtration · seasons</p></div></a><a title="Zebra Danio care guide" class="kcard" href="guides/zebra-danio-fish-care/"><img class="kcard-img" src="/assets/encyclopedia/real/zebra-danio-wikimedia-real.jpg" alt="Real Zebra Danio fish" loading="lazy" width="420" height="260"><div class="kcard-body"><h3>Zebra Danio</h3><p>Zebra danios are hardy schooling fish, but they still need a cycled tank, open swimming space and a secure lid.</p><p class="kcard-meta">School size · temperature · setup</p></div></a><a title="Discus care guide" class="kcard" href="guides/discus-fish-care-requirements/"><img class="kcard-img" src="/assets/encyclopedia/real/discus-wikimedia-real.jpg" alt="Real Blue Discus fish" loading="lazy" width="420" height="260"><div class="kcard-body"><h3>Discus</h3><p>Discus require warm, stable water, excellent filtration, calm tank mates and a consistent maintenance routine.</p><p class="kcard-meta">Temperature · water quality · diet</p></div></a><a title="Angelfish care guide" class="kcard" href="guides/angelfish-care/"><img class="kcard-img" src="/assets/encyclopedia/real/angelfish-wikimedia-real.jpg" alt="Real freshwater Angelfish" loading="lazy" width="420" height="260"><div class="kcard-body"><h3>Angelfish</h3><p>Freshwater angelfish need a tall, warm aquarium and carefully chosen tank mates as their territorial behavior develops.</p><p class="kcard-meta">Tall tanks · pairing · compatibility</p></div></a><a title="Oscar Fish care guide" class="kcard" href="guides/oscar-fish-care/"><img class="kcard-img" src="/assets/encyclopedia/real/oscar-fish-wikimedia-real.jpg" alt="Real Oscar fish" loading="lazy" width="420" height="260"><div class="kcard-body"><h3>Oscar Fish</h3><p>Oscars need a very large aquarium, powerful filtration, a secure lid and long-term planning for an intelligent cichlid.</p><p class="kcard-meta">Tank size · filtration · enrichment</p></div></a>
+    </div>
+    <div class="center-btn"><a class="btn bo" href="guides/">View All Species Guides →</a></div>
+  </div>
+</section>
+<!-- POPULAR TOPICS -->
+<section class="cw-sub cw-topics sec">
+  <div class="con">
+    <div class="sh"><div class="tag">Start Here</div><h2>Popular aquarium care topics for new and growing tanks</h2><p>Use this homepage as a map to fish care, algae control, invertebrates, amphibians, tank decoration, water quality, filtration, diet, compatible tank mates, health issues, and breeding notes.</p></div>
+    <p class="lead-link">New keeper? Start with <a title="fish care for beginners" href="guides/fish-care-for-beginners/">fish care for beginners</a>, bowl owners can read <a title="fish bowl care" href="guides/how-to-take-care-of-a-fish-in-a-bowl/">fish bowl care</a>, and urgent aeration issues belong in the <a title="low oxygen fish care guide" href="guides/how-to-take-care-of-fish-without-oxygen/">low oxygen fish care guide</a>.</p>
+    <div class="pgrid">
+      <div class="pcard" style="--photo:url('/assets/encyclopedia/real/betta-fish-wikimedia-real.jpg')"><div class="pcard-media"></div><div class="pcard-body"><div class="tag">Betta</div><h3>Betta fish care guide</h3><p>Heat, gentle filtration, calm water flow, cover, and clean water are the foundation of betta fish care.</p>
+        <a title="Betta fish care guide" class="btn bp bsm" href="guides/betta-fish-care/">Read Guide →</a></div></div>
+      <div class="pcard" style="--photo:url('/assets/encyclopedia/real/betta-super-delta-wikimedia-real.jpg')"><div class="pcard-media"></div><div class="pcard-body"><div class="tag">Betta Lifespan</div><h3>How long do betta fish live?</h3><p>Learn how long betta fish live in a tank and what helps bettas live longer.</p>
+        <a title="How long do betta fish live?" class="btn bp bsm" href="guides/how-long-do-betta-fish-live/">Read Guide →</a></div></div>
+      <div class="pcard" style="--photo:url('/assets/encyclopedia/real/guppy-wikimedia-real.jpg')"><div class="pcard-media"></div><div class="pcard-body"><div class="tag">Guppy</div><h3>Guppy fish care guide</h3><p>Guppies, baby guppies, group size, guppy vs molly, and Bubble Guppies explained.</p>
+        <a title="Guppy fish care guide" class="btn bp bsm" href="guides/guppy-fish-care/">Read Guide →</a></div></div>
+      <div class="pcard" style="--photo:url('/assets/encyclopedia/real/molly-fish-wikimedia-real.jpg')"><div class="pcard-media"></div><div class="pcard-body"><div class="tag">Molly</div><h3>Molly fish care</h3><p>Mollies prefer stable, mineral-rich water, plant cover, and groups with enough swimming space.</p>
+        <a title="Molly fish care" class="btn bp bsm" href="guides/molly-fish-care/">Read Guide →</a></div></div>
+      <div class="pcard" style="--photo:url('/assets/encyclopedia/real/swordtail-wikimedia-real.jpg')"><div class="pcard-media"></div><div class="pcard-body"><div class="tag">Swordtail</div><h3>Swordtail fish care guide</h3><p>Swordtails are active livebearers, so they need room, clean water, and smart male-to-female ratios.</p>
+        <a title="Swordtail fish care guide" class="btn bp bsm" href="guides/swordtail-fish-care-and-breeding/">Read Guide →</a></div></div>
+      <div class="pcard" style="--photo:url('/assets/encyclopedia/real/koi-fish-wikimedia-real.jpg')"><div class="pcard-media"></div><div class="pcard-body"><div class="tag">Koi</div><h3>Koi fish care</h3><p>Koi need outdoor pond space, strong filtration, seasonal feeding, and steady oxygen levels.</p>
+        <a title="Koi fish care" class="btn bp bsm" href="guides/koi-fish-care/">Read Guide →</a></div></div>
+      <div class="pcard" style="--photo:url('/assets/encyclopedia/real/discus-wikimedia-real.jpg')"><div class="pcard-media"></div><div class="pcard-body"><div class="tag">Discus</div><h3>Discus fish care requirements</h3><p>Discus need warm, stable water, excellent filtration, and calm tank mates.</p>
+        <a title="Discus fish care requirements" class="btn bp bsm" href="guides/discus-fish-care-requirements/">Read Guide →</a></div></div>
+      <div class="pcard" style="--photo:url('/assets/encyclopedia/real/zebra-danio-wikimedia-real.jpg')"><div class="pcard-media"></div><div class="pcard-body"><div class="tag">Danio</div><h3>Danio fish care guide</h3><p>Zebra danios are hardy but still need a cycled tank, groups, and open swimming lanes.</p>
+        <a title="Danio fish care guide" class="btn bp bsm" href="guides/zebra-danio-fish-care/">Read Guide →</a></div></div>
+    </div>
+  </div>
+</section>
+</div>
+<style>#species-profiles .g4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}#species-profiles .card.tc{display:flex;flex-direction:column;gap:4px;padding:18px;border-radius:var(--r);background:var(--card);border:1px solid #EDE5D6;color:inherit;transition:transform .22s,box-shadow .22s}#species-profiles .card.tc:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(5,26,44,.08)}#species-profiles .card.tc h3{margin:0}#species-profiles .card.tc p{margin:0}@media(max-width:900px){#species-profiles .g4{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){#species-profiles .g4{grid-template-columns:1fr}}</style>
+<section class="cw-profiles sec" id="species-profiles">
+  <div class="con">
+    <div class="sh"><div class="tag">Species Profiles</div><h2>Researched species profiles with sources</h2><p>Tank size, water, diet, tank mates and breeding for 30 aquarium fish, checked against FishBase, Seriously Fish and peer-reviewed research, with every source cited.</p></div>
+    <div class="g4">
+      <a title="Altum Angelfish species profile" class="card tc" href="/species/altum-angelfish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Altum Angelfish</h3><p style="font-size:.84rem"><em>Pterophyllum altum</em></p><p class="kcard-meta">90+ gal tall · 82–90 °F · Advanced</p></a><a title="Archer Fish species profile" class="card tc" href="/species/archer-fish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Archer Fish</h3><p style="font-size:.84rem"><em>Toxotes jaculatrix</em></p><p class="kcard-meta">114+ gal · 77–86 °F · Moderate to advanced</p></a><a title="Badis species profile" class="card tc" href="/species/badis" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Badis</h3><p style="font-size:.84rem"><em>Badis badis</em></p><p class="kcard-meta">20+ gal · 59–77 °F · Moderate</p></a><a title="Betta Fish species profile" class="card tc" href="/species/betta-fish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Betta Fish</h3><p style="font-size:.84rem"><em>Betta splendens</em></p><p class="kcard-meta">10+ gal · 76–82 °F · Moderate</p></a><a title="Black Neon Tetra species profile" class="card tc" href="/species/black-neon-tetra" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Black Neon Tetra</h3><p style="font-size:.84rem"><em>Hyphessobrycon herbertaxelrodi</em></p><p class="kcard-meta">19+ gal · 68–82 °F · Easy</p></a><a title="Blind Cave Tetra species profile" class="card tc" href="/species/blind-cave-tetra" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Blind Cave Tetra</h3><p style="font-size:.84rem"><em>Astyanax mexicanus</em></p><p class="kcard-meta">20+ gal · 68–77 °F · Easy</p></a><a title="Bolivian Ram species profile" class="card tc" href="/species/bolivian-ram" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Bolivian Ram</h3><p style="font-size:.84rem"><em>Mikrogeophagus altispinosus</em></p><p class="kcard-meta">40+ gal · 75–82 °F · Moderate</p></a><a title="Bristlenose Pleco species profile" class="card tc" href="/species/bristlenose-pleco" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Bristlenose Pleco</h3><p style="font-size:.84rem"><em>Ancistrus cf. cirrhosus</em></p><p class="kcard-meta">20+ gal · 70–79 °F · Easy</p></a><a title="Congo Tetra species profile" class="card tc" href="/species/congo-tetra" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Congo Tetra</h3><p style="font-size:.84rem"><em>Phenacogrammus interruptus</em></p><p class="kcard-meta">30+ gal · 73–82 °F · Easy to moderate</p></a><a title="Demasoni Cichlid species profile" class="card tc" href="/species/demasoni" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Demasoni Cichlid</h3><p style="font-size:.84rem"><em>Chindongo demasoni</em></p><p class="kcard-meta">54+ gal · 75–82 °F · Aggressive mbuna</p></a><a title="Emerald Catfish species profile" class="card tc" href="/species/emerald-catfish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Emerald Catfish</h3><p style="font-size:.84rem"><em>Brochis splendens</em></p><p class="kcard-meta">55+ gal · 72–82 °F · Easy</p></a><a title="Fairy Cichlid species profile" class="card tc" href="/species/fairy-cichlid" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Fairy Cichlid</h3><p style="font-size:.84rem"><em>Neolamprologus brichardi</em></p><p class="kcard-meta">30+ gal · 73–79 °F · Moderate</p></a><a title="Flying Fox species profile" class="card tc" href="/species/flying-fox" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Flying Fox</h3><p style="font-size:.84rem"><em>Epalzeorhynchos kalopterum</em></p><p class="kcard-meta">64+ gal · 68–79 °F · Moderate</p></a><a title="Forktail Blue Eye species profile" class="card tc" href="/species/forktail-blue-eye" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Forktail Blue Eye</h3><p style="font-size:.84rem"><em>Pseudomugil furcatus</em></p><p class="kcard-meta">15+ gal · 75–82 °F · Moderate</p></a><a title="Four Eyed Fish species profile" class="card tc" href="/species/four-eyed-fish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Four Eyed Fish</h3><p style="font-size:.84rem"><em>Anableps anableps</em></p><p class="kcard-meta">80+ gal · 77–88 °F · Advanced</p></a><a title="Giant Gourami species profile" class="card tc" href="/species/giant-gourami" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Giant Gourami</h3><p style="font-size:.84rem"><em>Osphronemus goramy</em></p><p class="kcard-meta">180+ gal · 68–86 °F · Advanced</p></a><a title="Golden Orfe species profile" class="card tc" href="/species/golden-orfe" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Golden Orfe</h3><p style="font-size:.84rem"><em>Leuciscus idus</em></p><p class="kcard-meta">1,000+ gal pond · 50–77 °F · Easy in ponds</p></a><a title="Goldfish species profile" class="card tc" href="/species/goldfish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Goldfish</h3><p style="font-size:.84rem"><em>Carassius auratus</em></p><p class="kcard-meta">20+ gal · 68–75 °F · Easy</p></a><a title="Honey Gourami species profile" class="card tc" href="/species/honey-gourami" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Honey Gourami</h3><p style="font-size:.84rem"><em>Trichogaster chuna</em></p><p class="kcard-meta">15+ gal · 72–81 °F · Beginner</p></a><a title="Iridescent Shark species profile" class="card tc" href="/species/iridescent-shark" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Iridescent Shark</h3><p style="font-size:.84rem"><em>Pangasianodon hypophthalmus</em></p><p class="kcard-meta">3,850+ gal · 72–79 °F · Expert only</p></a><a title="Keyhole Cichlid species profile" class="card tc" href="/species/keyhole-cichlid" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Keyhole Cichlid</h3><p style="font-size:.84rem"><em>Cleithracara maronii</em></p><p class="kcard-meta">30+ gal · 72–79 °F · Easy to moderate</p></a><a title="Molly species profile" class="card tc" href="/species/molly" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Molly</h3><p style="font-size:.84rem"><em>Poecilia sphenops</em></p><p class="kcard-meta">20+ gal · 70–82 °F · Easy</p></a><a title="Motoro Stingray species profile" class="card tc" href="/species/motoro-stingray" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Motoro Stingray</h3><p style="font-size:.84rem"><em>Potamotrygon motoro</em></p><p class="kcard-meta">428+ gal · 75–79 °F · Advanced</p></a><a title="Mudskipper species profile" class="card tc" href="/species/mudskipper" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Mudskipper</h3><p style="font-size:.84rem"><em>Periophthalmus barbarus</em></p><p class="kcard-meta">29+ gal · 77–86 °F · Moderate, brackish</p></a><a title="Orange Chromide species profile" class="card tc" href="/species/orange-chromide" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Orange Chromide</h3><p style="font-size:.84rem"><em>Pseudetroplus maculatus</em></p><p class="kcard-meta">114+ gal group · 68–82 °F · Moderate</p></a><a title="Peacock Spiny Eel species profile" class="card tc" href="/species/peacock-spiny-eel" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Peacock Spiny Eel</h3><p style="font-size:.84rem"><em>Macrognathus siamensis</em></p><p class="kcard-meta">55+ gal · 75–82 °F · Moderate</p></a><a title="Pristella Tetra species profile" class="card tc" href="/species/pristella-tetra" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Pristella Tetra</h3><p style="font-size:.84rem"><em>Pristella maxillaris</em></p><p class="kcard-meta">15+ gal · 72–82 °F · Easy</p></a><a title="Three Spot Gourami species profile" class="card tc" href="/species/three-spot-gourami" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Three Spot Gourami</h3><p style="font-size:.84rem"><em>Trichopodus trichopterus</em></p><p class="kcard-meta">30+ gal · 75–82 °F · Easy</p></a><a title="Upside Down Catfish species profile" class="card tc" href="/species/upside-down-catfish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Upside Down Catfish</h3><p style="font-size:.84rem"><em>Synodontis nigriventris</em></p><p class="kcard-meta">30+ gal · 75–79 °F · Easy</p></a><a title="Zebra Loach species profile" class="card tc" href="/species/zebra-loach" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Zebra Loach</h3><p style="font-size:.84rem"><em>Botia striata</em></p><p class="kcard-meta">40+ gal · 72–79 °F · Moderate</p></a>
+    </div>
+    <div class="center-btn"><a class="btn bo" href="/species">Browse the Fish Encyclopedia →</a></div>
+  </div>
+</section>
+<!-- SETUP TABLE -->
+<section class="cw-setup sec">
+  <div class="con">
+    <div class="sh"><div class="tag">Tank Setup</div><h2>Core setup essentials by species</h2><p>This table gives readers quick answers and supports deeper care guides.</p></div>
+    <div class="table-wrap">
+      <table class="setup-table">
+        <thead><tr><th>Guide</th><th>Core setup</th><th>Care focus</th></tr></thead>
+        <tbody>
+          <tr><td><a title="Betta fish care" href="guides/betta-fish-care/"><strong>Betta fish care</strong></a></td><td>Heated, cycled aquarium with gentle flow and surface access.</td><td>Prevent stress, fin damage, cold water, and ammonia exposure.</td></tr>
+          <tr><td><a title="Molly fish care guide varieties and breeding" href="guides/molly-fish-care/"><strong>Molly fish care guide varieties and breeding</strong></a></td><td>Roomy planted tank with stable hardness and livebearer fry cover.</td><td>Manage breeding, sex ratios, and mineral balance.</td></tr>
+          <tr><td><a title="Swordtail fish care and breeding tips" href="guides/swordtail-fish-care-and-breeding/"><strong>Swordtail fish care and breeding tips</strong></a></td><td>Long aquarium, lid, plants, and a group ratio that reduces harassment.</td><td>Encourage healthy breeding without overcrowding.</td></tr>
+          <tr><td><a title="Koi fish care" href="guides/koi-fish-care/"><strong>Koi fish care</strong></a></td><td>Outdoor pond with depth, filtration, oxygen, and seasonal planning.</td><td>Support large adult size and long lifespan.</td></tr>
+          <tr><td><a title="Discus fish care requirements and tank setup" href="guides/discus-fish-care-requirements/"><strong>Discus fish care requirements and tank setup</strong></a></td><td>Warm, stable, clean aquarium with calm surroundings.</td><td>Keep water quality consistent and reduce stress.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+<div class="cw-appvid"><div class="con cw-appvid-grid">
 <!-- APP BAND: audience entry points. Links and the store button are set by
      /assets/app-cta.js (initLinkGroups). Copy must match the app versions live
      in both stores; see the header of app-cta.js. -->
@@ -874,14 +1018,13 @@ footer.ft.fc-footer .ftb.badge-rail-wrap{display:flex;align-items:center;gap:10p
           <li><a href="/app/#for-ponds" data-anchor="for-ponds">🎏 Koi feeding by water temperature</a></li>
           <li><a href="/app/#for-saltwater" data-anchor="for-saltwater">🪸 Reef alkalinity &amp; calcium charts</a></li>
         </ul>
-        <a class="happ-cta" href="/app/" data-store>See the app →</a>
-        <p class="happ-fine"><span data-free>Free to download.</span> Health checks, care plans, reminders and the cycle coach are free for your first tank or pond. FishCare Plus adds more tanks and removes the monthly limits.</p>
+        <a class="happ-cta" href="/app/" data-store="">See the app →</a>
+        <p class="happ-fine"><span data-free="">Free to download.</span> Health checks, care plans, reminders and the cycle coach are free for your first tank or pond. FishCare Plus adds more tanks and removes the monthly limits.</p>
       </div>
-      <div class="happ-qr" data-qr="100" hidden><!-- App Store + Google Play QR codes, filled by /assets/app-cta.js on desktop --></div>
+      <div class="happ-qr" data-qr="100" hidden=""><!-- App Store + Google Play QR codes, filled by /assets/app-cta.js on desktop --></div>
     </div>
   </div>
 </section>
-
 <style>
 .hvid{padding:72px 0 8px}
 .hvid-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px;align-items:center}
@@ -901,7 +1044,7 @@ footer.ft.fc-footer .ftb.badge-rail-wrap{display:flex;align-items:center;gap:10p
 <section class="hvid" id="video" aria-labelledby="hvid-title">
   <div class="con">
     <div class="hvid-grid">
-      <a class="hvid-player" href="https://www.youtube.com/watch?v=-LV8nOn6_Ek" target="_blank" rel="noopener" aria-label="Play video: FishCare AI: Free Fish Care Guides &amp; Aquarium Tools (1:31)" onclick="if(window.matchMedia){event.preventDefault();this.innerHTML='&lt;iframe src=&quot;https://www.youtube-nocookie.com/embed/-LV8nOn6_Ek?autoplay=1&amp;rel=0&quot; title=&quot;FishCare AI: Free Fish Care Guides and Aquarium Tools&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; allowfullscreen&gt;&lt;/iframe&gt;';this.removeAttribute('href');this.onclick=null}"><img src="https://i.ytimg.com/vi/-LV8nOn6_Ek/maxresdefault.jpg" alt="FishCare AI video: free fish care guides and aquarium tools" width="1280" height="720" loading="lazy" decoding="async"><span class="hvid-play" aria-hidden="true"></span></a>
+      <a class="hvid-player" href="https://www.youtube.com/watch?v=-LV8nOn6_Ek" target="_blank" rel="noopener" aria-label="Play video: FishCare AI: Free Fish Care Guides &amp; Aquarium Tools (1:31)" onclick="if(window.matchMedia){event.preventDefault();this.innerHTML='<iframe src=&quot;https://www.youtube-nocookie.com/embed/-LV8nOn6_Ek?autoplay=1&amp;rel=0&quot; title=&quot;FishCare AI: Free Fish Care Guides and Aquarium Tools&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; allowfullscreen></iframe>';this.removeAttribute('href');this.onclick=null}"><img src="https://i.ytimg.com/vi/-LV8nOn6_Ek/maxresdefault.jpg" alt="FishCare AI video: free fish care guides and aquarium tools" width="1280" height="720" loading="lazy" decoding="async"><span class="hvid-play" aria-hidden="true"></span></a>
       <div class="hvid-copy">
         <div class="tag">Watch · 1:31</div>
         <h2 id="hvid-title">See FishCare AI in 90 seconds</h2>
@@ -916,10 +1059,9 @@ footer.ft.fc-footer .ftb.badge-rail-wrap{display:flex;align-items:center;gap:10p
     </div>
   </div>
 </section>
-
-
+</div></div>
 <!-- LONG-FORM INTRO -->
-<section class="intro">
+<section class="cw-about intro">
   <div class="con">
     <div class="intro-head">
       <h2>FishCare AI: your complete fish care and aquarium care guide</h2>
@@ -963,7 +1105,7 @@ footer.ft.fc-footer .ftb.badge-rail-wrap{display:flex;align-items:center;gap:10p
         <h3 style="margin-top:0;font-family:var(--serif);font-size:1.5rem;font-weight:600">Freshwater fish care</h3>
         <p><a href="guides/fish-care-for-beginners/">Fish care for beginners</a> begins with a properly sized and cycled aquarium. Before adding fish, make sure the tank has suitable filtration and an established nitrogen cycle, and test ammonia, nitrite, nitrate, temperature and pH regularly.</p>
         <p>Requirements vary sharply between species. Betta fish generally prefer warm water and gentle flow. Goldfish produce large amounts of waste and need strong filtration. Discus require warm, stable water, while schooling fish such as many tetras should be kept in appropriate groups. FishCare AI publishes species-specific fish care guides so you can research those differences rather than applying one rule to every aquarium fish.</p>
-      <svg class="plants" viewBox="0 0 400 120" preserveAspectRatio="xMidYMax meet" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M40 120c0-30 8-58 26-82M40 120c-4-24-16-44-30-56M66 120c2-36 14-62 34-80M200 120c0-40-6-70-22-96M200 120c4-34 18-60 40-78M210 120c-10-22-26-36-44-44M330 120c0-28 10-52 28-70M330 120c-6-30-22-52-42-64M350 120c6-20 20-34 38-40"/><circle cx="120" cy="40" r="5"/><circle cx="132" cy="22" r="3.5"/><circle cx="280" cy="30" r="4"/><circle cx="290" cy="12" r="2.5"/><path d="M0 119h400" stroke-opacity=".5"/></svg>
+      <svg class="plants" viewBox="0 0 400 120" preserveAspectRatio="xMidYMax meet" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M40 120c0-30 8-58 26-82M40 120c-4-24-16-44-30-56M66 120c2-36 14-62 34-80M200 120c0-40-6-70-22-96M200 120c4-34 18-60 40-78M210 120c-10-22-26-36-44-44M330 120c0-28 10-52 28-70M330 120c-6-30-22-52-42-64M350 120c6-20 20-34 38-40"></path><circle cx="120" cy="40" r="5"></circle><circle cx="132" cy="22" r="3.5"></circle><circle cx="280" cy="30" r="4"></circle><circle cx="290" cy="12" r="2.5"></circle><path d="M0 119h400" stroke-opacity=".5"></path></svg>
       </div>
     </div>
 
@@ -972,27 +1114,27 @@ footer.ft.fc-footer .ftb.badge-rail-wrap{display:flex;align-items:center;gap:10p
       <p>Fish care often involves calculations that are hard to make from general advice alone, so the aquarium tools here are built around the questions fishkeepers actually ask.</p>
       <div class="tgrid">
         <div class="tcell">
-          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10c3 1.5 6 1.5 9 0s6-1.5 9 0"/></svg></div>
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"></rect><path d="M3 10c3 1.5 6 1.5 9 0s6-1.5 9 0"></path></svg></div>
           <h3>Aquarium size calculator</h3>
           <p>How big should a fish tank be? The <a href="/tools/aquarium-size-calculator/">aquarium size calculator</a> estimates an appropriate tank size for the fish you want to keep. Tank size is a core part of a responsible fish tank plan: adult size, activity level, territorial behaviour, group size, waste production and swimming space all matter.</p>
         </div>
         <div class="tcell">
-          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12c2.5-4 6-5 9-2.5L14 12l-3 2.5C8 17 4.5 16 2 12z"/><path d="M22 12c-1.5-2.5-3.5-3-5.5-1.5L15 12l1.5 1.5c2 1.5 4 1 5.5-1.5z"/></svg></div>
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12c2.5-4 6-5 9-2.5L14 12l-3 2.5C8 17 4.5 16 2 12z"></path><path d="M22 12c-1.5-2.5-3.5-3-5.5-1.5L15 12l1.5 1.5c2 1.5 4 1 5.5-1.5z"></path></svg></div>
           <h3>Fish compatibility checker</h3>
           <p>Choosing compatible tank mates is essential to a stable fish tank. The <a href="/tools/fish-compatibility-checker/">fish compatibility checker</a> compares species on temperament, adult size, water conditions and temperature range. Use it before introducing new fish to an established aquarium.</p>
         </div>
         <div class="tcell">
-          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></div>
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"></path></svg></div>
           <h3>Aquarium water parameter checker</h3>
           <p>Water quality affects almost every aspect of fish health. The <a href="/tools/water-parameter-checker/">water parameter checker</a> helps you read ammonia, nitrite, nitrate, pH, temperature and hardness against safe ranges. If a fish suddenly hides, gasps, refuses food or swims unusually, testing the water should be one of your first steps.</p>
         </div>
         <div class="tcell">
-          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 2.5"/></svg></div>
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"></circle><path d="M12 8v4l2.5 2.5"></path></svg></div>
           <h3>Fish feeding calculator</h3>
           <p>Correct feeding is another daily part of aquarium care. Overfeeding degrades water quality, and species differ in what they need. The <a href="/tools/fish-feeding-calculator/">fish feeding calculator</a> gives a practical starting point for how much and how often to feed.</p>
         </div>
         <div class="tcell">
-          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></div>
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"></rect><path d="M8 9h8M8 13h8M8 17h5"></path></svg></div>
           <h3>Aquarium planner</h3>
           <p>Planning before buying fish prevents many common problems. The <a href="/tools/aquarium-planner/">aquarium planner</a> walks through tank size, stocking, compatibility, equipment and cycling before you build the community.</p>
         </div>
@@ -1045,150 +1187,8 @@ footer.ft.fc-footer .ftb.badge-rail-wrap{display:flex;align-items:center;gap:10p
     </div>
   </div>
 </section>
-
-<!-- EIGHT WAYS -->
-<section class="sec ways">
-  <div class="con">
-    <div class="sh"><div class="tag">Everything on FishCare AI</div><h2>Eight ways to get aquarium help</h2><p>Whether you need a care guide, a species profile, a tank mate check, a tank size, a health answer, fish identification, or a free planning tool — start here.</p></div>
-    <div class="bento">
-      <a href="/tools/aquarium-size-calculator/" class="way"><div class="ti">🛠️</div><h3>Tools</h3><p>Five free interactive tools: Tank Size Calculator, Compatibility Checker, Water Parameter Checker, Feeding Calculator, and Aquarium Planner. Get specific answers for your tank in seconds.</p><span class="go">Open Tools →</span></a>
-      <a href="guides/" class="way"><div class="ti">📚</div><h3>Guides</h3><p>80+ in-depth care guides covering species setup, tank cycling, water quality, algae control, feeding, and decoration. Written for beginners and experienced keepers.</p><span class="go">Browse Guides →</span></a>
-      <a href="/species" class="way"><div class="ti">🔬</div><h3>Encyclopedia</h3><p>Detailed profiles for 257 freshwater and marine species — tank size, water parameters, diet, compatibility, breeding notes, and care difficulty at a glance.</p><span class="go">Explore Species →</span></a>
-      <a href="/fish-health" class="way"><div class="ti">🏥</div><h3>Fish Health</h3><p>7,700+ fish health articles covering symptoms, diseases, treatments, and prevention for freshwater species. Find answers when your fish shows visible signs of illness.</p><span class="go">Search Fish Health →</span></a>
-      <a href="/compatibility/" class="way"><div class="ti">🐟</div><h3>Compatibility Guides</h3><p>4,000+ tank mate guides answering whether two fish can live together, with temperament, size, temperature and setup notes for each pair.</p><span class="go">Find Tank Mates →</span></a>
-      <a href="/calculators/" class="way"><div class="ti">📏</div><h3>Tank Size Calculators</h3><p>Species-specific calculators for guppies, bettas, goldfish, oscars, zebra danios and more — see how many gallons your fish need or how many fit your tank.</p><span class="go">Size Your Tank →</span></a>
-      <a href="/identify/" class="way"><div class="ti">🔍</div><h3>Fish Identification</h3><p>AI-powered fish identification across 257 species. Upload a photo or browse an interactive visual embedding space to identify any fish by appearance.</p><span class="go">Try Fish ID →</span></a>
-      <a href="/app/" class="way"><div class="ti">📱</div><h3>App</h3><p>FishCare AI for iPhone, iPad and Android — homes for freshwater, reef and koi pond keepers, health checks, a cycle coach, test-strip reading, care reminders and 14 calculators. Your first tank is free.</p><span class="go">Get the App →</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- POPULAR TOPICS -->
-<section class="sec">
-  <div class="con">
-    <div class="sh"><div class="tag">Start Here</div><h2>Popular aquarium care topics for new and growing tanks</h2><p>Use this homepage as a map to fish care, algae control, invertebrates, amphibians, tank decoration, water quality, filtration, diet, compatible tank mates, health issues, and breeding notes.</p></div>
-    <p class="lead-link">New keeper? Start with <a title="fish care for beginners" href="guides/fish-care-for-beginners/">fish care for beginners</a>, bowl owners can read <a title="fish bowl care" href="guides/how-to-take-care-of-a-fish-in-a-bowl/">fish bowl care</a>, and urgent aeration issues belong in the <a title="low oxygen fish care guide" href="guides/how-to-take-care-of-fish-without-oxygen/">low oxygen fish care guide</a>.</p>
-    <div class="pgrid">
-      <div class="pcard" style="--photo:url('/assets/encyclopedia/real/betta-fish-wikimedia-real.jpg')"><div class="pcard-media"></div><div class="pcard-body"><div class="tag">Betta</div><h3>Betta fish care guide</h3><p>Heat, gentle filtration, calm water flow, cover, and clean water are the foundation of betta fish care.</p>
-        <a title="Betta fish care guide" class="btn bp bsm" href="guides/betta-fish-care/">Read Guide →</a></div></div>
-      <div class="pcard" style="--photo:url('/assets/encyclopedia/real/betta-super-delta-wikimedia-real.jpg')"><div class="pcard-media"></div><div class="pcard-body"><div class="tag">Betta Lifespan</div><h3>How long do betta fish live?</h3><p>Learn how long betta fish live in a tank and what helps bettas live longer.</p>
-        <a title="How long do betta fish live?" class="btn bp bsm" href="guides/how-long-do-betta-fish-live/">Read Guide →</a></div></div>
-      <div class="pcard" style="--photo:url('/assets/encyclopedia/real/guppy-wikimedia-real.jpg')"><div class="pcard-media"></div><div class="pcard-body"><div class="tag">Guppy</div><h3>Guppy fish care guide</h3><p>Guppies, baby guppies, group size, guppy vs molly, and Bubble Guppies explained.</p>
-        <a title="Guppy fish care guide" class="btn bp bsm" href="guides/guppy-fish-care/">Read Guide →</a></div></div>
-      <div class="pcard" style="--photo:url('/assets/encyclopedia/real/molly-fish-wikimedia-real.jpg')"><div class="pcard-media"></div><div class="pcard-body"><div class="tag">Molly</div><h3>Molly fish care</h3><p>Mollies prefer stable, mineral-rich water, plant cover, and groups with enough swimming space.</p>
-        <a title="Molly fish care" class="btn bp bsm" href="guides/molly-fish-care/">Read Guide →</a></div></div>
-      <div class="pcard" style="--photo:url('/assets/encyclopedia/real/swordtail-wikimedia-real.jpg')"><div class="pcard-media"></div><div class="pcard-body"><div class="tag">Swordtail</div><h3>Swordtail fish care guide</h3><p>Swordtails are active livebearers, so they need room, clean water, and smart male-to-female ratios.</p>
-        <a title="Swordtail fish care guide" class="btn bp bsm" href="guides/swordtail-fish-care-and-breeding/">Read Guide →</a></div></div>
-      <div class="pcard" style="--photo:url('/assets/encyclopedia/real/koi-fish-wikimedia-real.jpg')"><div class="pcard-media"></div><div class="pcard-body"><div class="tag">Koi</div><h3>Koi fish care</h3><p>Koi need outdoor pond space, strong filtration, seasonal feeding, and steady oxygen levels.</p>
-        <a title="Koi fish care" class="btn bp bsm" href="guides/koi-fish-care/">Read Guide →</a></div></div>
-      <div class="pcard" style="--photo:url('/assets/encyclopedia/real/discus-wikimedia-real.jpg')"><div class="pcard-media"></div><div class="pcard-body"><div class="tag">Discus</div><h3>Discus fish care requirements</h3><p>Discus need warm, stable water, excellent filtration, and calm tank mates.</p>
-        <a title="Discus fish care requirements" class="btn bp bsm" href="guides/discus-fish-care-requirements/">Read Guide →</a></div></div>
-      <div class="pcard" style="--photo:url('/assets/encyclopedia/real/zebra-danio-wikimedia-real.jpg')"><div class="pcard-media"></div><div class="pcard-body"><div class="tag">Danio</div><h3>Danio fish care guide</h3><p>Zebra danios are hardy but still need a cycled tank, groups, and open swimming lanes.</p>
-        <a title="Danio fish care guide" class="btn bp bsm" href="guides/zebra-danio-fish-care/">Read Guide →</a></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- CHOOSE A PATH -->
-<section class="sec paths">
-  <div class="con">
-    <div class="sh"><div class="tag">Choose a Path</div><h2>Start with the problem you need to solve</h2><p>Set up a first tank, compare species, prepare essential supplies or respond to an urgent water-quality problem.</p></div>
-    <div class="path-grid">
-      <div class="path" style="--photo:url('/assets/encyclopedia/real/guppy-wikimedia-real.jpg')"><div class="path-body"><h3>Beginner Fish Care</h3><p>Start with tank setup, cycling, feeding, water changes, and a weekly checklist before buying more fish.</p><p><a title="fish care for beginners" href="guides/fish-care-for-beginners/">fish care for beginners</a></p></div></div>
-      <div class="path" style="--photo:url('/assets/freshwater-fish-care-hero-optimized.jpg')"><div class="path-body"><h3>Freshwater Species Care</h3><p>Compare species needs before choosing fish, tank mates, temperature, group size, or adult tank size.</p><p><a title="fish care chart" href="guides/fish-care-chart/">fish care chart</a> · <a title="betta fish care" href="guides/betta-fish-care/">betta fish care</a> · <a title="molly fish care" href="guides/molly-fish-care/">molly fish care</a></p></div></div>
-      <div class="path" style="--photo:url('/assets/encyclopedia/real/siamese-algae-eater-wikimedia-real.jpg')"><div class="path-body"><h3>Algae and Plant Balance</h3><p>Identify brown algae, hair algae, black beard algae, green water, and cyanobacteria before choosing a fix.</p><p><a title="how to get rid of algae in a fish tank" href="/guides/how-to-get-rid-of-algae-in-fish-tank/">brown algae and diatoms</a> · <a title="hair algae aquarium guide" href="/wiki/hair-algae/">hair algae</a> · <a title="black beard algae guide" href="/guides/black-beard-algae/">black beard algae</a></p></div></div>
-      <div class="path" style="--photo:url('/assets/encyclopedia/real/corydoras-wikimedia-real.jpg')"><div class="path-body"><h3>Shrimp, Snails and Amphibians</h3><p>Add cleanup crew and special-care animals with better planning for water stability, food, hiding places, and tank mates.</p><p><a title="cherry shrimp tank mates" href="/compatibility/cherry-shrimp/">cherry shrimp</a> · <a title="nerite snail tank mates" href="/compatibility/nerite-snail/">nerite snail</a> · <a title="axolotl care guide" href="/amphibians/axolotl/">axolotl</a></p></div></div>
-      <div class="path" style="--photo:url('/assets/encyclopedia/real/clownfish-wikimedia-real.jpg')"><div class="path-body"><h3>Freshwater and Marine Decoration</h3><p>Choose substrate, driftwood, stones, live plants, reef sand, and live rock with water chemistry and livestock safety in mind.</p><p><a title="aquarium hardscape guide" href="/aquascaping/hardscape/">driftwood and hardscape</a> · <a title="aquarium substrate calculator" href="/tools/aquarium-substrate-calculator/">sand and substrate</a> · <a title="dragon stone aquascaping guide" href="/wiki/dragon-stone/">dragon stone</a></p></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- PRACTICAL GUIDES -->
-<section class="sec">
-  <div class="con">
-    <div class="sh"><div class="tag">Practical Guides</div><h2>Answers for everyday aquarium care</h2><p>Use these focused guides when you need a quick comparison, a beginner routine, safer bowl care or a checklist of essential supplies.</p></div>
-    <div class="qgrid">
-      <a title="Fish care chart" class="qcard" href="guides/fish-care-chart/"><h3>Fish care chart</h3><p>Compare tank size, temperature, feeding, and difficulty.</p></a><a title="Fish care for beginners" class="qcard" href="guides/fish-care-for-beginners/"><h3>Fish care for beginners</h3><p>Simple first aquarium steps for new fishkeepers.</p></a><a title="How to take care of a fish for kids" class="qcard" href="guides/how-to-take-care-of-a-fish-for-kids/"><h3>How to take care of a fish for kids</h3><p>Kid-friendly care tasks with adult supervision.</p></a><a title="Fish care kit" class="qcard" href="guides/fish-care-kit/"><h3>Fish care kit</h3><p>What supplies beginners should keep ready at home.</p></a><a title="How to take care of a fish in a bowl" class="qcard" href="guides/how-to-take-care-of-a-fish-in-a-bowl/"><h3>How to take care of a fish in a bowl</h3><p>Safe bowl care and better long-term alternatives.</p></a>
-    </div>
-  </div>
-</section>
-
-<!-- SPECIES -->
-<section class="sec species species-showcase">
-  <div class="con">
-    <div class="sh"><div class="tag">Species Guides</div><h2>Know what each fish really needs</h2><p>Compare space, water, diet, social behavior and long-term care before choosing fish for your aquarium or pond.</p></div>
-    <div class="kgrid">
-      <a title="Betta Fish care guide" class="kcard" href="guides/betta-fish-care/"><img class="kcard-img" src="/assets/encyclopedia/real/betta-fish-wikimedia-real.jpg" alt="Real Betta fish swimming in a freshwater aquarium" loading="lazy" width="420" height="260"><div class="kcard-body"><h3>Betta Fish</h3><p>A heated, cycled aquarium with gentle flow, clean water and resting places near the surface helps bettas stay active and healthy.</p><p class="kcard-meta">Tank size · water · feeding</p></div></a><a title="Molly Fish care guide" class="kcard" href="guides/molly-fish-care/"><img class="kcard-img" src="/assets/encyclopedia/real/molly-fish-wikimedia-real.jpg" alt="Real Molly fish in freshwater" loading="lazy" width="420" height="260"><div class="kcard-body"><h3>Molly Fish</h3><p>Mollies do best in stable, mineral-rich water with enough swimming room, plant cover and a plan for fast-growing fry.</p><p class="kcard-meta">Varieties · breeding · tank mates</p></div></a><a title="Swordtail Fish care guide" class="kcard" href="guides/swordtail-fish-care-and-breeding/"><img class="kcard-img" src="/assets/encyclopedia/real/swordtail-wikimedia-real.jpg" alt="Real Swordtail fish swimming in freshwater" loading="lazy" width="420" height="260"><div class="kcard-body"><h3>Swordtail Fish</h3><p>Active swordtails need a long aquarium, a secure lid and a female-heavy group that reduces persistent chasing.</p><p class="kcard-meta">Group ratio · fry · feeding</p></div></a><a title="Koi care guide" class="kcard" href="guides/koi-fish-care/"><img class="kcard-img" src="/assets/encyclopedia/real/koi-fish-wikimedia-real.jpg" alt="Real Koi fish in a pond" loading="lazy" width="420" height="260"><div class="kcard-body"><h3>Koi</h3><p>Koi are long-lived pond fish that need strong biological filtration, steady oxygen and seasonal care as they grow.</p><p class="kcard-meta">Pond size · filtration · seasons</p></div></a><a title="Zebra Danio care guide" class="kcard" href="guides/zebra-danio-fish-care/"><img class="kcard-img" src="/assets/encyclopedia/real/zebra-danio-wikimedia-real.jpg" alt="Real Zebra Danio fish" loading="lazy" width="420" height="260"><div class="kcard-body"><h3>Zebra Danio</h3><p>Zebra danios are hardy schooling fish, but they still need a cycled tank, open swimming space and a secure lid.</p><p class="kcard-meta">School size · temperature · setup</p></div></a><a title="Discus care guide" class="kcard" href="guides/discus-fish-care-requirements/"><img class="kcard-img" src="/assets/encyclopedia/real/discus-wikimedia-real.jpg" alt="Real Blue Discus fish" loading="lazy" width="420" height="260"><div class="kcard-body"><h3>Discus</h3><p>Discus require warm, stable water, excellent filtration, calm tank mates and a consistent maintenance routine.</p><p class="kcard-meta">Temperature · water quality · diet</p></div></a><a title="Angelfish care guide" class="kcard" href="guides/angelfish-care/"><img class="kcard-img" src="/assets/encyclopedia/real/angelfish-wikimedia-real.jpg" alt="Real freshwater Angelfish" loading="lazy" width="420" height="260"><div class="kcard-body"><h3>Angelfish</h3><p>Freshwater angelfish need a tall, warm aquarium and carefully chosen tank mates as their territorial behavior develops.</p><p class="kcard-meta">Tall tanks · pairing · compatibility</p></div></a><a title="Oscar Fish care guide" class="kcard" href="guides/oscar-fish-care/"><img class="kcard-img" src="/assets/encyclopedia/real/oscar-fish-wikimedia-real.jpg" alt="Real Oscar fish" loading="lazy" width="420" height="260"><div class="kcard-body"><h3>Oscar Fish</h3><p>Oscars need a very large aquarium, powerful filtration, a secure lid and long-term planning for an intelligent cichlid.</p><p class="kcard-meta">Tank size · filtration · enrichment</p></div></a>
-    </div>
-    <div class="center-btn"><a class="btn bo" href="guides/">View All Species Guides →</a></div>
-  </div>
-</section>
-
-<style>#species-profiles .g4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}#species-profiles .card.tc{display:flex;flex-direction:column;gap:4px;padding:18px;border-radius:var(--r);background:var(--card);border:1px solid #EDE5D6;color:inherit;transition:transform .22s,box-shadow .22s}#species-profiles .card.tc:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(5,26,44,.08)}#species-profiles .card.tc h3{margin:0}#species-profiles .card.tc p{margin:0}@media(max-width:900px){#species-profiles .g4{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){#species-profiles .g4{grid-template-columns:1fr}}</style>
-<section class="sec" id="species-profiles">
-  <div class="con">
-    <div class="sh"><div class="tag">Species Profiles</div><h2>Researched species profiles with sources</h2><p>Tank size, water, diet, tank mates and breeding for 30 aquarium fish, checked against FishBase, Seriously Fish and peer-reviewed research, with every source cited.</p></div>
-    <div class="g4">
-      <a title="Altum Angelfish species profile" class="card tc" href="/species/altum-angelfish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Altum Angelfish</h3><p style="font-size:.84rem"><em>Pterophyllum altum</em></p><p class="kcard-meta">90+ gal tall · 82–90 °F · Advanced</p></a><a title="Archer Fish species profile" class="card tc" href="/species/archer-fish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Archer Fish</h3><p style="font-size:.84rem"><em>Toxotes jaculatrix</em></p><p class="kcard-meta">114+ gal · 77–86 °F · Moderate to advanced</p></a><a title="Badis species profile" class="card tc" href="/species/badis" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Badis</h3><p style="font-size:.84rem"><em>Badis badis</em></p><p class="kcard-meta">20+ gal · 59–77 °F · Moderate</p></a><a title="Betta Fish species profile" class="card tc" href="/species/betta-fish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Betta Fish</h3><p style="font-size:.84rem"><em>Betta splendens</em></p><p class="kcard-meta">10+ gal · 76–82 °F · Moderate</p></a><a title="Black Neon Tetra species profile" class="card tc" href="/species/black-neon-tetra" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Black Neon Tetra</h3><p style="font-size:.84rem"><em>Hyphessobrycon herbertaxelrodi</em></p><p class="kcard-meta">19+ gal · 68–82 °F · Easy</p></a><a title="Blind Cave Tetra species profile" class="card tc" href="/species/blind-cave-tetra" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Blind Cave Tetra</h3><p style="font-size:.84rem"><em>Astyanax mexicanus</em></p><p class="kcard-meta">20+ gal · 68–77 °F · Easy</p></a><a title="Bolivian Ram species profile" class="card tc" href="/species/bolivian-ram" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Bolivian Ram</h3><p style="font-size:.84rem"><em>Mikrogeophagus altispinosus</em></p><p class="kcard-meta">40+ gal · 75–82 °F · Moderate</p></a><a title="Bristlenose Pleco species profile" class="card tc" href="/species/bristlenose-pleco" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Bristlenose Pleco</h3><p style="font-size:.84rem"><em>Ancistrus cf. cirrhosus</em></p><p class="kcard-meta">20+ gal · 70–79 °F · Easy</p></a><a title="Congo Tetra species profile" class="card tc" href="/species/congo-tetra" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Congo Tetra</h3><p style="font-size:.84rem"><em>Phenacogrammus interruptus</em></p><p class="kcard-meta">30+ gal · 73–82 °F · Easy to moderate</p></a><a title="Demasoni Cichlid species profile" class="card tc" href="/species/demasoni" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Demasoni Cichlid</h3><p style="font-size:.84rem"><em>Chindongo demasoni</em></p><p class="kcard-meta">54+ gal · 75–82 °F · Aggressive mbuna</p></a><a title="Emerald Catfish species profile" class="card tc" href="/species/emerald-catfish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Emerald Catfish</h3><p style="font-size:.84rem"><em>Brochis splendens</em></p><p class="kcard-meta">55+ gal · 72–82 °F · Easy</p></a><a title="Fairy Cichlid species profile" class="card tc" href="/species/fairy-cichlid" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Fairy Cichlid</h3><p style="font-size:.84rem"><em>Neolamprologus brichardi</em></p><p class="kcard-meta">30+ gal · 73–79 °F · Moderate</p></a><a title="Flying Fox species profile" class="card tc" href="/species/flying-fox" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Flying Fox</h3><p style="font-size:.84rem"><em>Epalzeorhynchos kalopterum</em></p><p class="kcard-meta">64+ gal · 68–79 °F · Moderate</p></a><a title="Forktail Blue Eye species profile" class="card tc" href="/species/forktail-blue-eye" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Forktail Blue Eye</h3><p style="font-size:.84rem"><em>Pseudomugil furcatus</em></p><p class="kcard-meta">15+ gal · 75–82 °F · Moderate</p></a><a title="Four Eyed Fish species profile" class="card tc" href="/species/four-eyed-fish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Four Eyed Fish</h3><p style="font-size:.84rem"><em>Anableps anableps</em></p><p class="kcard-meta">80+ gal · 77–88 °F · Advanced</p></a><a title="Giant Gourami species profile" class="card tc" href="/species/giant-gourami" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Giant Gourami</h3><p style="font-size:.84rem"><em>Osphronemus goramy</em></p><p class="kcard-meta">180+ gal · 68–86 °F · Advanced</p></a><a title="Golden Orfe species profile" class="card tc" href="/species/golden-orfe" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Golden Orfe</h3><p style="font-size:.84rem"><em>Leuciscus idus</em></p><p class="kcard-meta">1,000+ gal pond · 50–77 °F · Easy in ponds</p></a><a title="Goldfish species profile" class="card tc" href="/species/goldfish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Goldfish</h3><p style="font-size:.84rem"><em>Carassius auratus</em></p><p class="kcard-meta">20+ gal · 68–75 °F · Easy</p></a><a title="Honey Gourami species profile" class="card tc" href="/species/honey-gourami" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Honey Gourami</h3><p style="font-size:.84rem"><em>Trichogaster chuna</em></p><p class="kcard-meta">15+ gal · 72–81 °F · Beginner</p></a><a title="Iridescent Shark species profile" class="card tc" href="/species/iridescent-shark" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Iridescent Shark</h3><p style="font-size:.84rem"><em>Pangasianodon hypophthalmus</em></p><p class="kcard-meta">3,850+ gal · 72–79 °F · Expert only</p></a><a title="Keyhole Cichlid species profile" class="card tc" href="/species/keyhole-cichlid" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Keyhole Cichlid</h3><p style="font-size:.84rem"><em>Cleithracara maronii</em></p><p class="kcard-meta">30+ gal · 72–79 °F · Easy to moderate</p></a><a title="Molly species profile" class="card tc" href="/species/molly" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Molly</h3><p style="font-size:.84rem"><em>Poecilia sphenops</em></p><p class="kcard-meta">20+ gal · 70–82 °F · Easy</p></a><a title="Motoro Stingray species profile" class="card tc" href="/species/motoro-stingray" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Motoro Stingray</h3><p style="font-size:.84rem"><em>Potamotrygon motoro</em></p><p class="kcard-meta">428+ gal · 75–79 °F · Advanced</p></a><a title="Mudskipper species profile" class="card tc" href="/species/mudskipper" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Mudskipper</h3><p style="font-size:.84rem"><em>Periophthalmus barbarus</em></p><p class="kcard-meta">29+ gal · 77–86 °F · Moderate, brackish</p></a><a title="Orange Chromide species profile" class="card tc" href="/species/orange-chromide" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Orange Chromide</h3><p style="font-size:.84rem"><em>Pseudetroplus maculatus</em></p><p class="kcard-meta">114+ gal group · 68–82 °F · Moderate</p></a><a title="Peacock Spiny Eel species profile" class="card tc" href="/species/peacock-spiny-eel" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Peacock Spiny Eel</h3><p style="font-size:.84rem"><em>Macrognathus siamensis</em></p><p class="kcard-meta">55+ gal · 75–82 °F · Moderate</p></a><a title="Pristella Tetra species profile" class="card tc" href="/species/pristella-tetra" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Pristella Tetra</h3><p style="font-size:.84rem"><em>Pristella maxillaris</em></p><p class="kcard-meta">15+ gal · 72–82 °F · Easy</p></a><a title="Three Spot Gourami species profile" class="card tc" href="/species/three-spot-gourami" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Three Spot Gourami</h3><p style="font-size:.84rem"><em>Trichopodus trichopterus</em></p><p class="kcard-meta">30+ gal · 75–82 °F · Easy</p></a><a title="Upside Down Catfish species profile" class="card tc" href="/species/upside-down-catfish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Upside Down Catfish</h3><p style="font-size:.84rem"><em>Synodontis nigriventris</em></p><p class="kcard-meta">30+ gal · 75–79 °F · Easy</p></a><a title="Zebra Loach species profile" class="card tc" href="/species/zebra-loach" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Zebra Loach</h3><p style="font-size:.84rem"><em>Botia striata</em></p><p class="kcard-meta">40+ gal · 72–79 °F · Moderate</p></a>
-    </div>
-    <div class="center-btn"><a class="btn bo" href="/species">Browse the Fish Encyclopedia →</a></div>
-  </div>
-</section>
-
-<!-- SETUP TABLE -->
-<section class="sec">
-  <div class="con">
-    <div class="sh"><div class="tag">Tank Setup</div><h2>Core setup essentials by species</h2><p>This table gives readers quick answers and supports deeper care guides.</p></div>
-    <div class="table-wrap">
-      <table class="setup-table">
-        <thead><tr><th>Guide</th><th>Core setup</th><th>Care focus</th></tr></thead>
-        <tbody>
-          <tr><td><a title="Betta fish care" href="guides/betta-fish-care/"><strong>Betta fish care</strong></a></td><td>Heated, cycled aquarium with gentle flow and surface access.</td><td>Prevent stress, fin damage, cold water, and ammonia exposure.</td></tr>
-          <tr><td><a title="Molly fish care guide varieties and breeding" href="guides/molly-fish-care/"><strong>Molly fish care guide varieties and breeding</strong></a></td><td>Roomy planted tank with stable hardness and livebearer fry cover.</td><td>Manage breeding, sex ratios, and mineral balance.</td></tr>
-          <tr><td><a title="Swordtail fish care and breeding tips" href="guides/swordtail-fish-care-and-breeding/"><strong>Swordtail fish care and breeding tips</strong></a></td><td>Long aquarium, lid, plants, and a group ratio that reduces harassment.</td><td>Encourage healthy breeding without overcrowding.</td></tr>
-          <tr><td><a title="Koi fish care" href="guides/koi-fish-care/"><strong>Koi fish care</strong></a></td><td>Outdoor pond with depth, filtration, oxygen, and seasonal planning.</td><td>Support large adult size and long lifespan.</td></tr>
-          <tr><td><a title="Discus fish care requirements and tank setup" href="guides/discus-fish-care-requirements/"><strong>Discus fish care requirements and tank setup</strong></a></td><td>Warm, stable, clean aquarium with calm surroundings.</td><td>Keep water quality consistent and reduce stress.</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</section>
-
-<!-- CALCULATORS -->
-<section class="sec" id="calculators" style="padding-top:0">
-  <div class="con">
-    <div class="sh"><div class="tag">Calculators</div><h2>Fish tank size calculators</h2><p>Enter how many fish you want, or the tank you already own, and get a species-specific answer in gallons and litres.</p></div>
-    <div class="tools2">
-      <div class="tool"><div class="ti">🐠</div><h3>Guppy tank size</h3><p>How many guppies per gallon? A 20-gallon tank holds 10–12; a 10-gallon holds 5–6.</p><a class="btn bp bsm" href="/calculators/guppy-tank-size/">Guppy tank size calculator →</a></div>
-      <div class="tool"><div class="ti">🐟</div><h3>Molly tank size</h3><p>How many mollies fit in your tank, from short-fin to sailfin varieties.</p><a class="btn bp bsm" href="/calculators/molly-fish-tank-size/">Molly fish tank size calculator →</a></div>
-      <div class="tool"><div class="ti">🐡</div><h3>Angelfish tank size</h3><p>What size tank angelfish need, sized for their tall bodies and pairs.</p><a class="btn bp bsm" href="/calculators/angelfish-tank-size/">Angelfish tank size calculator →</a></div>
-      <div class="tool"><div class="ti">📏</div><h3>All species</h3><p>Betta, goldfish, oscar, discus, koi, swordtail, zebra danio and more.</p><a class="btn bsm" href="/calculators/">All tank size calculators →</a></div>
-    </div>
-  </div>
-</section>
-
-<!-- TOOLS -->
-<section class="sec" style="padding-top:0">
-  <div class="con">
-    <div class="sh"><div class="tag">Free Tools</div><h2>Tools that support better aquarium decisions</h2><p>Use the interactive tools when a care guide is not enough. They help with tank size, compatibility, water safety, feeding portions, and first tank planning.</p></div>
-    <div class="tools2">
-      <div class="tool"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10c3 1.5 6 1.5 9 0s6-1.5 9 0"/></svg></div><h3>Tank Size Calculator</h3><p>Estimate minimum aquarium size from fish species, count, adult size and activity level.</p><a class="btn bp bsm" href="/tools/aquarium-size-calculator/">Open Tool →</a></div>
-      <div class="tool"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12c2.5-4 6-5 9-2.5L14 12l-3 2.5C8 17 4.5 16 2 12z"/><path d="M22 12c-1.5-2.5-3.5-3-5.5-1.5L15 12l1.5 1.5c2 1.5 4 1 5.5-1.5z"/></svg></div><h3>Compatibility Checker</h3><p>Select multiple fish and check whether they can safely share an aquarium.</p><a class="btn bp bsm" href="/tools/fish-compatibility-checker/">Open Tool →</a></div>
-      <div class="tool"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></div><h3>Water Parameter Checker</h3><p>Enter pH, ammonia, nitrite, nitrate, temperature and hardness for a quick health score.</p><a class="btn bp bsm" href="/tools/water-parameter-checker/">Open Tool →</a></div>
-      <div class="tool"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 2.5"/></svg></div><h3>Feeding Calculator</h3><p>Estimate daily food portions and feeding frequency without overfeeding.</p><a class="btn bp bsm" href="/tools/fish-feeding-calculator/">Open Tool →</a></div>
-      <div class="tool"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></div><h3>Aquarium Planner</h3><p>Plan tank type, stocking level, equipment and setup priorities.</p><a class="btn bp bsm" href="/tools/aquarium-planner/">Open Tool →</a></div>
-      <div class="tool feature">
-        <div class="ti">🔬</div>
-        <h3>Fish Identification</h3>
-        <p>Explore 257 fish species in an interactive 3D embedding space. Identify species by visual similarity and compare up to 5 fish side-by-side with AI-powered recognition.</p>
-        <a class="btn bsm" href="/identify/">Open Fish ID →</a>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- FAQ -->
-<section class="sec ways">
+<section class="cw-faq sec ways">
   <div class="con faq-grid">
     <div class="sh"><div class="tag">FAQ</div><h2>Fish care FAQ</h2><p>Quick answers to common aquarium care questions about feeding, water changes, oxygen, bowls, and fish health.</p>
     </div>
@@ -1207,7 +1207,6 @@ footer.ft.fc-footer .ftb.badge-rail-wrap{display:flex;align-items:center;gap:10p
     </div>
   </div>
 </section>
-
 <!-- NEWSLETTER -->
 <section class="nls ways">
   <div class="con">
@@ -1516,47 +1515,180 @@ function checkCompat(list) {
 // HOME
 // ═══════════════════════════════════════════════
 function renderHome() {
-  const CARE = [
-    ['Betta Fish','A heated, cycled aquarium with gentle flow, clean water and resting places near the surface helps bettas stay active and healthy.','Tank size · water · feeding','guides/betta-fish-care/','/assets/encyclopedia/real/betta-fish-wikimedia-real.jpg','Real Betta fish swimming in a freshwater aquarium'],
-    ['Molly Fish','Mollies do best in stable, mineral-rich water with enough swimming room, plant cover and a plan for fast-growing fry.','Varieties · breeding · tank mates','guides/molly-fish-care/','/assets/encyclopedia/real/molly-fish-wikimedia-real.jpg','Real Molly fish in freshwater'],
-    ['Swordtail Fish','Active swordtails need a long aquarium, a secure lid and a female-heavy group that reduces persistent chasing.','Group ratio · fry · feeding','guides/swordtail-fish-care-and-breeding/','/assets/encyclopedia/real/swordtail-wikimedia-real.jpg','Real Swordtail fish swimming in freshwater'],
-    ['Koi','Koi are long-lived pond fish that need strong biological filtration, steady oxygen and seasonal care as they grow.','Pond size · filtration · seasons','guides/koi-fish-care/','/assets/encyclopedia/real/koi-fish-wikimedia-real.jpg','Real Koi fish in a pond'],
-    ['Zebra Danio','Zebra danios are hardy schooling fish, but they still need a cycled tank, open swimming space and a secure lid.','School size · temperature · setup','guides/zebra-danio-fish-care/','/assets/encyclopedia/real/zebra-danio-wikimedia-real.jpg','Real Zebra Danio fish'],
-    ['Discus','Discus require warm, stable water, excellent filtration, calm tank mates and a consistent maintenance routine.','Temperature · water quality · diet','guides/discus-fish-care-requirements/','/assets/encyclopedia/real/discus-wikimedia-real.jpg','Real Blue Discus fish'],
-    ['Angelfish','Freshwater angelfish need a tall, warm aquarium and carefully chosen tank mates as their territorial behavior develops.','Tall tanks · pairing · compatibility','guides/angelfish-care/','/assets/encyclopedia/real/angelfish-wikimedia-real.jpg','Real freshwater Angelfish'],
-    ['Oscar Fish','Oscars need a very large aquarium, powerful filtration, a secure lid and long-term planning for an intelligent cichlid.','Tank size · filtration · enrichment','guides/oscar-fish-care/','/assets/encyclopedia/real/oscar-fish-wikimedia-real.jpg','Real Oscar fish']
-  ];
-  const FAQS = [
-    ['How often should I feed my fish?','Most aquarium fish should be fed once or twice daily, only as much as they can eat in about two minutes. Uneaten food should be removed because it breaks down into ammonia and can quickly harm water quality.'],
-    ['How often should I change aquarium water?','Many beginner tanks do well with a 20-30% water change every week or every other week, but the right schedule depends on tank size, fish load, plants, filtration, and nitrate readings. Always use dechlorinated, temperature-matched water.'],
-    ['What water parameters are most important for fish care?','Ammonia and nitrite should always be 0 ppm. Nitrate should usually stay below 20-40 ppm, depending on the species. Temperature, pH, and hardness should match the fish you keep, and sudden changes should be avoided.'],
-    ['Why are my fish gasping at the surface?','Fish gasping at the surface may indicate low oxygen, ammonia or nitrite poisoning, high temperature, overcrowding, or poor circulation. Increase surface movement, test the water immediately, and stop feeding until the cause is clear.'],
-    ['Can fish live in a bowl?','Most fish should not live in bowls long term because bowls are small, unstable, and usually lack filtration and oxygen exchange. If a fish is already in a bowl, keep water clean with frequent partial changes and plan an upgrade to a filtered aquarium.'],
-    ['How do I know if my fish is sick?','Warning signs include clamped fins, white spots, torn fins, rapid breathing, loss of appetite, hiding, floating problems, faded color, or unusual swimming. Test water first because many fish health problems begin with poor water quality.'],
-    ['What is FishCare AI?','FishCare AI is a fish care and aquarium information platform that combines fish species profiles, fish care guides, aquarium tools, fish health resources, compatibility information, and fish identification. The goal is to make reliable fish care information easier for aquarium owners to find and use.'],
-    ['How can FishCare AI help me care for my fish?','FishCare AI helps you research species, understand fish care requirements, check tank mate compatibility, evaluate aquarium water parameters, plan feeding, estimate tank requirements, identify fish from a photo, and explore common fish health problems.'],
-    ['What are the basics of good fish care?','Good fish care starts with an appropriately sized and cycled aquarium, stable water quality, correct temperature, species-appropriate feeding, compatible tank mates, sensible stocking levels, and regular aquarium maintenance. Always research the specific requirements of each fish species.'],
-    ['Why is my fish acting strangely?','Unusual fish behavior can have many causes, including poor water quality, inappropriate temperature, low oxygen, stress, aggression, incompatible tank mates, or illness. Test your aquarium water and review that species normal fish care requirements before trying to identify a specific disease.']
-  ];
-  return `
+  // Homepage markup. The browser never calls this (renderPage skips the first
+  // home render and reloads on the second); scripts/prerender.mjs does, and
+  // bakes the result between the prerender markers above. Edit here, then run
+  // `npm run prerender`.
+  return `<!-- HERO -->
 <section class="hero seohero">
-  <span class="hero-fish f1" aria-hidden="true"></span>
-  <span class="hero-fish f2" aria-hidden="true"></span>
-  <span class="hero-fish f3" aria-hidden="true"></span>
-  <div class="hc">
-    <div class="tag">Aquarium Care Guides</div>
-    <h1><span>FishCare AI:</span> Aquarium Care Guides, Fish Encyclopedia & Free Aquarium Tools</h1>
-    <p>Find practical answers for fish care, algae control, shrimp and snail care, tank setup, water quality, feeding, compatibility, and aquarium decoration.</p>
-    <div class="hsrch">
-      <input id="sq" placeholder="Search fish, diseases, tank setup..." onkeydown="if(event.key==='Enter'){event.preventDefault();searchHome()}"/>
-      <button onclick="searchHome()">Search →</button>
+  <div class="con hero-grid">
+    <div class="hc">
+      <div class="tag">Aquarium Care Guides</div>
+      <h1><span>FishCare AI:</span> Aquarium Care Guides, Fish Encyclopedia &amp; Free Aquarium Tools</h1>
+      <p class="hero-lede">Find practical answers for fish care, algae control, shrimp and snail care, tank setup, water quality, feeding, compatibility, and aquarium decoration.</p>
+      <div class="hsrch">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="sq" placeholder="Search fish, diseases, tank setup..." onkeydown="if(event.key==='Enter'){event.preventDefault();searchHome()}">
+        <button onclick="searchHome()">Search →</button>
+      </div>
+      <ul class="hero-tasks" aria-label="Common tasks">
+        <li><a href="/fish-health"><b>My fish looks sick</b><span>Symptoms &amp; treatment</span></a></li>
+        <li><a href="/compatibility/"><b>Can they live together?</b><span>3,189 pair checks</span></a></li>
+        <li><a href="/calculators/"><b>What size tank?</b><span>Stocking calculators</span></a></li>
+        <li><a href="/identify/"><b>What fish is this?</b><span>Identify from a photo</span></a></li>
+      </ul>
+      <div class="hstats">
+        <div class="hstat"><strong>257</strong><span>Species Profiles</span></div><div class="hstat"><strong>15</strong><span>Free Tools</span></div><div class="hstat"><strong>80+</strong><span>Care Guides</span></div><div class="hstat"><strong>Weekly</strong><span>Updates</span></div>
+      </div>
     </div>
-    <div class="hstats">
-      ${[['257','Species Profiles'],['15','Free Tools'],['80+','Care Guides'],['Weekly','Updates']].map(([v,l])=>`<div class="hstat"><strong>${v}</strong><span>${l}</span></div>`).join('')}
+    <div class="collage" aria-hidden="true">
+      <img class="c1" src="/assets/encyclopedia/real/betta-fish-wikimedia-real.jpg" alt="" width="420" height="260">
+      <img class="c2" src="/assets/encyclopedia/real/discus-wikimedia-real.jpg" alt="" width="420" height="260">
+      <img class="c3" src="/assets/encyclopedia/real/clownfish-wikimedia-real.jpg" alt="" width="420" height="260">
+      <img class="c4" src="/assets/freshwater-fish-care-hero-optimized.jpg" alt="" width="840" height="300">
+    </div>
+  </div>
+  <svg class="hero-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 40c160 26 320 30 480 14S800 6 960 10s320 34 480 30v30H0z"/></svg>
+</section>
+<!-- EIGHT WAYS -->
+<section class="cw-start sec ways">
+  <div class="con">
+    <div class="sh"><div class="tag">Everything on FishCare AI</div><h2>Eight ways to get aquarium help</h2><p>Whether you need a care guide, a species profile, a tank mate check, a tank size, a health answer, fish identification, or a free planning tool — start here.</p></div>
+    <div class="bento">
+      <a href="/tools/aquarium-size-calculator/" class="way"><div class="ti">🛠️</div><h3>Tools</h3><p>Five free interactive tools: Tank Size Calculator, Compatibility Checker, Water Parameter Checker, Feeding Calculator, and Aquarium Planner. Get specific answers for your tank in seconds.</p><span class="go">Open Tools →</span></a>
+      <a href="guides/" class="way"><div class="ti">📚</div><h3>Guides</h3><p>80+ in-depth care guides covering species setup, tank cycling, water quality, algae control, feeding, and decoration. Written for beginners and experienced keepers.</p><span class="go">Browse Guides →</span></a>
+      <a href="/species" class="way"><div class="ti">🔬</div><h3>Encyclopedia</h3><p>Detailed profiles for 257 freshwater and marine species — tank size, water parameters, diet, compatibility, breeding notes, and care difficulty at a glance.</p><span class="go">Explore Species →</span></a>
+      <a href="/fish-health" class="way"><div class="ti">🏥</div><h3>Fish Health</h3><p>7,700+ fish health articles covering symptoms, diseases, treatments, and prevention for freshwater species. Find answers when your fish shows visible signs of illness.</p><span class="go">Search Fish Health →</span></a>
+      <a href="/compatibility/" class="way"><div class="ti">🐟</div><h3>Compatibility Guides</h3><p>4,000+ tank mate guides answering whether two fish can live together, with temperament, size, temperature and setup notes for each pair.</p><span class="go">Find Tank Mates →</span></a>
+      <a href="/calculators/" class="way"><div class="ti">📏</div><h3>Tank Size Calculators</h3><p>Species-specific calculators for guppies, bettas, goldfish, oscars, zebra danios and more — see how many gallons your fish need or how many fit your tank.</p><span class="go">Size Your Tank →</span></a>
+      <a href="/identify/" class="way"><div class="ti">🔍</div><h3>Fish Identification</h3><p>AI-powered fish identification across 257 species. Upload a photo or browse an interactive visual embedding space to identify any fish by appearance.</p><span class="go">Try Fish ID →</span></a>
+      <a href="/app/" class="way"><div class="ti">📱</div><h3>App</h3><p>FishCare AI for iPhone, iPad and Android — homes for freshwater, reef and koi pond keepers, health checks, a cycle coach, test-strip reading, care reminders and 14 calculators. Your first tank is free.</p><span class="go">Get the App →</span></a>
     </div>
   </div>
 </section>
-
+<div class="cw-band cw-tools">
+<!-- TOOLS -->
+<section class="cw-lead sec" style="padding-top:0">
+  <div class="con">
+    <div class="sh"><div class="tag">Free Tools</div><h2>Tools that support better aquarium decisions</h2><p>Use the interactive tools when a care guide is not enough. They help with tank size, compatibility, water safety, feeding portions, and first tank planning.</p></div>
+    <div class="tools2">
+      <div class="tool"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10c3 1.5 6 1.5 9 0s6-1.5 9 0"/></svg></div><h3>Tank Size Calculator</h3><p>Estimate minimum aquarium size from fish species, count, adult size and activity level.</p><a class="btn bp bsm" href="/tools/aquarium-size-calculator/">Open Tool →</a></div>
+      <div class="tool"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12c2.5-4 6-5 9-2.5L14 12l-3 2.5C8 17 4.5 16 2 12z"/><path d="M22 12c-1.5-2.5-3.5-3-5.5-1.5L15 12l1.5 1.5c2 1.5 4 1 5.5-1.5z"/></svg></div><h3>Compatibility Checker</h3><p>Select multiple fish and check whether they can safely share an aquarium.</p><a class="btn bp bsm" href="/tools/fish-compatibility-checker/">Open Tool →</a></div>
+      <div class="tool"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></div><h3>Water Parameter Checker</h3><p>Enter pH, ammonia, nitrite, nitrate, temperature and hardness for a quick health score.</p><a class="btn bp bsm" href="/tools/water-parameter-checker/">Open Tool →</a></div>
+      <div class="tool"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 2.5"/></svg></div><h3>Feeding Calculator</h3><p>Estimate daily food portions and feeding frequency without overfeeding.</p><a class="btn bp bsm" href="/tools/fish-feeding-calculator/">Open Tool →</a></div>
+      <div class="tool"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></div><h3>Aquarium Planner</h3><p>Plan tank type, stocking level, equipment and setup priorities.</p><a class="btn bp bsm" href="/tools/aquarium-planner/">Open Tool →</a></div>
+      <div class="tool feature">
+        <div class="ti">🔬</div>
+        <h3>Fish Identification</h3>
+        <p>Explore 257 fish species in an interactive 3D embedding space. Identify species by visual similarity and compare up to 5 fish side-by-side with AI-powered recognition.</p>
+        <a class="btn bsm" href="/identify/">Open Fish ID →</a>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- CALCULATORS -->
+<section class="cw-sub sec" id="calculators" style="padding-top:0">
+  <div class="con">
+    <div class="sh"><div class="tag">Calculators</div><h2>Fish tank size calculators</h2><p>Enter how many fish you want, or the tank you already own, and get a species-specific answer in gallons and litres.</p></div>
+    <div class="tools2">
+      <div class="tool"><div class="ti">🐠</div><h3>Guppy tank size</h3><p>How many guppies per gallon? A 20-gallon tank holds 10–12; a 10-gallon holds 5–6.</p><a class="btn bp bsm" href="/calculators/guppy-tank-size/">Guppy tank size calculator →</a></div>
+      <div class="tool"><div class="ti">🐟</div><h3>Molly tank size</h3><p>How many mollies fit in your tank, from short-fin to sailfin varieties.</p><a class="btn bp bsm" href="/calculators/molly-fish-tank-size/">Molly fish tank size calculator →</a></div>
+      <div class="tool"><div class="ti">🐡</div><h3>Angelfish tank size</h3><p>What size tank angelfish need, sized for their tall bodies and pairs.</p><a class="btn bp bsm" href="/calculators/angelfish-tank-size/">Angelfish tank size calculator →</a></div>
+      <div class="tool"><div class="ti">📏</div><h3>All species</h3><p>Betta, goldfish, oscar, discus, koi, swordtail, zebra danio and more.</p><a class="btn bsm" href="/calculators/">All tank size calculators →</a></div>
+    </div>
+  </div>
+</section>
+</div>
+<div class="cw-band cw-problems">
+<!-- CHOOSE A PATH -->
+<section class="cw-lead sec paths">
+  <div class="con">
+    <div class="sh"><div class="tag">Choose a Path</div><h2>Start with the problem you need to solve</h2><p>Set up a first tank, compare species, prepare essential supplies or respond to an urgent water-quality problem.</p></div>
+    <div class="path-grid">
+      <div class="path" style="--photo:url('/assets/encyclopedia/real/guppy-wikimedia-real.jpg')"><div class="path-body"><h3>Beginner Fish Care</h3><p>Start with tank setup, cycling, feeding, water changes, and a weekly checklist before buying more fish.</p><p><a title="fish care for beginners" href="guides/fish-care-for-beginners/">fish care for beginners</a></p></div></div>
+      <div class="path" style="--photo:url('/assets/freshwater-fish-care-hero-optimized.jpg')"><div class="path-body"><h3>Freshwater Species Care</h3><p>Compare species needs before choosing fish, tank mates, temperature, group size, or adult tank size.</p><p><a title="fish care chart" href="guides/fish-care-chart/">fish care chart</a> · <a title="betta fish care" href="guides/betta-fish-care/">betta fish care</a> · <a title="molly fish care" href="guides/molly-fish-care/">molly fish care</a></p></div></div>
+      <div class="path" style="--photo:url('/assets/encyclopedia/real/siamese-algae-eater-wikimedia-real.jpg')"><div class="path-body"><h3>Algae and Plant Balance</h3><p>Identify brown algae, hair algae, black beard algae, green water, and cyanobacteria before choosing a fix.</p><p><a title="how to get rid of algae in a fish tank" href="/guides/how-to-get-rid-of-algae-in-fish-tank/">brown algae and diatoms</a> · <a title="hair algae aquarium guide" href="/wiki/hair-algae/">hair algae</a> · <a title="black beard algae guide" href="/guides/black-beard-algae/">black beard algae</a></p></div></div>
+      <div class="path" style="--photo:url('/assets/encyclopedia/real/corydoras-wikimedia-real.jpg')"><div class="path-body"><h3>Shrimp, Snails and Amphibians</h3><p>Add cleanup crew and special-care animals with better planning for water stability, food, hiding places, and tank mates.</p><p><a title="cherry shrimp tank mates" href="/compatibility/cherry-shrimp/">cherry shrimp</a> · <a title="nerite snail tank mates" href="/compatibility/nerite-snail/">nerite snail</a> · <a title="axolotl care guide" href="/amphibians/axolotl/">axolotl</a></p></div></div>
+      <div class="path" style="--photo:url('/assets/encyclopedia/real/clownfish-wikimedia-real.jpg')"><div class="path-body"><h3>Freshwater and Marine Decoration</h3><p>Choose substrate, driftwood, stones, live plants, reef sand, and live rock with water chemistry and livestock safety in mind.</p><p><a title="aquarium hardscape guide" href="/aquascaping/hardscape/">driftwood and hardscape</a> · <a title="aquarium substrate calculator" href="/tools/aquarium-substrate-calculator/">sand and substrate</a> · <a title="dragon stone aquascaping guide" href="/wiki/dragon-stone/">dragon stone</a></p></div></div>
+    </div>
+  </div>
+</section>
+<!-- PRACTICAL GUIDES -->
+<section class="cw-sub sec">
+  <div class="con">
+    <div class="sh"><div class="tag">Practical Guides</div><h2>Answers for everyday aquarium care</h2><p>Use these focused guides when you need a quick comparison, a beginner routine, safer bowl care or a checklist of essential supplies.</p></div>
+    <div class="qgrid">
+      <a title="Fish care chart" class="qcard" href="guides/fish-care-chart/"><h3>Fish care chart</h3><p>Compare tank size, temperature, feeding, and difficulty.</p></a><a title="Fish care for beginners" class="qcard" href="guides/fish-care-for-beginners/"><h3>Fish care for beginners</h3><p>Simple first aquarium steps for new fishkeepers.</p></a><a title="How to take care of a fish for kids" class="qcard" href="guides/how-to-take-care-of-a-fish-for-kids/"><h3>How to take care of a fish for kids</h3><p>Kid-friendly care tasks with adult supervision.</p></a><a title="Fish care kit" class="qcard" href="guides/fish-care-kit/"><h3>Fish care kit</h3><p>What supplies beginners should keep ready at home.</p></a><a title="How to take care of a fish in a bowl" class="qcard" href="guides/how-to-take-care-of-a-fish-in-a-bowl/"><h3>How to take care of a fish in a bowl</h3><p>Safe bowl care and better long-term alternatives.</p></a>
+    </div>
+  </div>
+</section>
+</div>
+<div class="cw-band cw-fish">
+<!-- SPECIES -->
+<section class="cw-lead sec species species-showcase">
+  <div class="con">
+    <div class="sh"><div class="tag">Species Guides</div><h2>Know what each fish really needs</h2><p>Compare space, water, diet, social behavior and long-term care before choosing fish for your aquarium or pond.</p></div>
+    <div class="kgrid">
+      <a title="Betta Fish care guide" class="kcard" href="guides/betta-fish-care/"><img class="kcard-img" src="/assets/encyclopedia/real/betta-fish-wikimedia-real.jpg" alt="Real Betta fish swimming in a freshwater aquarium" loading="lazy" width="420" height="260"><div class="kcard-body"><h3>Betta Fish</h3><p>A heated, cycled aquarium with gentle flow, clean water and resting places near the surface helps bettas stay active and healthy.</p><p class="kcard-meta">Tank size · water · feeding</p></div></a><a title="Molly Fish care guide" class="kcard" href="guides/molly-fish-care/"><img class="kcard-img" src="/assets/encyclopedia/real/molly-fish-wikimedia-real.jpg" alt="Real Molly fish in freshwater" loading="lazy" width="420" height="260"><div class="kcard-body"><h3>Molly Fish</h3><p>Mollies do best in stable, mineral-rich water with enough swimming room, plant cover and a plan for fast-growing fry.</p><p class="kcard-meta">Varieties · breeding · tank mates</p></div></a><a title="Swordtail Fish care guide" class="kcard" href="guides/swordtail-fish-care-and-breeding/"><img class="kcard-img" src="/assets/encyclopedia/real/swordtail-wikimedia-real.jpg" alt="Real Swordtail fish swimming in freshwater" loading="lazy" width="420" height="260"><div class="kcard-body"><h3>Swordtail Fish</h3><p>Active swordtails need a long aquarium, a secure lid and a female-heavy group that reduces persistent chasing.</p><p class="kcard-meta">Group ratio · fry · feeding</p></div></a><a title="Koi care guide" class="kcard" href="guides/koi-fish-care/"><img class="kcard-img" src="/assets/encyclopedia/real/koi-fish-wikimedia-real.jpg" alt="Real Koi fish in a pond" loading="lazy" width="420" height="260"><div class="kcard-body"><h3>Koi</h3><p>Koi are long-lived pond fish that need strong biological filtration, steady oxygen and seasonal care as they grow.</p><p class="kcard-meta">Pond size · filtration · seasons</p></div></a><a title="Zebra Danio care guide" class="kcard" href="guides/zebra-danio-fish-care/"><img class="kcard-img" src="/assets/encyclopedia/real/zebra-danio-wikimedia-real.jpg" alt="Real Zebra Danio fish" loading="lazy" width="420" height="260"><div class="kcard-body"><h3>Zebra Danio</h3><p>Zebra danios are hardy schooling fish, but they still need a cycled tank, open swimming space and a secure lid.</p><p class="kcard-meta">School size · temperature · setup</p></div></a><a title="Discus care guide" class="kcard" href="guides/discus-fish-care-requirements/"><img class="kcard-img" src="/assets/encyclopedia/real/discus-wikimedia-real.jpg" alt="Real Blue Discus fish" loading="lazy" width="420" height="260"><div class="kcard-body"><h3>Discus</h3><p>Discus require warm, stable water, excellent filtration, calm tank mates and a consistent maintenance routine.</p><p class="kcard-meta">Temperature · water quality · diet</p></div></a><a title="Angelfish care guide" class="kcard" href="guides/angelfish-care/"><img class="kcard-img" src="/assets/encyclopedia/real/angelfish-wikimedia-real.jpg" alt="Real freshwater Angelfish" loading="lazy" width="420" height="260"><div class="kcard-body"><h3>Angelfish</h3><p>Freshwater angelfish need a tall, warm aquarium and carefully chosen tank mates as their territorial behavior develops.</p><p class="kcard-meta">Tall tanks · pairing · compatibility</p></div></a><a title="Oscar Fish care guide" class="kcard" href="guides/oscar-fish-care/"><img class="kcard-img" src="/assets/encyclopedia/real/oscar-fish-wikimedia-real.jpg" alt="Real Oscar fish" loading="lazy" width="420" height="260"><div class="kcard-body"><h3>Oscar Fish</h3><p>Oscars need a very large aquarium, powerful filtration, a secure lid and long-term planning for an intelligent cichlid.</p><p class="kcard-meta">Tank size · filtration · enrichment</p></div></a>
+    </div>
+    <div class="center-btn"><a class="btn bo" href="guides/">View All Species Guides →</a></div>
+  </div>
+</section>
+<!-- POPULAR TOPICS -->
+<section class="cw-sub cw-topics sec">
+  <div class="con">
+    <div class="sh"><div class="tag">Start Here</div><h2>Popular aquarium care topics for new and growing tanks</h2><p>Use this homepage as a map to fish care, algae control, invertebrates, amphibians, tank decoration, water quality, filtration, diet, compatible tank mates, health issues, and breeding notes.</p></div>
+    <p class="lead-link">New keeper? Start with <a title="fish care for beginners" href="guides/fish-care-for-beginners/">fish care for beginners</a>, bowl owners can read <a title="fish bowl care" href="guides/how-to-take-care-of-a-fish-in-a-bowl/">fish bowl care</a>, and urgent aeration issues belong in the <a title="low oxygen fish care guide" href="guides/how-to-take-care-of-fish-without-oxygen/">low oxygen fish care guide</a>.</p>
+    <div class="pgrid">
+      <div class="pcard" style="--photo:url('/assets/encyclopedia/real/betta-fish-wikimedia-real.jpg')"><div class="pcard-media"></div><div class="pcard-body"><div class="tag">Betta</div><h3>Betta fish care guide</h3><p>Heat, gentle filtration, calm water flow, cover, and clean water are the foundation of betta fish care.</p>
+        <a title="Betta fish care guide" class="btn bp bsm" href="guides/betta-fish-care/">Read Guide →</a></div></div>
+      <div class="pcard" style="--photo:url('/assets/encyclopedia/real/betta-super-delta-wikimedia-real.jpg')"><div class="pcard-media"></div><div class="pcard-body"><div class="tag">Betta Lifespan</div><h3>How long do betta fish live?</h3><p>Learn how long betta fish live in a tank and what helps bettas live longer.</p>
+        <a title="How long do betta fish live?" class="btn bp bsm" href="guides/how-long-do-betta-fish-live/">Read Guide →</a></div></div>
+      <div class="pcard" style="--photo:url('/assets/encyclopedia/real/guppy-wikimedia-real.jpg')"><div class="pcard-media"></div><div class="pcard-body"><div class="tag">Guppy</div><h3>Guppy fish care guide</h3><p>Guppies, baby guppies, group size, guppy vs molly, and Bubble Guppies explained.</p>
+        <a title="Guppy fish care guide" class="btn bp bsm" href="guides/guppy-fish-care/">Read Guide →</a></div></div>
+      <div class="pcard" style="--photo:url('/assets/encyclopedia/real/molly-fish-wikimedia-real.jpg')"><div class="pcard-media"></div><div class="pcard-body"><div class="tag">Molly</div><h3>Molly fish care</h3><p>Mollies prefer stable, mineral-rich water, plant cover, and groups with enough swimming space.</p>
+        <a title="Molly fish care" class="btn bp bsm" href="guides/molly-fish-care/">Read Guide →</a></div></div>
+      <div class="pcard" style="--photo:url('/assets/encyclopedia/real/swordtail-wikimedia-real.jpg')"><div class="pcard-media"></div><div class="pcard-body"><div class="tag">Swordtail</div><h3>Swordtail fish care guide</h3><p>Swordtails are active livebearers, so they need room, clean water, and smart male-to-female ratios.</p>
+        <a title="Swordtail fish care guide" class="btn bp bsm" href="guides/swordtail-fish-care-and-breeding/">Read Guide →</a></div></div>
+      <div class="pcard" style="--photo:url('/assets/encyclopedia/real/koi-fish-wikimedia-real.jpg')"><div class="pcard-media"></div><div class="pcard-body"><div class="tag">Koi</div><h3>Koi fish care</h3><p>Koi need outdoor pond space, strong filtration, seasonal feeding, and steady oxygen levels.</p>
+        <a title="Koi fish care" class="btn bp bsm" href="guides/koi-fish-care/">Read Guide →</a></div></div>
+      <div class="pcard" style="--photo:url('/assets/encyclopedia/real/discus-wikimedia-real.jpg')"><div class="pcard-media"></div><div class="pcard-body"><div class="tag">Discus</div><h3>Discus fish care requirements</h3><p>Discus need warm, stable water, excellent filtration, and calm tank mates.</p>
+        <a title="Discus fish care requirements" class="btn bp bsm" href="guides/discus-fish-care-requirements/">Read Guide →</a></div></div>
+      <div class="pcard" style="--photo:url('/assets/encyclopedia/real/zebra-danio-wikimedia-real.jpg')"><div class="pcard-media"></div><div class="pcard-body"><div class="tag">Danio</div><h3>Danio fish care guide</h3><p>Zebra danios are hardy but still need a cycled tank, groups, and open swimming lanes.</p>
+        <a title="Danio fish care guide" class="btn bp bsm" href="guides/zebra-danio-fish-care/">Read Guide →</a></div></div>
+    </div>
+  </div>
+</section>
+</div>
+<style>#species-profiles .g4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}#species-profiles .card.tc{display:flex;flex-direction:column;gap:4px;padding:18px;border-radius:var(--r);background:var(--card);border:1px solid #EDE5D6;color:inherit;transition:transform .22s,box-shadow .22s}#species-profiles .card.tc:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(5,26,44,.08)}#species-profiles .card.tc h3{margin:0}#species-profiles .card.tc p{margin:0}@media(max-width:900px){#species-profiles .g4{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){#species-profiles .g4{grid-template-columns:1fr}}</style>
+<section class="cw-profiles sec" id="species-profiles">
+  <div class="con">
+    <div class="sh"><div class="tag">Species Profiles</div><h2>Researched species profiles with sources</h2><p>Tank size, water, diet, tank mates and breeding for 30 aquarium fish, checked against FishBase, Seriously Fish and peer-reviewed research, with every source cited.</p></div>
+    <div class="g4">
+      <a title="Altum Angelfish species profile" class="card tc" href="/species/altum-angelfish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Altum Angelfish</h3><p style="font-size:.84rem"><em>Pterophyllum altum</em></p><p class="kcard-meta">90+ gal tall · 82–90 °F · Advanced</p></a><a title="Archer Fish species profile" class="card tc" href="/species/archer-fish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Archer Fish</h3><p style="font-size:.84rem"><em>Toxotes jaculatrix</em></p><p class="kcard-meta">114+ gal · 77–86 °F · Moderate to advanced</p></a><a title="Badis species profile" class="card tc" href="/species/badis" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Badis</h3><p style="font-size:.84rem"><em>Badis badis</em></p><p class="kcard-meta">20+ gal · 59–77 °F · Moderate</p></a><a title="Betta Fish species profile" class="card tc" href="/species/betta-fish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Betta Fish</h3><p style="font-size:.84rem"><em>Betta splendens</em></p><p class="kcard-meta">10+ gal · 76–82 °F · Moderate</p></a><a title="Black Neon Tetra species profile" class="card tc" href="/species/black-neon-tetra" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Black Neon Tetra</h3><p style="font-size:.84rem"><em>Hyphessobrycon herbertaxelrodi</em></p><p class="kcard-meta">19+ gal · 68–82 °F · Easy</p></a><a title="Blind Cave Tetra species profile" class="card tc" href="/species/blind-cave-tetra" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Blind Cave Tetra</h3><p style="font-size:.84rem"><em>Astyanax mexicanus</em></p><p class="kcard-meta">20+ gal · 68–77 °F · Easy</p></a><a title="Bolivian Ram species profile" class="card tc" href="/species/bolivian-ram" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Bolivian Ram</h3><p style="font-size:.84rem"><em>Mikrogeophagus altispinosus</em></p><p class="kcard-meta">40+ gal · 75–82 °F · Moderate</p></a><a title="Bristlenose Pleco species profile" class="card tc" href="/species/bristlenose-pleco" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Bristlenose Pleco</h3><p style="font-size:.84rem"><em>Ancistrus cf. cirrhosus</em></p><p class="kcard-meta">20+ gal · 70–79 °F · Easy</p></a><a title="Congo Tetra species profile" class="card tc" href="/species/congo-tetra" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Congo Tetra</h3><p style="font-size:.84rem"><em>Phenacogrammus interruptus</em></p><p class="kcard-meta">30+ gal · 73–82 °F · Easy to moderate</p></a><a title="Demasoni Cichlid species profile" class="card tc" href="/species/demasoni" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Demasoni Cichlid</h3><p style="font-size:.84rem"><em>Chindongo demasoni</em></p><p class="kcard-meta">54+ gal · 75–82 °F · Aggressive mbuna</p></a><a title="Emerald Catfish species profile" class="card tc" href="/species/emerald-catfish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Emerald Catfish</h3><p style="font-size:.84rem"><em>Brochis splendens</em></p><p class="kcard-meta">55+ gal · 72–82 °F · Easy</p></a><a title="Fairy Cichlid species profile" class="card tc" href="/species/fairy-cichlid" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Fairy Cichlid</h3><p style="font-size:.84rem"><em>Neolamprologus brichardi</em></p><p class="kcard-meta">30+ gal · 73–79 °F · Moderate</p></a><a title="Flying Fox species profile" class="card tc" href="/species/flying-fox" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Flying Fox</h3><p style="font-size:.84rem"><em>Epalzeorhynchos kalopterum</em></p><p class="kcard-meta">64+ gal · 68–79 °F · Moderate</p></a><a title="Forktail Blue Eye species profile" class="card tc" href="/species/forktail-blue-eye" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Forktail Blue Eye</h3><p style="font-size:.84rem"><em>Pseudomugil furcatus</em></p><p class="kcard-meta">15+ gal · 75–82 °F · Moderate</p></a><a title="Four Eyed Fish species profile" class="card tc" href="/species/four-eyed-fish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Four Eyed Fish</h3><p style="font-size:.84rem"><em>Anableps anableps</em></p><p class="kcard-meta">80+ gal · 77–88 °F · Advanced</p></a><a title="Giant Gourami species profile" class="card tc" href="/species/giant-gourami" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Giant Gourami</h3><p style="font-size:.84rem"><em>Osphronemus goramy</em></p><p class="kcard-meta">180+ gal · 68–86 °F · Advanced</p></a><a title="Golden Orfe species profile" class="card tc" href="/species/golden-orfe" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Golden Orfe</h3><p style="font-size:.84rem"><em>Leuciscus idus</em></p><p class="kcard-meta">1,000+ gal pond · 50–77 °F · Easy in ponds</p></a><a title="Goldfish species profile" class="card tc" href="/species/goldfish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Goldfish</h3><p style="font-size:.84rem"><em>Carassius auratus</em></p><p class="kcard-meta">20+ gal · 68–75 °F · Easy</p></a><a title="Honey Gourami species profile" class="card tc" href="/species/honey-gourami" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Honey Gourami</h3><p style="font-size:.84rem"><em>Trichogaster chuna</em></p><p class="kcard-meta">15+ gal · 72–81 °F · Beginner</p></a><a title="Iridescent Shark species profile" class="card tc" href="/species/iridescent-shark" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Iridescent Shark</h3><p style="font-size:.84rem"><em>Pangasianodon hypophthalmus</em></p><p class="kcard-meta">3,850+ gal · 72–79 °F · Expert only</p></a><a title="Keyhole Cichlid species profile" class="card tc" href="/species/keyhole-cichlid" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Keyhole Cichlid</h3><p style="font-size:.84rem"><em>Cleithracara maronii</em></p><p class="kcard-meta">30+ gal · 72–79 °F · Easy to moderate</p></a><a title="Molly species profile" class="card tc" href="/species/molly" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Molly</h3><p style="font-size:.84rem"><em>Poecilia sphenops</em></p><p class="kcard-meta">20+ gal · 70–82 °F · Easy</p></a><a title="Motoro Stingray species profile" class="card tc" href="/species/motoro-stingray" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Motoro Stingray</h3><p style="font-size:.84rem"><em>Potamotrygon motoro</em></p><p class="kcard-meta">428+ gal · 75–79 °F · Advanced</p></a><a title="Mudskipper species profile" class="card tc" href="/species/mudskipper" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Mudskipper</h3><p style="font-size:.84rem"><em>Periophthalmus barbarus</em></p><p class="kcard-meta">29+ gal · 77–86 °F · Moderate, brackish</p></a><a title="Orange Chromide species profile" class="card tc" href="/species/orange-chromide" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Orange Chromide</h3><p style="font-size:.84rem"><em>Pseudetroplus maculatus</em></p><p class="kcard-meta">114+ gal group · 68–82 °F · Moderate</p></a><a title="Peacock Spiny Eel species profile" class="card tc" href="/species/peacock-spiny-eel" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Peacock Spiny Eel</h3><p style="font-size:.84rem"><em>Macrognathus siamensis</em></p><p class="kcard-meta">55+ gal · 75–82 °F · Moderate</p></a><a title="Pristella Tetra species profile" class="card tc" href="/species/pristella-tetra" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Pristella Tetra</h3><p style="font-size:.84rem"><em>Pristella maxillaris</em></p><p class="kcard-meta">15+ gal · 72–82 °F · Easy</p></a><a title="Three Spot Gourami species profile" class="card tc" href="/species/three-spot-gourami" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Three Spot Gourami</h3><p style="font-size:.84rem"><em>Trichopodus trichopterus</em></p><p class="kcard-meta">30+ gal · 75–82 °F · Easy</p></a><a title="Upside Down Catfish species profile" class="card tc" href="/species/upside-down-catfish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Upside Down Catfish</h3><p style="font-size:.84rem"><em>Synodontis nigriventris</em></p><p class="kcard-meta">30+ gal · 75–79 °F · Easy</p></a><a title="Zebra Loach species profile" class="card tc" href="/species/zebra-loach" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Zebra Loach</h3><p style="font-size:.84rem"><em>Botia striata</em></p><p class="kcard-meta">40+ gal · 72–79 °F · Moderate</p></a>
+    </div>
+    <div class="center-btn"><a class="btn bo" href="/species">Browse the Fish Encyclopedia →</a></div>
+  </div>
+</section>
+<!-- SETUP TABLE -->
+<section class="cw-setup sec">
+  <div class="con">
+    <div class="sh"><div class="tag">Tank Setup</div><h2>Core setup essentials by species</h2><p>This table gives readers quick answers and supports deeper care guides.</p></div>
+    <div class="table-wrap">
+      <table class="setup-table">
+        <thead><tr><th>Guide</th><th>Core setup</th><th>Care focus</th></tr></thead>
+        <tbody>
+          <tr><td><a title="Betta fish care" href="guides/betta-fish-care/"><strong>Betta fish care</strong></a></td><td>Heated, cycled aquarium with gentle flow and surface access.</td><td>Prevent stress, fin damage, cold water, and ammonia exposure.</td></tr>
+          <tr><td><a title="Molly fish care guide varieties and breeding" href="guides/molly-fish-care/"><strong>Molly fish care guide varieties and breeding</strong></a></td><td>Roomy planted tank with stable hardness and livebearer fry cover.</td><td>Manage breeding, sex ratios, and mineral balance.</td></tr>
+          <tr><td><a title="Swordtail fish care and breeding tips" href="guides/swordtail-fish-care-and-breeding/"><strong>Swordtail fish care and breeding tips</strong></a></td><td>Long aquarium, lid, plants, and a group ratio that reduces harassment.</td><td>Encourage healthy breeding without overcrowding.</td></tr>
+          <tr><td><a title="Koi fish care" href="guides/koi-fish-care/"><strong>Koi fish care</strong></a></td><td>Outdoor pond with depth, filtration, oxygen, and seasonal planning.</td><td>Support large adult size and long lifespan.</td></tr>
+          <tr><td><a title="Discus fish care requirements and tank setup" href="guides/discus-fish-care-requirements/"><strong>Discus fish care requirements and tank setup</strong></a></td><td>Warm, stable, clean aquarium with calm surroundings.</td><td>Keep water quality consistent and reduce stress.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+<div class="cw-appvid"><div class="con cw-appvid-grid">
 <!-- APP BAND: audience entry points. Links and the store button are set by
      /assets/app-cta.js (initLinkGroups). Copy must match the app versions live
      in both stores; see the header of app-cta.js. -->
@@ -1598,7 +1730,6 @@ function renderHome() {
     </div>
   </div>
 </section>
-
 <style>
 .hvid{padding:72px 0 8px}
 .hvid-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px;align-items:center}
@@ -1633,236 +1764,171 @@ function renderHome() {
     </div>
   </div>
 </section>
-
-
-<section class="sec" style="padding:56px 0 10px">
-  <div class="con" style="max-width:880px">
-    <h2 style="color:var(--pd);margin-bottom:16px">FishCare AI: your complete fish care and aquarium care guide</h2>
-    <p><strong>FishCare AI</strong> is an all-in-one fish care platform built to help aquarium owners keep healthier fish and build better aquariums. From beginner aquarium care and species research to aquarium planning, water quality, feeding, compatibility, fish identification and common fish health problems, FishCare AI brings practical aquarium information and free tools together in one place.</p>
-    <p>Whether you are caring for your first betta, planning a community tank, researching goldfish care, or trying to understand why a fish is behaving differently, FishCare AI is built to make aquarium keeping easier. Explore the <a href="/species">fish encyclopedia</a>, use the <a href="/tools/">free aquarium tools</a>, check <a href="/tools/fish-compatibility-checker/">fish compatibility</a>, <a href="/identify/">identify a fish from a photo</a>, or browse detailed <a href="guides/">fish care guides</a> for hundreds of species.</p>
-
-    <h2 style="color:var(--pd);margin:34px 0 12px">Why use FishCare AI to plan your fish tank?</h2>
-    <p>Good aquarium care starts with understanding what each species actually needs. Different aquarium fish require different tank sizes, temperatures, water parameters, diets, social groups and tank mates. Advice that works for one species may be unsuitable for another. FishCare AI organises that information into practical fish tank resources you can use before and after adding fish to an aquarium.</p>
-    <ul style="margin:0 0 14px 20px;color:var(--mu);line-height:1.9">
-      <li>Research fish species and their care requirements</li>
-      <li>Find recommended tank sizes and water parameters</li>
-      <li>Compare fish tank mate compatibility</li>
-      <li>Check aquarium water conditions</li>
-      <li>Plan fish feeding</li>
-      <li>Identify fish from photos</li>
-      <li>Explore common fish diseases and symptoms</li>
-      <li>Calculate aquarium requirements</li>
-      <li>Learn freshwater fish care</li>
-    </ul>
-    <p>Instead of searching across dozens of websites, FishCare AI gives you a central starting point for everyday fish tank and aquarium care.</p>
-
-    <h2 style="color:var(--pd);margin:34px 0 12px">Fish encyclopedia</h2>
-    <p>Every species has different care requirements. The <a href="/species">fish encyclopedia</a> helps aquarium keepers research species before adding them to a tank. Each fish profile covers adult size, minimum tank size, temperature, pH, diet, temperament, social requirements, compatibility, care difficulty and common health concerns.</p>
-    <p>This matters most when buying juvenile fish. A small fish at the aquarium store may eventually need a far larger tank than expected. Use the encyclopedia to research popular aquarium fish including bettas, guppies, mollies, goldfish, angelfish, discus, corydoras, tetras, gouramis, barbs, loaches and cichlids.</p>
-
-    <h3 style="color:var(--pd);margin:24px 0 8px;font-size:1.05rem">Freshwater fish care</h3>
-    <p><a href="guides/fish-care-for-beginners/">Fish care for beginners</a> begins with a properly sized and cycled aquarium. Before adding fish, make sure the tank has suitable filtration and an established nitrogen cycle, and test ammonia, nitrite, nitrate, temperature and pH regularly.</p>
-    <p>Requirements vary sharply between species. Betta fish generally prefer warm water and gentle flow. Goldfish produce large amounts of waste and need strong filtration. Discus require warm, stable water, while schooling fish such as many tetras should be kept in appropriate groups. FishCare AI publishes species-specific fish care guides so you can research those differences rather than applying one rule to every aquarium fish.</p>
-
-    <h2 style="color:var(--pd);margin:34px 0 12px">Free FishCare AI aquarium tools</h2>
-    <p>Fish care often involves calculations that are hard to make from general advice alone, so the aquarium tools here are built around the questions fishkeepers actually ask.</p>
-
-    <h3 style="color:var(--pd);margin:24px 0 8px;font-size:1.05rem">Aquarium size calculator</h3>
-    <p>How big should a fish tank be? The <a href="/tools/aquarium-size-calculator/">aquarium size calculator</a> estimates an appropriate tank size for the fish you want to keep. Tank size is a core part of a responsible fish tank plan: adult size, activity level, territorial behaviour, group size, waste production and swimming space all matter.</p>
-
-    <h3 style="color:var(--pd);margin:24px 0 8px;font-size:1.05rem">Fish compatibility checker</h3>
-    <p>Choosing compatible tank mates is essential to a stable fish tank. The <a href="/tools/fish-compatibility-checker/">fish compatibility checker</a> compares species on temperament, adult size, water conditions and temperature range. Use it before introducing new fish to an established aquarium.</p>
-
-    <h3 style="color:var(--pd);margin:24px 0 8px;font-size:1.05rem">Aquarium water parameter checker</h3>
-    <p>Water quality affects almost every aspect of fish health. The <a href="/tools/water-parameter-checker/">water parameter checker</a> helps you read ammonia, nitrite, nitrate, pH, temperature and hardness against safe ranges. If a fish suddenly hides, gasps, refuses food or swims unusually, testing the water should be one of your first steps.</p>
-
-    <h3 style="color:var(--pd);margin:24px 0 8px;font-size:1.05rem">Fish feeding calculator</h3>
-    <p>Correct feeding is another daily part of aquarium care. Overfeeding degrades water quality, and species differ in what they need. The <a href="/tools/fish-feeding-calculator/">fish feeding calculator</a> gives a practical starting point for how much and how often to feed.</p>
-
-    <h3 style="color:var(--pd);margin:24px 0 8px;font-size:1.05rem">Aquarium planner</h3>
-    <p>Planning before buying fish prevents many common problems. The <a href="/tools/aquarium-planner/">aquarium planner</a> walks through tank size, stocking, compatibility, equipment and cycling before you build the community.</p>
-
-    <h2 style="color:var(--pd);margin:34px 0 12px">Fish health resources</h2>
-    <p>Is a fish not eating, hiding, gasping at the surface, swimming sideways or showing white spots? Behaviour gives useful clues, but similar symptoms have many different causes. The <a href="/fish-health">fish health library</a> covers common problems, symptoms, likely causes and prevention.</p>
-    <p>Popular disease guides: <a href="/aquarium-fish-diseases/clownfish/">clownfish health problems</a>, <a href="/fish-health/fish/betta-fish">betta fish diseases</a>, <a href="/fish-health/fish/goldfish">goldfish diseases</a>, <a href="/aquarium-fish-diseases/angelfish-diseases/">angelfish diseases</a> and <a href="/aquarium-fish-diseases/discus-diseases/">discus diseases</a>. Puffer, oscar and koi keepers can start with <a href="/fish-health/fish/dwarf-puffer">dwarf (pea) puffer diseases</a>, <a href="/fish-health/fish/figure-eight-puffer">figure eight puffer diseases</a>, <a href="/fish-health/fish/porcupine-puffer">porcupine puffer diseases</a>, <a href="/guides/oscar-fish-care/diseases/">oscar fish diseases</a> and <a href="/fish-health/fish/koi">koi diseases</a>.</p>
-    <p>Warning signs worth acting on include loss of appetite, rapid breathing, gasping at the surface, white spots, clamped or torn fins, unusual hiding, faded colour, bloating, buoyancy problems, rubbing against objects and erratic swimming. For the two most common, follow the day-by-day <a href="/guides/ich-treatment/">ich treatment schedule</a> or the <a href="/guides/fin-rot-treatment/">fin rot treatment plan</a>, and write your readings down in the free <a href="/tools/aquarium-log/">aquarium log</a> while you treat.</p>
-    <p>Before assuming a specific disease, check the environment. Poor water quality, ammonia or nitrite exposure, wrong temperature, low oxygen, aggression, overcrowding and sudden chemistry changes all cause stress. These fish health resources are educational and are not a substitute for diagnosis or treatment by a qualified aquatic veterinarian.</p>
-
-    <h2 style="color:var(--pd);margin:34px 0 12px">Identify your fish</h2>
-    <p>Knowing the correct species is essential before you stock a fish tank. If you are not sure what you have, the <a href="/identify/">fish identification tool</a> matches a clear photo against possible species. From there, open that species profile to research tank size, temperature, water parameters, diet, temperament and compatibility. Correct identification prevents serious mistakes, because visually similar species can reach very different adult sizes. Caught or spotted a fish in the wild? Compare it against our picture charts for <a href="/identify/gulf-of-mexico-fish-identification">Gulf of Mexico</a>, <a href="/identify/florida-fish-identification">Florida</a>, <a href="/identify/caribbean-fish-identification">Caribbean</a>, <a href="/identify/reef-fish-identification">reef</a> and <a href="/identify/freshwater-fish-identification">freshwater</a> fish, or the full <a href="/identify/fish-identification-chart">fish identification chart</a>.</p>
-
-    <h2 style="color:var(--pd);margin:34px 0 12px">Fish care for beginners</h2>
-    <p>New to keeping fish? <a href="guides/fish-care-for-beginners/">Fish care for beginners</a> comes down to a few essentials.</p>
-    <p>First, choose an aquarium large enough for the adult size and number of fish you plan to keep. Second, establish the nitrogen cycle before fully stocking it: beneficial bacteria convert toxic ammonia into nitrite and then nitrate, and in a cycled aquarium ammonia and nitrite should both read 0 ppm. Third, research every species before buying it, checking adult size, temperature range, pH, diet, temperament, minimum group size and compatibility. Finally, keep a consistent routine of feeding, observation, water testing, partial water changes and equipment maintenance. Those habits are the foundation of a stable, long-term fish tank.</p>
-
-    <h2 style="color:var(--pd);margin:34px 0 12px">Popular fish care guides</h2>
-    <p>Detailed care information for the species people keep most:</p>
-    <ul style="margin:0 0 14px 20px;color:var(--mu);line-height:1.9">
-      <li><a href="guides/betta-fish-care/">Betta fish care</a> — tank size, temperature, feeding, filtration, behaviour, tank mates and common health concerns.</li>
-      <li><a href="guides/goldfish-care/">Goldfish care</a> — tank requirements, filtration, feeding, water quality, growth, and fancy versus single-tail varieties.</li>
-      <li><a href="guides/guppy-fish-care/">Guppy care</a> — tank setup, water parameters, diet, breeding, group management and suitable tank mates.</li>
-      <li><a href="guides/angelfish-care/">Angelfish care</a> — tank size, temperature, feeding, behaviour, growth and compatibility.</li>
-      <li><a href="guides/discus-fish-care-requirements/">Discus fish care</a> — temperature, water quality, tank size, group size and feeding.</li>
-      <li><a href="guides/koi-fish-care/">Koi fish care</a> — pond volume, filtration, feeding, oxygenation and long-term care.</li>
-    </ul>
-
-    <h2 style="color:var(--pd);margin:34px 0 12px">Start better fish care with FishCare AI</h2>
-    <p>Healthy fish begin with better information. FishCare AI brings fish care guides, aquarium tools, species profiles, compatibility information, fish health resources and fish identification together in one place. Whether you are starting a first aquarium or looking after an established collection, it can help you research species, plan the tank, understand water quality, choose compatible fish and build a better daily routine with FishCare AI.</p>
-  </div>
-</section>
-
-<section class="sec sec-w" style="padding:60px 0 50px">
+</div></div>
+<!-- LONG-FORM INTRO -->
+<section class="cw-about intro">
   <div class="con">
-    <div class="sh"><div class="tag">Everything on FishCare AI</div><h2>Eight ways to get aquarium help</h2><p>Whether you need a care guide, a species profile, a tank mate check, a tank size, a health answer, fish identification, or a free planning tool — start here.</p></div>
-    <div class="g3" style="margin-top:8px">
-      <a href="${toolHref('tank')}" class="card tc" style="color:inherit;text-decoration:none"><div class="ti">🛠️</div><h3 style="color:var(--pd)">Tools</h3><p style="font-size:.88rem">Five free interactive tools: Tank Size Calculator, Compatibility Checker, Water Parameter Checker, Feeding Calculator, and Aquarium Planner. Get specific answers for your tank in seconds.</p><span style="color:var(--p);font-size:.82rem;font-weight:700" onclick="event.preventDefault();gotoTools('tank')">Open Tools →</span></a>
-      <a href="guides/" class="card tc" style="color:inherit;text-decoration:none"><div class="ti">📚</div><h3 style="color:var(--pd)">Guides</h3><p style="font-size:.88rem">30+ in-depth care guides covering species setup, tank cycling, water quality, algae control, feeding, and decoration. Written for beginners and experienced keepers.</p><span style="color:var(--p);font-size:.82rem;font-weight:700">Browse Guides →</span></a>
-      <a href="/species" class="card tc" style="color:inherit;text-decoration:none"><div class="ti">🔬</div><h3 style="color:var(--pd)">Encyclopedia</h3><p style="font-size:.88rem">Detailed profiles for 257 freshwater and marine species — tank size, water parameters, diet, compatibility, breeding notes, and care difficulty at a glance.</p><span style="color:var(--p);font-size:.82rem;font-weight:700">Explore Species →</span></a>
-      <a href="/fish-health" class="card tc" style="color:inherit;text-decoration:none"><div class="ti">🏥</div><h3 style="color:var(--pd)">Fish Health</h3><p style="font-size:.88rem">7,700+ fish health articles covering symptoms, diseases, treatments, and prevention for freshwater species. Find answers when your fish shows visible signs of illness.</p><span style="color:var(--p);font-size:.82rem;font-weight:700">Search Fish Health →</span></a>
-      <a href="/compatibility/" class="card tc" style="color:inherit;text-decoration:none"><div class="ti">🐟</div><h3 style="color:var(--pd)">Compatibility Guides</h3><p style="font-size:.88rem">4,000+ tank mate guides answering whether two fish can live together, with temperament, size, temperature and setup notes for each pair.</p><span style="color:var(--p);font-size:.82rem;font-weight:700">Find Tank Mates →</span></a>
-      <a href="/calculators/" class="card tc" style="color:inherit;text-decoration:none"><div class="ti">📏</div><h3 style="color:var(--pd)">Tank Size Calculators</h3><p style="font-size:.88rem">Species-specific calculators for guppies, bettas, goldfish, oscars, zebra danios and more — see how many gallons your fish need or how many fit your tank.</p><span style="color:var(--p);font-size:.82rem;font-weight:700">Size Your Tank →</span></a>
-      <a href="/identify/" class="card tc" style="color:inherit;text-decoration:none"><div class="ti">🔍</div><h3 style="color:var(--pd)">Fish Identification</h3><p style="font-size:.88rem">AI-powered fish identification across 257 species. Upload a photo or browse an interactive visual embedding space to identify any fish by appearance.</p><span style="color:var(--p);font-size:.82rem;font-weight:700">Try Fish ID →</span></a>
-      <a href="/app/" class="card tc" style="color:inherit;text-decoration:none"><div class="ti">📱</div><h3 style="color:var(--pd)">App</h3><p style="font-size:.88rem">FishCare AI for iPhone, iPad and Android — homes for freshwater, reef and koi pond keepers, health checks, a cycle coach, test-strip reading, care reminders and 14 calculators. Your first tank is free.</p><span style="color:var(--p);font-size:.82rem;font-weight:700">Get the App →</span></a>
-    </div>
-  </div>
-</section>
-
-<section class="sec sec-w">
-  <div class="con">
-    <div class="sh"><div class="tag">Start Here</div><h2>Popular aquarium care topics for new and growing tanks</h2><p>Use this homepage as a map to fish care, algae control, invertebrates, amphibians, tank decoration, water quality, filtration, diet, compatible tank mates, health issues, and breeding notes.</p></div>
-    <p style="text-align:center;margin:-18px auto 24px;max-width:760px;font-size:.9rem">New keeper? Start with <a title="fish care for beginners" href="guides/fish-care-for-beginners/">fish care for beginners</a>, bowl owners can read <a title="fish bowl care" href="guides/how-to-take-care-of-a-fish-in-a-bowl/">fish bowl care</a>, and urgent aeration issues belong in the <a title="low oxygen fish care guide" href="guides/how-to-take-care-of-fish-without-oxygen/">low oxygen fish care guide</a>.</p>
-    <div class="g3">
-      ${[['Betta','Betta fish care guide','Heat, gentle filtration, calm water flow, cover, and clean water are the foundation of betta fish care.','guides/betta-fish-care/','/assets/encyclopedia/real/betta-fish-wikimedia-real.jpg'],['Betta Lifespan','How long do betta fish live?','Learn how long betta fish live in a tank and what helps bettas live longer.','guides/how-long-do-betta-fish-live/','/assets/encyclopedia/real/betta-fish-wikimedia-real.jpg'],['Guppy','Guppy fish care guide','Guppies, baby guppies, group size, guppy vs molly, and Bubble Guppies explained.','guides/guppy-fish-care/','/assets/encyclopedia/real/guppy-wikimedia-real.jpg'],['Molly','Molly fish care','Mollies prefer stable, mineral-rich water, plant cover, and groups with enough swimming space.','guides/molly-fish-care/','/assets/encyclopedia/real/molly-fish-wikimedia-real.jpg'],['Swordtail','Swordtail fish care guide','Swordtails are active livebearers, so they need room, clean water, and smart male-to-female ratios.','guides/swordtail-fish-care-and-breeding/','/assets/encyclopedia/real/swordtail-wikimedia-real.jpg'],['Koi','Koi fish care','Koi need outdoor pond space, strong filtration, seasonal feeding, and steady oxygen levels.','guides/koi-fish-care/','/assets/encyclopedia/real/koi-fish-wikimedia-real.jpg'],['Discus','Discus fish care requirements','Discus need warm, stable water, excellent filtration, and calm tank mates.','guides/discus-fish-care-requirements/','/assets/encyclopedia/real/discus-wikimedia-real.jpg'],['Danio','Danio fish care guide','Zebra danios are hardy but still need a cycled tank, groups, and open swimming lanes.','guides/zebra-danio-fish-care/','/assets/encyclopedia/real/zebra-danio-wikimedia-real.jpg']].map(([i,t,d,href,img])=>`
-      <div class="card tc photo-card" style="--photo:url('${img}')">
-        <div class="photo-card-content"><div class="tag">${i}</div><h3>${t}</h3><p>${d}</p>
-        <a title="${t}" class="btn bp bsm" style="align-self:flex-start;margin-top:8px" href="${href}">Read Guide →</a>
-        </div>
-      </div>`).join('')}
-    </div>
-  </div>
-</section>
-
-<section class="sec sec-w photo-band">
-  <div class="con">
-    <div class="sh problem-heading"><div class="tag">Choose a Path</div><h2>Start with the problem you need to solve</h2><p>Set up a first tank, compare species, prepare essential supplies or respond to an urgent water-quality problem.</p></div>
-    <div class="g4">
-      <div class="card tc photo-card" style="--photo:url('/assets/encyclopedia/real/guppy-wikimedia-real.jpg')"><div class="photo-card-content"><h3>Beginner Fish Care</h3><p>Start with tank setup, cycling, feeding, water changes, and a weekly checklist before buying more fish.</p><p><a title="fish care for beginners" href="guides/fish-care-for-beginners/">fish care for beginners</a></p></div></div>
-      <div class="card tc photo-card" style="--photo:url('/assets/freshwater-fish-care-hero-optimized.jpg')"><div class="photo-card-content"><h3>Freshwater Species Care</h3><p>Compare species needs before choosing fish, tank mates, temperature, group size, or adult tank size.</p><p><a title="fish care chart" href="guides/fish-care-chart/">fish care chart</a> · <a title="betta fish care" href="guides/betta-fish-care/">betta fish care</a> · <a title="molly fish care" href="guides/molly-fish-care/">molly fish care</a></p></div></div>
-      <div class="card tc photo-card" style="--photo:url('/assets/freshwater-fish-care-hero-optimized.jpg')"><div class="photo-card-content"><h3>Algae and Plant Balance</h3><p>Identify brown algae, hair algae, black beard algae, green water, and cyanobacteria before choosing a fix.</p><p><a title="how to get rid of algae in a fish tank" href="/guides/how-to-get-rid-of-algae-in-fish-tank/">brown algae and diatoms</a> · <a title="hair algae aquarium guide" href="/wiki/hair-algae/">hair algae</a> · <a title="black beard algae guide" href="/guides/black-beard-algae/">black beard algae</a></p></div></div>
-      <div class="card tc photo-card" style="--photo:url('/assets/encyclopedia/real/corydoras-wikimedia-real.jpg')"><div class="photo-card-content"><h3>Shrimp, Snails and Amphibians</h3><p>Add cleanup crew and special-care animals with better planning for water stability, food, hiding places, and tank mates.</p><p><a title="cherry shrimp tank mates" href="/compatibility/cherry-shrimp/">cherry shrimp</a> · <a title="nerite snail tank mates" href="/compatibility/nerite-snail/">nerite snail</a> · <a title="axolotl care guide" href="/amphibians/axolotl/">axolotl</a></p></div></div>
-      <div class="card tc photo-card" style="--photo:url('/assets/encyclopedia/real/clownfish-wikimedia-real.jpg')"><div class="photo-card-content"><h3>Freshwater and Marine Decoration</h3><p>Choose substrate, driftwood, stones, live plants, reef sand, and live rock with water chemistry and livestock safety in mind.</p><p><a title="aquarium hardscape guide" href="/aquascaping/hardscape/">driftwood and hardscape</a> · <a title="aquarium substrate calculator" href="/tools/aquarium-substrate-calculator/">sand and substrate</a> · <a title="dragon stone aquascaping guide" href="/wiki/dragon-stone/">dragon stone</a></p></div></div>
-    </div>
-  </div>
-</section>
-
-<section class="sec tools-photo-section">
-  <div class="con">
-    <div class="sh"><div class="tag">Practical Guides</div><h2>Answers for everyday aquarium care</h2><p>Use these focused guides when you need a quick comparison, a beginner routine, safer bowl care or a checklist of essential supplies.</p></div>
-    <div class="g3">
-      ${[
-        ['Fish care chart','Compare tank size, temperature, feeding, and difficulty.','guides/fish-care-chart/'],
-        ['Fish care for beginners','Simple first aquarium steps for new fishkeepers.','guides/fish-care-for-beginners/'],
-        ['Freshwater fish care','Freshwater tank setup, feeding, water quality, and compatibility.','guides/freshwater-fish-care/'],
-        ['Fish care tips','Practical aquarium habits that prevent common problems.','guides/fish-care-tips/'],
-        ['How to take care of a fish for kids','Kid-friendly care tasks with adult supervision.','guides/how-to-take-care-of-a-fish-for-kids/'],
-        ['Fish care kit','What supplies beginners should keep ready at home.','guides/fish-care-kit/'],
-        ['How to take care of a fish in a bowl','Safe bowl care and better long-term alternatives.','guides/how-to-take-care-of-a-fish-in-a-bowl/']
-      ].map(([t,d,href])=>`<a title="${t}" class="card tc" href="${href}" style="color:inherit"><h3>${t}</h3><p>${d}</p></a>`).join('')}
-    </div>
-  </div>
-</section>
-
-<section class="sec species-showcase">
-  <div class="con">
-    <div class="sh"><div class="tag">Species Guides</div><h2>Know what each fish really needs</h2><p>Compare space, water, diet, social behavior and long-term care before choosing fish for your aquarium or pond.</p></div>
-    <div class="kgrid">
-      ${CARE.map(c=>`<a title="${c[0]} care guide" class="card kcard" href="${c[3]}"><img class="kcard-img" src="${c[4]}" alt="${c[5]}" loading="lazy" width="420" height="260" onerror="this.onerror=null;this.src='/assets/fish-images/fishcare-image-fallback.svg';"/><div class="kcard-body"><h3>${c[0]}</h3><p>${c[1]}</p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">${c[2]}</p></div></a>`).join('')}
-    </div>
-    <div style="text-align:center;margin-top:26px"><button class="btn bo" onclick="goto('blog')">View All Species Guides →</button></div>
-  </div>
-</section>
-
-<section class="sec sec-w" id="species-profiles">
-  <div class="con">
-    <div class="sh"><div class="tag">Species Profiles</div><h2>Researched species profiles with sources</h2><p>Tank size, water, diet, tank mates and breeding for 30 aquarium fish, checked against FishBase, Seriously Fish and peer-reviewed research, with every source cited.</p></div>
-    <div class="g4">
-      <a title="Altum Angelfish species profile" class="card tc" href="/species/altum-angelfish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Altum Angelfish</h3><p style="font-size:.84rem"><em>Pterophyllum altum</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">90+ gal tall · 82–90 °F · Advanced</p></a><a title="Archer Fish species profile" class="card tc" href="/species/archer-fish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Archer Fish</h3><p style="font-size:.84rem"><em>Toxotes jaculatrix</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">114+ gal · 77–86 °F · Moderate to advanced</p></a><a title="Badis species profile" class="card tc" href="/species/badis" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Badis</h3><p style="font-size:.84rem"><em>Badis badis</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">20+ gal · 59–77 °F · Moderate</p></a><a title="Betta Fish species profile" class="card tc" href="/species/betta-fish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Betta Fish</h3><p style="font-size:.84rem"><em>Betta splendens</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">10+ gal · 76–82 °F · Moderate</p></a><a title="Black Neon Tetra species profile" class="card tc" href="/species/black-neon-tetra" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Black Neon Tetra</h3><p style="font-size:.84rem"><em>Hyphessobrycon herbertaxelrodi</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">19+ gal · 68–82 °F · Easy</p></a><a title="Blind Cave Tetra species profile" class="card tc" href="/species/blind-cave-tetra" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Blind Cave Tetra</h3><p style="font-size:.84rem"><em>Astyanax mexicanus</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">20+ gal · 68–77 °F · Easy</p></a><a title="Bolivian Ram species profile" class="card tc" href="/species/bolivian-ram" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Bolivian Ram</h3><p style="font-size:.84rem"><em>Mikrogeophagus altispinosus</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">40+ gal · 75–82 °F · Moderate</p></a><a title="Bristlenose Pleco species profile" class="card tc" href="/species/bristlenose-pleco" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Bristlenose Pleco</h3><p style="font-size:.84rem"><em>Ancistrus cf. cirrhosus</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">20+ gal · 70–79 °F · Easy</p></a><a title="Congo Tetra species profile" class="card tc" href="/species/congo-tetra" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Congo Tetra</h3><p style="font-size:.84rem"><em>Phenacogrammus interruptus</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">30+ gal · 73–82 °F · Easy to moderate</p></a><a title="Demasoni Cichlid species profile" class="card tc" href="/species/demasoni" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Demasoni Cichlid</h3><p style="font-size:.84rem"><em>Chindongo demasoni</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">54+ gal · 75–82 °F · Aggressive mbuna</p></a><a title="Emerald Catfish species profile" class="card tc" href="/species/emerald-catfish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Emerald Catfish</h3><p style="font-size:.84rem"><em>Brochis splendens</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">55+ gal · 72–82 °F · Easy</p></a><a title="Fairy Cichlid species profile" class="card tc" href="/species/fairy-cichlid" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Fairy Cichlid</h3><p style="font-size:.84rem"><em>Neolamprologus brichardi</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">30+ gal · 73–79 °F · Moderate</p></a><a title="Flying Fox species profile" class="card tc" href="/species/flying-fox" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Flying Fox</h3><p style="font-size:.84rem"><em>Epalzeorhynchos kalopterum</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">64+ gal · 68–79 °F · Moderate</p></a><a title="Forktail Blue Eye species profile" class="card tc" href="/species/forktail-blue-eye" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Forktail Blue Eye</h3><p style="font-size:.84rem"><em>Pseudomugil furcatus</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">15+ gal · 75–82 °F · Moderate</p></a><a title="Four Eyed Fish species profile" class="card tc" href="/species/four-eyed-fish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Four Eyed Fish</h3><p style="font-size:.84rem"><em>Anableps anableps</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">80+ gal · 77–88 °F · Advanced</p></a><a title="Giant Gourami species profile" class="card tc" href="/species/giant-gourami" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Giant Gourami</h3><p style="font-size:.84rem"><em>Osphronemus goramy</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">180+ gal · 68–86 °F · Advanced</p></a><a title="Golden Orfe species profile" class="card tc" href="/species/golden-orfe" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Golden Orfe</h3><p style="font-size:.84rem"><em>Leuciscus idus</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">1,000+ gal pond · 50–77 °F · Easy in ponds</p></a><a title="Goldfish species profile" class="card tc" href="/species/goldfish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Goldfish</h3><p style="font-size:.84rem"><em>Carassius auratus</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">20+ gal · 68–75 °F · Easy</p></a><a title="Honey Gourami species profile" class="card tc" href="/species/honey-gourami" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Honey Gourami</h3><p style="font-size:.84rem"><em>Trichogaster chuna</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">15+ gal · 72–81 °F · Beginner</p></a><a title="Iridescent Shark species profile" class="card tc" href="/species/iridescent-shark" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Iridescent Shark</h3><p style="font-size:.84rem"><em>Pangasianodon hypophthalmus</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">3,850+ gal · 72–79 °F · Expert only</p></a><a title="Keyhole Cichlid species profile" class="card tc" href="/species/keyhole-cichlid" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Keyhole Cichlid</h3><p style="font-size:.84rem"><em>Cleithracara maronii</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">30+ gal · 72–79 °F · Easy to moderate</p></a><a title="Molly species profile" class="card tc" href="/species/molly" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Molly</h3><p style="font-size:.84rem"><em>Poecilia sphenops</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">20+ gal · 70–82 °F · Easy</p></a><a title="Motoro Stingray species profile" class="card tc" href="/species/motoro-stingray" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Motoro Stingray</h3><p style="font-size:.84rem"><em>Potamotrygon motoro</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">428+ gal · 75–79 °F · Advanced</p></a><a title="Mudskipper species profile" class="card tc" href="/species/mudskipper" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Mudskipper</h3><p style="font-size:.84rem"><em>Periophthalmus barbarus</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">29+ gal · 77–86 °F · Moderate, brackish</p></a><a title="Orange Chromide species profile" class="card tc" href="/species/orange-chromide" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Orange Chromide</h3><p style="font-size:.84rem"><em>Pseudetroplus maculatus</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">114+ gal group · 68–82 °F · Moderate</p></a><a title="Peacock Spiny Eel species profile" class="card tc" href="/species/peacock-spiny-eel" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Peacock Spiny Eel</h3><p style="font-size:.84rem"><em>Macrognathus siamensis</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">55+ gal · 75–82 °F · Moderate</p></a><a title="Pristella Tetra species profile" class="card tc" href="/species/pristella-tetra" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Pristella Tetra</h3><p style="font-size:.84rem"><em>Pristella maxillaris</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">15+ gal · 72–82 °F · Easy</p></a><a title="Three Spot Gourami species profile" class="card tc" href="/species/three-spot-gourami" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Three Spot Gourami</h3><p style="font-size:.84rem"><em>Trichopodus trichopterus</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">30+ gal · 75–82 °F · Easy</p></a><a title="Upside Down Catfish species profile" class="card tc" href="/species/upside-down-catfish" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Upside Down Catfish</h3><p style="font-size:.84rem"><em>Synodontis nigriventris</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">30+ gal · 75–79 °F · Easy</p></a><a title="Zebra Loach species profile" class="card tc" href="/species/zebra-loach" style="color:inherit;padding:18px"><h3 style="font-size:1rem">Zebra Loach</h3><p style="font-size:.84rem"><em>Botia striata</em></p><p style="font-size:.78rem;color:var(--s);font-weight:700;margin-top:auto">40+ gal · 72–79 °F · Moderate</p></a>
-    </div>
-    <div style="text-align:center;margin-top:26px"><a class="btn bo" href="/species">Browse the Fish Encyclopedia →</a></div>
-  </div>
-</section>
-
-<section class="sec sec-w">
-  <div class="con">
-    <div class="sh"><div class="tag">Tank Setup</div><h2>Core setup essentials by species</h2><p>This table gives readers quick answers and supports deeper care guides.</p></div>
-    <div style="overflow-x:auto">
-      <table class="setup-table">
-        <thead><tr><th>Guide</th><th>Core setup</th><th>Care focus</th></tr></thead>
-        <tbody>
-          <tr><td><a title="Betta fish care" href="guides/betta-fish-care/"><strong>Betta fish care</strong></a></td><td>Heated, cycled aquarium with gentle flow and surface access.</td><td>Prevent stress, fin damage, cold water, and ammonia exposure.</td></tr>
-          <tr><td><a title="Molly fish care guide varieties and breeding" href="guides/molly-fish-care/"><strong>Molly fish care guide varieties and breeding</strong></a></td><td>Roomy planted tank with stable hardness and livebearer fry cover.</td><td>Manage breeding, sex ratios, and mineral balance.</td></tr>
-          <tr><td><a title="Swordtail fish care and breeding tips" href="guides/swordtail-fish-care-and-breeding/"><strong>Swordtail fish care and breeding tips</strong></a></td><td>Long aquarium, lid, plants, and a group ratio that reduces harassment.</td><td>Encourage healthy breeding without overcrowding.</td></tr>
-          <tr><td><a title="Koi fish care" href="guides/koi-fish-care/"><strong>Koi fish care</strong></a></td><td>Outdoor pond with depth, filtration, oxygen, and seasonal planning.</td><td>Support large adult size and long lifespan.</td></tr>
-          <tr><td><a title="Discus fish care requirements and tank setup" href="guides/discus-fish-care-requirements/"><strong>Discus fish care requirements and tank setup</strong></a></td><td>Warm, stable, clean aquarium with calm surroundings.</td><td>Keep water quality consistent and reduce stress.</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</section>
-
-<!-- CALCULATORS -->
-<section class="sec" id="calculators" style="padding-top:0">
-  <div class="con">
-    <div class="sh"><div class="tag">Calculators</div><h2>Fish tank size calculators</h2><p>Enter how many fish you want, or the tank you already own, and get a species-specific answer in gallons and litres.</p></div>
-    <div class="tools2">
-      <div class="tool"><div class="ti">🐠</div><h3>Guppy tank size</h3><p>How many guppies per gallon? A 20-gallon tank holds 10–12; a 10-gallon holds 5–6.</p><a class="btn bp bsm" href="/calculators/guppy-tank-size/">Guppy tank size calculator →</a></div>
-      <div class="tool"><div class="ti">🐟</div><h3>Molly tank size</h3><p>How many mollies fit in your tank, from short-fin to sailfin varieties.</p><a class="btn bp bsm" href="/calculators/molly-fish-tank-size/">Molly fish tank size calculator →</a></div>
-      <div class="tool"><div class="ti">🐡</div><h3>Angelfish tank size</h3><p>What size tank angelfish need, sized for their tall bodies and pairs.</p><a class="btn bp bsm" href="/calculators/angelfish-tank-size/">Angelfish tank size calculator →</a></div>
-      <div class="tool"><div class="ti">📏</div><h3>All species</h3><p>Betta, goldfish, oscar, discus, koi, swordtail, zebra danio and more.</p><a class="btn bsm" href="/calculators/">All tank size calculators →</a></div>
-    </div>
-  </div>
-</section>
-
-<section class="sec">
-  <div class="con">
-    <div class="sh"><div class="tag">Free Tools</div><h2>Tools that support better aquarium decisions</h2><p>Use the interactive tools when a care guide is not enough. They help with tank size, compatibility, water safety, feeding portions, and first tank planning.</p></div>
-    <div class="g3">
-      ${[['Tank Size Calculator','Estimate minimum aquarium size from fish species, count, adult size and activity level.','tank'],['Compatibility Checker','Select multiple fish and check whether they can safely share an aquarium.','compat'],['Water Parameter Checker','Enter pH, ammonia, nitrite, nitrate, temperature and hardness for a quick health score.','water'],['Feeding Calculator','Estimate daily food portions and feeding frequency without overfeeding.','feeding'],['Aquarium Planner','Plan tank type, stocking level, equipment and setup priorities.','planner']].map(([t,d,tab])=>`
-      <div class="card tc"><h3>${t}</h3><p>${d}</p><a class="btn bp bsm" style="align-self:flex-start" href="${toolHref(tab)}">Open Tool →</a></div>`).join('')}
-      <div class="card tc" style="background:linear-gradient(135deg,rgba(24,169,153,.08),rgba(22,135,199,.08));border-color:rgba(24,169,153,.3)">
-        <div class="ti">🔬</div>
-        <h3>Fish Identification</h3>
-        <p>Explore 257 fish species in an interactive 3D embedding space. Identify species by visual similarity and compare up to 5 fish side-by-side with AI-powered recognition.</p>
-        <a class="btn bp bsm" style="align-self:flex-start;background:linear-gradient(135deg,var(--s),#0E8077)" href="/identify/">Open Fish ID →</a>
+    <div class="intro-head">
+      <h2>FishCare AI: your complete fish care and aquarium care guide</h2>
+      <div class="intro-copy">
+        <p><strong>FishCare AI</strong> is an all-in-one fish care platform built to help aquarium owners keep healthier fish and build better aquariums. From beginner aquarium care and species research to aquarium planning, water quality, feeding, compatibility, fish identification and common fish health problems, FishCare AI brings practical aquarium information and free tools together in one place.</p>
+        <p>Whether you are caring for your first betta, planning a community tank, researching goldfish care, or trying to understand why a fish is behaving differently, FishCare AI is built to make aquarium keeping easier. Explore the <a href="/species">fish encyclopedia</a>, use the <a href="/tools/">free aquarium tools</a>, check <a href="/tools/fish-compatibility-checker/">fish compatibility</a>, <a href="/identify/">identify a fish from a photo</a>, or browse detailed <a href="guides/">fish care guides</a> for hundreds of species.</p>
       </div>
     </div>
+
+    <div class="why">
+      <div>
+        <h2>Why use FishCare AI to plan your fish tank?</h2>
+        <p>Good aquarium care starts with understanding what each species actually needs. Different aquarium fish require different tank sizes, temperatures, water parameters, diets, social groups and tank mates. Advice that works for one species may be unsuitable for another. FishCare AI organises that information into practical fish tank resources you can use before and after adding fish to an aquarium.</p>
+      </div>
+      <div>
+        <ul class="checks">
+          <li>Research fish species and their care requirements</li>
+          <li>Find recommended tank sizes and water parameters</li>
+          <li>Compare fish tank mate compatibility</li>
+          <li>Check aquarium water conditions</li>
+          <li>Plan fish feeding</li>
+          <li>Identify fish from photos</li>
+          <li>Explore common fish diseases and symptoms</li>
+          <li>Calculate aquarium requirements</li>
+          <li>Learn freshwater fish care</li>
+        </ul>
+        <p class="why-foot">Instead of searching across dozens of websites, FishCare AI gives you a central starting point for everyday fish tank and aquarium care.</p>
+      </div>
+    </div>
+
+    <div class="split prose">
+      <div class="panel panel-img">
+        <img src="/assets/encyclopedia/real/angelfish-wikimedia-real.jpg" alt="" aria-hidden="true" loading="lazy" width="420" height="260">
+        <div class="pi-body">
+          <h2>Fish encyclopedia</h2>
+          <p>Every species has different care requirements. The <a href="/species">fish encyclopedia</a> helps aquarium keepers research species before adding them to a tank. Each fish profile covers adult size, minimum tank size, temperature, pH, diet, temperament, social requirements, compatibility, care difficulty and common health concerns.</p>
+          <p>This matters most when buying juvenile fish. A small fish at the aquarium store may eventually need a far larger tank than expected. Use the encyclopedia to research popular aquarium fish including bettas, guppies, mollies, goldfish, angelfish, discus, corydoras, tetras, gouramis, barbs, loaches and cichlids.</p>
+        </div>
+      </div>
+      <div class="panel tint deco">
+        <h3 style="margin-top:0;font-family:var(--serif);font-size:1.5rem;font-weight:600">Freshwater fish care</h3>
+        <p><a href="guides/fish-care-for-beginners/">Fish care for beginners</a> begins with a properly sized and cycled aquarium. Before adding fish, make sure the tank has suitable filtration and an established nitrogen cycle, and test ammonia, nitrite, nitrate, temperature and pH regularly.</p>
+        <p>Requirements vary sharply between species. Betta fish generally prefer warm water and gentle flow. Goldfish produce large amounts of waste and need strong filtration. Discus require warm, stable water, while schooling fish such as many tetras should be kept in appropriate groups. FishCare AI publishes species-specific fish care guides so you can research those differences rather than applying one rule to every aquarium fish.</p>
+      <svg class="plants" viewBox="0 0 400 120" preserveAspectRatio="xMidYMax meet" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M40 120c0-30 8-58 26-82M40 120c-4-24-16-44-30-56M66 120c2-36 14-62 34-80M200 120c0-40-6-70-22-96M200 120c4-34 18-60 40-78M210 120c-10-22-26-36-44-44M330 120c0-28 10-52 28-70M330 120c-6-30-22-52-42-64M350 120c6-20 20-34 38-40"/><circle cx="120" cy="40" r="5"/><circle cx="132" cy="22" r="3.5"/><circle cx="280" cy="30" r="4"/><circle cx="290" cy="12" r="2.5"/><path d="M0 119h400" stroke-opacity=".5"/></svg>
+      </div>
+    </div>
+
+    <div class="tools-block">
+      <h2>Free FishCare AI aquarium tools</h2>
+      <p>Fish care often involves calculations that are hard to make from general advice alone, so the aquarium tools here are built around the questions fishkeepers actually ask.</p>
+      <div class="tgrid">
+        <div class="tcell">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10c3 1.5 6 1.5 9 0s6-1.5 9 0"/></svg></div>
+          <h3>Aquarium size calculator</h3>
+          <p>How big should a fish tank be? The <a href="/tools/aquarium-size-calculator/">aquarium size calculator</a> estimates an appropriate tank size for the fish you want to keep. Tank size is a core part of a responsible fish tank plan: adult size, activity level, territorial behaviour, group size, waste production and swimming space all matter.</p>
+        </div>
+        <div class="tcell">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12c2.5-4 6-5 9-2.5L14 12l-3 2.5C8 17 4.5 16 2 12z"/><path d="M22 12c-1.5-2.5-3.5-3-5.5-1.5L15 12l1.5 1.5c2 1.5 4 1 5.5-1.5z"/></svg></div>
+          <h3>Fish compatibility checker</h3>
+          <p>Choosing compatible tank mates is essential to a stable fish tank. The <a href="/tools/fish-compatibility-checker/">fish compatibility checker</a> compares species on temperament, adult size, water conditions and temperature range. Use it before introducing new fish to an established aquarium.</p>
+        </div>
+        <div class="tcell">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></div>
+          <h3>Aquarium water parameter checker</h3>
+          <p>Water quality affects almost every aspect of fish health. The <a href="/tools/water-parameter-checker/">water parameter checker</a> helps you read ammonia, nitrite, nitrate, pH, temperature and hardness against safe ranges. If a fish suddenly hides, gasps, refuses food or swims unusually, testing the water should be one of your first steps.</p>
+        </div>
+        <div class="tcell">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 2.5"/></svg></div>
+          <h3>Fish feeding calculator</h3>
+          <p>Correct feeding is another daily part of aquarium care. Overfeeding degrades water quality, and species differ in what they need. The <a href="/tools/fish-feeding-calculator/">fish feeding calculator</a> gives a practical starting point for how much and how often to feed.</p>
+        </div>
+        <div class="tcell">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></div>
+          <h3>Aquarium planner</h3>
+          <p>Planning before buying fish prevents many common problems. The <a href="/tools/aquarium-planner/">aquarium planner</a> walks through tank size, stocking, compatibility, equipment and cycling before you build the community.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="health prose">
+      <div class="panel">
+        <h2>Fish health resources</h2>
+        <p>Is a fish not eating, hiding, gasping at the surface, swimming sideways or showing white spots? Behaviour gives useful clues, but similar symptoms have many different causes. The <a href="/fish-health">fish health library</a> covers common problems, symptoms, likely causes and prevention.</p>
+        <p>Popular disease guides: <a href="/aquarium-fish-diseases/clownfish/">clownfish health problems</a>, <a href="/fish-health/fish/betta-fish">betta fish diseases</a>, <a href="/fish-health/fish/goldfish">goldfish diseases</a>, <a href="/aquarium-fish-diseases/angelfish-diseases/">angelfish diseases</a> and <a href="/aquarium-fish-diseases/discus-diseases/">discus diseases</a>. Puffer, oscar and koi keepers can start with <a href="/fish-health/fish/dwarf-puffer">dwarf (pea) puffer diseases</a>, <a href="/fish-health/fish/figure-eight-puffer">figure eight puffer diseases</a>, <a href="/fish-health/fish/porcupine-puffer">porcupine puffer diseases</a>, <a href="/guides/oscar-fish-care/diseases/">oscar fish diseases</a> and <a href="/fish-health/fish/koi">koi diseases</a>.</p>
+        <p class="callout">Warning signs worth acting on include loss of appetite, rapid breathing, gasping at the surface, white spots, clamped or torn fins, unusual hiding, faded colour, bloating, buoyancy problems, rubbing against objects and erratic swimming. For the two most common, follow the day-by-day <a href="/guides/ich-treatment/">ich treatment schedule</a> or the <a href="/guides/fin-rot-treatment/">fin rot treatment plan</a>, and write your readings down in the free <a href="/tools/aquarium-log/">aquarium log</a> while you treat.</p>
+        <p class="note">Before assuming a specific disease, check the environment. Poor water quality, ammonia or nitrite exposure, wrong temperature, low oxygen, aggression, overcrowding and sudden chemistry changes all cause stress. These fish health resources are educational and are not a substitute for diagnosis or treatment by a qualified aquatic veterinarian.</p>
+      </div>
+      <div class="panel panel-img">
+        <img src="/assets/encyclopedia/real/corydoras-wikimedia-real.jpg" alt="" aria-hidden="true" loading="lazy" width="420" height="260">
+        <div class="pi-body">
+          <h2>Identify your fish</h2>
+          <p>Knowing the correct species is essential before you stock a fish tank. If you are not sure what you have, the <a href="/identify/">fish identification tool</a> matches a clear photo against possible species. From there, open that species profile to research tank size, temperature, water parameters, diet, temperament and compatibility. Correct identification prevents serious mistakes, because visually similar species can reach very different adult sizes. Caught or spotted a fish in the wild? Compare it against our picture charts for <a href="/identify/gulf-of-mexico-fish-identification">Gulf of Mexico</a>, <a href="/identify/florida-fish-identification">Florida</a>, <a href="/identify/caribbean-fish-identification">Caribbean</a>, <a href="/identify/reef-fish-identification">reef</a> and <a href="/identify/freshwater-fish-identification">freshwater</a> fish, or the full <a href="/identify/fish-identification-chart">fish identification chart</a>.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="split prose">
+      <div class="panel tint" style="grid-column:1/-1">
+        <h2>Fish care for beginners</h2>
+        <p>New to keeping fish? <a href="guides/fish-care-for-beginners/">Fish care for beginners</a> comes down to a few essentials.</p>
+        <p style="columns:2 320px;column-gap:40px">First, choose an aquarium large enough for the adult size and number of fish you plan to keep. Second, establish the nitrogen cycle before fully stocking it: beneficial bacteria convert toxic ammonia into nitrite and then nitrate, and in a cycled aquarium ammonia and nitrite should both read 0 ppm. Third, research every species before buying it, checking adult size, temperature range, pH, diet, temperament, minimum group size and compatibility. Finally, keep a consistent routine of feeding, observation, water testing, partial water changes and equipment maintenance. Those habits are the foundation of a stable, long-term fish tank.</p>
+      </div>
+    </div>
+
+    <div class="popular">
+      <div class="popular-head">
+        <h2>Popular fish care guides</h2>
+        <p>Detailed care information for the species people keep most:</p>
+      </div>
+      <ul class="plist">
+        <li><a href="guides/betta-fish-care/">Betta fish care</a> — tank size, temperature, feeding, filtration, behaviour, tank mates and common health concerns.</li>
+        <li><a href="guides/goldfish-care/">Goldfish care</a> — tank requirements, filtration, feeding, water quality, growth, and fancy versus single-tail varieties.</li>
+        <li><a href="guides/guppy-fish-care/">Guppy care</a> — tank setup, water parameters, diet, breeding, group management and suitable tank mates.</li>
+        <li><a href="guides/angelfish-care/">Angelfish care</a> — tank size, temperature, feeding, behaviour, growth and compatibility.</li>
+        <li><a href="guides/discus-fish-care-requirements/">Discus fish care</a> — temperature, water quality, tank size, group size and feeding.</li>
+        <li><a href="guides/koi-fish-care/">Koi fish care</a> — pond volume, filtration, feeding, oxygenation and long-term care.</li>
+      </ul>
+    </div>
+
+    <div class="closing">
+      <h2>Start better fish care with FishCare AI</h2>
+      <p>Healthy fish begin with better information. FishCare AI brings fish care guides, aquarium tools, species profiles, compatibility information, fish health resources and fish identification together in one place. Whether you are starting a first aquarium or looking after an established collection, it can help you research species, plan the tank, understand water quality, choose compatible fish and build a better daily routine with FishCare AI.</p>
+    </div>
   </div>
 </section>
-
-<section class="sec sec-w">
-  <div class="con" style="max-width:720px">
-    <div class="sh"><div class="tag">FAQ</div><h2>Fish care FAQ</h2><p>Quick answers to common aquarium care questions about feeding, water changes, oxygen, bowls, and fish health.</p></div>
-    ${FAQS.map((f,i)=>`
-    <div class="fqi">
-      <button class="fqq" onclick="toggleFaq(${i})" id="fqq${i}">${f[0]} <span id="farr${i}">▾</span></button>
-      <div class="fqa hide" id="fqa${i}">${f[1]}</div>
-    </div>`).join('')}
-    <div style="text-align:center;margin-top:22px"><button class="btn bo" onclick="goto('blog')">Browse All Guides →</button></div>
+<!-- FAQ -->
+<section class="cw-faq sec ways">
+  <div class="con faq-grid">
+    <div class="sh"><div class="tag">FAQ</div><h2>Fish care FAQ</h2><p>Quick answers to common aquarium care questions about feeding, water changes, oxygen, bowls, and fish health.</p>
+    </div>
+    <div>
+      <div class="fqi"><button class="fqq" onclick="toggleFaq(0)" id="fqq0">How often should I feed my fish? <span id="farr0">▾</span></button><div class="fqa hide" id="fqa0">Most aquarium fish should be fed once or twice daily, only as much as they can eat in about two minutes. Uneaten food should be removed because it breaks down into ammonia and can quickly harm water quality.</div></div>
+      <div class="fqi"><button class="fqq" onclick="toggleFaq(1)" id="fqq1">How often should I change aquarium water? <span id="farr1">▾</span></button><div class="fqa hide" id="fqa1">Many beginner tanks do well with a 20-30% water change every week or every other week, but the right schedule depends on tank size, fish load, plants, filtration, and nitrate readings. Always use dechlorinated, temperature-matched water.</div></div>
+      <div class="fqi"><button class="fqq" onclick="toggleFaq(2)" id="fqq2">What water parameters are most important for fish care? <span id="farr2">▾</span></button><div class="fqa hide" id="fqa2">Ammonia and nitrite should always be 0 ppm. Nitrate should usually stay below 20-40 ppm, depending on the species. Temperature, pH, and hardness should match the fish you keep, and sudden changes should be avoided.</div></div>
+      <div class="fqi"><button class="fqq" onclick="toggleFaq(3)" id="fqq3">Why are my fish gasping at the surface? <span id="farr3">▾</span></button><div class="fqa hide" id="fqa3">Fish gasping at the surface may indicate low oxygen, ammonia or nitrite poisoning, high temperature, overcrowding, or poor circulation. Increase surface movement, test the water immediately, and stop feeding until the cause is clear.</div></div>
+      <div class="fqi"><button class="fqq" onclick="toggleFaq(4)" id="fqq4">Can fish live in a bowl? <span id="farr4">▾</span></button><div class="fqa hide" id="fqa4">Most fish should not live in bowls long term because bowls are small, unstable, and usually lack filtration and oxygen exchange. If a fish is already in a bowl, keep water clean with frequent partial changes and plan an upgrade to a filtered aquarium.</div></div>
+      <div class="fqi"><button class="fqq" onclick="toggleFaq(5)" id="fqq5">How do I know if my fish is sick? <span id="farr5">▾</span></button><div class="fqa hide" id="fqa5">Warning signs include clamped fins, white spots, torn fins, rapid breathing, loss of appetite, hiding, floating problems, faded color, or unusual swimming. Test water first because many fish health problems begin with poor water quality.</div></div>
+      <div class="fqi"><button class="fqq" onclick="toggleFaq(6)" id="fqq6">What is FishCare AI? <span id="farr6">▾</span></button><div class="fqa hide" id="fqa6">FishCare AI is a fish care and aquarium information platform that combines fish species profiles, fish care guides, aquarium tools, fish health resources, compatibility information, and fish identification. The goal is to make reliable fish care information easier for aquarium owners to find and use.</div></div>
+      <div class="fqi"><button class="fqq" onclick="toggleFaq(7)" id="fqq7">How can FishCare AI help me care for my fish? <span id="farr7">▾</span></button><div class="fqa hide" id="fqa7">FishCare AI helps you research species, understand fish care requirements, check tank mate compatibility, evaluate aquarium water parameters, plan feeding, estimate tank requirements, identify fish from a photo, and explore common fish health problems.</div></div>
+      <div class="fqi"><button class="fqq" onclick="toggleFaq(8)" id="fqq8">What are the basics of good fish care? <span id="farr8">▾</span></button><div class="fqa hide" id="fqa8">Good fish care starts with an appropriately sized and cycled aquarium, stable water quality, correct temperature, species-appropriate feeding, compatible tank mates, sensible stocking levels, and regular aquarium maintenance. Always research the specific requirements of each fish species.</div></div>
+      <div class="fqi"><button class="fqq" onclick="toggleFaq(9)" id="fqq9">Why is my fish acting strangely? <span id="farr9">▾</span></button><div class="fqa hide" id="fqa9">Unusual fish behavior can have many causes, including poor water quality, inappropriate temperature, low oxygen, stress, aggression, incompatible tank mates, or illness. Test your aquarium water and review that species normal fish care requirements before trying to identify a specific disease.</div></div>
+      <div class="faq-more"><a class="btn bo" href="guides/">Browse All Guides →</a></div>
+    </div>
   </div>
 </section>
-
-<section class="nls">
-  <div class="con" style="max-width:640px">
-    <div class="tag" style="color:rgba(255,255,255,.9);background:rgba(255,255,255,.15)">📧 Newsletter</div>
-    <h2>Get Weekly Fish Care Tips</h2>
-    <p>Get practical care tips, new guide alerts and aquarium tool updates. Free, with an unsubscribe link in every email.</p>
-    <form class="nlf" name="newsletter" method="POST" action="/thank-you/" data-netlify="true" netlify-honeypot="bot-field" onsubmit="submitNetlifyForm(event,'newsletter')">
-      <input type="hidden" name="form-name" value="newsletter"/>
-      <input type="hidden" name="source" value="homepage-newsletter"/>
-      <p style="display:none"><label>Do not fill this out: <input name="bot-field"/></label></p>
-      <input type="email" name="email" placeholder="Enter your email" required/>
-      <button type="submit">Subscribe →</button>
-    </form>
+<!-- NEWSLETTER -->
+<section class="nls ways">
+  <div class="con">
+    <div class="nls-card">
+      <div>
+        <div class="tag">📧 Newsletter</div>
+        <h2>Get Weekly Fish Care Tips</h2>
+        <p>Get practical care tips, new guide alerts and aquarium tool updates. Free, with an unsubscribe link in every email.</p>
+      </div>
+      <form class="nlf" name="newsletter" method="POST" action="/thank-you/" data-netlify="true" netlify-honeypot="bot-field" onsubmit="submitNetlifyForm(event,'newsletter')">
+        <input type="hidden" name="form-name" value="newsletter">
+        <input type="hidden" name="source" value="homepage-newsletter">
+        <p style="display:none"><label>Do not fill this out: <input name="bot-field"></label></p>
+        <input type="email" name="email" placeholder="Enter your email" required="">
+        <button type="submit">Subscribe →</button>
+      </form>
+    </div>
   </div>
 </section>`;
 }

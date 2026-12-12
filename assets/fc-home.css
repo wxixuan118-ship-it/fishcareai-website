@@ -1,0 +1,171 @@
+/* FishCare AI homepage — Clearwater restructure (2026-12-12)
+   Same content as the live homepage, re-ordered task-first and merged from
+   15 stacked sections into 8 bands. Loaded after the page's inline <style>. */
+html:root{--cw-ink:#0B2238;--cw-ink-2:#2E4A63;--cw-mu:#56708A;--cw-deep:#051A2C;--cw-navy:#0B2E4F;
+  --cw-p:#0F6FA8;--cw-s:#0E8077;--cw-s-hi:#18A999;--cw-foam:#F4F9FB;--cw-sky:#E7F4FB;--cw-line:#DCE8EF;--cw-line-2:#C7DDE9;
+  --cw-sh:0 1px 2px rgba(11,34,56,.05),0 8px 24px rgba(11,34,56,.06)}
+html{scroll-behavior:auto}
+html body{background:var(--cw-foam)}
+html body .con{max-width:1180px}
+
+/* ---- rhythm: one section header pattern, tighter vertical spacing ---- */
+html body .sec,html body .intro{padding:56px 0}
+html body .sh{text-align:left;margin:0 0 26px;max-width:720px}
+html body .sh h2{font-size:clamp(1.6rem,2.6vw,2.1rem);line-height:1.15;margin:6px 0 8px;text-wrap:balance}
+html body .sh p{font-size:1rem;line-height:1.6;color:var(--cw-ink-2);margin:0;max-width:62ch}
+html body .cw-sub{padding:0 0 56px!important;background:transparent!important}
+html body .cw-sub .sh{margin-bottom:16px;padding-top:28px;border-top:1px solid var(--cw-line);max-width:none}
+html body .cw-sub .sh h2{font-family:var(--sans,'Plus Jakarta Sans',sans-serif);font-size:1.12rem;font-weight:700;letter-spacing:0;margin:0}
+html body .cw-sub .sh .tag,html body .cw-sub .sh p{display:none}
+html body .cw-lead{padding-bottom:32px!important}
+html body .cw-band{background:#fff;border-top:1px solid var(--cw-line);border-bottom:1px solid var(--cw-line)}
+html body .cw-band .sec{background:transparent}
+html body .cw-band.cw-problems,html body .cw-band.cw-problems .sec{background:var(--cw-foam)}
+
+/* ---- hero: shorter, with four task entries ---- */
+html body .hero.seohero{padding:44px 0 56px;min-height:0}
+html body .hero.seohero h1{font-size:clamp(2rem,3.6vw,3rem);line-height:1.08;margin-bottom:14px}
+html body .hero-lede{font-size:1.05rem;margin-bottom:20px;max-width:54ch}
+html body .hero-tasks{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:560px}
+html body .hero-tasks a{display:block;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.07);
+  border:1px solid rgba(255,255,255,.16);color:#fff;text-decoration:none;transition:background .15s,border-color .15s}
+html body .hero-tasks a:hover{background:rgba(24,169,153,.22);border-color:rgba(143,230,218,.5)}
+html body .hero-tasks b{display:block;font-size:.95rem;font-weight:700;line-height:1.3}
+html body .hero-tasks b::after{content:" →";color:#8FE6DA}
+html body .hero-tasks span{display:block;font-size:.8rem;color:rgba(255,255,255,.68);margin-top:2px}
+html body .hstats{margin-top:22px;padding-top:16px}
+html body .hstat strong{font-size:1.5rem}
+
+/* ---- 1. start here: 8 entries, 4 x 2 ---- */
+html body .cw-start{background:var(--cw-foam)!important;padding:48px 0 56px}
+html body .cw-start .bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+html body .cw-start .way{grid-column:auto!important;grid-row:auto!important;background:#fff!important;color:var(--cw-ink)!important;
+  border:1px solid var(--cw-line);border-radius:16px;padding:18px;box-shadow:var(--cw-sh);display:flex;flex-direction:column;min-height:0}
+html body .cw-start .way:hover{border-color:var(--cw-s-hi);transform:none}
+html body .cw-start .way .ti{width:40px;height:40px;font-size:1.25rem;margin-bottom:10px;background:var(--cw-sky)!important}
+html body .cw-start .way h3{font-size:1.05rem;margin:0 0 6px;color:var(--cw-ink)!important}
+html body .cw-start .way p{font-size:.88rem;line-height:1.5;color:var(--cw-ink-2)!important;margin:0 0 12px;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+html body .cw-start .way .go{margin-top:auto;font-size:.86rem;font-weight:700;color:var(--cw-s)!important}
+
+/* ---- 2. tools + calculators in one band ---- */
+html body .tools2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+html body .cw-sub .tools2{grid-template-columns:repeat(4,minmax(0,1fr))}
+html body .tool{background:#fff!important;color:var(--cw-ink)!important;border:1px solid var(--cw-line);border-radius:16px;
+  padding:16px 18px;box-shadow:none;display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:start}
+html body .tool .ti,html body .tool .ic{grid-row:1/3;width:40px;height:40px;font-size:1.2rem;margin:0;background:var(--cw-sky)!important;color:var(--cw-p)!important}
+html body .tool h3{font-size:1rem;margin:0 0 2px;color:var(--cw-ink)!important}
+html body .tool p{grid-column:2;font-size:.86rem;line-height:1.5;color:var(--cw-ink-2)!important;margin:0 0 8px}
+html body .tool .btn{grid-column:2;justify-self:start;background:none!important;color:var(--cw-s)!important;padding:0;border:0;
+  font-size:.86rem;font-weight:700;white-space:normal;text-align:left}
+html body .tool .btn:hover{text-decoration:underline;transform:none}
+
+/* ---- 3. problems: photo paths + quick answers ---- */
+html body .paths{color:var(--cw-ink)}
+html body .paths .sh h2{color:var(--cw-ink)}html body .paths .sh p{color:var(--cw-ink-2)}
+html body .paths .sh .tag{color:var(--cw-s)}
+html body .path-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+html body .path{grid-column:auto!important;min-height:230px;border-radius:16px}
+html body .path h3{font-size:1rem}
+html body .path p{font-size:.82rem;line-height:1.45}
+html body .qgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+html body .qcard{padding:14px 16px;border-radius:14px;background:#fff;border:1px solid var(--cw-line);box-shadow:none}
+html body .qcard h3{font-size:.95rem;margin:0 0 4px}
+html body .qcard p{font-size:.82rem;line-height:1.45;margin:0}
+html body .qcard::after,html body .qcard .arr{display:none}
+
+/* ---- 4. fish: photo cards + topic links as a compact list ---- */
+html body .kgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+html body .kcard{border-radius:16px;border:1px solid var(--cw-line);box-shadow:none;background:#fff}
+html body .kcard-img{height:130px;object-fit:cover;width:100%}
+html body .kcard-body{padding:14px 16px}
+html body .kcard-body h3{font-size:1.02rem;margin:0 0 4px}
+html body .kcard-body p{font-size:.84rem;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+html body .kcard-meta{font-size:.76rem!important;color:var(--cw-s)!important;-webkit-line-clamp:1}
+html body .species-showcase .center-btn,html body .species-showcase .con>p:last-child{margin-top:18px}
+html body .cw-topics .lead-link{font-size:.92rem;margin:0 0 14px;color:var(--cw-ink-2)}
+html body .cw-topics .pgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+html body .cw-topics .pcard{background:#fff;border:1px solid var(--cw-line);border-radius:14px;box-shadow:none;min-height:0;display:block}
+html body .cw-topics .pcard-media{display:none}
+html body .cw-topics .pcard-body{padding:14px 16px}
+html body .cw-topics .pcard .tag{display:none}
+html body .cw-topics .pcard h3{font-size:.95rem;margin:0 0 4px}
+html body .cw-topics .pcard p{font-size:.82rem;line-height:1.45;margin:0 0 8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+html body .cw-topics .pcard .btn{background:none!important;color:var(--cw-s)!important;padding:0;font-size:.84rem;font-weight:700}
+
+/* ---- 5. species profiles: dense index, all 30 links kept ---- */
+html body .cw-profiles{background:var(--cw-foam)!important}
+html body .cw-profiles .g4{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+html body .cw-profiles .card{padding:12px 14px!important;border-radius:12px;border:1px solid var(--cw-line);box-shadow:none;background:#fff;text-align:left}
+html body .cw-profiles .card:hover{border-color:var(--cw-s-hi);transform:none;box-shadow:none}
+html body .cw-profiles .card h3{font-size:.92rem!important;margin:0;color:var(--cw-ink)}
+html body .cw-profiles .card p{font-size:.76rem!important;margin:0;line-height:1.4;color:var(--cw-mu)}
+html body .cw-profiles .card .kcard-meta{color:var(--cw-ink-2)!important;margin-top:4px}
+html body .cw-profiles .center-btn{margin-top:20px;text-align:left}
+
+/* ---- 6. setup table ---- */
+html body .cw-setup{background:#fff!important;border-top:1px solid var(--cw-line)}
+
+/* ---- 7. app + video side by side ---- */
+html body .cw-appvid{background:linear-gradient(165deg,#051A2C,#0B2E4F);padding:48px 0}
+html body .cw-appvid-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:22px;align-items:stretch}
+html body .cw-appvid .happ,html body .cw-appvid .hvid{padding:0;background:none;margin:0}
+html body .cw-appvid .happ .con,html body .cw-appvid .hvid .con{padding:0;max-width:none;height:100%}
+html body .cw-appvid .happ-box{height:100%;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14)}
+html body .cw-appvid .hvid-grid{display:block;height:100%;padding:18px;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14)}
+html body .cw-appvid .hvid-copy{margin-top:14px;color:rgba(255,255,255,.84)}
+html body .cw-appvid .hvid-copy h2{color:#fff;font-size:1.25rem;margin:4px 0 6px}
+html body .cw-appvid .hvid-copy p{color:rgba(255,255,255,.8);font-size:.9rem}
+html body .cw-appvid .hvid-copy a{color:#8FE6DA}
+html body .cw-appvid .hvid-copy .tag{color:#8FE6DA}
+
+/* ---- 8. about (long-form SEO copy): calm editorial block near the end ---- */
+html body .cw-about{background:#fff;border-top:1px solid var(--cw-line)}
+html body .cw-about .panel{box-shadow:none;border:1px solid var(--cw-line)}
+html body .cw-faq{background:var(--cw-foam)!important}
+
+@media(max-width:1000px){
+  html body .cw-start .bento,html body .kgrid,html body .cw-topics .pgrid,html body .cw-sub .tools2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  html body .tools2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  html body .path-grid,html body .qgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  html body .cw-profiles .g4{grid-template-columns:repeat(3,minmax(0,1fr))}
+  html body .cw-appvid-grid{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  html body .sec,html body .intro{padding:40px 0}
+  html body .hero.seohero{padding:28px 0 44px}
+  html body .tools2,html body .cw-sub .tools2,html body .cw-topics .pgrid,html body .qgrid{grid-template-columns:1fr}
+  html body .cw-start .bento{gap:10px}
+  html body .cw-start .way{padding:14px}
+  html body .cw-start .way p{display:none}
+  html body .path-grid{grid-template-columns:1fr}
+  html body .path{min-height:150px}
+  html body .cw-profiles .g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  html body .cw-profiles .card p:not(.kcard-meta){display:none}
+  html body .kcard-img{height:100px}
+  html body .kcard-body p:not(.kcard-meta){display:none}
+  html body .hero-tasks a{padding:10px 12px}
+  html body .hero-tasks span{display:none}
+}
+
+/* ---- fixes after first render ---- */
+html body .path-grid{grid-template-columns:repeat(6,minmax(0,1fr))!important}
+html body .path-grid .path{grid-column:span 2!important;min-height:210px}
+html body .path-grid .path:nth-child(n+4){grid-column:span 3!important}
+html body .cw-profiles .g4{grid-template-columns:repeat(5,minmax(0,1fr))!important}
+
+/* about copy: fully expanded, tightened spacing between its blocks */
+html body .cw-about{padding:56px 0}
+html body .cw-about .con>*{margin-top:0!important;margin-bottom:28px!important}
+html body .cw-about .con>*:last-child{margin-bottom:0!important}
+@media(max-width:1000px){
+  html body .path-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  html body .path-grid .path,html body .path-grid .path:nth-child(n+4){grid-column:auto!important}
+  html body .cw-profiles .g4{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}
+@media(max-width:600px){
+  html body .path-grid{grid-template-columns:1fr!important}
+  html body .cw-profiles .g4{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+
+html body .fc-header-ad{background:transparent!important;border-bottom:1px solid var(--cw-line)!important}
