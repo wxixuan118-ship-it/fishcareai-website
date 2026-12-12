@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Render the affiliate link boxes: Amazon (searches, plus products in PRODUCTS)
-and partner stores (PARTNER_PAGES).
+"""Render the affiliate link boxes: Amazon (searches, plus products in PRODUCTS),
+Amazon product-only boxes (PRODUCT_PAGES) and partner stores (PARTNER_PAGES).
 
   build.py render   write the boxes into the pages
   build.py check    fail if a page is out of date
@@ -56,11 +56,42 @@ CATEGORIES = {
     'guppy-food': ('Guppy food', 'guppy fish food'),
     'betta-food': ('Betta food', 'betta fish food'),
     'parrot-food': ('Blood parrot food', 'blood parrot fish food'),
+    # Campaign products (PRODUCT_PAGES). The search is a fallback only.
+    'coospider-uv-600': ('Coospider 600 GPH filter with UV light', 'coospider aquarium filter uv 600gph'),
+    'coospider-jup-01': ('Coospider JUP-01 filter with 9 W UV light', 'coospider jup-01'),
+    'deggox-baffle': ('DEGGOX baffle for hang-on-back filter outlets', 'deggox filter baffle'),
+    'pallipartners-binocular': ('PalliPartners binocular microscope, 40X–2000X', 'pallipartners binocular microscope'),
+    'pallipartners-trinocular': ('PalliPartners trinocular microscope with 5 MP camera', 'pallipartners trinocular microscope'),
 }
 
 # key: ASIN. The comment gives the listing title and the date it was checked.
 PRODUCTS = {
     'api-test-kit': 'B000255NCI',  # API Freshwater Master Test Kit 800-Test, 2026-11-30
+    # Amazon Associates campaign products, added 2026-12-12. ASINs and descriptions come from
+    # the campaign list; the listings could not be opened to check them. Page URLs have to be
+    # submitted in Associates Central by: trinocular 2027-01-04, binocular 2027-01-06,
+    # Coospider 2027-01-31, DEGGOX 2027-03-31.
+    'coospider-uv-600': 'B0GGMJ6P43',
+    'coospider-jup-01': 'B07DFR6CRQ',  # out of stock on 2026-12-12
+    'deggox-baffle': 'B0HK3TFD39',
+    'pallipartners-binocular': 'B0H3KQVSRV',
+    'pallipartners-trinocular': 'B0GZ2PGJVL',
+}
+
+# Product-only boxes with their own markers (product-links), so a page can carry one next to
+# its search box. page: (heading, text to insert before, [(product key, note), ...])
+PRODUCT_PAGES = {
+    'guides/how-to-get-rid-of-algae-in-fish-tank': ('Filters with a UV light for green water', '<h2 id="drops">', [
+        ('coospider-uv-600', 'For large tanks. At 4–6 times turnover, 600 GPH suits roughly 100–150 gallons, so go by the flow rate, not the widest tank range on the listing.'),
+        ('coospider-jup-01', 'Listed for 40–80 gallon tanks. Out of stock when we added this link in December 2026.'),
+    ]),
+    'guides/betta-fish-care/tank-setup': ('Soften a hang-on-back filter', '<h2 id="heating">', [
+        ('deggox-baffle', 'Sits on the filter outlet to spread the flow. Check that it fits your filter\'s outlet width, and keep a pre-filter sponge on the intake.'),
+    ]),
+    'guides/saltwater-fish-quarantine': ('Microscopes for checking skin and gill samples', '<h2 id="faq">', [
+        ('pallipartners-binocular', 'Parasites such as marine ich are looked for at 40X–400X, so this range covers it. Taking a skin or gill sample safely takes training; ask an aquatic vet first.'),
+        ('pallipartners-trinocular', 'The camera lets you send a photo of what you see to a vet or a fish health forum.'),
+    ]),
 }
 
 # page: (heading, text to insert before, [(category, note), ...])
@@ -199,7 +230,7 @@ def esc(value):
     return html.escape(value, quote=True)
 
 
-def render_box(page, heading, links):
+def render_box(page, heading, links, prefix='shop'):
     if not links:
         return ''
     intro = 'This link opens' if len(links) == 1 else 'These links open'
@@ -229,7 +260,7 @@ def render_box(page, heading, links):
             f'aria-label="{esc(aria)} (paid link, opens in a new tab)">{action}</a></li>')
     return '\n'.join([
         f'<link rel="stylesheet" href="/assets/shop-links.css?v={VERSION}">',
-        f'<aside class="shop-links" data-shop-links="shop-{esc(page.split("/")[-1])}" aria-label="{esc(heading)}">',
+        f'<aside class="shop-links" data-shop-links="{prefix}-{esc(page.split("/")[-1])}" aria-label="{esc(heading)}">',
         f'<p class="sl-heading">{esc(heading)}</p>',
         '<p class="sl-note"><strong>Paid links.</strong> As an Amazon Associate I earn from qualifying purchases. '
         f'{intro} {what}'
@@ -370,7 +401,7 @@ def main():
     if command not in ('render', 'check'):
         sys.exit(__doc__)
     out, stale = {}, []
-    for page in dict.fromkeys([*PAGES, *PARTNER_PAGES]):
+    for page in dict.fromkeys([*PAGES, *PARTNER_PAGES, *PRODUCT_PAGES]):
         path = ROOT / page / 'index.html'
         old = path.read_bytes().decode('utf-8')  # bytes: keep line endings
         new = old
@@ -378,6 +409,9 @@ def main():
             new = apply(new, page, *PAGES[page])
         if page in PARTNER_PAGES:
             new = apply(new, page, *PARTNER_PAGES[page], kind='partner-links', render=render_partner_box)
+        if page in PRODUCT_PAGES:
+            new = apply(new, page, *PRODUCT_PAGES[page], kind='product-links',
+                        render=lambda *args: render_box(*args, prefix='products'))
         if new != old:
             out[path] = new
             stale.append(page)
@@ -385,7 +419,7 @@ def main():
         sys.exit('out of date, run render: ' + ', '.join(stale))
     for path, text in out.items():
         path.write_bytes(text.encode('utf-8'))
-    pages = len(set(PAGES) | set(PARTNER_PAGES))
+    pages = len(set(PAGES) | set(PARTNER_PAGES) | set(PRODUCT_PAGES))
     print(f'{command} ok: {pages} pages, {len(out)} changed')
 
 
