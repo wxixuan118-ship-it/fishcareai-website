@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.fishcareai.com/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/"/>
   </url>
   <url>
     <loc>https://www.fishcareai.com/about/</loc>
@@ -10,7 +13,7 @@
   </url>
   <url>
     <loc>https://www.fishcareai.com/affiliate-disclosure/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://www.fishcareai.com/amphibians/axolotl/</loc>
@@ -90,7 +93,7 @@
   </url>
   <url>
     <loc>https://www.fishcareai.com/calculators/angelfish-tank-size/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://www.fishcareai.com/calculators/betta-fish-tank-size/</loc>
@@ -150,7 +153,7 @@
   </url>
   <url>
     <loc>https://www.fishcareai.com/calculators/guppy-tank-size/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://www.fishcareai.com/calculators/harlequin-rasbora-tank-size/</loc>
@@ -174,7 +177,7 @@
   </url>
   <url>
     <loc>https://www.fishcareai.com/calculators/molly-fish-tank-size/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://www.fishcareai.com/calculators/neon-tetra-tank-size/</loc>
@@ -241,8 +244,50 @@
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
+    <loc>https://www.fishcareai.com/pt-br/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/"/>
+  </url>
+  <url>
+    <loc>https://www.fishcareai.com/pt-br/guides/betta-fish-care/tank-mates/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/betta-fish-care/tank-mates/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/betta-fish-care/tank-mates/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/betta-fish-care/tank-mates/"/>
+  </url>
+  <url>
+    <loc>https://www.fishcareai.com/pt-br/guides/cloudy-aquarium-water/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/cloudy-aquarium-water/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/cloudy-aquarium-water/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/cloudy-aquarium-water/"/>
+  </url>
+  <url>
+    <loc>https://www.fishcareai.com/pt-br/guides/how-to-cycle-a-fish-tank/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/how-to-cycle-a-fish-tank/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/how-to-cycle-a-fish-tank/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/how-to-cycle-a-fish-tank/"/>
+  </url>
+  <url>
+    <loc>https://www.fishcareai.com/pt-br/guides/ich-treatment/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/ich-treatment/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/ich-treatment/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/ich-treatment/"/>
+  </url>
+  <url>
+    <loc>https://www.fishcareai.com/pt-br/tools/aquarium-size-calculator/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/tools/aquarium-size-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/tools/aquarium-size-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/tools/aquarium-size-calculator/"/>
+  </url>
+  <url>
     <loc>https://www.fishcareai.com/resources/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://www.fishcareai.com/support/</loc>
@@ -322,7 +367,10 @@
   </url>
   <url>
     <loc>https://www.fishcareai.com/tools/aquarium-size-calculator/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/tools/aquarium-size-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/tools/aquarium-size-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/tools/aquarium-size-calculator/"/>
   </url>
   <url>
     <loc>https://www.fishcareai.com/tools/aquarium-substrate-calculator/</loc>

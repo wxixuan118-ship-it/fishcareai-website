@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.fishcareai.com/guides/</loc>
     <lastmod>2026-12-07</lastmod>
@@ -58,11 +58,14 @@
   </url>
   <url>
     <loc>https://www.fishcareai.com/guides/betta-fish-care/tank-mates/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/betta-fish-care/tank-mates/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/betta-fish-care/tank-mates/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/betta-fish-care/tank-mates/"/>
   </url>
   <url>
     <loc>https://www.fishcareai.com/guides/betta-fish-care/tank-setup/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://www.fishcareai.com/guides/betta-fish-care/temperature/</loc>
@@ -86,7 +89,10 @@
   </url>
   <url>
     <loc>https://www.fishcareai.com/guides/cloudy-aquarium-water/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/cloudy-aquarium-water/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/cloudy-aquarium-water/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/cloudy-aquarium-water/"/>
   </url>
   <url>
     <loc>https://www.fishcareai.com/guides/cloudy-eye-treatment/</loc>
@@ -142,7 +148,7 @@
   </url>
   <url>
     <loc>https://www.fishcareai.com/guides/fish-care-chart/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://www.fishcareai.com/guides/fish-care-for-beginners/</loc>
@@ -150,7 +156,7 @@
   </url>
   <url>
     <loc>https://www.fishcareai.com/guides/fish-care-kit/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://www.fishcareai.com/guides/fish-tank-filter/</loc>
@@ -294,11 +300,14 @@
   </url>
   <url>
     <loc>https://www.fishcareai.com/guides/how-to-cycle-a-fish-tank/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/how-to-cycle-a-fish-tank/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/how-to-cycle-a-fish-tank/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/how-to-cycle-a-fish-tank/"/>
   </url>
   <url>
     <loc>https://www.fishcareai.com/guides/how-to-get-rid-of-algae-in-fish-tank/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://www.fishcareai.com/guides/how-to-lower-ammonia-in-aquarium/</loc>
@@ -318,7 +327,7 @@
   </url>
   <url>
     <loc>https://www.fishcareai.com/guides/how-to-take-care-of-a-fish-for-kids/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://www.fishcareai.com/guides/how-to-take-care-of-a-fish-in-a-bowl/</loc>
@@ -330,7 +339,10 @@
   </url>
   <url>
     <loc>https://www.fishcareai.com/guides/ich-treatment/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/ich-treatment/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/ich-treatment/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/ich-treatment/"/>
   </url>
   <url>
     <loc>https://www.fishcareai.com/guides/koi-fish-care/</loc>
@@ -458,7 +470,7 @@
   </url>
   <url>
     <loc>https://www.fishcareai.com/guides/oscar-fish-care/white-spots/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://www.fishcareai.com/guides/parrot-fish-care/</loc>
@@ -662,7 +674,7 @@
   </url>
   <url>
     <loc>https://www.fishcareai.com/guides/saltwater-fish-quarantine/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://www.fishcareai.com/guides/saltwater-ich-treatment/</loc>

@@ -14,7 +14,39 @@
     "tools": "Tools",
     "faq": "Frequently asked questions"
    }
+  },
+  "pt-BR": {
+   "prefix": "pt-br",
+   "hreflang": "pt-BR",
+   "og_locale": "pt_BR",
+   "name": "Português (Brasil)",
+   "ui": {
+    "home": "Início",
+    "breadcrumb": "Trilha de navegação",
+    "guides": "Guias",
+    "tools": "Ferramentas",
+    "faq": "Perguntas frequentes"
+   }
   }
  },
- "alternates": {}
+ "alternates": {
+  "/": {
+   "pt-BR": "/pt-br/"
+  },
+  "/guides/betta-fish-care/tank-mates/": {
+   "pt-BR": "/pt-br/guides/betta-fish-care/tank-mates/"
+  },
+  "/guides/cloudy-aquarium-water/": {
+   "pt-BR": "/pt-br/guides/cloudy-aquarium-water/"
+  },
+  "/guides/how-to-cycle-a-fish-tank/": {
+   "pt-BR": "/pt-br/guides/how-to-cycle-a-fish-tank/"
+  },
+  "/guides/ich-treatment/": {
+   "pt-BR": "/pt-br/guides/ich-treatment/"
+  },
+  "/tools/aquarium-size-calculator/": {
+   "pt-BR": "/pt-br/tools/aquarium-size-calculator/"
+  }
+ }
 }

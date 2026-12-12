@@ -55,6 +55,7 @@
     { label: 'Affiliate Disclosure', href: '/affiliate-disclosure/' },
     { label: 'Disclaimer',    href: '/disclaimer/' },
     { label: 'Resources',     href: '/resources/' },
+    { label: 'Português (BR)', href: '/pt-br/' },
     { label: 'YouTube Channel', href: 'https://www.youtube.com/@FishCareAI', rel: 'me noopener', newTab: true },
   ];
 
