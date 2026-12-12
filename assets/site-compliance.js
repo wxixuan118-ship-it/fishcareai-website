@@ -237,26 +237,24 @@
   // and wider only. Phones keep just the in-content banner below the intro.
   var HEADER_AD_SLOT = '3685811054';
   function insertHeaderAd() {
-    if (window.innerWidth < 1024 || document.querySelector('.fc-header-ad')) return;
-    var nav = document.getElementById('fishcare-global-navigation') || document.querySelector('body > nav');
-    if (!nav || !nav.parentNode) return;
-    var pos = getComputedStyle(nav).position;
+    if (window.innerWidth < 1024 || document.querySelector('.fc-header-ad')) return false;
+    // No ad before the H1: the strip goes right under the page's title band
+    // (hero), on the reading surface. Pages without a title band, or with a
+    // very tall one, get the in-content banner instead (see insertTopAd).
+    var h1 = document.querySelector('h1');
+    if (!h1) return false;
+    var band = h1.closest('.hero,.guide-hero,.guide-photo-hero,.sp-hero,.wiki-hero,body>header,main>header,main>section:first-child');
+    if (!band || !band.parentNode) return false;
+    var r = band.getBoundingClientRect();
+    if (r.height > 1100 || !band.nextElementSibling) return false;
     var box = document.createElement('div');
-    box.className = 'fc-header-ad';
+    box.className = 'fc-header-ad fc-header-ad--below';
     box.style.minHeight = 'calc(90px + 2.1rem)';
-    // A fixed nav sits on top of the page flow; start the strip below it.
-    if (pos === 'fixed') box.style.marginTop = nav.getBoundingClientRect().height + 'px';
-    // Same backdrop as the nav, so the strip reads as part of the header
-    // rather than a white band between a dark nav and a dark hero.
-    var bg = getComputedStyle(nav).backgroundColor;
-    var m = /rgba?\(([^)]+)\)/.exec(bg || '');
-    var parts = m ? m[1].split(',') : [];
-    box.style.background = (parts.length >= 3 && (parts.length < 4 || parseFloat(parts[3]) > 0.5))
-      ? 'rgb(' + parts.slice(0, 3).join(',') + ')' : '#051A2C';
     box.innerHTML = '<ins class="adsbygoogle" style="display:inline-block;width:728px;height:90px"' +
       ' data-ad-client="' + ADSENSE_CLIENT + '" data-ad-slot="' + HEADER_AD_SLOT + '" data-full-width-responsive="false"></ins>';
-    nav.parentNode.insertBefore(box, nav.nextSibling);
+    band.parentNode.insertBefore(box, band.nextSibling);
     (window.adsbygoogle = window.adsbygoogle || []).push({});
+    return true;
   }
 
   // Top-of-content banner (ad unit "fishcareai-top-banner"). One fixed-size
@@ -268,11 +266,14 @@
   var TOP_AD_SLOT = '2226097566';
   function insertTopAd() {
     if (document.querySelector('.fc-top-ad')) return;
-    // Desktop gets the header banner instead: one ad in the first screen.
-    if (window.innerWidth >= 1024) return;
+    // Desktop gets the banner under the title band instead; this one is its
+    // fallback there (pages with no title band), so it is still one ad.
+    if (window.innerWidth >= 1024 && document.querySelector('.fc-header-ad')) return;
     var main = document.querySelector('main');
     if (!main) return;
     var ps = main.querySelectorAll('p');
+    var h1El = document.querySelector('h1');
+    var h1Bottom = h1El ? h1El.getBoundingClientRect().bottom + window.scrollY : 0;
     var target = null;
     for (var i = 0; i < ps.length && i < 40; i++) {
       var p = ps[i];
@@ -281,6 +282,7 @@
       if (words < 25) continue;
       var top = p.getBoundingClientRect().top + window.scrollY;
       if (top > 2600) return; // no intro near the top: leave it to Auto ads
+      if (h1Bottom && top < h1Bottom) continue; // never above the page title
       target = p;
       break;
     }
@@ -294,6 +296,7 @@
         if (!/^(SECTION|DIV|ARTICLE)$/.test(el.tagName) || skip.test(el.className || '')) continue;
         if (el.querySelector('form,input,select,button')) continue;
         if (el.getBoundingClientRect().height < 80) continue;
+        if (h1Bottom && el.getBoundingClientRect().bottom + window.scrollY < h1Bottom) continue; // never above the page title
         if (el.getBoundingClientRect().top + window.scrollY > 2600) return;
         var next = el.nextElementSibling;
         if (!next) return;
@@ -960,6 +963,7 @@
     if (document.getElementById('fishcare-app-bar') || appBannerSnoozed()) return;
 
     var platform = appPlatform();
+    if (platform === 'desktop' && document.querySelector('.happ .happ-qr')) return;
     var ua = navigator.userAgent;
     var iosSafari = platform === 'ios' && /Safari/.test(ua) && !/CriOS|FxiOS|EdgiOS|GSA\//.test(ua);
     if (iosSafari && document.querySelector('meta[name="apple-itunes-app"]')) return;
