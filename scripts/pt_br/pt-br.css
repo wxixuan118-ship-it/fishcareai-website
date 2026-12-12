@@ -137,3 +137,4 @@ html body .nb .hbg span{background:#fff}
 .pt-cards{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
 @media(max-width:640px){.ptbl.fit{table-layout:fixed}.ptbl.fit th:first-child{width:31%}.ptbl.fit th:nth-child(2){width:19%}}
 @media(max-width:640px){.day-tbl td:first-child{white-space:normal}.day-tbl th:first-child{width:92px}}
+@media(max-width:640px){.ptbl.wrap{min-width:0}.ptbl.wrap td,.ptbl.wrap th{padding:9px 8px;font-size:.84rem;overflow-wrap:break-word}}

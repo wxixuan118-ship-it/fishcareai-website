@@ -122124,15 +122124,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "f918de7808d6e682",
+   "lastmod": "2026-12-12",
+   "hash": "6058a330a47c03b3",
    "title": "Angelfish Care Guide: Tank Size, Diet, Water & Tank Mates",
    "description": "Angelfish care guide for freshwater Pterophyllum: tank size, water parameters, diet and feeding, tank mates, adult size, common health problems and breeding tips.",
    "canonical": "https://www.fishcareai.com/guides/angelfish-care/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/angelfish-care/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/angelfish-care/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/angelfish-care/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -122817,15 +122834,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "f3a0f5a72d6f3224",
+   "lastmod": "2026-12-12",
+   "hash": "2fa3ba7efa405b97",
    "title": "Betta Fish Types: Tail Shapes, Colours & Patterns",
    "description": "Betta fish types: 13 tail shapes from veiltail to halfmoon plakat, colour patterns like koi, marble and dragon scale, plus giant forms and wild Betta species.",
    "canonical": "https://www.fishcareai.com/guides/betta-fish-care/types/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/betta-fish-care/types/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/betta-fish-care/types/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/betta-fish-care/types/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -123140,15 +123174,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "291f0eaeabe664a8",
+   "lastmod": "2026-12-12",
+   "hash": "e2dca1bd05252afb",
    "title": "Clownfish Care Guide: Tank Size, Diet, Lifespan & Types",
    "description": "Complete clownfish care guide covering tank size, saltwater parameters, diet, lifespan, types, anemones, tank mates, breeding, price and health.",
    "canonical": "https://www.fishcareai.com/guides/clownfish-care-guide/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/clownfish-care-guide/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/clownfish-care-guide/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/clownfish-care-guide/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -123263,15 +123314,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-08",
-   "hash": "80814a45500dcd90",
+   "lastmod": "2026-12-12",
+   "hash": "556fa24d6f31d5f0",
    "title": "Discus Fish Care Requirements: Water, Tank Size & Setup",
    "description": "Discus fish care requirements: exact water parameters, tank size math and a 4-stage cycling plan for a stable setup, with a 55-gallon minimum and a 75-gallon plan.",
    "canonical": "https://www.fishcareai.com/guides/discus-fish-care-requirements/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/discus-fish-care-requirements/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/discus-fish-care-requirements/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/discus-fish-care-requirements/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -123295,15 +123363,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "94f340a0196408af",
+   "lastmod": "2026-12-12",
+   "hash": "9020067bd587146a",
    "title": "Discus Fish Care for Beginners: What You Need to Know | FishCare AI",
    "description": "Can beginners keep discus fish? Honest difficulty assessment, minimum experience needed, beginner mistakes to avoid, and a practical first-setup checklist.",
    "canonical": "https://www.fishcareai.com/guides/discus-fish-care/beginners/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/discus-fish-care/beginners/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/discus-fish-care/beginners/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/discus-fish-care/beginners/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -123327,15 +123412,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "08d19181fc7834c7",
+   "lastmod": "2026-12-12",
+   "hash": "3789c9dd1ac1171f",
    "title": "Discus Fish Breeding Guide: Pairing, Spawning & Raising Fry | FishCare AI",
    "description": "Complete discus fish breeding guide covering pair selection, spawning behavior, egg care, raising fry on parental mucus, and when to separate young discus.",
    "canonical": "https://www.fishcareai.com/guides/discus-fish-care/breeding/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/discus-fish-care/breeding/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/discus-fish-care/breeding/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/discus-fish-care/breeding/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -123455,15 +123557,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "87a6addce9445008",
+   "lastmod": "2026-12-12",
+   "hash": "2be361ba81240e2f",
    "title": "Discus Fish Tank Mates: Safe & Incompatible Species | FishCare AI",
    "description": "Best discus fish tank mates that tolerate 82–86°F, plus species to avoid. Cardinal tetras, corydoras sterbai, ram cichlids, and why most community fish don",
    "canonical": "https://www.fishcareai.com/guides/discus-fish-care/tank-mates/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/discus-fish-care/tank-mates/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/discus-fish-care/tank-mates/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/discus-fish-care/tank-mates/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -123855,15 +123974,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "6a2e1de5f0c5a190",
+   "lastmod": "2026-12-12",
+   "hash": "abbc9a47dce2497e",
    "title": "Goldfish Care Guide: Tank Size, Feeding & Lifespan",
    "description": "Complete goldfish care guide: tank size requirements, water temperature, feeding, common diseases, fancy vs single-tail goldfish, and how long goldfish live.",
    "canonical": "https://www.fishcareai.com/guides/goldfish-care/",
    "robots": "index,follow,max-image-preview:large",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/goldfish-care/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/goldfish-care/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/goldfish-care/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -124367,15 +124503,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-08",
-   "hash": "4801170c39ee4d86",
+   "lastmod": "2026-12-12",
+   "hash": "09258a969fa83b41",
    "title": "Types of Goldfish: Fancy Breeds and Varieties",
    "description": "Compare 16 types of goldfish in one chart: body, tail, dorsal fin and main care point. Includes orandas, blue goldfish, ranchus and bubble eyes.",
    "canonical": "https://www.fishcareai.com/guides/goldfish-care/types/",
    "robots": "index,follow,max-image-preview:large",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/goldfish-care/types/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/goldfish-care/types/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/goldfish-care/types/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -125500,15 +125653,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "5f86249698877b05",
+   "lastmod": "2026-12-12",
+   "hash": "d567891e64da60bf",
    "title": "How Often to Feed Koi Fish: Temperature Chart & What to Feed",
    "description": "How often to feed koi: 2-4 times a day above 65F, once a day at 59-65F, every 2-3 days at 50-59F, not at all below 50F. Plus what to feed koi, and a seasonal chart.",
    "canonical": "https://www.fishcareai.com/guides/koi-fish-care/feeding/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/koi-fish-care/feeding/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/koi-fish-care/feeding/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/koi-fish-care/feeding/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -125533,15 +125703,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "4075bbffecd77cbb",
+   "lastmod": "2026-12-12",
+   "hash": "4fc6b382875fde38",
    "title": "How Long Do Koi Fish Live? Koi Lifespan by Conditions | FishCare AI",
    "description": "Koi fish live 25-35 years in a well-managed pond and 15-20 years in an average one, with Japanese bloodlines passing 40. What determines koi lifespan and how to extend it.",
    "canonical": "https://www.fishcareai.com/guides/koi-fish-care/lifespan/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/koi-fish-care/lifespan/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/koi-fish-care/lifespan/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/koi-fish-care/lifespan/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -125880,15 +126067,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "6fb8f91b3ad7ceef",
+   "lastmod": "2026-12-12",
+   "hash": "154df90f8fd9ca52",
    "title": "Molly Fish Care: 9 Types, Tank, Breeding & Fry Guide",
    "description": "Molly fish care guide: compare 9 types (black, Dalmatian, sailfin, balloon), tank and water needs, feeding, pregnancy signs, fry schedule and tank mates.",
    "canonical": "https://www.fishcareai.com/guides/molly-fish-care/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/molly-fish-care/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/molly-fish-care/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/molly-fish-care/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -126054,15 +126258,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "f8274999c8c78c1b",
+   "lastmod": "2026-12-12",
+   "hash": "afbf6f9c9b0176f7",
    "title": "Oscar Fish Care Guide: Size, Price, Lifespan & Tank Mates",
    "description": "Free Oscar fish care sheet for beginners: tank size, size by age, lifespan, price, tank mates, feeding, and filtration for this intelligent cichlid.",
    "canonical": "https://www.fishcareai.com/guides/oscar-fish-care/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/oscar-fish-care/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/oscar-fish-care/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/oscar-fish-care/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -126188,15 +126409,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "1c8e1858017a085d",
+   "lastmod": "2026-12-12",
+   "hash": "22af6f2e331e0e53",
    "title": "Oscar Fish Diseases and Parasites: Symptoms and Treatment",
    "description": "Oscar fish diseases explained: ich, hole-in-the-head, fin rot, columnaris, popeye, dropsy and parasites, with a symptom table and first-response triage.",
    "canonical": "https://www.fishcareai.com/guides/oscar-fish-care/diseases/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/oscar-fish-care/diseases/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/oscar-fish-care/diseases/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/oscar-fish-care/diseases/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -126222,15 +126460,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "81309e53d39a1004",
+   "lastmod": "2026-12-12",
+   "hash": "0da1c24fa4302444",
    "title": "What Do Oscar Fish Eat? Best Food and Feeding Chart",
    "description": "What to feed oscar fish, the best pellets and treats, how often to feed by size, a weekly feeding chart, and why feeder goldfish shorten an oscar",
    "canonical": "https://www.fishcareai.com/guides/oscar-fish-care/food/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/oscar-fish-care/food/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/oscar-fish-care/food/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/oscar-fish-care/food/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -126392,15 +126647,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-08",
-   "hash": "a613d870e1dd151c",
+   "lastmod": "2026-12-12",
+   "hash": "3e83142fe58c8acd",
    "title": "Oscar Fish Size Chart: How Big Do Oscars Get & Growth by Age",
    "description": "Oscar fish reach 10-14 inches and grow about an inch a month for the first year. Full growth chart by age, what controls growth, and why stunting shortens life.",
    "canonical": "https://www.fishcareai.com/guides/oscar-fish-care/size-growth/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/oscar-fish-care/size-growth/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/oscar-fish-care/size-growth/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/oscar-fish-care/size-growth/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -126528,15 +126800,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "d43e63ca63d50e66",
+   "lastmod": "2026-12-12",
+   "hash": "f10d9fe4eb2446d6",
    "title": "Types of Oscar Fish with Pictures: Tiger, Red, Albino & Long-Fin",
    "description": "Every oscar fish type explained: tiger, red, albino, lutino, white, lemon, black and long-fin oscars, and why blue and purple oscars are always dyed.",
    "canonical": "https://www.fishcareai.com/guides/oscar-fish-care/types/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/oscar-fish-care/types/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/oscar-fish-care/types/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/oscar-fish-care/types/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -128888,15 +129177,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "3336c8a2dbace312",
+   "lastmod": "2026-12-12",
+   "hash": "e7bdeb962d8a621f",
    "title": "Swordtail Fish Care & Breeding: Male vs Female, Tank Size & Fry",
    "description": "Care for swordtails with practical tank size, water, feeding and male-to-female ratio guidance, plus breeding, pregnancy and fry protection tips.",
    "canonical": "https://www.fishcareai.com/guides/swordtail-fish-care-and-breeding/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/swordtail-fish-care-and-breeding/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/swordtail-fish-care-and-breeding/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/swordtail-fish-care-and-breeding/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -129731,15 +130037,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "496d3e33a4df5699",
+   "lastmod": "2026-12-12",
+   "hash": "ccb3a1b0e5ca2343",
    "title": "What Do Angelfish Eat? Best Angelfish Food and Feeding Schedule",
    "description": "Learn what angelfish eat, the best angelfish food for adults and fry, how often to feed, and how to avoid overfeeding and poor water quality.",
    "canonical": "https://www.fishcareai.com/guides/what-do-angelfish-eat/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/what-do-angelfish-eat/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/what-do-angelfish-eat/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/what-do-angelfish-eat/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -129960,9 +130283,9 @@
    "sitemap": "static",
    "app_listed": false,
    "lastmod": "2026-12-12",
-   "hash": "942c739dd87f7a69",
+   "hash": "9e470806e48b13a5",
    "title": "FishCare AI em português: guias e calculadora de aquário",
-   "description": "Guias de aquarismo em português e calculadora de litros: ciclagem, água turva, tratamento do íctio e peixes compatíveis com betta.",
+   "description": "Guias de aquarismo em português e calculadora de litros: ciclagem, íctio, betta, kinguio, oscar, acará-bandeira, acará-disco, molinésia e carpa koi.",
    "canonical": "https://www.fishcareai.com/pt-br/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "pt-BR",
@@ -129993,6 +130316,56 @@
    ]
   },
   {
+   "url": "https://www.fishcareai.com/pt-br/guides/angelfish-care/",
+   "file": "pt-br/guides/angelfish-care/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-12",
+   "hash": "5151658426cb6754",
+   "title": "Acará-bandeira: aquário ideal, litros, água e companheiros",
+   "description": "Como criar acará-bandeira: aquário alto a partir de 110 litros, 24 a 29 °C, pH, tipos, companheiros, reprodução e erros comuns de iniciantes.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/angelfish-care/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/angelfish-care/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/angelfish-care/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/angelfish-care/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
    "url": "https://www.fishcareai.com/pt-br/guides/betta-fish-care/tank-mates/",
    "file": "pt-br/guides/betta-fish-care/tank-mates/index.html",
    "owner": "static",
@@ -130004,7 +130377,7 @@
    "sitemap": "static",
    "app_listed": false,
    "lastmod": "2026-12-12",
-   "hash": "c218240f5a453771",
+   "hash": "66389e28b3bce873",
    "title": "Peixes compatíveis com betta: lista por litros do aquário",
    "description": "Quais peixes podem viver com betta? Lista de 20 espécies por litros do aquário, com as que funcionam, as que exigem cuidado e as que nunca devem ir junto.",
    "canonical": "https://www.fishcareai.com/pt-br/guides/betta-fish-care/tank-mates/",
@@ -130043,6 +130416,56 @@
    ]
   },
   {
+   "url": "https://www.fishcareai.com/pt-br/guides/betta-fish-care/types/",
+   "file": "pt-br/guides/betta-fish-care/types/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-12",
+   "hash": "6fe5271e44be9a60",
+   "title": "Tipos de betta: caudas, cores e qual escolher",
+   "description": "Conheça os tipos de betta: 13 formatos de cauda, do véu ao plakat, cores como koi, dragon e marble, betta gigante e espécies selvagens.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/betta-fish-care/types/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/betta-fish-care/types/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/betta-fish-care/types/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/betta-fish-care/types/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
    "url": "https://www.fishcareai.com/pt-br/guides/cloudy-aquarium-water/",
    "file": "pt-br/guides/cloudy-aquarium-water/index.html",
    "owner": "static",
@@ -130054,7 +130477,7 @@
    "sitemap": "static",
    "app_listed": false,
    "lastmod": "2026-12-12",
-   "hash": "186ca27f07dcd405",
+   "hash": "777b8f8494902b3f",
    "title": "Água do aquário turva: o que pode ser e o que fazer",
    "description": "Água do aquário turva, branca, verde ou amarelada? Veja o que cada cor indica, o que fazer, em quanto tempo clareia e quando é emergência.",
    "canonical": "https://www.fishcareai.com/pt-br/guides/cloudy-aquarium-water/",
@@ -130093,6 +130516,356 @@
    ]
   },
   {
+   "url": "https://www.fishcareai.com/pt-br/guides/clownfish-care-guide/",
+   "file": "pt-br/guides/clownfish-care-guide/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-12",
+   "hash": "d420e0a441da5e0f",
+   "title": "Peixe-palhaço: como criar em aquário, litros e cuidados",
+   "description": "Como criar peixe-palhaço em aquário marinho: a partir de 110 litros, 23 a 27 °C, salinidade, alimentação, espécies e se ele precisa de anêmona.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/clownfish-care-guide/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/clownfish-care-guide/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/clownfish-care-guide/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/clownfish-care-guide/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
+   "url": "https://www.fishcareai.com/pt-br/guides/discus-fish-care-requirements/",
+   "file": "pt-br/guides/discus-fish-care-requirements/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-12",
+   "hash": "125afc20cbf79d63",
+   "title": "Acará-disco: temperatura ideal, pH, aquário e cuidados",
+   "description": "Cuidados com o acará-disco: 28 a 30 °C, pH 6,0 a 7,0, aquário mínimo de 210 litros, trocas de água, alimentação, variedades e como comprar.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/discus-fish-care-requirements/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/discus-fish-care-requirements/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/discus-fish-care-requirements/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/discus-fish-care-requirements/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
+   "url": "https://www.fishcareai.com/pt-br/guides/discus-fish-care/beginners/",
+   "file": "pt-br/guides/discus-fish-care/beginners/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-12",
+   "hash": "b7f2ad6cd9277f5b",
+   "title": "Como criar acará-disco em aquário: guia para iniciantes",
+   "description": "Quer criar acará-disco? Veja se você está pronto, a lista do que comprar, o passo a passo das primeiras semanas e os 5 erros mais comuns.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/discus-fish-care/beginners/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/discus-fish-care/beginners/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/discus-fish-care/beginners/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/discus-fish-care/beginners/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
+   "url": "https://www.fishcareai.com/pt-br/guides/discus-fish-care/breeding/",
+   "file": "pt-br/guides/discus-fish-care/breeding/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-12",
+   "hash": "8b9d458192790186",
+   "title": "Acará-disco: reprodução, macho e fêmea e alevinos",
+   "description": "Reprodução do acará-disco passo a passo: diferença entre macho e fêmea, como formar casal, desova, eclosão em 48 a 72 horas e cria dos alevinos.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/discus-fish-care/breeding/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/discus-fish-care/breeding/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/discus-fish-care/breeding/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/discus-fish-care/breeding/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
+   "url": "https://www.fishcareai.com/pt-br/guides/discus-fish-care/tank-mates/",
+   "file": "pt-br/guides/discus-fish-care/tank-mates/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-12",
+   "hash": "e8fd725286d877cb",
+   "title": "Peixes que convivem com acará-disco: 7 opções e o que evitar",
+   "description": "Veja quais peixes convivem com acará-disco em água de 28 a 30 °C: cardinal, rodóstomo, coridora sterbai, ramirezi e outros. E os que não servem.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/discus-fish-care/tank-mates/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/discus-fish-care/tank-mates/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/discus-fish-care/tank-mates/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/discus-fish-care/tank-mates/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
+   "url": "https://www.fishcareai.com/pt-br/guides/goldfish-care/",
+   "file": "pt-br/guides/goldfish-care/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-12",
+   "hash": "f4f485dc23405c2a",
+   "title": "Como cuidar de kinguio: aquário, litros, ração e temperatura",
+   "description": "Como cuidar de kinguio, o peixe-dourado: a partir de 110 litros, 20 a 24 °C, filtro, ração, trocas de água, companheiros e sinais de doença.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/goldfish-care/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/goldfish-care/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/goldfish-care/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/goldfish-care/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
+   "url": "https://www.fishcareai.com/pt-br/guides/goldfish-care/types/",
+   "file": "pt-br/guides/goldfish-care/types/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-12",
+   "hash": "931ebfb292f0a0e5",
+   "title": "Tipos de kinguio: cometa, oranda, telescópio e mais 12",
+   "description": "Conheça os tipos de kinguio e aprenda a diferenciar cometa, oranda, telescópio, ranchu e cabeça-de-leão. Veja quais vivem em aquário ou lago.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/goldfish-care/types/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/goldfish-care/types/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/goldfish-care/types/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/goldfish-care/types/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
    "url": "https://www.fishcareai.com/pt-br/guides/how-to-cycle-a-fish-tank/",
    "file": "pt-br/guides/how-to-cycle-a-fish-tank/index.html",
    "owner": "static",
@@ -130104,7 +130877,7 @@
    "sitemap": "static",
    "app_listed": false,
    "lastmod": "2026-12-12",
-   "hash": "b97235ecb502054b",
+   "hash": "dc0e2024b5a607bd",
    "title": "Ciclagem de aquário: passo a passo e quanto tempo leva",
    "description": "Como fazer a ciclagem do aquário sem peixes: dose de amônia, testes, tabela semana a semana, quanto tempo leva e como saber se o aquário ciclou.",
    "canonical": "https://www.fishcareai.com/pt-br/guides/how-to-cycle-a-fish-tank/",
@@ -130154,7 +130927,7 @@
    "sitemap": "static",
    "app_listed": false,
    "lastmod": "2026-12-12",
-   "hash": "3394a1f860983cf7",
+   "hash": "58678afd9ebbc06f",
    "title": "Íctio: tratamento dia a dia da doença dos pontos brancos",
    "description": "Tratamento do íctio em peixes de água doce, dia a dia: remédio, sal, temperatura, TPA, quando repetir a dose e quando parar com segurança.",
    "canonical": "https://www.fishcareai.com/pt-br/guides/ich-treatment/",
@@ -130193,6 +130966,506 @@
    ]
   },
   {
+   "url": "https://www.fishcareai.com/pt-br/guides/koi-fish-care/feeding/",
+   "file": "pt-br/guides/koi-fish-care/feeding/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-12",
+   "hash": "c25b480c61de71ed",
+   "title": "Alimentação da carpa koi: qual ração e quantas vezes por dia",
+   "description": "Quantas vezes alimentar a carpa koi conforme a temperatura da água, qual ração escolher, quanta comida dar e o que fazer quando ela não come.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/koi-fish-care/feeding/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/koi-fish-care/feeding/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/koi-fish-care/feeding/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/koi-fish-care/feeding/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
+   "url": "https://www.fishcareai.com/pt-br/guides/koi-fish-care/lifespan/",
+   "file": "pt-br/guides/koi-fish-care/lifespan/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-12",
+   "hash": "10e2044cfd9a0772",
+   "title": "Quanto tempo vive uma carpa koi? Idade em lago e aquário",
+   "description": "A carpa koi bem cuidada vive de 25 a 35 anos. Veja quanto ela dura em lago pequeno, lago filtrado e aquário, e o que encurta ou prolonga a vida.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/koi-fish-care/lifespan/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/koi-fish-care/lifespan/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/koi-fish-care/lifespan/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/koi-fish-care/lifespan/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
+   "url": "https://www.fishcareai.com/pt-br/guides/molly-fish-care/",
+   "file": "pt-br/guides/molly-fish-care/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-12",
+   "hash": "fa091c85d961bccd",
+   "title": "Molinésia (peixe molly): cuidados, tipos e reprodução",
+   "description": "Como cuidar da molinésia, o peixe molly: aquário de 75 litros, água dura, 22 a 28 °C, tipos, molly grávida, filhotes e por que ela morre cedo.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/molly-fish-care/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/molly-fish-care/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/molly-fish-care/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/molly-fish-care/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
+   "url": "https://www.fishcareai.com/pt-br/guides/oscar-fish-care/",
+   "file": "pt-br/guides/oscar-fish-care/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-12",
+   "hash": "4156f0870fc044ee",
+   "title": "Peixe oscar: cuidados, litros do aquário e companheiros",
+   "description": "Como criar o peixe oscar (apaiari): aquário a partir de 280 litros, 23 a 27 °C, filtro, ração, companheiros, comportamento e reprodução.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/oscar-fish-care/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/oscar-fish-care/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/oscar-fish-care/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/oscar-fish-care/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
+   "url": "https://www.fishcareai.com/pt-br/guides/oscar-fish-care/diseases/",
+   "file": "pt-br/guides/oscar-fish-care/diseases/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-12",
+   "hash": "99ad98286a881175",
+   "title": "Doenças do peixe oscar: sintomas e o que fazer primeiro",
+   "description": "Doenças do peixe oscar pelos sintomas: buraco na cabeça, íctio, podridão de nadadeira, olho saltado e parasitas. Veja o que fazer primeiro.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/oscar-fish-care/diseases/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/oscar-fish-care/diseases/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/oscar-fish-care/diseases/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/oscar-fish-care/diseases/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
+   "url": "https://www.fishcareai.com/pt-br/guides/oscar-fish-care/food/",
+   "file": "pt-br/guides/oscar-fish-care/food/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-12",
+   "hash": "0ed37fbed41239e7",
+   "title": "O que o peixe oscar come: ração, petiscos e cardápio semanal",
+   "description": "O que o peixe oscar come e quantas vezes por dia: ração para ciclídeos, krill, minhoca, vegetais, cardápio semanal e o que evitar dar a ele.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/oscar-fish-care/food/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/oscar-fish-care/food/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/oscar-fish-care/food/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/oscar-fish-care/food/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
+   "url": "https://www.fishcareai.com/pt-br/guides/oscar-fish-care/size-growth/",
+   "file": "pt-br/guides/oscar-fish-care/size-growth/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-12",
+   "hash": "cee1c73c92473101",
+   "title": "Peixe oscar: tamanho máximo e crescimento mês a mês",
+   "description": "O peixe oscar chega a 25 a 35 cm no aquário. Veja a tabela de crescimento mês a mês, o peso, o aquário de cada fase e por que ele não cresce.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/oscar-fish-care/size-growth/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/oscar-fish-care/size-growth/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/oscar-fish-care/size-growth/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/oscar-fish-care/size-growth/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
+   "url": "https://www.fishcareai.com/pt-br/guides/oscar-fish-care/types/",
+   "file": "pt-br/guides/oscar-fish-care/types/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-12",
+   "hash": "694c7858d3dc3a30",
+   "title": "Tipos de oscar: tigre, albino, vermelho, véu e outros",
+   "description": "Conheça os tipos de peixe oscar: tigre, vermelho, albino, lutino, limão, preto e véu. Veja por que mudam de cor e por que o azul é tingido.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/oscar-fish-care/types/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/oscar-fish-care/types/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/oscar-fish-care/types/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/oscar-fish-care/types/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
+   "url": "https://www.fishcareai.com/pt-br/guides/swordtail-fish-care-and-breeding/",
+   "file": "pt-br/guides/swordtail-fish-care-and-breeding/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-12",
+   "hash": "36817e2c2eda3ee7",
+   "title": "Peixe-espada de aquário: macho e fêmea, cuidados e cria",
+   "description": "Peixe-espada de água doce: diferença entre macho e fêmea, aquário de 75 litros, água, alimentação, gestação de 28 a 42 dias e cria dos filhotes.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/swordtail-fish-care-and-breeding/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/swordtail-fish-care-and-breeding/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/swordtail-fish-care-and-breeding/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/swordtail-fish-care-and-breeding/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
+   "url": "https://www.fishcareai.com/pt-br/guides/what-do-angelfish-eat/",
+   "file": "pt-br/guides/what-do-angelfish-eat/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-12",
+   "hash": "0bfde9d9cb339bf5",
+   "title": "O que o acará-bandeira come: ração, vivos e rotina diária",
+   "description": "O que o acará-bandeira come, quantas vezes por dia alimentar adultos e filhotes, melhores rações, alimentos congelados e erros que você deve evitar.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/what-do-angelfish-eat/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/what-do-angelfish-eat/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/what-do-angelfish-eat/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/what-do-angelfish-eat/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
    "url": "https://www.fishcareai.com/pt-br/tools/aquarium-size-calculator/",
    "file": "pt-br/tools/aquarium-size-calculator/index.html",
    "owner": "static",
@@ -130204,7 +131477,7 @@
    "sitemap": "static",
    "app_listed": false,
    "lastmod": "2026-12-12",
-   "hash": "9eedcdae14d263a7",
+   "hash": "280f3e4cd2f09e87",
    "title": "Calculadora de litros do aquário: volume real em litros",
    "description": "Calcule quantos litros tem o seu aquário pelas medidas em cm. Veja o volume total, os litros úteis com substrato, o peso da água e a TPA de 30%.",
    "canonical": "https://www.fishcareai.com/pt-br/tools/aquarium-size-calculator/",

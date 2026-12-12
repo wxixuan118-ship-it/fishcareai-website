@@ -251,6 +251,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/"/>
   </url>
   <url>
+    <loc>https://www.fishcareai.com/pt-br/guides/angelfish-care/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/angelfish-care/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/angelfish-care/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/angelfish-care/"/>
+  </url>
+  <url>
     <loc>https://www.fishcareai.com/pt-br/guides/betta-fish-care/tank-mates/</loc>
     <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/betta-fish-care/tank-mates/"/>
@@ -258,11 +265,67 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/betta-fish-care/tank-mates/"/>
   </url>
   <url>
+    <loc>https://www.fishcareai.com/pt-br/guides/betta-fish-care/types/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/betta-fish-care/types/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/betta-fish-care/types/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/betta-fish-care/types/"/>
+  </url>
+  <url>
     <loc>https://www.fishcareai.com/pt-br/guides/cloudy-aquarium-water/</loc>
     <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/cloudy-aquarium-water/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/cloudy-aquarium-water/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/cloudy-aquarium-water/"/>
+  </url>
+  <url>
+    <loc>https://www.fishcareai.com/pt-br/guides/clownfish-care-guide/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/clownfish-care-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/clownfish-care-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/clownfish-care-guide/"/>
+  </url>
+  <url>
+    <loc>https://www.fishcareai.com/pt-br/guides/discus-fish-care-requirements/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/discus-fish-care-requirements/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/discus-fish-care-requirements/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/discus-fish-care-requirements/"/>
+  </url>
+  <url>
+    <loc>https://www.fishcareai.com/pt-br/guides/discus-fish-care/beginners/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/discus-fish-care/beginners/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/discus-fish-care/beginners/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/discus-fish-care/beginners/"/>
+  </url>
+  <url>
+    <loc>https://www.fishcareai.com/pt-br/guides/discus-fish-care/breeding/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/discus-fish-care/breeding/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/discus-fish-care/breeding/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/discus-fish-care/breeding/"/>
+  </url>
+  <url>
+    <loc>https://www.fishcareai.com/pt-br/guides/discus-fish-care/tank-mates/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/discus-fish-care/tank-mates/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/discus-fish-care/tank-mates/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/discus-fish-care/tank-mates/"/>
+  </url>
+  <url>
+    <loc>https://www.fishcareai.com/pt-br/guides/goldfish-care/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/goldfish-care/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/goldfish-care/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/goldfish-care/"/>
+  </url>
+  <url>
+    <loc>https://www.fishcareai.com/pt-br/guides/goldfish-care/types/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/goldfish-care/types/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/goldfish-care/types/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/goldfish-care/types/"/>
   </url>
   <url>
     <loc>https://www.fishcareai.com/pt-br/guides/how-to-cycle-a-fish-tank/</loc>
@@ -277,6 +340,76 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/ich-treatment/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/ich-treatment/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/ich-treatment/"/>
+  </url>
+  <url>
+    <loc>https://www.fishcareai.com/pt-br/guides/koi-fish-care/feeding/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/koi-fish-care/feeding/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/koi-fish-care/feeding/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/koi-fish-care/feeding/"/>
+  </url>
+  <url>
+    <loc>https://www.fishcareai.com/pt-br/guides/koi-fish-care/lifespan/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/koi-fish-care/lifespan/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/koi-fish-care/lifespan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/koi-fish-care/lifespan/"/>
+  </url>
+  <url>
+    <loc>https://www.fishcareai.com/pt-br/guides/molly-fish-care/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/molly-fish-care/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/molly-fish-care/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/molly-fish-care/"/>
+  </url>
+  <url>
+    <loc>https://www.fishcareai.com/pt-br/guides/oscar-fish-care/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/oscar-fish-care/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/oscar-fish-care/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/oscar-fish-care/"/>
+  </url>
+  <url>
+    <loc>https://www.fishcareai.com/pt-br/guides/oscar-fish-care/diseases/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/oscar-fish-care/diseases/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/oscar-fish-care/diseases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/oscar-fish-care/diseases/"/>
+  </url>
+  <url>
+    <loc>https://www.fishcareai.com/pt-br/guides/oscar-fish-care/food/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/oscar-fish-care/food/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/oscar-fish-care/food/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/oscar-fish-care/food/"/>
+  </url>
+  <url>
+    <loc>https://www.fishcareai.com/pt-br/guides/oscar-fish-care/size-growth/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/oscar-fish-care/size-growth/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/oscar-fish-care/size-growth/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/oscar-fish-care/size-growth/"/>
+  </url>
+  <url>
+    <loc>https://www.fishcareai.com/pt-br/guides/oscar-fish-care/types/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/oscar-fish-care/types/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/oscar-fish-care/types/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/oscar-fish-care/types/"/>
+  </url>
+  <url>
+    <loc>https://www.fishcareai.com/pt-br/guides/swordtail-fish-care-and-breeding/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/swordtail-fish-care-and-breeding/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/swordtail-fish-care-and-breeding/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/swordtail-fish-care-and-breeding/"/>
+  </url>
+  <url>
+    <loc>https://www.fishcareai.com/pt-br/guides/what-do-angelfish-eat/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fishcareai.com/guides/what-do-angelfish-eat/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fishcareai.com/pt-br/guides/what-do-angelfish-eat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fishcareai.com/guides/what-do-angelfish-eat/"/>
   </url>
   <url>
     <loc>https://www.fishcareai.com/pt-br/tools/aquarium-size-calculator/</loc>

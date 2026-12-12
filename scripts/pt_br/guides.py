@@ -261,7 +261,7 @@ BETTA = {
  "toc": [("lista","Lista por litros"),("macho","Betta macho"),("evitar","Peixes para evitar"),("temperamento","Temperamento do seu betta"),("apresentar","Como colocar junto"),("femeas","Bettas fêmeas"),("faq","Perguntas frequentes")],
  "body": """
 <p><strong>Os peixes compatíveis com betta</strong> são pequenos, rápidos, de cores discretas e nadadeiras curtas: tetra ember, rasbora chili, rasbora arlequim, coridoras e limpa-vidros (<em>Otocinclus</em>), além de caramujos. Para tentar, o aquário precisa ter <strong>pelo menos 40 litros</strong>, muitas plantas e um único betta macho. Evite peixes de cauda longa ou muito coloridos, peixes que beliscam nadadeiras e outros anabantídeos, como colisas e tricogásteres.</p>
-<div class="callout"><strong>Antes de comprar qualquer peixe:</strong> tenha um aquário reserva ciclado e com aquecedor. Cada betta tem um temperamento, e alguns não aceitam companhia nenhuma.</div>
+<div class="callout"><strong>Antes de comprar qualquer peixe:</strong> tenha um aquário reserva ciclado e com aquecedor. Cada betta tem um temperamento, e alguns não aceitam companhia nenhuma. O formato da cauda também conta: veja os <a href="/pt-br/guides/betta-fish-care/types/">tipos de betta</a>.</div>
 
 <h2 id="lista">Lista de peixes que vivem com betta, por tamanho do aquário</h2>
 <p>A tabela mostra o menor aquário em que a combinação costuma dar certo, com bastante planta e um só betta macho. Se o seu for menor, pule a espécie.</p>

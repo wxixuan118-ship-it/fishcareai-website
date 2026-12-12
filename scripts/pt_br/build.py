@@ -12,14 +12,14 @@ This is not a mirror of the English site. Rules enforced here:
 import html, json, re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from guides import PAGES as GUIDES
+from guides_more import PAGES as GUIDES, SECTIONS
 from tools import CALC
 ROOT = Path(__file__).resolve().parents[2]
 SITE, PRE, DATE, DATE_BR = "https://www.fishcareai.com", "/pt-br", "2026-12-12", "12 de dezembro de 2026"
 ALL = [CALC] + GUIDES
 e = lambda s: html.escape(s, quote=True)
 NAV = [(f"{PRE}/", "Início"), (CALC["path"], "Calculadora de litros"), ("/guides/how-to-cycle-a-fish-tank/", "Ciclagem"),
-       ("/guides/cloudy-aquarium-water/", "Água turva"), ("/guides/ich-treatment/", "Íctio"), ("/guides/betta-fish-care/tank-mates/", "Betta")]
+       ("/guides/ich-treatment/", "Íctio"), (f"{PRE}/#guias", "Todos os guias")]
 NAV = [(h if h.startswith(PRE) else PRE + h, t) for h, t in NAV]
 CARDS = {
  CALC["path"]: "Digite as medidas em cm e veja o volume total, os litros úteis e o peso da água.",
@@ -28,6 +28,7 @@ CARDS = {
  "/guides/ich-treatment/": "Cronograma de tratamento dos pontos brancos e quando é seguro parar.",
  "/guides/betta-fish-care/tank-mates/": "20 espécies separadas pelos litros do aquário, com as que você deve evitar.",
 }
+CARDS.update({p["path"]: p["card"] for p in GUIDES if "card" in p})
 CSS = (Path(__file__).resolve().parent / "pt-br.css").read_text()
 
 def ld(o): return '<script type="application/ld+json">' + json.dumps(o, ensure_ascii=False).replace("</", "<\\/") + "</script>"
@@ -72,8 +73,12 @@ def footer():
     return f"""<footer class="ft" data-global-footer="1"><div class="con"><p class="ft-about"><strong>FishCare AI</strong> Guias e ferramentas gratuitas para cuidar do seu aquário.</p><nav class="ft-links" aria-label="Páginas em português">{links}</nav><nav class="legal-links" aria-label="Informações legais (em inglês)"><span>Em inglês:</span>{legal}</nav><div class="ftb">© 2026 EverTrend LLC. Todos os direitos reservados.</div></div></footer>
 """
 
-def cards(skip=None):
-    return '<div class="pt-cards">' + "".join(f'<a class="pt-card" href="{PRE}{p["path"]}"><strong>{e(p["crumb"])}</strong><span>{e(CARDS[p["path"]])}</span></a>' for p in ALL if p["path"] != skip) + "</div>"
+BY = {p["path"]: p for p in ALL}
+def grid(paths): return '<div class="pt-cards">' + "".join(f'<a class="pt-card" href="{PRE}{x}"><strong>{e(BY[x]["crumb"])}</strong><span>{e(CARDS[x])}</span></a>' for x in paths) + "</div>"
+def cards(cur):
+    """Same section first, then the setup basics; six at most."""
+    own = next(s for _, s in SECTIONS if cur in s)
+    return grid([x for x in dict.fromkeys(own + SECTIONS[0][1]) if x != cur][:6])
 
 def page(p):
     url = SITE + PRE + p["path"]
@@ -111,7 +116,7 @@ def page(p):
     return out
 
 HOME = {"title": "FishCare AI em português: guias e calculadora de aquário", "kind": "home", "path": "/",
-        "description": "Guias de aquarismo em português e calculadora de litros: ciclagem, água turva, tratamento do íctio e peixes compatíveis com betta.",
+        "description": "Guias de aquarismo em português e calculadora de litros: ciclagem, íctio, betta, kinguio, oscar, acará-bandeira, acará-disco, molinésia e carpa koi.",
         "h1": "Cuide melhor do seu aquário", "image": "/assets/encyclopedia/real/betta-fish-wikimedia-real.jpg"}
 def home():
     url = f"{SITE}{PRE}/"
@@ -121,7 +126,7 @@ def home():
 <section class="guide-hero"><div class="con"><div class="tag">🇧🇷 Em português</div><h1>{HOME['h1']}</h1>
 <p>Guias diretos e ferramentas gratuitas para montar, manter e resolver problemas no aquário, com medidas em litros, centímetros e graus Celsius.</p></div></section>
 <div class="pt-home con">
-<h2>O que você precisa resolver?</h2>{cards()}
+<h2 id="guias">O que você precisa resolver?</h2>{"".join(f"<h3>{e(t)}</h3>{grid(x)}" for t, x in SECTIONS)}
 <h2>Vai montar o primeiro aquário?</h2>
 <ol><li>Descubra quantos litros de água cabem de verdade na <a href="{PRE}{CALC['path']}">calculadora de litros do aquário</a>.</li>
 <li>Faça a <a href="{PRE}/guides/how-to-cycle-a-fish-tank/">ciclagem do aquário</a> antes de comprar os peixes. Do zero, leva de 4 a 8 semanas.</li>
@@ -133,8 +138,13 @@ def home():
 </div></main>
 """ + footer() + f"<script>{NAVJS}</script>\n</body>\n</html>\n"
 
+H1LINK = '<!--lang-switch--><a class="fc-lang" data-h1 href="{}" hreflang="pt-BR" lang="pt-BR" style="display:table;margin:.4rem 0;color:inherit;text-decoration:underline;font-size:.95rem">Português (BR)</a><!--/lang-switch-->'
+
 def main():
     paths = {PRE + p["path"] for p in ALL} | {PRE + "/"}
+    if sorted(x for _, s in SECTIONS for x in s) != sorted(p["path"] for p in ALL): sys.exit("SECTIONS must list every page exactly once")
+    for p in ALL:
+        if not (ROOT / p["image"].lstrip("/")).exists(): print("image not in this checkout:", p["image"])
     built = {PRE + "/": home(), **{PRE + p["path"]: page(p) for p in ALL}}
     for path, t in built.items():
         m = t[t.index("<main>"):t.index("</main>")]
@@ -158,7 +168,9 @@ def main():
         style = ' style="margin-left:auto"' if cls == 'fc-lang' else ''
         link = f'<!--lang-switch--><a class="{cls}" href="{path}" hreflang="pt-BR" lang="pt-BR"{style}>Português (BR)</a><!--/lang-switch-->'
         t2 = re.sub(r"<!--lang-switch-->.*?<!--/lang-switch-->", link, t, flags=re.S)
-        if "<!--lang-switch-->" not in t: print("needs language link:", f.relative_to(ROOT)); continue
+        if "<!--lang-switch-->" not in t:  # first build: put it under the H1, where every guide layout has room
+            t2 = t.replace("</h1>", "</h1>" + H1LINK.format(path), 1)
+        elif 'data-h1' in t: t2 = re.sub(r"<!--lang-switch-->.*?<!--/lang-switch-->", H1LINK.format(path), t, flags=re.S)
         if t2 != t: f.write_text(t2)
     print(len(built), "pages built")
 if __name__ == "__main__": main()
