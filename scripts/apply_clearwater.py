@@ -27,7 +27,9 @@ SKIP_DIRS = {'.git', 'node_modules', 'data-pipeline', 'reports', 'admin', 'docs'
 # for the dark theme. They keep the glass stylesheet until converted by hand.
 # Dark on purpose, or not converted yet.
 KEEP_DARK = ('app/',)
-KEEP_GLASS = ('tools/', 'contact/', 'FishCare.html', 'guides/aquarium-water-parameters/')
+# /tools/ is themed by scripts/apply_tools_dark.py (one dark theme, assets/fc-tools.css)
+TOOLS = ('tools/',)
+KEEP_GLASS = ('contact/', 'FishCare.html', 'guides/aquarium-water-parameters/')
 # Phase 2, checked page by page (contrast + overflow at 1280 and 375px).
 # AUDITED_LIGHT pages are clean with the base stylesheet; AUDITED_MISC pages
 # also need the small cw-misc fixes in fc-clearwater-families.css.
@@ -40,25 +42,12 @@ AUDITED_AUTO = (
     'guides/aquarium-water-parameters/',
     'guides/discus-minimum-tank-size/',
     'guides/fish-tank-water/',
-    'tools/aquarium-equipment-calculator/',
-    'tools/aquarium-size-calculator/',
-    'tools/aquarium-substrate-calculator/',
-    'tools/betta-fish-water-parameters/',
-    'tools/fish-feeding-calculator/',
-    'tools/fish-tank-stocking-calculator/',
-    'tools/koi-feeding-calculator/',
-    'tools/koi-pond-calculator/',
-    'tools/koi-pond-liner-calculator/',
-    'tools/koi-pond-pump-calculator/',
-    'tools/koi-pond-salt-calculator/',
-    'tools/koi-pond-stocking-calculator/',
-    'tools/water-parameter-checker/',
     'wiki/dragon-stone/',
     'wiki/hair-algae/',
 )
 if os.environ.get('CW_TRIAL'):  # audit run: try the converter on more pages
     AUDITED_AUTO = tuple(os.environ['CW_TRIAL'].split(','))
-AUDITED_LIGHT = ("tools/fish-treatment-planner/", "tools/aquarium-weight-calculator/", "tools/fish-symptom-checker/", "tools/aquarium-heater-calculator/", "tools/aquarium-cycle-tracker/", "tools/aquarium-log/", "tools/water-change-schedule/", "tools/is-my-tank-ready-for-fish/", "tools/fishkeeping-quiz/", "tools/which-fish-should-i-get/", "disclaimer/", "affiliate-disclosure/", "terms/", "image-credits/", "support/", "editorial-policy/", "guides/petco-fish-care/", "guides/discus-aquascape/")
+AUDITED_LIGHT = ("disclaimer/", "affiliate-disclosure/", "terms/", "image-credits/", "support/", "editorial-policy/", "guides/petco-fish-care/", "guides/discus-aquascape/")
 AUDITED_MISC = ('guides/index.html', 'wiki/index.html', "wiki/amano-shrimp/", "wiki/mystery-snail/", "wiki/aquarium-sand/", "wiki/reef-sand/", "wiki/green-water-algae/", "wiki/blue-green-algae/", "wiki/nerite-snail/", "wiki/cherry-shrimp/", "wiki/seiryu-stone/", "wiki/live-plants/", "wiki/aquarium-gravel/", "wiki/brown-algae/", "wiki/aquarium-driftwood/", "wiki/axolotl/", "guides/angelfish-eggs-hatching/", "guides/are-angelfish-aggressive/", "guides/angelfish-tank-mates/", "guides/angelfish-plants/", "guides/angelfish-eggs-fertilized/", "guides/angelfish-in-55-gallon-tank/", "guides/male-vs-female-angelfish/", "guides/angelfish-temperature/", "guides/how-big-do-angelfish-get/", "guides/angelfish-different-types/", "guides/angelfish-breeding/", "guides/what-do-angelfish-eat/")
 GLASS = re.compile(r'<link\b[^>]*fishcare-glass-redesign\.css[^>]*>\s*')
 BLOCK = (
@@ -100,8 +89,7 @@ def family(rel, html):
         return 'cw-misc'
     if rel.startswith(AUDITED_AUTO):
         return 'cw-auto'
-    # the tools hub uses the calculator template's variables, so it is exempt
-    if rel != 'tools/index.html' and (rel.startswith(KEEP_GLASS) or rel.startswith(KEEP_DARK)):
+    if rel.startswith(KEEP_GLASS) or rel.startswith(KEEP_DARK):
         return None
     css = '\n'.join(re.findall(r'<style[^>]*>(.*?)</style>', html, flags=re.S))
     if 'fish-health-static.css' in html:
@@ -112,7 +100,7 @@ def family(rel, html):
         return 'cw-diseases'
     root = re.search(r':root\s*\{([^}]*)\}', css)
     # calculators: one template themed through --bg/--panel/--text
-    if rel.startswith(('calculators/', 'tools/index.html')) and root and all(('--%s:' % v) in root.group(1) for v in ('panel', 'muted', 'line')):
+    if rel.startswith('calculators/') and root and all(('--%s:' % v) in root.group(1) for v in ('panel', 'muted', 'line')):
         return 'cw-vars'
     return None
 
@@ -130,6 +118,14 @@ def with_class(html, name):
 
 
 def main():
+    # 2026-12-13: every page except the homepage is dark again. apply_dark.py now
+    # owns the theme links on all pages; this script's light conversion would undo
+    # it, so it hands over. The helpers above are still imported by apply_dark.py.
+    import apply_dark
+    return apply_dark.main()
+
+
+def main_light_2026_12_12():
     check = '--check' in sys.argv
     only = [a for a in sys.argv[1:] if not a.startswith('--')]
     changed = kept = 0
@@ -143,7 +139,7 @@ def main():
             if only and not any(rel.startswith(o) for o in only):
                 continue
             html = open(p, encoding='utf-8').read()
-            if rel.startswith(KEEP_GLASS) and not rel.startswith(AUDITED_LIGHT + AUDITED_MISC + AUDITED_AUTO) and rel != 'tools/index.html':
+            if rel.startswith(TOOLS) or (rel.startswith(KEEP_GLASS) and not rel.startswith(AUDITED_LIGHT + AUDITED_MISC + AUDITED_AUTO)):
                 kept += 1
                 continue
             fam = family(rel, html)
