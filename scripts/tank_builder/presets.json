@@ -1,0 +1,10 @@
+[
+{"id":"betta-5","name":"5 gallon betta","note":"One betta, plants and a gentle filter.","gal":5,"filter":"good","plants":"heavy","fish":{"betta":1}},
+{"id":"betta-10","name":"10 gallon betta community","note":"Works for calm bettas only. Have a spare tank ready.","gal":10,"filter":"good","plants":"heavy","fish":{"betta":1,"pygmyc":6}},
+{"id":"nano-10","name":"10 gallon planted nano","note":"Tiny rasboras over a shrimp colony.","gal":10,"filter":"good","plants":"heavy","fish":{"chili":10,"cherrys":10}},
+{"id":"community-20","name":"20 gallon community","note":"A school, a bottom group and a centrepiece.","gal":20,"filter":"good","plants":"some","fish":{"neon":8,"cory":6,"honey":1}},
+{"id":"livebearer-29","name":"29 gallon livebearers","note":"Colourful, active, happy in harder water.","gal":29,"filter":"good","plants":"some","fish":{"guppy":6,"platy":5,"mystery":1}},
+{"id":"angel-55","name":"55 gallon angelfish","note":"Tall centrepiece fish with calm company.","gal":55,"filter":"good","plants":"heavy","fish":{"angel":2,"cory":8,"bn":1}},
+{"id":"malawi-55","name":"55 gallon yellow cichlid","note":"Hard, alkaline water and one bright species.","gal":55,"filter":"advanced","plants":"none","fish":{"yellowlab":8}},
+{"id":"discus-75","name":"75 gallon discus","note":"Warm, soft water. Not a first tank.","gal":75,"filter":"advanced","plants":"some","fish":{"discus":5}}
+]

@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en" data-adsense-content="true" class="fc-dark">
+<head>
+<meta charset="UTF-8"/>
+<meta name="apple-itunes-app" content="app-id=6793299571">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Fish Tank Builder: Plan Fish, Stocking and Water</title>
+<meta name="description" content="Free fish tank builder. Add fish to a virtual aquarium and see at once whether they get along, share the same water and fit your tank size."/>
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"/>
+<link rel="canonical" href="https://www.fishcareai.com/tools/tank-builder/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Fish Tank Builder: Plan Fish, Stocking and Water"/>
+<meta property="og:description" content="Free fish tank builder. Add fish to a virtual aquarium and see at once whether they get along, share the same water and fit your tank size."/>
+<meta property="og:url" content="https://www.fishcareai.com/tools/tank-builder/"/>
+<meta property="og:image" content="https://www.fishcareai.com/assets/tool-cards/tank-builder-tool-card.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Fish Tank Builder: Plan Fish, Stocking and Water"/>
+<meta name="twitter:description" content="Free fish tank builder. Add fish to a virtual aquarium and see at once whether they get along, share the same water and fit your tank size."/>
+<meta name="twitter:image" content="https://www.fishcareai.com/assets/tool-cards/tank-builder-tool-card.png"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Fish Tank Builder", "url": "https://www.fishcareai.com/tools/tank-builder/", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "description": "Free fish tank builder. Add fish to a virtual aquarium and see at once whether they get along, share the same water and fit your tank size.", "image": "https://www.fishcareai.com/assets/tool-cards/tank-builder-tool-card.png", "dateModified": "2026-12-13", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "featureList": ["31 freshwater fish, shrimp and snails", "Stocking level from adult size and waste", "Pair-by-pair compatibility with reasons", "Shared temperature and pH range", "Water change and filter flow guidance", "8 ready-made tank setups", "Shareable tank link"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.fishcareai.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://www.fishcareai.com/tools/"}, {"@type": "ListItem", "position": 3, "name": "Fish Tank Builder", "item": "https://www.fishcareai.com/tools/tank-builder/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the tank builder free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. There is no account and nothing to install. Your tank is saved in your own browser, so it is there when you come back on the same device."}}, {"@type": "Question", "name": "How many fish can I add?", "acceptedAnswer": {"@type": "Answer", "text": "As many as you like, from 31 common freshwater fish, shrimp and snails. The stocking bar shows when the waste they make would be more than the tank and filter can handle."}}, {"@type": "Question", "name": "Why does a fish turn the light red?", "acceptedAnswer": {"@type": "Answer", "text": "Red means something has to change: the tank is below that fish's minimum, two species are rated Not Compatible, there is no temperature or pH that suits everyone, or the tank is overstocked. Each problem comes with a button that fixes it."}}, {"@type": "Question", "name": "Can I trust a green light?", "acceptedAnswer": {"@type": "Answer", "text": "Green means the plan passes every check we run. It is not a promise. Individual fish differ, some shops sell fish under the wrong name, and a tank still has to be cycled before anything goes in."}}, {"@type": "Question", "name": "Why is the temperature range narrower than on the species page?", "acceptedAnswer": {"@type": "Answer", "text": "The builder only accepts values that suit every source we publish for that fish, then narrows the range again to what all the fish in your tank share. Staying inside it keeps everyone comfortable."}}, {"@type": "Question", "name": "Can I share my tank?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Use Copy link to this tank. Whoever opens it sees your plan, and their own saved tank is not touched unless they choose to replace it."}}]}</script>
+<style>
+:root{--p:#1687C7;--pl:#46B6E8;--pd:#0F3D6E;--s:#18A999;--a:#0F3D6E;--ad:#08294C;--bg:#04111D;--tx:#EAFBFF;--mu:rgba(220,246,255,.72);--bd:rgba(255,255,255,.12);--ok:#27AE60;--wn:#F39C12;--er:#E74C3C;--water:#D9F4FF;--foam:#F7FCFF}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,'Segoe UI',Arial,sans-serif;background:linear-gradient(180deg,#04111D,#071C2F,#04111D);color:var(--tx);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--p);text-decoration:none}
+button{cursor:pointer;font-family:inherit}
+input,select{font-family:inherit}
+.hide{display:none!important}
+.con{max-width:1180px;margin:0 auto;padding:0 22px}
+h1{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:800;line-height:1.2}
+h2{font-size:clamp(1.3rem,3vw,2rem);font-weight:700;line-height:1.25}
+h3{font-size:1.15rem;font-weight:700}
+h4{font-size:1rem;font-weight:700}
+p{margin-bottom:.85rem;color:var(--mu)}
+p:last-child{margin-bottom:0}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:10px 20px;border-radius:999px;font-size:.9rem;font-weight:700;border:none;cursor:pointer;transition:all .18s;white-space:nowrap;box-shadow:0 10px 24px rgba(15,61,110,.12)}
+.bp{background:linear-gradient(135deg,var(--pd),#155C98);color:#fff}.bp:hover{background:linear-gradient(135deg,#08294C,var(--pd));transform:translateY(-1px);box-shadow:0 14px 28px rgba(15,61,110,.2)}
+.bo{background:rgba(255,255,255,.08);color:#EAFBFF;border:1.5px solid rgba(125,235,255,.4)}.bo:hover{background:rgba(125,235,255,.16);border-color:#7DEBFF}
+.bsm{padding:7px 14px;font-size:.82rem}
+.blg{padding:13px 28px;font-size:.97rem;border-radius:10px}
+.sec{padding:64px 0;position:relative}
+.sec-w{background:rgba(255,255,255,.03)}
+.sh{text-align:center;margin-bottom:38px}
+.sh h2{color:#fff;margin-bottom:10px}
+.sh p{max-width:620px;margin:0 auto;font-size:1rem}
+.tag{display:inline-block;background:rgba(22,135,199,.12);color:var(--pd);padding:4px 12px;border-radius:999px;font-size:.73rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px;border:1px solid rgba(22,135,199,.12)}
+.g2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:900px){.g3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.g3,.g2{grid-template-columns:1fr}.con{padding:0 14px}}
+.card{background:rgba(255,255,255,.06);border-radius:22px;box-shadow:0 16px 42px rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.1);transition:box-shadow .22s,transform .22s,border-color .22s;overflow:hidden;backdrop-filter:blur(14px)}
+.card:hover{box-shadow:0 22px 52px rgba(0,0,0,.4);transform:translateY(-4px);border-color:rgba(22,135,199,.4)}
+input.fc,select.fc{width:100%;padding:9px 13px;border:1.5px solid rgba(255,255,255,.15);border-radius:8px;font-size:.95rem;background:rgba(255,255,255,.08);color:#EAFBFF;outline:none;transition:border-color .2s}
+select.fc option,select.fc optgroup{color:#123047;background:#fff}
+input.fc:focus,select.fc:focus{border-color:var(--p);box-shadow:0 0 0 3px rgba(22,135,199,.14)}
+input.fc[aria-invalid="true"]{border-color:#E9887E}
+.fg{margin-bottom:16px}
+.fg label{display:block;font-weight:600;margin-bottom:5px;font-size:.86rem}
+.fhint{color:rgba(220,246,255,.6);font-size:.76rem;margin-top:5px;display:block;line-height:1.45}
+.fld-err{color:#FFB3AA;font-size:.78rem;margin-top:5px;min-height:0;line-height:1.45}
+.fld-err:empty{display:none}
+/* 16px keeps iOS Safari from zooming the viewport when a field is focused. */
+@media(max-width:600px){input.fc,select.fc{font-size:16px}}
+/* NAVBAR */
+.nb{position:sticky;top:0;z-index:100;background:rgba(4,17,29,.92);backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,255,255,.08);padding:0 22px;height:68px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.brand{display:flex;align-items:center;gap:8px;font-size:1.2rem;font-weight:800;color:var(--p);cursor:pointer;border:none;background:none;text-decoration:none}
+.nlinks{display:flex;align-items:center;gap:2px}
+.nl{padding:7px 13px;border-radius:999px;font-weight:600;font-size:.86rem;color:rgba(255,255,255,.7);cursor:pointer;border:none;background:none;transition:all .15s;text-decoration:none}
+.nl:hover,.nl.act{color:#fff;background:rgba(22,135,199,.2)}
+.hbg{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:7px;border:none;background:none}
+.hbg span{display:block;width:21px;height:2px;background:rgba(255,255,255,.8);border-radius:2px}
+@media(max-width:760px){.nlinks{display:none;position:absolute;top:64px;left:0;right:0;background:rgba(4,17,29,.97);flex-direction:column;padding:12px;border-bottom:1px solid rgba(255,255,255,.08);gap:3px;box-shadow:0 4px 20px rgba(0,0,0,.4)}.nlinks.open{display:flex}.hbg{display:flex}}
+/* TOOL TABS ROW */
+.tool-nav{position:sticky;top:62px;z-index:98;background:#071827;border-bottom:1px solid rgba(255,255,255,.08);padding:10px 22px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.tnav-btn{display:inline-flex;align-items:center;gap:5px;padding:7px 15px;border-radius:999px;font-size:.83rem;font-weight:600;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.65);transition:all .18s;text-decoration:none;white-space:nowrap}
+.tnav-btn:hover{color:#fff;background:rgba(22,135,199,.22);border-color:rgba(22,135,199,.5)}
+.tnav-btn.active{color:#fff;background:rgba(22,135,199,.28);border-color:#1687C7;font-weight:700}
+@media(max-width:600px){.tool-nav{gap:6px;padding:8px 14px}.tnav-btn{font-size:.76rem;padding:5px 10px}}
+/* HERO */
+.phero{background:linear-gradient(135deg,#0F3D5E,#1B5E8B);padding:34px 22px 44px;text-align:center;position:relative;overflow:hidden}
+.phero::before{content:'';position:absolute;inset:0;opacity:.15;background-image:radial-gradient(circle at 20% 30%,rgba(255,255,255,.7) 0 1px,transparent 2px),radial-gradient(circle at 75% 20%,rgba(125,217,255,.55) 0 1px,transparent 2px);background-size:44px 44px,68px 68px}
+.phero-inner{position:relative;z-index:1;max-width:760px;margin:0 auto}
+.phero-inner h1{color:#fff;margin-bottom:14px}
+.phero-inner h1 span{color:#9DEBFF}
+.phero-inner > p{color:rgba(255,255,255,.88);font-size:1.05rem;margin-bottom:22px;max-width:660px;margin-left:auto;margin-right:auto}
+.phero-badges{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:4px}
+.phero-badge{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22);border-radius:999px;color:rgba(255,255,255,.9);font-size:.8rem;font-weight:600;padding:6px 14px}
+/* BREADCRUMB */
+.breadcrumb{margin-bottom:16px}
+.breadcrumb ol{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:4px;font-size:.8rem;color:rgba(255,255,255,.6)}
+.breadcrumb li+li::before{content:'/';margin-right:4px;color:rgba(255,255,255,.4)}
+.breadcrumb a{color:rgba(255,255,255,.75);transition:color .2s}
+.breadcrumb a:hover{color:#fff}
+.breadcrumb li[aria-current]{color:rgba(255,255,255,.92)}
+/* CALCULATOR */
+.calc-wrap{background:linear-gradient(180deg,#0A2540 0%,#0d3060 100%);padding:34px 0 48px}
+.calc-con{max-width:1100px;margin:0 auto;padding:0 22px}
+.cg{display:grid;grid-template-columns:1fr 1.15fr;gap:24px;align-items:start}
+.res-col{display:flex;flex-direction:column;gap:16px;min-width:0}
+.tank-viz{margin:0}
+.tank-viz figcaption{font-size:.78rem;color:rgba(220,246,255,.62);margin-top:8px;line-height:1.45}
+.tank-viz figcaption strong{color:#F5B041;font-weight:600}
+@media(max-width:820px){.cg{grid-template-columns:1fr}}
+.calc-box{background:rgba(255,255,255,.06);border-radius:18px;padding:26px;border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(12px)}
+.calc-heading{color:#fff;margin-bottom:6px;font-size:clamp(1.1rem,2.5vw,1.45rem);font-weight:700}
+.calc-sub{color:rgba(255,255,255,.75);font-size:.9rem;margin-bottom:22px}
+fieldset{border:none;padding:0;margin:0}
+legend{font-weight:600;font-size:.86rem;margin-bottom:6px;color:#fff}
+.dim-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:420px){.dim-row{grid-template-columns:1fr}}
+.calc-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.calc-actions .btn{flex:1 1 auto;justify-content:center}
+/* FISH LIST */
+.add-row{display:grid;grid-template-columns:1fr 84px auto;gap:10px;align-items:end}
+@media(max-width:420px){.add-row{grid-template-columns:1fr 84px}.add-row .btn{grid-column:1 / -1}}
+.add-row .fg{margin-bottom:0}
+.fish-list{list-style:none;margin:14px 0 4px;border-top:1px solid rgba(125,235,255,.18)}
+.fish-row{display:grid;grid-template-columns:1fr 78px 34px;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid rgba(125,235,255,.12)}
+.fish-row .fr-name{font-size:.9rem;font-weight:600;color:#fff;line-height:1.3}
+.fish-row .fr-meta{display:block;font-size:.72rem;color:rgba(220,246,255,.55);font-weight:500}
+.fish-row input.fc{padding:6px 9px;font-size:.9rem;text-align:center}
+.fr-del{width:32px;height:32px;border-radius:50%;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:rgba(255,255,255,.75);font-size:1.05rem;line-height:1;transition:all .15s}
+.fr-del:hover{background:rgba(231,76,60,.28);border-color:#E9887E;color:#fff}
+.fish-empty{padding:14px 0;font-size:.84rem;color:rgba(220,246,255,.6)}
+.fish-empty:empty{display:none}
+/* RESULT PANEL */
+.res-panel{background:linear-gradient(150deg,rgba(22,135,199,.22),rgba(24,169,153,.16));border:1px solid rgba(125,235,255,.28);border-radius:18px;padding:28px 26px;backdrop-filter:blur(12px);min-height:100%}
+.res-eyebrow{font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:rgba(157,235,255,.95);margin-bottom:10px}
+.res-weight{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;line-height:1.05}
+.res-lb{font-size:clamp(2.4rem,7vw,3.4rem);font-weight:800;color:#fff;letter-spacing:-.02em}
+.res-kg{font-size:clamp(1.2rem,3.5vw,1.6rem);font-weight:700;color:rgba(157,235,255,.95)}
+.res-of{font-size:1rem;color:rgba(255,255,255,.85);margin-top:6px;font-weight:600}
+.res-meter{margin-top:16px;height:12px;border-radius:999px;background:rgba(4,17,29,.5);border:1px solid rgba(125,235,255,.2);overflow:hidden;position:relative}
+.res-meter span{display:block;height:100%;border-radius:999px;transition:width .3s}
+.res-meter[data-band="light"] span{background:linear-gradient(90deg,#18A999,#46B6E8)}
+.res-meter[data-band="well"] span{background:linear-gradient(90deg,#27AE60,#18A999)}
+.res-meter[data-band="full"] span{background:linear-gradient(90deg,#F39C12,#F5B041)}
+.res-meter[data-band="heavy"] span{background:linear-gradient(90deg,#E67E22,#E74C3C)}
+.res-meter[data-band="over"] span{background:linear-gradient(90deg,#E74C3C,#C0392B)}
+.res-meter[data-band="size"] span{background:linear-gradient(90deg,#E74C3C,#C0392B)}
+.res-alert{background:rgba(231,76,60,.18);border:1px solid rgba(233,136,126,.65);border-left:4px solid #E74C3C;border-radius:12px;padding:14px 16px;margin-bottom:18px}
+.res-alert .ra-head{font-size:1.05rem;font-weight:800;color:#FFD6D1;margin:0 0 6px;line-height:1.35}
+.res-alert p{font-size:.86rem;color:rgba(255,236,232,.95);margin:0 0 8px;line-height:1.5}
+.res-alert p:last-child{margin-bottom:0}
+.res-alert ul{margin:0 0 8px;padding-left:18px}
+.res-alert li{font-size:.86rem;color:rgba(255,236,232,.95);margin-bottom:4px;line-height:1.5}
+.res-note{font-size:.76rem;color:rgba(234,251,255,.7);margin:8px 0 0;line-height:1.45}
+.res-meter-scale{display:flex;justify-content:space-between;font-size:.7rem;color:rgba(220,246,255,.55);margin-top:4px}
+.res-stats{margin-top:20px;border-top:1px solid rgba(125,235,255,.2);padding-top:14px}
+.res-row{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid rgba(125,235,255,.1);font-size:.87rem}
+.res-row:last-child{border-bottom:none}
+.res-row dt{color:rgba(234,251,255,.75)}
+.res-row dd{color:#fff;font-weight:700;text-align:right}
+.res-buy{margin-top:18px;background:rgba(4,17,29,.4);border:1px solid rgba(125,235,255,.22);border-radius:12px;padding:14px 16px}
+.res-buy .rb-label{font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:rgba(157,235,255,.9)}
+.res-buy .rb-val{font-size:1.5rem;font-weight:800;color:#fff;margin:2px 0 6px}
+.res-buy p{font-size:.79rem;color:rgba(234,251,255,.7);margin:0;line-height:1.5}
+.res-next{margin-top:20px;border-top:1px solid rgba(125,235,255,.2);padding-top:16px}
+.res-next h3{font-size:1rem;color:#fff;margin:0 0 4px}
+.res-next .rn-sub{font-size:.8rem;color:rgba(234,251,255,.7);margin:0 0 12px}
+.rn-card{background:rgba(4,17,29,.4);border:1px solid rgba(125,235,255,.22);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+.rn-q{font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:rgba(157,235,255,.9)}
+.rn-a{font-size:1.15rem;font-weight:800;color:#fff;margin:2px 0 4px}
+.rn-card p{font-size:.79rem;color:rgba(234,251,255,.72);margin:0 0 8px;line-height:1.5}
+.rn-btn{display:inline-block;font-size:.8rem;font-weight:700;color:#04111D;background:#7DEBFF;border-radius:999px;padding:6px 14px;text-decoration:none}
+.rn-btn:hover{background:#fff}
+.rn-note{font-size:.74rem;color:rgba(234,251,255,.6);margin:6px 0 0}
+.rn-note a{color:#EAFBFF;text-decoration:underline}
+.res-sentence{margin-top:16px;font-size:.9rem;color:rgba(234,251,255,.9);line-height:1.6}
+.res-warn{margin-top:16px;list-style:none}
+.res-warn li{position:relative;padding:8px 0 8px 26px;font-size:.86rem;color:rgba(255,229,214,.95);line-height:1.5;border-top:1px solid rgba(255,255,255,.08)}
+.res-warn li::before{content:'⚠';position:absolute;left:0;top:8px;color:#F5B041}
+.res-error{background:rgba(231,76,60,.12);border:1px solid rgba(233,136,126,.5);border-radius:14px;padding:22px}
+.res-error h3{color:#FFD6D1;margin-bottom:8px;font-size:1rem}
+.res-error ul{margin:0;padding-left:18px}
+.res-error li{color:rgba(255,214,209,.9);font-size:.86rem;margin-bottom:4px}
+/* PRESETS */
+.preset-block{margin-top:24px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:22px 24px}
+.preset-block h2{color:#fff;font-size:1.05rem;margin-bottom:6px}
+.preset-block > p{font-size:.84rem;margin-bottom:14px}
+.preset-grid{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{background:rgba(255,255,255,.07);border:1px solid rgba(125,235,255,.25);color:#EAFBFF;border-radius:999px;padding:8px 14px;font-size:.82rem;font-weight:600;transition:all .18s;line-height:1.2}
+.preset-btn:hover{background:rgba(22,135,199,.3);border-color:#7DEBFF}
+.preset-btn small{display:block;font-size:.7rem;color:rgba(234,251,255,.6);font-weight:500}
+.preset-btn[aria-pressed="true"]{background:rgba(22,135,199,.45);border-color:#7DEBFF;color:#fff}
+/* HOW IT WORKS */
+.hw-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:16px}
+@media(max-width:900px){.hw-steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.hw-steps{grid-template-columns:1fr}}
+.hw-step{background:rgba(255,255,255,.06);border-radius:18px;padding:24px 20px;border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(10px);text-align:center}
+.hw-num{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--pd),var(--p));color:#fff;font-size:1.05rem;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 12px}
+.hw-step h3{color:#fff;margin-bottom:8px;font-size:1rem}
+.hw-step p{font-size:.85rem;margin:0}
+/* CONTENT CARDS */
+.tc{padding:24px;display:flex;flex-direction:column;gap:10px}
+.tc h3{color:#fff}
+.tc p{font-size:.88rem}
+.prose{max-width:860px;margin:0 auto}
+.prose p{font-size:.94rem}
+.prose h3{color:#fff;margin:20px 0 8px;font-size:1.02rem}
+.prose ul{margin:0 0 14px 20px}
+.prose li{color:var(--mu);font-size:.92rem;margin-bottom:6px}
+/* TABLES */
+.ptbl{width:100%;border-collapse:collapse;margin:16px 0;font-size:.86rem;background:rgba(4,17,29,.4);border-radius:12px;overflow:hidden}
+.ptbl caption{caption-side:top;text-align:left;font-size:.82rem;color:rgba(220,246,255,.6);padding-bottom:8px}
+.ptbl th{background:linear-gradient(135deg,var(--pd),var(--p));color:#fff;padding:10px 12px;text-align:left;font-weight:700;white-space:nowrap}
+.ptbl td{padding:10px 12px;border-bottom:1px solid rgba(125,235,255,.14);color:var(--mu);vertical-align:top}
+.ptbl tbody tr:last-child td{border-bottom:none}
+.ptbl tbody tr:nth-child(even) td{background:rgba(255,255,255,.03)}
+.tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+/* FORMULA */
+.formula{background:rgba(4,17,29,.5);border:1px solid rgba(125,235,255,.22);border-left:4px solid var(--p);border-radius:10px;padding:16px 18px;margin:14px 0;font-size:.92rem;color:#EAFBFF;line-height:1.8;overflow-x:auto}
+.formula code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.88rem;color:#9DEBFF;white-space:nowrap}
+/* FAQ */
+.faq-item{border-bottom:1px solid rgba(255,255,255,.1)}
+.faq-q{width:100%;background:none;border:none;text-align:left;padding:16px 0;font-size:.95rem;font-weight:700;color:#fff;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.faq-q:hover{color:#46B6E8}
+.faq-arrow{font-size:1.1rem;transition:transform .22s;flex-shrink:0}
+.faq-a{font-size:.9rem;color:rgba(220,246,255,.78);padding:0 0 16px;display:none;line-height:1.7}
+.faq-item.open .faq-a{display:block}
+.faq-item.open .faq-arrow{transform:rotate(180deg)}
+/* INTERNAL LINKS */
+.int-links-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:900px){.int-links-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:440px){.int-links-grid{grid-template-columns:1fr}}
+.int-link-card{display:block;background:rgba(255,255,255,.06);border-radius:14px;border:1px solid rgba(255,255,255,.1);padding:18px;text-decoration:none;transition:all .2s;color:inherit;backdrop-filter:blur(8px)}
+.int-link-card:hover{box-shadow:0 10px 28px rgba(0,0,0,.3);transform:translateY(-3px);border-color:rgba(22,135,199,.4)}
+.int-link-card .il-icon{font-size:1.5rem;margin-bottom:6px}
+.int-link-card h3{color:#fff;font-size:.94rem;margin-bottom:4px}
+.int-link-card p{font-size:.8rem;color:rgba(220,246,255,.65);margin:0}
+/* METHODOLOGY */
+.method{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:22px 24px;max-width:860px;margin:0 auto}
+.method h2{color:#fff;font-size:1.05rem;margin-bottom:10px}
+.method p{font-size:.86rem}
+/* INFO FIGURES */
+.info-fig{margin:22px auto 0;max-width:900px}
+.fig-scroll{max-width:100%}
+.info-fig img{display:block;width:100%;height:auto;border-radius:14px}
+.info-fig figcaption{padding:12px 4px 0;font-size:.84rem;line-height:1.6;color:rgba(220,246,255,.72)}
+.info-fig figcaption a{text-decoration:underline}
+/* Below ~700px the 900px artwork scales past legibility, so pan it like the wide tables. */
+@media(max-width:700px){.info-fig{max-width:calc(100vw - 40px)}.fig-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}.info-fig img{min-width:660px}}
+/* FOOTER */
+.ft{background:linear-gradient(180deg,#08294C,#0F3D6E);color:rgba(255,255,255,.75);padding:56px 0 32px}
+.ftg{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:32px;margin-bottom:36px}
+@media(max-width:900px){.ftg{grid-template-columns:1fr 1fr}}
+@media(max-width:500px){.ftg{grid-template-columns:1fr}}
+.ftbr p{font-size:.84rem;margin-top:12px;color:rgba(255,255,255,.6)}
+.ftcol h3,.ftcol h5{color:#fff;font-size:.84rem;margin-bottom:12px;font-weight:700}
+.ftcol a{display:block;font-size:.82rem;color:rgba(255,255,255,.6);margin-bottom:7px;transition:color .15s}
+.ftcol a:hover{color:#fff}
+.ftb{font-size:.78rem;color:rgba(255,255,255,.4);text-align:center;padding-top:24px;border-top:1px solid rgba(255,255,255,.08)}
+.legal-links{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;padding:14px 22px;font-size:.78rem}
+.legal-links a{color:rgba(255,255,255,.45)}
+.legal-links a:hover{color:rgba(255,255,255,.8)}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" media="print" onload="this.media='all'"><link rel="stylesheet" href="/assets/fc-clearwater.css?v=20261212"><link rel="stylesheet" href="/assets/fc-dark.css?v=20261213"><link rel="stylesheet" href="/assets/fc-tank.css?v=5a17b20549">
+<script defer src="/assets/site-compliance.js?v=20261207c"></script>
+</head>
+<body class="tools-dark-page" data-tank-builder>
+<nav class="nb fishcare-global-nav" id="fishcare-global-navigation" aria-label="Main navigation"><a class="brand" href="/" aria-label="FishCare AI home"><img class="fishcare-logo-img" src="/assets/fishcare-logo.svg" alt="FishCare AI" width="142" height="36"></a><div class="nlinks" id="fishcare-nlinks"><a class="nl" href="/">Home</a><a class="nl" href="/tools/">Tools</a><a class="nl" href="/guides/">Guides</a><a class="nl" href="/species">Encyclopedia</a><a class="nl" href="/compatibility/">Compatibility</a><a class="nl" href="/fish-health">Fish Health</a><a class="nl" href="/identify/">Fish ID</a><a class="nl nl-app-btn" href="/app/">App</a><a class="nl" href="/about/">About</a></div><button type="button" class="hbg" aria-label="Open navigation menu" aria-controls="fishcare-nlinks" aria-expanded="false"><span></span><span></span><span></span></button></nav>
+<main class="ftk ftk-page" id="main">
+  <header class="ftk-top"><h1>Build your fish tank before you buy the fish</h1><p>Add fish and see straight away whether they get along, share the same water and fit your tank.</p></header>
+  <noscript><p>The tank builder needs JavaScript. You can still look up any two fish in our <a href="/compatibility/">compatibility guides</a>.</p></noscript>
+  <div class="ftk-shared" id="tb-shared" hidden><span>You are looking at a shared tank. Your own tank has not changed.</span><span><button type="button" class="ftk-btn sm pri" id="tb-keep">Use it as my tank</button> <button type="button" class="ftk-btn sm" id="tb-mine">Back to mine</button></span></div>
+  <div class="ftk-cols" id="tb-main" style="scroll-margin-top:84px">
+    <div>
+      <div class="ftk-scene" id="tb-scene"></div><div class="ftk-cap" id="tb-cap"></div>
+      <div class="ftk-set">
+        <label class="ftk-f"><span>Tank size</span><span class="ftk-in"><input id="tb-gal" type="number" inputmode="decimal" min="1" step="any"><select id="tb-unit" aria-label="Volume unit"><option value="gal">US gal</option><option value="L">litres</option></select></span></label>
+        <label class="ftk-f"><span>Filter</span><span class="ftk-in"><select id="tb-filter"><option value="basic">Basic</option><option value="good">Right size</option><option value="advanced">Oversized</option></select></span></label>
+        <label class="ftk-f"><span>Live plants</span><span class="ftk-in"><select id="tb-plants"><option value="none">Few or none</option><option value="some">Some</option><option value="heavy">Heavily planted</option></select></span></label>
+      </div>
+      <section class="ftk-sec"><div class="ftk-hd"><h2>Fish in your tank</h2><button type="button" class="ftk-link" id="tb-clear">Empty tank</button></div>
+        <ul class="ftk-list" id="tb-list"></ul>
+        <div class="ftk-empty" id="tb-empty">No fish yet. Search below, or <a href="/tools/tank-builder/#setups">start from a ready-made setup</a>.</div>
+        <div class="ftk-pick"><label class="ftk-f"><span>Add a fish, shrimp or snail</span><span class="ftk-in"><input id="tb-q" type="text" role="combobox" aria-expanded="false" aria-controls="tb-opts" aria-autocomplete="list" autocomplete="off" placeholder="Search 31 species"></span></label><div class="ftk-opts" id="tb-opts" role="listbox" aria-label="Species" hidden></div></div>
+      </section>
+      <section class="ftk-sec" id="tb-issues-sec" hidden><div class="ftk-hd"><h2>What to change</h2></div><ul class="ftk-issues" id="tb-issues"></ul></section>
+      <section class="ftk-sec" id="tb-sug-sec" hidden><div class="ftk-hd"><h2>Fish that would fit in</h2></div><div id="tb-sug-none" hidden></div><div class="ftk-cards" id="tb-sug"></div></section>
+    </div>
+    <aside class="ftk-side" id="tb-side" style="scroll-margin-top:130px" aria-label="Tank check"><div class="ftk-light" id="tb-light" aria-live="polite"></div><div id="tb-panel"></div><div class="ftk-acts" id="tb-acts"><button type="button" class="ftk-btn" id="tb-share">Copy link to this tank</button></div></aside>
+  </div>
+  <section class="ftk-sec" id="setups" style="scroll-margin-top:90px"><div class="ftk-hd"><h2>Start from a ready-made setup</h2></div><div class="ftk-presets" id="tb-presets"><button type="button" data-pre="0"><strong>5 gallon betta</strong><span>One betta, plants and a gentle filter.</span><em>1 betta</em></button><button type="button" data-pre="1"><strong>10 gallon betta community</strong><span>Works for calm bettas only. Have a spare tank ready.</span><em>1 betta, 6 pygmy corydoras</em></button><button type="button" data-pre="2"><strong>10 gallon planted nano</strong><span>Tiny rasboras over a shrimp colony.</span><em>10 chili rasbora, 10 cherry shrimp</em></button><button type="button" data-pre="3"><strong>20 gallon community</strong><span>A school, a bottom group and a centrepiece.</span><em>8 neon tetra, 6 corydoras, 1 honey gourami</em></button><button type="button" data-pre="4"><strong>29 gallon livebearers</strong><span>Colourful, active, happy in harder water.</span><em>6 guppy, 5 platy, 1 mystery snail</em></button><button type="button" data-pre="5"><strong>55 gallon angelfish</strong><span>Tall centrepiece fish with calm company.</span><em>2 angelfish, 8 corydoras, 1 bristlenose pleco</em></button><button type="button" data-pre="6"><strong>55 gallon yellow cichlid</strong><span>Hard, alkaline water and one bright species.</span><em>8 electric yellow cichlid</em></button><button type="button" data-pre="7"><strong>75 gallon discus</strong><span>Warm, soft water. Not a first tank.</span><em>5 discus</em></button></div></section>
+  <section class="ftk-sec ftk-how"><h2 style="margin-bottom:8px">How the tank check works</h2>
+    <p>The builder runs four checks each time you change something, and the light shows the worst result.</p>
+    <h3>Room and waste</h3>
+    <p>Every fish counts at its adult size, not the size it is in the shop. The waste figures are the same ones our <a href="/tools/fish-tank-stocking-calculator/">stocking calculator</a> uses, adjusted for your filter and plants. Each species also has a minimum tank size that no filter can change.</p>
+    <h3>Who gets along</h3>
+    <p>Each pair takes its rating from our <a href="/compatibility/">compatibility guides</a>, which weigh temperament, adult size, swimming level and water needs. When a pair is rated Use Caution or Not Compatible, you see the main reason and a link to the full guide.</p>
+    <h3>Shared water</h3>
+    <p>The green bar is the temperature and pH range that suits every fish you added. If it is narrow, one warm week or a change in your tap water can push someone out of range. Test your water with the <a href="/tools/water-parameter-checker/">water parameter checker</a> before you settle on a list.</p>
+    <h3>Group size</h3>
+    <p>Schooling fish kept in twos and threes hide, fade and nip. The builder adds them in the smallest group that works and tells you when a group is too small.</p>
+    <h3>What it cannot tell you</h3>
+    <ul><li>Whether your tank is ready. Use the <a href="/tools/aquarium-cycle-tracker/">cycle tracker</a> and wait until ammonia and nitrite read zero.</li><li>How an individual fish will behave. Keep a spare tank or divider for any pairing marked amber.</li><li>Whether the shape suits. A tall, narrow tank gives schooling and bottom-dwelling fish less room than a long one of the same volume.</li></ul>
+    <p>Add fish in two or three stages a few weeks apart, so the filter can grow into the load. Then set a routine with the <a href="/tools/water-change-schedule/">water change schedule</a>.</p>
+  </section>
+  <section class="ftk-sec ftk-how ftk-faq"><h2 style="margin-bottom:10px">Common questions</h2><details><summary>Is the tank builder free?</summary><p>Yes. There is no account and nothing to install. Your tank is saved in your own browser, so it is there when you come back on the same device.</p></details><details><summary>How many fish can I add?</summary><p>As many as you like, from 31 common freshwater fish, shrimp and snails. The stocking bar shows when the waste they make would be more than the tank and filter can handle.</p></details><details><summary>Why does a fish turn the light red?</summary><p>Red means something has to change: the tank is below that fish&#x27;s minimum, two species are rated Not Compatible, there is no temperature or pH that suits everyone, or the tank is overstocked. Each problem comes with a button that fixes it.</p></details><details><summary>Can I trust a green light?</summary><p>Green means the plan passes every check we run. It is not a promise. Individual fish differ, some shops sell fish under the wrong name, and a tank still has to be cycled before anything goes in.</p></details><details><summary>Why is the temperature range narrower than on the species page?</summary><p>The builder only accepts values that suit every source we publish for that fish, then narrows the range again to what all the fish in your tank share. Staying inside it keeps everyone comfortable.</p></details><details><summary>Can I share my tank?</summary><p>Yes. Use Copy link to this tank. Whoever opens it sees your plan, and their own saved tank is not touched unless they choose to replace it.</p></details></section>
+  <p class="ftk-cap">Updated December 13, 2026 · FishCare AI editorial team · <a href="/image-credits/">Image credits</a></p>
+</main>
+<div class="ftk ftk-mob"><span id="tb-mob-t"></span><button type="button" class="ftk-btn sm pri" id="tb-mob-b">See check</button></div>
+<div class="ftk"><div class="ftk-undo" id="tb-undo" role="status" hidden><span id="tb-undo-t"></span><button type="button" id="tb-undo-b">Undo</button></div></div>
+<footer class="ft"><div class="con"><div class="ftg"><div class="ftbr"><a class="logo" href="/" aria-label="FishCare AI home"><img class="fishcare-footer-logo-img" src="/assets/fishcare-logo.svg" alt="FishCare AI" width="158" height="40" loading="lazy"></a><p>Practical aquarium care guides, fish encyclopedia, and free tools for freshwater and saltwater fishkeepers.</p></div><div class="ftcol"><h3>Explore</h3><a href="/guides/">All Guides</a><a href="/species">Encyclopedia</a><a href="/compatibility/">Compatibility Guides</a><a href="/fish-health">Fish Health</a><a href="/aquarium-fish-diseases/clownfish/">Clownfish Health Problems</a><a href="/identify/">Fish Identification</a><a href="/calculators/">Tank Size Calculators</a></div><div class="ftcol"><h3>Aquarium Tools</h3><a href="/tools/aquarium-size-calculator/">Tank Size Calculator</a><a href="/tools/fish-tank-stocking-calculator/">Stocking Calculator</a><a href="/tools/fish-compatibility-checker/">Compatibility Checker</a><a href="/tools/water-parameter-checker/">Water Parameter Checker</a><a href="/tools/betta-fish-water-parameters/">Betta Water Parameters</a><a href="/tools/fish-feeding-calculator/">Feeding Calculator</a><a href="/tools/aquarium-substrate-calculator/">Substrate Calculator</a><a href="/tools/aquarium-equipment-calculator/">Equipment Calculator</a><a href="/tools/aquarium-planner/">Aquarium Planner</a></div><div class="ftcol"><h3>Koi &amp; Pond Tools</h3><a href="/tools/koi-pond-calculator/">Koi Pond Calculator</a><a href="/tools/koi-pond-stocking-calculator/">Pond Stocking Calculator</a><a href="/tools/koi-feeding-calculator/">Koi Feeding Calculator</a><a href="/tools/koi-pond-liner-calculator/">Pond Liner Calculator</a><a href="/tools/koi-pond-pump-calculator/">Pond Pump Calculator</a><a href="/tools/koi-pond-salt-calculator/">Pond Salt Calculator</a></div><div class="ftcol"><h3>Company</h3><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms</a><a href="/editorial-policy/">Editorial Policy</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/disclaimer/">Disclaimer</a><a href="/resources/">Resources</a><a href="https://buymeacoffee.com/vikiyananw6">☕ Buy me a coffee</a></div></div><div class="ftb">© 2026 EverTrend LLC. FishCare AI is a product of EverTrend LLC. All rights reserved.</div><nav class="legal-links" aria-label="Legal and company information"><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/editorial-policy/">Editorial Policy</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a><a href="/image-credits/">Image Credits</a></nav></div></footer>
+<script>window.FC_TANK_PRESETS=[{"id": "betta-5", "name": "5 gallon betta", "note": "One betta, plants and a gentle filter.", "gal": 5, "filter": "good", "plants": "heavy", "fish": {"betta": 1}}, {"id": "betta-10", "name": "10 gallon betta community", "note": "Works for calm bettas only. Have a spare tank ready.", "gal": 10, "filter": "good", "plants": "heavy", "fish": {"betta": 1, "pygmyc": 6}}, {"id": "nano-10", "name": "10 gallon planted nano", "note": "Tiny rasboras over a shrimp colony.", "gal": 10, "filter": "good", "plants": "heavy", "fish": {"chili": 10, "cherrys": 10}}, {"id": "community-20", "name": "20 gallon community", "note": "A school, a bottom group and a centrepiece.", "gal": 20, "filter": "good", "plants": "some", "fish": {"neon": 8, "cory": 6, "honey": 1}}, {"id": "livebearer-29", "name": "29 gallon livebearers", "note": "Colourful, active, happy in harder water.", "gal": 29, "filter": "good", "plants": "some", "fish": {"guppy": 6, "platy": 5, "mystery": 1}}, {"id": "angel-55", "name": "55 gallon angelfish", "note": "Tall centrepiece fish with calm company.", "gal": 55, "filter": "good", "plants": "heavy", "fish": {"angel": 2, "cory": 8, "bn": 1}}, {"id": "malawi-55", "name": "55 gallon yellow cichlid", "note": "Hard, alkaline water and one bright species.", "gal": 55, "filter": "advanced", "plants": "none", "fish": {"yellowlab": 8}}, {"id": "discus-75", "name": "75 gallon discus", "note": "Warm, soft water. Not a first tank.", "gal": 75, "filter": "advanced", "plants": "some", "fish": {"discus": 5}}];</script>
+<script defer src="/assets/fc-tank-data.js?v=bb458b0b12"></script><script defer src="/assets/fc-tank.js?v=945937a2d7"></script><script defer src="/assets/tank-scene.js?v=20261108"></script><script defer src="/assets/fc-tank-builder.js?v=0eda5aaa7e"></script>
+</body>
+</html>
