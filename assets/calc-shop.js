@@ -1,6 +1,7 @@
 /*
  * Amazon search links matched to a calculator's result, shown right under it.
- * Each calculator calls one FCShop.<name>(resultEl, ...) after it renders.
+ * Each calculator calls one FCShop.<name>(resultEl, ...) after it renders; the species
+ * tank-size calculators only load this script (tankSizeBox watches their result).
  * Searches only (no ASINs, prices, ratings or images), same rule as
  * data-pipeline/shop_links/build.py. Clicks go to GA4 as buying_box_click with
  * placement "calc-<page>", like assets/shop-links.js and the heater calculator.
@@ -11,7 +12,7 @@
   var TAG = 'fishcareai-20';
   var TANKS = [5, 10, 20, 29, 40, 55, 75, 90, 125, 150, 180];
   var KITS = [5, 10, 20, 29];
-  var CSS_VERSION = '20261208';
+  var CSS_VERSION = '20261213';
   // Widely sold adjustable heaters and the wattages each comes in (searches, not tested picks).
   var HEATERS = [
     { name: 'Aqueon Pro', q: 'Aqueon Pro', w: [50, 100, 150, 200, 250, 300], why: 'Shatterproof, adjustable.' },
@@ -47,7 +48,7 @@
     document.head.appendChild(l);
   }
 
-  function box(el, page, heading, items) {
+  function box(el, page, heading, items, where) {
     if (!el || !items.length) return;
     css();
     var html = '<aside class="shop-links calc-shop" data-placement="calc-' + page + '" aria-label="' + esc(heading) + '">' +
@@ -55,13 +56,13 @@
       items.map(function (it, i) {
         return '<li><div><strong>' + esc(it.label) + '</strong><span>' + esc(it.why) + '</span></div>' +
           '<a href="' + esc(amz(it.q)) + '" target="_blank" rel="sponsored nofollow noopener" data-pick="' + esc(slug(it.id || it.q)) +
-          '" data-pos="' + (i + 1) + '" aria-label="Search Amazon for ' + esc(it.label) + ' (paid link, opens in a new tab)">Search Amazon</a></li>';
+          '" data-pos="' + (i + 1) + '" aria-label="See ' + esc(it.label) + ' on Amazon (paid link, opens in a new tab)">See options on Amazon</a></li>';
       }).join('') +
       '</ul><p class="sl-note"><strong>Paid links.</strong> As an Amazon Associate I earn from qualifying purchases. ' +
       'These links open Amazon search results; we haven’t tested or checked the products listed there. ' +
       '<a href="/affiliate-disclosure/">Affiliate disclosure</a></p></aside>';
-    el.insertAdjacentHTML('beforeend', html);
-    var aside = el.lastElementChild;
+    el.insertAdjacentHTML(where || 'beforeend', html);
+    var aside = where === 'afterend' ? el.nextElementSibling : el.lastElementChild;
     if ('IntersectionObserver' in window && typeof window.gtag === 'function') {
       var seen = false;
       var io = new IntersectionObserver(function (es) {
@@ -71,6 +72,46 @@
       }, { threshold: 0.5 });
       io.observe(aside);
     }
+    return aside;
+  }
+
+  // Species tank-size calculators (/calculators/<fish>-tank-size/): a box under the
+  // result with the tank the result names. "Recommended tank size" gives the
+  // gallons; in the "how many fish" tab the chosen tank is in the .sub line.
+  // Sizes above the largest standard tank (koi) get no box.
+  function tankSizeBox() {
+    var result = document.getElementById('result');
+    if (!result) return;
+    var current = null, shown = 0;
+    function gallons() {
+      var rec = result.querySelector('.res-box.rec'), min = result.querySelector('.res-box.min');
+      if (!rec || !min) return 0;
+      var forward = /tank size/i.test((rec.querySelector('.label') || {}).textContent || '');
+      var src = forward ? rec.querySelector('.val') : min.querySelector('.sub');
+      var m = src && src.textContent.match(/(\d+(?:\.\d+)?)\s*(?:US\s*)?gal/i);
+      return m ? parseFloat(m[1]) : 0;
+    }
+    function sync() {
+      var g = gallons(), t = g ? tankAtLeast(g) : null;
+      if (t === shown) return;
+      shown = t;
+      if (current) { current.remove(); current = null; }
+      if (!t) return;
+      var items = [
+        { label: t + ' gallon aquarium tanks', q: t + ' gallon aquarium tank', why: (t > g ? 'The nearest standard size at or above ' + g + ' gallons.' : 'The size this result names.') + ' Compare the footprint as well as the volume.' }
+      ];
+      if (KITS.indexOf(t) > -1) items.push({ label: t + ' gallon starter kits', q: t + ' gallon aquarium starter kit', why: 'Tank, lid, light and filter together. Most kits still need a heater.' });
+      items.push({ label: t + ' gallon aquarium stands', q: t + ' gallon aquarium stand', why: 'The water alone weighs about ' + Math.round(t * 8.3) + ' lb: use a stand rated for the filled tank.' });
+      // After the result and the app box that app-cta.js keeps right under it.
+      var anchor = result.nextElementSibling && result.nextElementSibling.hasAttribute('data-app-cta-auto') ? result.nextElementSibling : result;
+      current = box(anchor, 'tank-size', 'Shopping for a ' + t + ' gallon tank?', items, 'afterend');
+    }
+    new MutationObserver(sync).observe(result, { childList: true, subtree: true, characterData: true });
+    sync();
+  }
+  if (/^\/calculators\/[^/]+-tank-size\/?$/.test(location.pathname)) {
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', tankSizeBox);
+    else tankSizeBox();
   }
 
   document.addEventListener('click', function (e) {

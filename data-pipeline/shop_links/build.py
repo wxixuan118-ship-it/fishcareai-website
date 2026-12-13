@@ -19,11 +19,11 @@ Product cards are a separate component (buying box).
 import html
 import sys
 from pathlib import Path
-from urllib.parse import urlencode
+from urllib.parse import quote, urlencode
 
 ROOT = Path(__file__).resolve().parents[2]
 TAG = 'fishcareai-20'
-VERSION = '20261208'
+VERSION = '20261213'
 
 # key: (label, Amazon search)
 CATEGORIES = {
@@ -96,52 +96,52 @@ PRODUCT_PAGES = {
 
 # page: (heading, text to insert before, [(category, note), ...])
 PAGES = {
-    'aquascaping': ('Shop for aquascaping supplies', '<h2 id="fish">', [
+    'aquascaping': ('What a planted aquascape needs', '<h2 id="fish">', [
         ('live-plants', 'Check that each plant suits your light level, and whether it needs CO₂.'),
         ('plant-fertilizer', 'Follow the label. Extra fertilizer can\'t make up for too much light.'),
         ('co2-system', 'Only needed for a high-tech tank. Too much CO₂ can suffocate fish.'),
         ('driftwood-rocks', 'Choose pieces sold for aquariums and test any rock you aren\'t sure about.'),
     ]),
-    'aquascaping/iwagumi': ('Shop for iwagumi supplies', '<h2 id="fish">', [
+    'aquascaping/iwagumi': ('What an iwagumi layout needs', '<h2 id="fish">', [
         ('plant-substrate', 'Look for aqua soil. Plan for about 2 inches at the front and 4 inches at the back.'),
         ('co2-system', 'Most carpet plants need it. Look for a kit with a regulator.'),
     ]),
-    'aquascaping/hardscape': ('Shop for hardscape materials', '<h2 id="test">', [
+    'aquascaping/hardscape': ('Stone, wood and soil for this layout', '<h2 id="test">', [
         ('driftwood-rocks', 'Do the vinegar and KH tests on unknown stones, and soak wood before it goes in.'),
         ('plant-substrate', 'For planted areas. New aqua soil can release ammonia, so test before adding fish.'),
     ]),
-    'guides/aquarium-plant-care': ('Shop for planted-tank supplies', '<h2>Water Changes, Circulation and Clean Leaves</h2>', [
+    'guides/aquarium-plant-care': ('What helps plants grow', '<h2>Water Changes, Circulation and Clean Leaves</h2>', [
         ('plant-substrate', 'Most useful for plants that feed through their roots.'),
         ('plant-fertilizer', 'Check which nutrients it contains, and change one thing at a time.'),
         ('co2-system', 'Optional. Many low-demand plants grow well without it.'),
     ]),
-    'guides/how-to-get-rid-of-algae-in-fish-tank': ('Shop for algae cleaning tools', '<h2 id="by-type">', [
+    'guides/how-to-get-rid-of-algae-in-fish-tank': ('Tools for clearing algae', '<h2 id="by-type">', [
         ('algae-scraper', 'Acrylic scratches easily, so check that the scraper is safe for your tank.'),
         ('gravel-vacuum', 'Match the tube and hose to your tank so you don\'t drain too much water.'),
     ]),
-    'guides/how-to-cycle-a-fish-tank': ('Shop for cycling supplies', '<h2 id="dose">', [
+    'guides/how-to-cycle-a-fish-tank': ('What you need to cycle a tank', '<h2 id="dose">', [
         ('api-test-kit', 'Tests ammonia, nitrite, nitrate and pH, the readings you track each day of the cycle.'),
         ('bacteria', 'Look for live nitrifying bacteria and check the expiry date. Keep testing: it doesn\'t replace a full cycle.'),
     ]),
-    'guides/new-tank-syndrome': ('Shop for recovery supplies', '<h2 id="plan">', [
+    'guides/new-tank-syndrome': ('What helps in the first days', '<h2 id="plan">', [
         ('api-test-kit', 'Tests ammonia, nitrite, nitrate and pH, so you can see when the readings drop.'),
         ('air-pump', 'Check whether the air stone, airline and check valve are included.'),
         ('air-stone', 'Needs an air pump and airline. It adds oxygen but doesn\'t remove ammonia or nitrite.'),
         ('bacteria', 'Look for nitrifying bacteria. Keep up the water changes and testing.'),
     ]),
-    'guides/how-to-lower-nitrates-in-aquarium': ('Shop for nitrate supplies', '<h2 id="how-fast">', [
+    'guides/how-to-lower-nitrates-in-aquarium': ('What you need to bring nitrate down', '<h2 id="how-fast">', [
         ('api-test-kit', 'Includes a nitrate test. Test before and after a water change to see how far it fell.'),
         ('gravel-vacuum', 'Match the tube and hose to your tank size so you can control how much water you drain.'),
     ]),
-    'guides/saltwater-fish-quarantine': ('Shop for quarantine supplies', '<h2 id="treat">', [
+    'guides/saltwater-fish-quarantine': ('What a quarantine tank needs', '<h2 id="treat">', [
         ('quarantine-tank', 'Results include small boxes. Use the sizes in the setup section for saltwater fish.'),
         ('fish-net', 'Keep one net just for the quarantine tank, and label it.'),
         ('thermometer', 'Choose one rated for saltwater.'),
     ]),
-    'guides/betta-fish-care': ('Shop for betta tanks', '<h2 id="small-tank">', [
+    'guides/betta-fish-care': ('Tanks big enough for a betta', '<h2 id="small-tank">', [
         ('betta-tank', 'Results include tanks that are too small. Choose at least 5 gallons with a lid, and allow for a heater and a gentle filter.'),
     ]),
-    'guides/how-to-set-up-a-fish-tank': ('Shop for setup supplies', '<h2 id="tank-size">', [
+    'guides/how-to-set-up-a-fish-tank': ('Your setup shopping list', '<h2 id="tank-size">', [
         ('filter', 'Choose one rated for your tank size, with a flow your fish can handle.'),
         ('heater', 'For tropical fish. Choose a thermostatic heater rated for your tank and room.'),
         ('water-conditioner', 'Check that it treats both chlorine and chloramine, and follow the label dose.'),
@@ -150,77 +150,77 @@ PAGES = {
         ('gravel-vacuum', 'For water changes after setup. Match it to your tank size.'),
         ('fish-net', 'Pick soft mesh, large enough for your fish.'),
     ]),
-    'tools/water-change-schedule': ('Shop for water change supplies', '<h2 id="method">', [
+    'tools/water-change-schedule': ('What makes water changes easier', '<h2 id="method">', [
         ('water-conditioner', 'Check that it treats both chlorine and chloramine, and follow the label dose.'),
         ('gravel-vacuum', 'Match the tube and hose to your tank size so you can control how much water you drain.'),
         ('thermometer', 'Use it to match the new water to the tank temperature.'),
     ]),
-    'tools/fish-symptom-checker': ('Shop for sick-fish supplies', '<h2 id="emergency">', [
+    'tools/fish-symptom-checker': ('Useful to have when a fish is sick', '<h2 id="emergency">', [
         ('quarantine-tank', 'For separating a sick fish. It must be big enough, and needs clean, dechlorinated water, heat if the fish needs it, and gentle filtration.'),
         ('air-pump', 'Adds surface movement. Check whether the air stone and airline are included.'),
         ('thermometer', 'Use it to match the temperature during water changes.'),
     ]),
-    'tools/aquarium-weight-calculator': ('Shop for aquarium stands', '<h2 id="how">', [
+    'tools/aquarium-weight-calculator': ('Stands rated for this weight', '<h2 id="how">', [
         ('stand', 'Compare its weight rating with your result above, and check the tank footprint and how the base must be supported.'),
     ]),
-    'tools/fish-feeding-calculator': ('Shop for automatic feeders', '  </div>\n</section>\n\n<!-- FAQ SECTION -->', [
+    'tools/fish-feeding-calculator': ('Going away? Automatic feeders', '  </div>\n</section>\n\n<!-- FAQ SECTION -->', [
         ('auto-feeder', 'Check that it works with your food. Test the portion size for several days before you go away.'),
     ]),
-    'tools/betta-fish-water-parameters': ('Shop for a liquid test kit', '  </div>\n</section>\n\n<!-- ── How It Works ── -->', [
+    'tools/betta-fish-water-parameters': ('The test kit for these readings', '  </div>\n</section>\n\n<!-- ── How It Works ── -->', [
         ('api-test-kit', 'For freshwater ammonia, nitrite, nitrate and pH. GH and KH need a separate kit.'),
     ]),
-    'tools/water-parameter-checker': ('Shop for a freshwater test kit', '  </div>\n</section>\n\n<!-- ── How It Works ── -->', [
+    'tools/water-parameter-checker': ('No test kit yet? This one covers these readings', '  </div>\n</section>\n\n<!-- ── How It Works ── -->', [
         ('api-test-kit', 'For freshwater ammonia, nitrite, nitrate and pH. Use a thermometer for temperature and a separate kit for GH.'),
     ]),
-    'guides/parrot-fish-care/water-parameters': ('Shop for a liquid test kit', '<h2 id="ph">', [
+    'guides/parrot-fish-care/water-parameters': ('The test kit for these readings', '<h2 id="ph">', [
         ('api-test-kit', 'For freshwater ammonia, nitrite, nitrate and pH.'),
     ]),
-    'guides/oscar-fish-care/water-parameters': ('Shop for a liquid test kit', '<h2 id="temperature">', [
+    'guides/oscar-fish-care/water-parameters': ('The test kit for these readings', '<h2 id="temperature">', [
         ('api-test-kit', 'For freshwater ammonia, nitrite, nitrate and pH. KH needs a separate test.'),
     ]),
-    'guides/betta-fish-care/tank-setup': ('Shop for betta tank equipment', '<h2 id="heating">', [
+    'guides/betta-fish-care/tank-setup': ('Lids and a gentle filter for a betta tank', '<h2 id="heating">', [
         ('lid', 'Measure the tank first. Leave about an inch of warm air above the water.'),
         ('mesh-lid', 'You can trim mesh to cover cable gaps. A full mesh top lets warm air escape.'),
         ('sponge-filter', 'Match it to your tank size. It needs an air pump and airline.'),
     ]),
-    'guides/zebra-danio-fish-care': ('Shop for a secure lid', '<section id="zebra-danio-pages">', [
+    'guides/zebra-danio-fish-care': ('Danios jump: lids that fit', '<section id="zebra-danio-pages">', [
         ('lid', 'Measure the tank first, and cover filter cutouts and cable gaps.'),
         ('mesh-lid', 'Choose one that fits tightly and leaves no gaps around equipment.'),
     ]),
-    'guides/oscar-fish-care/food': ('Shop for oscar food', '<h2 id="how-often">', [
+    'guides/oscar-fish-care/food': ('Pellets made for oscars', '<h2 id="how-often">', [
         ('oscar-food', 'Look for sinking or slow-sinking cichlid pellets with whole fish or krill meal first. Match the pellet size to your fish.'),
     ]),
-    'guides/parrot-fish-care/food': ('Shop for blood parrot food', '<h2 id="color">', [
+    'guides/parrot-fish-care/food': ('Pellets a blood parrot can eat', '<h2 id="color">', [
         ('parrot-food', 'Results may include floating food. Choose small sinking pellets: 1–3 mm for juveniles, 3–5 mm for adults.'),
     ]),
-    'guides/betta-fish-care/feeding': ('Shop for betta food', '<h2 id="frozen-live">', [
+    'guides/betta-fish-care/feeding': ('Betta pellets to compare', '<h2 id="frozen-live">', [
         ('betta-food', 'Look for small pellets with fish or insect protein first and at least 40% crude protein.'),
     ]),
-    'guides/guppy-fish-care': ('Shop for guppy food', '<section class="card" id="feeding">', [
+    'guides/guppy-fish-care': ('Food sized for guppies', '<section class="card" id="feeding">', [
         ('guppy-food', 'Look for a complete micro-pellet or flake for small tropical fish.'),
     ]),
     # The heater-by-model table under #heater-buy already links heaters.
     'guides/betta-fish-care/temperature': ('Shop for a betta tank heater', '<h2 id="parameters">', []),
-    'guides/how-to-choose-an-aquarium': ('Shop for 20-gallon aquarium kits', '<h2 id="footprint">', [
+    'guides/how-to-choose-an-aquarium': ('20-gallon starter kits to compare', '<h2 id="footprint">', [
         ('tank-kit', 'Choose the size for your fish first. 20 gallons is too small for many species. Then check the tank size, what\'s included, and whether the filter and light suit your fish.'),
     ]),
-    'guides/aquarium-water-parameters': ('Shop for a liquid test kit', '<h2 id="parameters">', [
+    'guides/aquarium-water-parameters': ('The test kit for these readings', '<h2 id="parameters">', [
         ('api-test-kit', 'For freshwater ammonia, nitrite, nitrate and pH. GH, KH and temperature need separate tests.'),
     ]),
-    'tools/aquarium-cycle-tracker': ('Shop for a liquid test kit', '<h2 id="fishless">', [
+    'tools/aquarium-cycle-tracker': ('The test kit for these readings', '<h2 id="fishless">', [
         ('api-test-kit', 'Tests ammonia, nitrite, nitrate and pH, the readings this tracker asks for.'),
     ]),
-    'guides/goldfish-care/water-parameters': ('Shop for a liquid test kit', '<section id="heater"', [
+    'guides/goldfish-care/water-parameters': ('The test kit for these readings', '<section id="heater"', [
         ('api-test-kit', 'For freshwater ammonia, nitrite, nitrate and pH.'),
     ]),
-    'guides/rainbow-fish-care/water-parameters': ('Shop for a liquid test kit', '<h2 id="temperature">', [
+    'guides/rainbow-fish-care/water-parameters': ('The test kit for these readings', '<h2 id="temperature">', [
         ('api-test-kit', 'For ammonia, nitrite, nitrate and pH. Rainbow fish want hard water, so add a GH/KH kit.'),
     ]),
-    'calculators/guppy-tank-size': ('Shop for guppy tank equipment', '  </div>\n\n  <!-- SPECS SIDEBAR -->', [
+    'calculators/guppy-tank-size': ('What a guppy tank needs', '  </div>\n\n  <!-- SPECS SIDEBAR -->', [
         ('sponge-filter', 'Match it to your tank size. It needs an air pump and airline.'),
         ('heater', 'Choose one rated for your tank that can hold 76–78°F.'),
     ]),
-    'calculators/oscar-fish-tank-size': ('Shop for an oscar tank filter', '  </div>\n\n  <!-- SPECS SIDEBAR -->', [
+    'calculators/oscar-fish-tank-size': ('Filters strong enough for an oscar', '  </div>\n\n  <!-- SPECS SIDEBAR -->', [
         ('canister-filter', 'Results may include small models. Look for one rated for at least twice your tank volume: 150 gallons or more for a 75-gallon tank.'),
     ]),
 }
@@ -250,10 +250,10 @@ def render_box(page, heading, links, prefix='shop'):
         label, query = CATEGORIES[key]
         if key in PRODUCTS:
             url = f'https://www.amazon.com/dp/{PRODUCTS[key]}?' + urlencode({'tag': TAG})
-            action, aria = 'View on Amazon', f'View {label} on Amazon'
+            action, aria = 'Check price on Amazon', f'Check the price of {label} on Amazon'
         else:
             url = 'https://www.amazon.com/s?' + urlencode({'k': query, 'tag': TAG})
-            action, aria = 'Search Amazon', f'Search Amazon for {label}'
+            action, aria = 'See options on Amazon', f'See {label} on Amazon'
         items.append(
             f'<li><div><strong>{esc(label)}</strong><span>{esc(note)}</span></div>'
             f'<a href="{esc(url)}" data-category="{key}" target="_blank" rel="sponsored nofollow noopener" '
@@ -273,8 +273,9 @@ def render_box(page, heading, links, prefix='shop'):
 # Partner stores (not Amazon). key: (store name, affiliate URL, button text)
 PARTNERS = {
     '2hr-aquarist': ('2Hr Aquarist', 'https://www.2hraquarist.com/vikiwu2', 'Visit 2Hr Aquarist'),
-    # Impact link, lands on the Chewy home page (2026-12-04). Notes say so.
-    'chewy': ('Chewy', 'https://chewy.sjv.io/Pz7KjN', 'Visit Chewy'),
+    # Impact link. A 4th value on a page's entry is a Chewy search; the link then deep-links
+    # to those results (?u=, format checked 2026-12-04). Without it the link opens Chewy's home page.
+    'chewy': ('Chewy', 'https://chewy.sjv.io/Pz7KjN', 'See them at Chewy'),
 }
 
 # page: (heading, text to insert before, [(partner, label, note), ...])
@@ -301,60 +302,60 @@ PARTNER_PAGES = {
         ('2hr-aquarist', 'Fertilizers and planted-tank guides',
          'Black beard algae mostly comes from unstable CO₂ and poor flow. Fix those first: fertilizer alone won\'t clear it.'),
     ]),    'guides/how-to-set-up-a-fish-tank': ('Also at Chewy', '<h2 id="maintenance">', [
-        ('chewy', 'Aquarium equipment at Chewy',
-         "Opens Chewy's home page; search there for filters, heaters and water conditioner if you'd rather compare another store."),
+        ('chewy', 'Aquarium filters at Chewy',
+         "Filters to compare at a second store. Heaters and water conditioner are one search away.", 'aquarium filter'),
     ]),
     'guides/betta-fish-care': ('Also at Chewy', '<h2 id="small-tank">', [
-        ('chewy', 'Betta supplies at Chewy',
-         "Opens Chewy's home page; search there for betta tanks of 5 gallons or more, with a filter and heater."),
+        ('chewy', 'Betta tanks at Chewy',
+         "Skip anything under 5 gallons, and check for a lid, a filter and room for a heater.", 'betta fish tank 5 gallon'),
     ]),
     'guides/betta-fish-care/tank-setup': ('Also at Chewy', '<h2 id="cycling">', [
-        ('chewy', 'Betta tank equipment at Chewy',
-         "Opens Chewy's home page; search there for a gentle filter, an adjustable heater and a lid."),
+        ('chewy', 'Sponge filters at Chewy',
+         "Gentle filters for a betta. Add an adjustable heater and a lid.", 'aquarium sponge filter'),
     ]),
     'guides/betta-fish-care/feeding': ('Also at Chewy', '<h2 id="frozen-live">', [
         ('chewy', 'Betta food at Chewy',
-         "Opens Chewy's home page; search there for betta pellets or frozen foods."),
+         "Look for fish or insect protein first on the label.", 'betta fish food pellets'),
     ]),
     'guides/betta-fish-care/temperature': ('Also at Chewy', '<h2 id="parameters">', [
         ('chewy', 'Aquarium heaters at Chewy',
-         "Opens Chewy's home page; search there for an adjustable heater sized for your tank."),
+         "Pick an adjustable one sized for your tank, and check it with a thermometer.", 'adjustable aquarium heater'),
     ]),
     'tools/betta-fish-water-parameters': ('Also at Chewy', '  </div>\n</section>\n\n<!-- ── How It Works ── -->', [
         ('chewy', 'Test kits at Chewy',
-         "Opens Chewy's home page; search there for a liquid freshwater test kit."),
+         "Liquid kits for ammonia, nitrite, nitrate and pH.", 'freshwater master test kit'),
     ]),
     'tools/water-change-schedule': ('Also at Chewy', '<h2 id="related">', [
-        ('chewy', 'Water change supplies at Chewy',
-         "Opens Chewy's home page; search there for a gravel vacuum and water conditioner."),
+        ('chewy', 'Gravel vacuums at Chewy',
+         "Gravel vacuums sized by tank. Water conditioner is one search away.", 'aquarium gravel vacuum'),
     ]),
     'guides/oscar-fish-care/food': ('Also at Chewy', '<h2 id="how-often">', [
         ('chewy', 'Oscar food at Chewy',
-         "Opens Chewy's home page; search there for large cichlid pellets."),
+         "Sinking pellets sized for a large cichlid.", 'large cichlid pellets'),
     ]),
     'guides/parrot-fish-care/food': ('Also at Chewy', '<h2 id="color">', [
         ('chewy', 'Blood parrot food at Chewy',
-         "Opens Chewy's home page; search there for small cichlid or parrot fish pellets."),
+         "Choose small sinking pellets a parrot's mouth can take.", 'blood parrot cichlid food'),
     ]),
     'guides/guppy-fish-care': ('Also at Chewy', '<section class="card" id="feeding">', [
         ('chewy', 'Guppy food at Chewy',
-         "Opens Chewy's home page; search there for small tropical flakes or micro pellets."),
+         "Small flakes or micro pellets for tropical fish.", 'guppy fish food'),
     ]),
     'guides/zebra-danio-fish-care': ('Also at Chewy', '<section id="zebra-danio-pages">', [
         ('chewy', 'Aquarium lids at Chewy',
-         "Opens Chewy's home page; search there for a lid that fits your tank; danios jump."),
+         "Measure the tank first and cover every gap.", 'aquarium lid'),
     ]),
     'guides/how-to-choose-an-aquarium': ('Also at Chewy', '<h2 id="buy-checklist">', [
         ('chewy', 'Aquarium kits at Chewy',
-         "Opens Chewy's home page; search there for 20-gallon kits and check the filter and heater included."),
+         "Check which filter is included; most kits still need a heater.", '20 gallon aquarium kit'),
     ]),
     'calculators/guppy-tank-size': ('Also at Chewy', '  </div>\n\n  <!-- SPECS SIDEBAR -->', [
-        ('chewy', 'Guppy tank equipment at Chewy',
-         "Opens Chewy's home page; search there for a sponge filter and an adjustable heater."),
+        ('chewy', 'Sponge filters at Chewy',
+         "Sponge filters for a guppy tank. Add an adjustable heater.", 'aquarium sponge filter'),
     ]),
     'calculators/oscar-fish-tank-size': ('Also at Chewy', '  </div>\n\n  <!-- SPECS SIDEBAR -->', [
-        ('chewy', 'Oscar tank filters at Chewy',
-         "Opens Chewy's home page; search there for a canister filter rated above your tank size."),
+        ('chewy', 'Canister filters at Chewy',
+         "Look for one rated well above your tank size.", 'aquarium canister filter'),
     ]),
 }
 
@@ -362,10 +363,14 @@ PARTNER_PAGES = {
 def render_partner_box(page, heading, links):
     if not links:
         return ''
-    names = sorted({PARTNERS[key][0] for key, _, _ in links})
+    names = sorted({PARTNERS[link[0]][0] for link in links})
     items = []
-    for key, label, note in links:
+    for key, label, note, *query in links:
         store, url, action = PARTNERS[key]
+        if query:
+            if key != 'chewy':
+                sys.exit(f'{page}: only Chewy links take a search')
+            url += '?u=' + quote('https://www.chewy.com/s?' + urlencode({'query': query[0]}), safe='')
         items.append(
             f'<li><div><strong>{esc(label)}</strong><span>{esc(note)}</span></div>'
             f'<a href="{esc(url)}" data-category="{key}" target="_blank" rel="sponsored nofollow noopener" '

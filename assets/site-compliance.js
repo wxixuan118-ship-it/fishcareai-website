@@ -1008,7 +1008,7 @@
         '<img class="fcab-icon" src="/assets/pwa/apple-touch-icon.png" alt="" width="42" height="42">' +
         '<div class="fcab-text"><p class="fcab-name">' + name + '</p>' +
         '<p class="fcab-sub">' + sub + '</p></div>' +
-        '<a class="fcab-cta fcab-link" href="' + href + '" target="_blank" rel="noopener">Get the app</a>' +
+        '<a class="fcab-cta fcab-link" href="' + href + '" target="_blank" rel="noopener">Get it free</a>' +
         '<button class="fcab-close" type="button" aria-label="Dismiss">&times;</button>';
     }
 

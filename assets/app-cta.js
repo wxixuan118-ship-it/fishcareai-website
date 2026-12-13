@@ -72,7 +72,7 @@
   var APP = platform === 'ios' ? 'The FishCare AI app for iPhone and iPad'
     : platform === 'android' ? 'The FishCare AI Android app'
     : 'The FishCare AI app for ' + (PLAY_LIVE ? 'iPhone, iPad and Android' : 'iPhone and iPad');
-  var BUTTON = target === 'play' ? 'Get it on Google Play →' : 'Get it on the App Store →';
+  var BUTTON = target === 'play' ? 'Free on Google Play →' : 'Free on the App Store →';
   // Device line for the fine print, so the card body can stay about the reader.
   var FREE = 'Free to download for ' + (platform === 'ios' ? 'iPhone and iPad' : platform === 'android' ? 'Android' : (PLAY_LIVE ? 'iPhone, iPad and Android' : 'iPhone and iPad')) + '. ';
 
@@ -80,56 +80,56 @@
   // plus = what the fine print says needs FishCare Plus.
   var AUDIENCES = {
     sick: {
-      heading: '🩺 Fish acting strange?',
-      body: 'Tap the symptoms you see in FishCare AI and add your latest water readings. You get the risk level, what to do first and which signs mean you should act now, then a follow-up check to see if it is working.',
+      heading: '🩺 Still not sure what is wrong?',
+      body: 'Tick the symptoms in FishCare AI and add your water readings. You get a risk level, what to do first, and a follow-up check to see if it is working.',
       plus: 'Health checks are free for your first tank, with one AI photo look a month. FishCare Plus adds more tanks and unlimited photo looks.',
       anchor: 'for-sick-fish'
     },
     water: {
-      heading: '💧 Keep every water test in one place',
-      body: 'Snap a test strip or a liquid-kit color card and FishCare AI reads it, charts each value against the safe range and reminds you when the next test is due.',
+      heading: '💧 Tired of matching test colors by eye?',
+      body: 'Snap the strip or color card. FishCare AI reads it, charts each value against the safe range and reminds you when to test again.',
       plus: 'Free: 3 test reads a month and 30 days of history for your first tank. FishCare Plus reads every test and keeps the full history.',
       anchor: 'for-water-testing'
     },
     cycle: {
-      heading: '🧪 Cycling a new tank?',
-      body: 'The cycle coach in FishCare AI tells you what to test, charts ammonia, nitrite and nitrate through each stage and shows when the tank is cycled and ready for fish.',
+      heading: '🧪 Not sure when your tank is cycled?',
+      body: 'The cycle coach in FishCare AI tells you what to test, charts ammonia, nitrite and nitrate, and shows when the tank is ready for fish.',
       plus: 'The cycle coach is free for your first tank. FishCare Plus adds more tanks.',
       anchor: 'for-new-tanks'
     },
     stock: {
-      heading: '🐟 Planning who goes in your tank?',
-      body: 'FishCare AI checks fish from its species guide against your own tank\'s size, water type and current residents before you buy, and a quarantine plan helps new arrivals settle in safely.',
+      heading: '🐟 About to add a fish?',
+      body: 'Check it against your own tank before you buy: FishCare AI looks at the tank\'s size, water type and the fish already in it. A quarantine plan covers the first weeks.',
       plus: 'Tank-mate checks and quarantine are free for your first tank. FishCare Plus adds more tanks.',
       anchor: 'for-stocking'
     },
     feeding: {
       heading: '⏰ Never wonder "did I feed them?"',
-      body: 'FishCare AI reminds you when to feed and when to change the water, and keeps a care record for each tank. Not sure how much to feed? Ask FishCare answers using your tank\'s own details.',
+      body: 'FishCare AI reminds you when to feed and when to change the water, and keeps a record for each tank. Not sure how much to feed? Ask FishCare answers from your tank\'s own details.',
       plus: 'Care plans, reminders and records are free for your first tank, with 5 Ask FishCare questions a month. FishCare Plus adds more tanks and unlimited questions.',
       anchor: 'for-daily-care'
     },
     plan: {
-      heading: '📋 Set it up, then keep it on track',
-      body: 'Add this tank to FishCare AI for a care plan, reminders and water records sized to it, plus 14 built-in calculators for volume, heaters, substrate and more.',
+      heading: '📋 Got the numbers? Keep the tank on track',
+      body: 'Add this tank to FishCare AI for a care plan, reminders and water records sized to it. 14 calculators for volume, heaters, substrate and more are built in.',
       plus: 'Free for your first tank. FishCare Plus adds more tanks and the full water history.',
       anchor: 'for-daily-care'
     },
     care: {
-      heading: '📅 Keep your tank on schedule',
-      body: 'FishCare AI gives each tank a care plan with feeding and water-change reminders and a water record. If a fish looks unwell, run a health check; if you have a question, Ask FishCare.',
+      heading: '📅 Let your phone remember the tank chores',
+      body: 'FishCare AI gives each tank a care plan with feeding and water-change reminders and a water record. If a fish looks unwell, run a health check.',
       plus: 'Care plans, reminders, records and health checks are free for your first tank. FishCare Plus adds more tanks.',
       anchor: 'for-daily-care'
     },
     pond: {
       heading: '🎏 Keeping koi or a pond?',
-      body: 'FishCare AI has a pond home built for koi: feeding guided by water temperature through the seasons, pond salt dosed in safe steps, water tests and maintenance reminders.',
+      body: 'FishCare AI has a pond home built for koi: feeding matched to water temperature, pond salt dosed in safe steps, and reminders for tests and maintenance.',
       plus: 'Free for your first pond. FishCare Plus adds more ponds and tanks.',
       anchor: 'for-ponds'
     },
     salt: {
       heading: '🪸 Running a saltwater or reef tank?',
-      body: 'FishCare AI has a reef home: log salinity, alkalinity, calcium, magnesium and phosphate, see each one charted against its target range, and get test and water change reminders.',
+      body: 'Log salinity, alkalinity, calcium, magnesium and phosphate in FishCare AI and see each one charted against its target range, with reminders for tests and water changes.',
       plus: 'Free for your first tank, with 30 days of history. FishCare Plus adds more tanks and the full history.',
       anchor: 'for-saltwater'
     }
@@ -280,7 +280,7 @@
       var fig = document.createElement('div');
       fig.style.textAlign = 'center';
       fig.innerHTML = '<img src="' + q.src + '" alt="' + q.alt + '" width="' + size + '" height="' + size + '" loading="lazy" ' +
-        'style="display:block;width:' + size + 'px;height:' + size + 'px;margin:0 auto 4px;padding:5px;border-radius:8px;background:#fff;box-sizing:content-box">' +
+        'style="display:block;width:' + size + 'px;height:' + size + 'px;margin:0 auto 4px;padding:5px;border-radius:8px;background:#fff!important;box-sizing:content-box">' +
         '<strong style="font-weight:600;color:#fff">' + q.label + '</strong>';
       row.appendChild(fig);
     });
@@ -474,7 +474,11 @@
     }
     // Article styles colour links with !important on some pages; keep the button readable.
     link.style.setProperty('color', '#0F3D5E', 'important');
-    if (links[1]) links[1].style.setProperty('color', '#fff', 'important');
+    // Some pages style every link in the box as the white button; keep the text link a text link.
+    if (links[1]) {
+      links[1].style.setProperty('color', '#fff', 'important');
+      links[1].style.setProperty('background', 'transparent', 'important');
+    }
     var fine = document.createElement('p');
     fine.style.cssText = 'margin:10px 0 0;font-size:.74rem;line-height:1.45;color:rgba(255,255,255,.72)';
     fine.textContent = FREE + copy.plus;
