@@ -590,6 +590,63 @@
     topBlock(faq, root).insertAdjacentElement('beforebegin', buildBox('fish-health-end', 'sick'));
   }
 
+  // Freshwater fish-health symptom pages: one paid link to the liquid test kit,
+  // because every one of these pages tells the reader to test the water first.
+  // It sits after the page's opening section. No medicine
+  // links. Saltwater pages are skipped: the kit is freshwater-only. Same markup,
+  // notice and GA4 events as data-pipeline/shop_links/build.py; keep the ASIN in
+  // step with PRODUCTS['api-test-kit'] there.
+  var TEST_KIT_URL = 'https://www.amazon.com/dp/B000255NCI?tag=fishcareai-20';
+  function placeHealthShop() {
+    var path = location.pathname;
+    if (!/^\/fish-health\/[^/]+\/?$/.test(path) || SALT_RE.test(path)) return;
+    var root = document.querySelector('article') || document.querySelector('main');
+    if (!root || document.querySelector('[data-shop-links="shop-fish-health"]')) return;
+    var headings = Array.prototype.slice.call(root.querySelectorAll('h2'));
+    // After the opening section, so it is seen before the long middle of the page.
+    var before = headings[1] || headings[0];
+    if (!before || before === faqHeading(headings)) before = headings[0];
+    if (!before) return;
+    if (!document.querySelector('link[href*="/assets/shop-links.css"]')) {
+      var css = document.createElement('link');
+      css.rel = 'stylesheet';
+      css.href = '/assets/shop-links.css?v=20261213';
+      document.head.appendChild(css);
+    }
+    var box = document.createElement('aside');
+    box.className = 'shop-links';
+    box.setAttribute('data-shop-links', 'shop-fish-health');
+    box.setAttribute('aria-label', 'Test the water first');
+    box.innerHTML = '<p class="sl-heading">Before you treat: test the water</p>' +
+      '<p class="sl-note"><strong>Paid links.</strong> As an Amazon Associate I earn from qualifying purchases. ' +
+      'This link opens a product page on Amazon. We haven\'t tested this product. ' +
+      '<a href="/affiliate-disclosure/">Affiliate disclosure</a></p>' +
+      '<ul><li><div><strong>API Freshwater Master Test Kit</strong>' +
+      '<span>Poor water is behind many fish health problems. This kit reads ammonia, nitrite, nitrate and pH, so you know whether the water is part of it.</span></div>' +
+      '<a href="' + TEST_KIT_URL + '" data-category="api-test-kit" target="_blank" rel="sponsored nofollow noopener" ' +
+      'aria-label="Check the price of API Freshwater Master Test Kit on Amazon (paid link, opens in a new tab)">Check price on Amazon</a></li></ul>';
+    topBlock(before, root).insertAdjacentElement('beforebegin', box);
+    function ev(name, params) {
+      try {
+        if (typeof window.gtag !== 'function') return;
+        params.placement = 'shop-fish-health';
+        params.link_type = 'affiliate';
+        params.page_path = path;
+        window.gtag('event', name, params);
+      } catch (e) {}
+    }
+    box.querySelector('a[data-category]').addEventListener('click', function () {
+      ev('buying_box_click', { product_id: 'category:api-test-kit', position: 1, transport_type: 'beacon' });
+    });
+    if (!('IntersectionObserver' in window)) return;
+    var observer = new IntersectionObserver(function (entries) {
+      if (!entries.some(function (entry) { return entry.isIntersecting; })) return;
+      observer.disconnect();
+      ev('buying_box_view', { product_ids: 'category:api-test-kit' });
+    }, { threshold: 0.5 });
+    observer.observe(box);
+  }
+
   // Hand-written boxes that only need the QR codes ([data-app-qr], e.g. the
   // tool pages' "Then what?" box): filled on desktop, left empty elsewhere.
   function initQrSlots() {
@@ -611,6 +668,7 @@
     if (toolName) initToolBox();
     placeAutoBox();
     placeFishHealthEnd();
+    placeHealthShop();
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);

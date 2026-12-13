@@ -174,6 +174,32 @@
         { label: 'Pond liner underlayment', q: 'pond liner underlayment', why: 'Goes under the liner to stop stones and roots puncturing it.' }
       ]);
     },
+    // Aquarium planner: the first things its checklist tells the reader to buy.
+    planner: function (el, vol, type) {
+      var items;
+      if (type === 'saltwater') items = [
+        { label: 'Refractometers', q: 'aquarium salinity refractometer', why: 'Reads salinity more reliably than a swing-arm hydrometer. Calibrate it before use.' },
+        { label: 'Marine salt mix', q: 'marine aquarium salt mix', why: 'Mix it in a separate container and check salinity before it goes in.' },
+        { label: 'Saltwater test kits', q: 'saltwater aquarium master test kit', why: 'For ammonia, nitrite, nitrate and pH while the tank cycles.' }
+      ];
+      else if (type === 'shrimp') items = [
+        { label: 'Sponge filters', q: 'aquarium sponge filter', why: 'Safe for shrimp and their young. It needs an air pump and airline.' },
+        { label: 'GH and KH test kits', q: 'aquarium GH KH test kit', why: 'Shrimp are sensitive to hardness, so test it before adding minerals.' },
+        { label: 'Shrimp mineral supplements', q: 'shrimp mineral GH supplement', why: 'For soft or RO water. Raise hardness slowly and follow the label.' }
+      ];
+      else if (type === 'goldfish') items = [
+        { label: vol > 40 ? 'Canister filters' : 'Filters for ' + vol + ' gallons', q: vol > 40 ? 'aquarium canister filter' : 'aquarium filter ' + vol + ' gallon', why: 'Goldfish are messy: choose a filter rated well above your tank size.' },
+        { label: 'Air pumps', q: 'aquarium air pump ' + vol + ' gallon', why: 'Adds the surface movement goldfish need. Check that airline and a stone are included.' },
+        { label: 'Gravel vacuums', q: 'aquarium gravel vacuum', why: 'For the large weekly water changes. Match it to your tank size.' }
+      ];
+      else items = [
+        { label: 'Liquid freshwater test kits', q: 'freshwater master test kit', why: 'Buy it before the fish: you need ammonia and nitrite readings to cycle the tank.' },
+        { label: vol > 40 ? 'Canister filters' : 'Filters for ' + vol + ' gallons', q: vol > 40 ? 'aquarium canister filter' : 'aquarium filter ' + vol + ' gallon', why: 'Choose one rated for your tank size, with a flow your fish can handle.' },
+        { label: 'Adjustable heaters', q: 'adjustable aquarium heater ' + vol + ' gallon', why: 'For tropical fish. Check the temperature with a separate thermometer.' },
+        { label: 'Water conditioners', q: 'aquarium water conditioner', why: 'Check that it treats both chlorine and chloramine.' }
+      ];
+      box(el, 'aquarium-planner', 'The first things to buy for this ' + vol + ' gallon tank', items);
+    },
     // Heater calculator: models sold at the per-heater size, plus a controller for big setups.
     heater: function (el, sz, n) {
       var items = [];

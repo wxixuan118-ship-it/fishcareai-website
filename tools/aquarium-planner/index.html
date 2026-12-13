@@ -356,6 +356,7 @@ input.fc:focus,select.fc:focus,textarea.fc:focus{border-color:var(--p);box-shado
 </script>
 <meta name="google-adsense-account" content="ca-pub-6697313643773879">
 <script defer src="/assets/site-compliance.js?v=20261207c"></script>
+<script defer src="/assets/calc-shop.js?v=20261213b"></script>
 <script defer src="/assets/app-cta.js?v=20261207c" data-tool="aquarium-planner"></script>
 <script defer src="/assets/tool-related-recommendations.js?v=20260908-koi"></script>
 <link rel="stylesheet" href="/assets/share-cite.css"/>
@@ -1286,6 +1287,7 @@ function showPlannerResult(){
       : 'Advanced plan: the basics are assumed. Focus the budget on redundancy \u2014 backup heater, battery air pump, spare filter media \u2014 and on measurement (calibrated test gear, logged trends) rather than on more livestock.';
   const levelBadge=isBeg?'bgood':level==='intermediate'?'bwarn':'bdng';
   document.getElementById('planner-result').innerHTML=`<div class="hs" style="background:#0F3D6E"><div class="sn">${status}</div><div class="sl">${v} gallon ${plannerVals.type} plan \u00B7 ${level}</div></div><div class="pr"><h3 style="color:var(--pd);margin-bottom:10px;font-size:1rem">Setup checklist</h3><div class="prow"><span class="plb">Equipment</span><span class="pv">${equipment}</span><span class="bdg bgood">Core</span></div><div class="prow"><span class="plb">Stocking</span><span class="pv">${stocking}</span><span class="bdg bwarn">Plan</span></div><div class="prow"><span class="plb">Cycle</span><span class="pv">${cycleNote}</span><span class="bdg bdng">Required</span></div><div class="prow"><span class="plb">Pace</span><span class="pv">${levelNote}</span><span class="bdg ${levelBadge}">${level}</span></div><p style="margin-top:12px">For ${plannerVals.goal.replace('-', ' ')} goals, prioritize stability over speed.${isAdv?' Keep the first stocking round conservative anyway \u2014 a new biofilter does not care how experienced you are.':' Buy test kits before livestock, and keep the first stocking round conservative.'}</p>${plannerRestored?`<p style="margin-top:10px;font-size:.8rem;color:var(--mu)">Restored your last saved plan · <button type="button" onclick="clearSavedPlanner()" style="background:none;border:none;color:var(--pd);cursor:pointer;font-size:.8rem;padding:0;text-decoration:underline">Clear</button></p>`:''}<div style="margin-top:14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center"><button type="button" class="btn bo bsm" onclick="savePlannerResult()">💾 Save plan</button><button type="button" class="btn bo bsm" onclick="copyPlannerLink()">🔗 Copy link</button><span id="planner-feedback" role="status" aria-live="polite" style="font-size:.8rem;color:var(--pd)"></span></div></div>`;
+  if(window.FCShop&&FCShop.planner) FCShop.planner(document.getElementById('planner-result'),v,plannerVals.type);
   syncPlannerUrl();
 }
 

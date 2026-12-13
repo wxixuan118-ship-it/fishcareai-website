@@ -56,6 +56,10 @@ CATEGORIES = {
     'guppy-food': ('Guppy food', 'guppy fish food'),
     'betta-food': ('Betta food', 'betta fish food'),
     'parrot-food': ('Blood parrot food', 'blood parrot fish food'),
+    'carnivore-pellets': ('Carnivore pellets', 'carnivore fish food pellets'),
+    'feeding-tongs': ('Long feeding tongs', 'aquarium feeding tongs long'),
+    'marine-carnivore-pellets': ('Large marine carnivore pellets', 'marine carnivore fish pellets large'),
+    'fish-vitamins': ('Vitamin and HUFA supplements', 'marine fish food vitamin supplement'),
     # Campaign products (PRODUCT_PAGES). The search is a fallback only.
     'coospider-uv-600': ('Coospider 600 GPH filter with UV light', 'coospider aquarium filter uv 600gph'),
     'coospider-jup-01': ('Coospider JUP-01 filter with 9 W UV light', 'coospider jup-01'),
@@ -195,6 +199,14 @@ PAGES = {
     ]),
     'guides/betta-fish-care/feeding': ('Betta pellets to compare', '<h2 id="frozen-live">', [
         ('betta-food', 'Look for small pellets with fish or insect protein first and at least 40% crude protein.'),
+    ]),
+    'guides/snakehead-fish-care/feeding': ('Pellets and tongs for weaning', '<h2 id="not-eating">', [
+        ('carnivore-pellets', 'Look for sinking predator pellets with whole fish or krill first. Match the pellet size to your fish.'),
+        ('feeding-tongs', 'Long enough to keep your hand out of the tank. Snakeheads strike at movement.'),
+    ]),
+    'guides/grouper-fish-care/food': ('Pellets and vitamins for a grouper', '<h2 id="not-eating">', [
+        ('marine-carnivore-pellets', 'Choose sinking pellets of 6–10 mm, and soak them before feeding.'),
+        ('fish-vitamins', 'For soaking thawed frozen food. Dose as the label directs.'),
     ]),
     'guides/guppy-fish-care': ('Food sized for guppies', '<section class="card" id="feeding">', [
         ('guppy-food', 'Look for a complete micro-pellet or flake for small tropical fish.'),
@@ -336,6 +348,10 @@ PARTNER_PAGES = {
     'guides/parrot-fish-care/food': ('Also at Chewy', '<h2 id="color">', [
         ('chewy', 'Blood parrot food at Chewy',
          "Choose small sinking pellets a parrot's mouth can take.", 'blood parrot cichlid food'),
+    ]),
+    'guides/snakehead-fish-care/feeding': ('Also at Chewy', '<h2 id="not-eating">', [
+        ('chewy', 'Carnivore pellets at Chewy',
+         "Sinking pellets for predatory fish. Check the pellet size against your fish's mouth.", 'carnivore fish food pellets'),
     ]),
     'guides/guppy-fish-care': ('Also at Chewy', '<section class="card" id="feeding">', [
         ('chewy', 'Guppy food at Chewy',
