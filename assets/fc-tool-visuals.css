@@ -1,0 +1,28 @@
+/* Structured content blocks for the text half of tool pages. Colours come from the fc-dark.css tokens. */
+.tv-fig{margin:22px 0}
+.tv-fig img{display:block;width:100%;max-width:720px;height:auto;margin:0 auto;border-radius:16px}
+.tv-fig figcaption{max-width:720px;margin:10px auto 0;font-size:.86rem;line-height:1.6;color:var(--ft-mu,#93ABBD)}
+.tv-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}
+.tv-card{background:var(--ft-panel-2,#103352);border:1px solid var(--ft-line,rgba(160,205,235,.16));border-radius:14px;padding:18px}
+.prose .tv-card h3{margin:0 0 6px;font-size:1rem}
+.prose .tv-card p{margin:0;font-size:.9rem}
+.tv-num{display:block;font-size:1.65rem;font-weight:800;line-height:1.15;color:var(--ft-teal-hi,#4FD6C5)}
+.tv-lab{display:block;margin:2px 0 8px;font-weight:700;color:var(--ft-ink,#F3F9FC)}
+.tv-shape{display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;align-items:center}
+.tv-shape svg{width:72px;height:52px}
+.tv-shape code{display:block;margin-top:4px;font:500 .84rem/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;color:#A5DFFA;overflow-wrap:anywhere}
+.tv-go{display:inline-block;margin-top:10px;font-size:.88rem;font-weight:700}
+.prose ul.tv-depth{list-style:none;margin:16px 0;padding:0;border-radius:14px;overflow:hidden;border:1px solid var(--ft-line,rgba(160,205,235,.16))}
+.prose .tv-depth li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;margin:0;padding:14px 18px;background:var(--d)}
+.tv-depth strong{color:#fff}
+.tv-fix{display:block;margin-top:10px;padding-top:10px;border-top:1px solid var(--ft-line,rgba(160,205,235,.16))}
+.tv-fix b{color:var(--ft-teal-hi,#4FD6C5)}
+@media(max-width:640px){.tv-grid{grid-template-columns:minmax(0,1fr)}.prose .tv-depth li{grid-template-columns:92px minmax(0,1fr);padding:12px 14px}}
+.tv-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.tv-grid:not(.tv-3)>.tv-card:last-child:nth-child(odd){grid-column:1/-1}
+.tv-step{display:flex;align-items:center;gap:10px}
+.tv-step i{flex:0 0 28px;height:28px;border-radius:50%;display:grid;place-items:center;font:700 .85rem/1 inherit;font-style:normal;background:var(--ft-teal,#1FB8A6);color:var(--ft-on-teal,#04212B)}
+.tv-warn{border-left:4px solid #FFC46B}
+.prose .tv-card ul{margin:8px 0 0 18px}
+.prose .tv-card li{font-size:.9rem}
+@media(max-width:640px){.tv-3{grid-template-columns:minmax(0,1fr)}}

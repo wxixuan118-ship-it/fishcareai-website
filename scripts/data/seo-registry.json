@@ -1,6 +1,6 @@
 {
  "site": "https://www.fishcareai.com",
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "url_rules": {
   "static": "Directory pages end in '/': /guides/x/, /compatibility/a-and-b/, /calculators/x/",
   "species-app": "No trailing slash: /species/x, /fish-health/x, /fish-health/fish/x (x/ 308s to x)",
@@ -133953,8 +133953,8 @@
    "reason": "",
    "sitemap": "static",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "4044fe7e0a211723",
+   "lastmod": "2026-12-13",
+   "hash": "7d10aab49564819e",
    "title": "Koi Feeding Calculator – How Much to Feed by Temperature",
    "description": "Free koi feeding calculator. Enter how many koi you have, their size and the water temperature to get the daily food weight, feedings per day and the food type to use.",
    "canonical": "https://www.fishcareai.com/tools/koi-feeding-calculator/",
@@ -133968,10 +133968,13 @@
     "Answer",
     "BreadcrumbList",
     "FAQPage",
+    "ImageObject",
     "ListItem",
     "Offer",
+    "Organization",
     "Question",
-    "WebApplication"
+    "WebApplication",
+    "WebPage"
    ]
   },
   {
@@ -133985,8 +133988,8 @@
    "reason": "",
    "sitemap": "static",
    "app_listed": false,
-   "lastmod": "2026-12-08",
-   "hash": "7447a99999d86991",
+   "lastmod": "2026-12-13",
+   "hash": "177d41148e56f180",
    "title": "Koi Pond Calculator – Size, Volume & Gallons",
    "description": "Free koi pond calculator. Enter pond length, width and depth to get volume in US gallons, imperial gallons and litres, plus koi capacity, pump flow and liner size.",
    "canonical": "https://www.fishcareai.com/tools/koi-pond-calculator/",
@@ -134000,10 +134003,13 @@
     "Answer",
     "BreadcrumbList",
     "FAQPage",
+    "ImageObject",
     "ListItem",
     "Offer",
+    "Organization",
     "Question",
-    "WebApplication"
+    "WebApplication",
+    "WebPage"
    ]
   },
   {
@@ -134017,8 +134023,8 @@
    "reason": "",
    "sitemap": "static",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "fbb0aa6d43c7b2d6",
+   "lastmod": "2026-12-13",
+   "hash": "92c9ff68639bc245",
    "title": "Koi Pond Liner Calculator – Liner Size & Underlay",
    "description": "Free koi pond liner calculator. Enter pond length, width and depth to get the liner sheet size, area, nearest standard size, underlay and liner weight for EPDM, PVC or RPE.",
    "canonical": "https://www.fishcareai.com/tools/koi-pond-liner-calculator/",
@@ -134032,10 +134038,13 @@
     "Answer",
     "BreadcrumbList",
     "FAQPage",
+    "ImageObject",
     "ListItem",
     "Offer",
+    "Organization",
     "Question",
-    "WebApplication"
+    "WebApplication",
+    "WebPage"
    ]
   },
   {
@@ -134049,8 +134058,8 @@
    "reason": "",
    "sitemap": "static",
    "app_listed": false,
-   "lastmod": "2026-12-08",
-   "hash": "ff0824b474835c07",
+   "lastmod": "2026-12-13",
+   "hash": "1812dd4ba71be688",
    "title": "Koi Pond Pump Size Calculator – GPH & Head Height",
    "description": "Free koi pond pump size calculator. Get the GPH your pond needs at its real head height, including friction loss from pipe size, run length and elbows, plus waterfall flow.",
    "canonical": "https://www.fishcareai.com/tools/koi-pond-pump-calculator/",
@@ -134064,10 +134073,13 @@
     "Answer",
     "BreadcrumbList",
     "FAQPage",
+    "ImageObject",
     "ListItem",
     "Offer",
+    "Organization",
     "Question",
-    "WebApplication"
+    "WebApplication",
+    "WebPage"
    ]
   },
   {
@@ -134081,8 +134093,8 @@
    "reason": "",
    "sitemap": "static",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "2e36b016e7a4b776",
+   "lastmod": "2026-12-13",
+   "hash": "7f4be12e49193d6b",
    "title": "Koi Pond Salt Calculator – Dosage by Gallons",
    "description": "Free koi pond salt calculator. Enter pond volume, current salt level and target concentration to get the exact pounds or kilograms of pond salt to add, split into safe doses.",
    "canonical": "https://www.fishcareai.com/tools/koi-pond-salt-calculator/",
@@ -134096,10 +134108,13 @@
     "Answer",
     "BreadcrumbList",
     "FAQPage",
+    "ImageObject",
     "ListItem",
     "Offer",
+    "Organization",
     "Question",
-    "WebApplication"
+    "WebApplication",
+    "WebPage"
    ]
   },
   {
@@ -134113,8 +134128,8 @@
    "reason": "",
    "sitemap": "static",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "25b1f73d4bb43486",
+   "lastmod": "2026-12-13",
+   "hash": "b629d4d82da08f82",
    "title": "Koi Pond Stocking Calculator – How Many Koi Per Gallon",
    "description": "Free koi pond stocking calculator. Enter pond volume, koi size and filtration to see how many koi your pond holds — including how many koi fit in a 1000 gallon pond.",
    "canonical": "https://www.fishcareai.com/tools/koi-pond-stocking-calculator/",
@@ -134128,10 +134143,13 @@
     "Answer",
     "BreadcrumbList",
     "FAQPage",
+    "ImageObject",
     "ListItem",
     "Offer",
+    "Organization",
     "Question",
-    "WebApplication"
+    "WebApplication",
+    "WebPage"
    ]
   },
   {
