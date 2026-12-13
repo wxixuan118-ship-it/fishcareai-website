@@ -231,6 +231,15 @@
       'html.fc-left-rail #fishcare-app-bar.fcab-desktop{display:none!important}' +
       '#fishcare-app-bar,#fishcare-fab,#fishcare-feedback.ffab-panel,#fc-consent{' +
       'translate:0 calc(-1 * var(--fc-anchor-h));transition:translate .25s ease}' +
+      // No stacked ads. Auto ads also drops slots inside the footer, after it,
+      // between hidden blocks and right next to our own banners, where no
+      // content separates them (three in a row, seen 2026-12-13). These rules
+      // exist before the slot does, so it has no width and is not filled.
+      'footer ' + slot + ',body>footer~' + slot + ',' + slot + '+' + slot + ',' +
+      '.fc-header-ad+' + slot + ',.fc-top-ad+' + slot + ',.fc-end-ad+' + slot + ',' +
+      '.hide+' + slot + '{display:none!important}' +
+      // The multiplex already closes the article: no second ad before the footer.
+      'main:has(.fc-end-ad)~' + slot + '{display:none!important}' +
       '@media print{' + slot + '{display:none!important}}';
     document.head.appendChild(css);
     trackAnchorAd();
