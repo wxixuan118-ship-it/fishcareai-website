@@ -22,6 +22,8 @@
  * placeAutoBox(); long guides get a second one near
  * the top.
  *
+ * Photo identification charts (/identify/<slug>) get one after the photo chart.
+ *
  * Every box is a soft card written for one audience (audienceOf(): sick fish,
  * water testing, new tanks, stocking, feeding, equipment, daily care, ponds,
  * saltwater). It leads with the reader's problem and the feature that solves it,
@@ -132,8 +134,45 @@
       body: 'Log salinity, alkalinity, calcium, magnesium and phosphate in FishCare AI and see each one charted against its target range, with reminders for tests and water changes.',
       plus: 'Free for your first tank, with 30 days of history. FishCare Plus adds more tanks and the full history.',
       anchor: 'for-saltwater'
+    },
+    // /identify/ pages. Anglers, divers and fishkeepers want different things
+    // from the same photo identifier; idOther is for pages about animals and
+    // plants the identifier does not cover (corals, snails, crabs...).
+    idCatch: {
+      heading: '🎣 Keep a log of every fish you catch',
+      body: 'Photograph the fish before you let it go. FishCare AI gives the likely species and its look-alikes, and saves the photo with the place, the date and your notes on bait or size.',
+      plus: '5 identifications a month with a free account. FishCare Plus removes the monthly limit.',
+      anchor: 'for-fish-id'
+    },
+    idDive: {
+      heading: '🤿 Name the fish from your last dive',
+      body: 'Pick an underwater photo from your library. FishCare AI gives the likely species and its look-alikes, and saves each sighting with the dive site, the date and your notes.',
+      plus: '5 identifications a month with a free account. FishCare Plus removes the monthly limit.',
+      anchor: 'for-fish-id'
+    },
+    idTank: {
+      heading: '🐠 Found out what it is? See if it fits your tank',
+      body: 'FishCare AI names the fish from a photo, then checks it against your own tank: size, water and the fish already in it. Add it and you get a care plan with reminders.',
+      plus: 'Tank-mate checks and care plans are free for your first tank, with 5 identifications a month. FishCare Plus adds more tanks and removes the monthly limit.',
+      anchor: 'for-fish-id'
+    },
+    idOther: {
+      heading: '🐟 Spotted a fish too?',
+      body: 'FishCare AI names freshwater, saltwater and reef fish from a photo and keeps every find in one log with the place, the date and your notes.',
+      plus: 'It identifies fish only. 5 identifications a month with a free account. FishCare Plus removes the monthly limit.',
+      anchor: 'for-fish-id'
     }
   };
+
+  // Audience for an /identify/ page, by slug.
+  function identifyAudience(slug) {
+    if (/^coral-/.test(slug)) return 'salt';
+    if (/^(algae-|aquarium-(plant|snail|shrimp))/.test(slug)) return 'water';
+    if (/^(jellyfish|crab|shark-tooth)/.test(slug)) return 'idOther';
+    if (/-types$|^aquarium-fish|^angelfish|^koi-vs/.test(slug)) return 'idTank';
+    if (/^(reef|caribbean|hawaii|parrot|butterfly|wrasse)/.test(slug)) return 'idDive';
+    return 'idCatch';
+  }
 
   // Which audience a page speaks to. Order matters: a koi disease page is a
   // sick-fish page, a reef salinity guide is a saltwater page.
@@ -572,6 +611,20 @@
     }
   }
 
+  // Identify charts: one box straight after the photo chart (or the first
+  // section where a page has no chart), while the reader still has a fish to
+  // name. /identify/ itself has its own app card, and the app guide page is
+  // already about the app.
+  function placeIdentifyBox() {
+    var slug = (location.pathname.match(/^\/identify\/([^/]+)\/?$/) || [])[1];
+    if (!target || !slug || slug === 'fish-identifier-app') return;
+    var root = document.querySelector('main');
+    if (!root || root.querySelector('[data-app-cta-auto]')) return;
+    var photo = root.querySelector('.id-cards, table.id-chart tbody img');
+    var after = photo ? topBlock(photo, root) : root.querySelector('section.content-section');
+    if (after) after.insertAdjacentElement('afterend', buildBox('identify-chart', identifyAudience(slug)));
+  }
+
   // Fish-health symptom pages: a second box before the FAQ, after the treatment
   // and vet sections.
   // Disease hubs whose top box became the checker link get the same store box,
@@ -667,6 +720,7 @@
     initLinkGroups();
     if (toolName) initToolBox();
     placeAutoBox();
+    placeIdentifyBox();
     placeFishHealthEnd();
     placeHealthShop();
   }
