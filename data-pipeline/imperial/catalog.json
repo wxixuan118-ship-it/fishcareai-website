@@ -1,0 +1,4112 @@
+{
+ "24k-golden-peacock-bass-cichla-kelberi": {
+  "name": "24k Golden Peacock Bass (Cichla kelberi)",
+  "category": "Peacock bass",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "3-tiger-hap-protomelas-fenestratus": {
+  "name": "Tangerine Tiger (Protomelas taeniolatus)",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "albino-auratus": {
+  "name": "Albino Golden Cichlid (Melanochromis auratus)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "albino-blue-dolphin-cyrtocara-moorii": {
+  "name": "Albino Blue Dolphin (Cyrtocara moorii)",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "albino-bushy-nose": {
+  "name": "Albino Bushynose (Ancistrus sp.)",
+  "category": "Ancistrus",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "albino-cherry-barb-puntius-titteya": {
+  "name": "Albino Cherry Barb (Rohanella titteya)",
+  "category": "Barbs",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "albino-cory-corydoras-aeneus": {
+  "name": "Albino Cory (Osteogaster aenea)",
+  "category": "Osteogaster",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "albino-dragon-blood-firefish-peacock-cichlid-aulonocara-sp": {
+  "name": "Albino Dragon Blood Peacock (Aulonocara sp.)",
+  "category": "Aulonocara (Peacocks)",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "albino-eureka-peacock-aulonocara-sp": {
+  "name": "Albino Eureka Peacock (Aulonocara sp. \"Eureka\")",
+  "category": "Aulonocara (Peacocks)",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "albino-full-red-guppy-poecilia-reticulata": {
+  "name": "Albino Full Red Guppy (Poecilia reticulata)",
+  "category": "Guppies",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "albino-glowlight-tetra-hemigrammus-erythrozonus": {
+  "name": "Albino Glowlight Tetra (Hemigrammus erythrozonus)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "albino-katale-island": {
+  "name": "Albino Katale Island (Labeotropheus fuelleborni)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "albino-kyoga-flameback-xystichromis-sp": {
+  "name": "Albino Kyoga Flameback (Xystichromis sp.)",
+  "category": "Lake Victoria cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "albino-longfin-cherry-barb": {
+  "name": "Albino Longfin Cherry Barb (Rohanella titteya)",
+  "category": "Barbs",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "albino-malawi-eyebiter-dimidiochromis-compressiceps": {
+  "name": "Albino Malawi Eyebiter (Dimidiochromis compressiceps)",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "albino-millennium-rainbowfish-glossolepis-pseudoincisus": {
+  "name": "Albino Millennium Rainbowfish (Glossolepis pseudoincisus)",
+  "category": "Rainbowfish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "albino-oscar-astronotus-ocellatus": {
+  "name": "Albino Oscar (Astronotus ocellatus)",
+  "category": "Oscars",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "albino-red-empress-protomelas-taeniolatus": {
+  "name": "Albino Red Empress (Protomelas taeniolatus)",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "albino-red-koi-guppy-poecilia-reticulata": {
+  "name": "Albino Red Koi Guppy (Poecilia reticulata)",
+  "category": "Guppies",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "albino-red-tiger-oscar-astronotus-ocellatus": {
+  "name": "Albino Red Tiger Oscar (Astronotus ocellatus)",
+  "category": "Oscars",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "albino-socolofi": {
+  "name": "Albino Socolof's Cichlid (Chindongo socolofi)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "albino-spotted-sailfin-pleco": {
+  "name": "Albino Sailfin Pleco (Pterygoplichthys gibbiceps)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "albino-sunshine-peacock-aulonocara-baenschi": {
+  "name": "Albino Benga/Sunshine Peacock (Aulonocara baenschi)",
+  "category": "Aulonocara (Peacocks)",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "albino-taiwan-reef-protomelas-steveni-taiwan": {
+  "name": "Albino Taiwan Reef (Protomelas sp. \"Steveni Taiwan\")",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "albino-threadfin-acara-acarichthys-heckelii": {
+  "name": "Albino Threadfin Acara (Acarichthys heckelii)",
+  "category": "Eartheaters",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "albino-tiger-barbs": {
+  "name": "Albino Tiger Barb (Puntigrus tetrazona)",
+  "category": "Barbs",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "albino-turkis-peacock-aulonocara-sp": {
+  "name": "Albino Turkis Peacock (Aulonocara sp.)",
+  "category": "Aulonocara (Peacocks)",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "albino-yellow-king-cobra-guppy-poecilia-reticulata": {
+  "name": "Albino Yellow King Cobra Guppy (Poecilia reticulata)",
+  "category": "Guppies",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "altolamprologus-compressiceps-chaitiki-gold-f-1": {
+  "name": "Chaitika Gold Compressiceps (Altolamprologus compressiceps)",
+  "category": "Lamprologines",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "amazon-angelfish-pterophyllum-scalare": {
+  "name": "Amazon Angelfish (Pterophyllum scalare)",
+  "category": "Angelfish",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "ancistrus-damasceni": {
+  "name": "Ancistrus damasceni",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "apistogramma-agassizii-blue-flame": {
+  "name": "Apistogramma agassizii “Blue Flame”",
+  "category": "Dwarf cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "apistogramma-cacatuoides": {
+  "name": "Apistogramma cacatuoides",
+  "category": "Dwarf cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "apistogramma-cacatuoides-triple-red-dwarf-cockatoo-cichlid": {
+  "name": "Triple Red Cockatoo Apisto (Apistogramma cacatuoides)",
+  "category": "Dwarf cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "apistogramma-elizabethae": {
+  "name": "Apistogramma elizabethae",
+  "category": "Dwarf cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "apistogramma-sp-winkelfleck": {
+  "name": "Winkelfleck Apisto (Apistogramma sp. \"Winkelfleck\")",
+  "category": "Dwarf cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "apistogramma-trifasciata": {
+  "name": "Three-Striped Apisto (Apistogramma trifasciata)",
+  "category": "Dwarf cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "apistogramma-uaupesi": {
+  "name": "Apistogramma uaupesi",
+  "category": "Dwarf cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "assorted-angelfish-pterophyllum-scalare": {
+  "name": "Assorted Angelfish (Pterophyllum scalare)",
+  "category": "Angelfish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "assorted-endlers-livebearer-poecilia-sp": {
+  "name": "Assorted Endler (Poecilia sp.)",
+  "category": "Endlers",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "assorted-fancy-guppy": {
+  "name": "Assorted Fancy Guppy (Poecilia reticulata)",
+  "category": "Guppies",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "assorted-platy-xiphophorus-maculatus": {
+  "name": "Assorted Platy (Xiphophorus maculatus)",
+  "category": "Platies",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "aulonocara-baenschi-sunshine-peacock": {
+  "name": "Yellow Benga/Sunshine Peacock (Aulonocara baenschi)",
+  "category": "Aulonocara (Peacocks)",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "aulonocara-ethelwynnae-chitande": {
+  "name": "Chitande Peacock (Aulonocara ethelwynnae)",
+  "category": "Aulonocara (Peacocks)",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "aulonocara-rostratum": {
+  "name": "Aulonocara rostratum",
+  "category": "Aulonocara (Peacocks)",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "aulonocara-sp-lwanda": {
+  "name": "Lwanda Peacock (Aulonocara sp.)",
+  "category": "Aulonocara (Peacocks)",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "aulonocara-sp-maleri-island": {
+  "name": "Maleri Island Peacock (Aulonocara sp. Maleri \"Maleri Island\")",
+  "category": "Aulonocara (Peacocks)",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "auratus": {
+  "name": "Malawi Golden Cichlid (Melanochromis auratus)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "australoheros-scitulus": {
+  "name": "Red Breasted Chanchito (Australoheros scitulus)",
+  "category": "Other South American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "aves-creek-boesemani-rainbowfish-melanotaenia-boesemani": {
+  "name": "Aves Creek Boesemani Rainbowfish (Melanotaenia boesemani)",
+  "category": "Rainbowfish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "avocado-puffer": {
+  "name": "Avocado Puffer (Auriglobus modestus)",
+  "category": "Puffers",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "axelrodi-rainbowfish-melanotaenia-herbertaxelrodi": {
+  "name": "Yellow Rainbowfish (Melanotaenia herbertaxelrodi)",
+  "category": "Rainbowfish",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "banjo-catfish-bunocephalus-coracoideus": {
+  "name": "Banjo Catfish (Bunocephalus coracoideus)",
+  "category": "Other catfish",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "basket-mouth-hap-mylochromis-lateristriga": {
+  "name": "Basket Hap (Mylochromis sp. “Lateristriga”)",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "beckfords-pencilfish-nannostomus-beckfordi": {
+  "name": "Beckford's Pencilfish (Nannostomus beckfordi)",
+  "category": "Anostomids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "black-angel-fish-pterophyllum-scalare": {
+  "name": "Black Angelfish (Pterophyllum scalare)",
+  "category": "Angelfish",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "black-calvus-altolamprologus-calvus": {
+  "name": "Congo Black Calvus (Altolamprologus calvus \"Congo Black\")",
+  "category": "Lamprologines",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "black-convict-archocentrus-nigrofasciatus": {
+  "name": "Convict Cichlid (Amatitlania nigrofasciata)",
+  "category": "Central American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "black-emperor-tetra-nematobrycon-palmeri": {
+  "name": "Black Emperor Tetra (Nematobrycon palmeri)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "black-eye-koi-guppy": {
+  "name": "Black Eye Koi Guppy (Poecilia reticulata)",
+  "category": "Guppies",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "black-ghost-knife-apteronotus-albifrons": {
+  "name": "Black Ghost Knife (Apteronotus albifrons)",
+  "category": "Misc other fish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "black-kaiser-ii-tropheus-sp": {
+  "name": "Black Kaiser II Tropheus (Tropheus sp. \"Black Kaiser II\")",
+  "category": "Tropheus",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "black-kuhli-loach-pangio-oblonga": {
+  "name": "Black Kuhli Loach (Pangio oblonga)",
+  "category": "Loaches",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "black-marble-veil-tail-angelfish-pterophyllum-scalare": {
+  "name": "Marble Veil-Tail Angelfish (Pterophyllum scalare)",
+  "category": "Angelfish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "black-molly": {
+  "name": "Black Molly (Poecilia sphenops)",
+  "category": "Mollies",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "black-neon-tetra-hyphessobrycon-herbertaxelrodi": {
+  "name": "Black Neon Tetra (Hyphessobrycon herbertaxelrodi)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "black-orange-dorsal-otopharynx-lithobates": {
+  "name": "Black Orange Dorsal (Otopharynx lithobates \"Black Orange Dorsal\")",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "black-oto": {
+  "name": "Black Oto (Otothyropsis piribebuy)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "black-phantom-tetra": {
+  "name": "Black Phantom Tetra (Megalamphodus megalopterus)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "black-ram-mikrogeophagus-ramirezi": {
+  "name": "Black Ram (Mikrogeophagus ramirezi)",
+  "category": "Dwarf cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "black-ruby-barb-pethia-nigrofasciata": {
+  "name": "Black Ruby Barb (Pethia nigrofasciata)",
+  "category": "Barbs",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "black-skirt-tetra-gymnocorymbus-ternetzi": {
+  "name": "Black Skirt Tetra (Gymnocorymbus ternetzi)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "black-widow-frontosa-cyphotilapia-frontosa": {
+  "name": "Black Widow Frontosa (Cyphotilapia frontosa)",
+  "category": "Frontosa",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "blackberry-silver-dollar-metynnis-schomburgkii": {
+  "name": "Blackberry Silver Dollar (Myloplus cf. schomburgkii)",
+  "category": "Silver Dollars",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "blackthroat-cichlid-astatheros-macracanthus": {
+  "name": "Blackthroat Cichlid (Astatheros macracanthus)",
+  "category": "Central American cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "bleeding-heart-tetra-hyphessobrycon-erythrostigma": {
+  "name": "Bleeding Heart Tetra (Megalamphodus erythrostigmus)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "blehers-rainbowfish-chilatherina-bleheri": {
+  "name": "Bleher's Rainbowfish (Chilatherina bleheri)",
+  "category": "Rainbowfish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "blue-acara-andinoacara-pulcher": {
+  "name": "Blue Acara (Andinoacara pulcher)",
+  "category": "Other South American cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "blue-badis-badis-badis": {
+  "name": "Blue Badis (Badis badis)",
+  "category": "Misc other fish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "blue-cobalt": {
+  "name": "Blue Cobalt Zebra (Metriaclima callainos)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "blue-congo-dwarf-cichlid-nanochromis-parilus": {
+  "name": "Blue Congo Dwarf Cichlid (Nanochromis parilus)",
+  "category": "West/East African cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "blue-coral-platy": {
+  "name": "Blue Coral Platy (Xiphophorus maculatus)",
+  "category": "Platies",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "blue-dragon-blood-peacock-aulonocara-sp": {
+  "name": "Blue Dragon Blood Peacock (Aulonocara sp.)",
+  "category": "Aulonocara (Peacocks)",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "blue-dragon-dumbo-ear-guppy-poecilia-reticulata": {
+  "name": "Blue Dragon Dumbo Ear Guppy (Poecilia reticulata)",
+  "category": "Guppies",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "blue-emperor-tetra-inpaichthys-kerri": {
+  "name": "Blue Emperor Tetra (Inpaichthys kerri)",
+  "category": "South American tetras",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "blue-eye-forktail-rainbowfish-pseudomugil-furcatus": {
+  "name": "Forktail Blue-Eye (Pseudomugil furcatus)",
+  "category": "Blue-Eyes",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "blue-eye-lemon-bushynose-pleco": {
+  "name": "Blue Eye Lemon Bushynose (Ancistrus sp.)",
+  "category": "Ancistrus",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "blue-eye-panaque-panaque-cochliodon": {
+  "name": "Blue Eye Panaque (Panaque cochliodon)",
+  "category": "Other loricariids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "blue-fire-peacock": {
+  "name": "Blue Fire Peacock (Aulonocara sp.)",
+  "category": "Aulonocara (Peacocks)",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "blue-flame-paradise-gourami": {
+  "name": "Blue Flame Paradise Gourami (Macropodus opercularis)",
+  "category": "Gouramis",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "blue-flash-sciaenochromis-sp": {
+  "name": "Blue Flash Hap (Sciaenochromis sp.)",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "blue-gourami-paradise-macropodus-opercularis": {
+  "name": "Blue Paradise Gourami (Macropodus opercularis)",
+  "category": "Gouramis",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "blue-hook-silver-dollar-myloplus-cf-schomburgkii": {
+  "name": "Blue Hook Silver Dollar (Myloplus cf. schomburgkii)",
+  "category": "Silver Dollars",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "blue-metal-snakeskin-guppy-poecilia-reticulata": {
+  "name": "Blue Metal Snakeskin Guppy (Poecilia reticulata)",
+  "category": "Guppies",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "blue-neon-peacock-cichlid-aulonocara": {
+  "name": "Blue Neon Peacock (Aulonocara sp. \"Blue Neon\")",
+  "category": "Aulonocara (Peacocks)",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "blue-orchid-peacock-aulonocara-kandeensis": {
+  "name": "Blue Orchid Peacock (Aulonocara kandeensis)",
+  "category": "Aulonocara (Peacocks)",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "blue-smokey-pinoy-angelfish-pterophyllum-scalare": {
+  "name": "Blue Smokey Pinoy Angelfish (Pterophyllum scalare)",
+  "category": "Angelfish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "blue-thorichthys-aureus": {
+  "name": "Thorichthys aureus \"Blue\"",
+  "category": "Central American cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "blueberry-ob-fryeri": {
+  "name": "Blueberry OB Fryeri (Sciaenochromis fryeri X Aulonocara sp.)",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "blueberry-tetra-hyphessobrycon-wadai": {
+  "name": "Blueberry Tetra (Hyphessobrycon wadai)",
+  "category": "South American tetras",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "blushing-blue-angelfish-pterophyllum-scalare": {
+  "name": "Blue Blushing Angelfish (Pterophyllum scalare)",
+  "category": "Angelfish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "boesemani-rainbowfish-melanotaenia-boesemani": {
+  "name": "Boesemani Rainbowfish (Melanotaenia boesemani)",
+  "category": "Rainbowfish",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "borneo-sucker-loach-pseudogastromyzon-sp": {
+  "name": "Borneo Sucker Loach (Gastromyzon sp.)",
+  "category": "Loaches",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "brick-swordtail": {
+  "name": "Brick Swordtail (Xiphophorus hellerii)",
+  "category": "Swordtails",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "brilliant-rasbora-rasbora-borapetensis": {
+  "name": "Brilliant Rasbora (Rasbora borapetensis)",
+  "category": "Rasboras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "brochis-ambiacus": {
+  "name": "Brochis ambiacus",
+  "category": "Brochis",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "brochis-pantanalensis": {
+  "name": "Brochis pantanalensis",
+  "category": "Brochis",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "bronze-cory-corydoras-aeneus": {
+  "name": "Green Aeneus Cory (Osteogaster aenea)",
+  "category": "Osteogaster",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "brown-hoplo-catfish-hoplosternum-littorale": {
+  "name": "Brown Hoplo Catfish (Hoplosternum littorale)",
+  "category": "Other catfish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "brown-tail-pencilfish-nannostomus-eques": {
+  "name": "Brown Tail Pencilfish (Nannostomus eques)",
+  "category": "Anostomids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "buccochromis-nototaenia": {
+  "name": "Buccochromis nototaenia",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "buccochromis-rhoadesii": {
+  "name": "Yellow Leptura Cichlid (Buccochromis rhoadesii)",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "buccochromis-spectabilis": {
+  "name": "Buccochromis spectabilis",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "buenos-aires-tetra": {
+  "name": "Buenos Aires Tetra (Hyphessobrycon antisitsi)",
+  "category": "South American tetras",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "buffalo-head-cichlid-steatocranus-casuarius": {
+  "name": "Buffalo Head Cichlid (Steatocranus casuarius)",
+  "category": "West/East African cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "bumblebee-cichlid-pseudotropheus-crabro": {
+  "name": "Bumblebee Cichlid (Pseudotropheus crabro)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "butterfly-peacock-bass-cichla-ocellaris": {
+  "name": "Butterfly Peacock Bass (Cichla ocellaris)",
+  "category": "Peacock bass",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "callochromis-melanostigma": {
+  "name": "Callochromis melanostigma",
+  "category": "Other Lake Tanganyika cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "candy-cane-tetra-hyphessobrycon-rosaceus": {
+  "name": "Candy Cane Tetra \"HY511\" (Megalamphodus rosaceus)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "cardinal-tetra": {
+  "name": "Cardinal Tetra (Paracheirodon axelrodi)",
+  "category": "South American tetras",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "celebes-halfbeak-nomorhamphus-liemi": {
+  "name": "Celebes Halfbeak (Nomorhamphus liemi)",
+  "category": "Other Livebearers",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "celestial-pearl-danio-tank-raised": {
+  "name": "Celestial Pearl Danio (Danio margaritatus)",
+  "category": "Danios",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "cenepa-red-pencilfish": {
+  "name": "Cenepa Red Pencilfish (Nannostomus sp. \"Rio Cenepa\")",
+  "category": "Anostomids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "chalinochromis-sp-bifrenatus": {
+  "name": "Chalinochromis sp. \"Bifrenatus\"",
+  "category": "Other Lake Tanganyika cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "chalinochromis-sp-ndobnoi": {
+  "name": "Chalinochromis sp. Ndobnoi",
+  "category": "Other Lake Tanganyika cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "cherry-barb": {
+  "name": "Cherry Barb (Rohanella titteya)",
+  "category": "Barbs",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "cherry-spot-tropheus": {
+  "name": "Cherry Spot \"Bulu Point\" Tropheus (Tropheus sp. \"Bulu Point\")",
+  "category": "Tropheus",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "chilatherina-fasciata-kali-biru-rainbowfish": {
+  "name": "Kali Biru Rainbowfish (Chilatherina fasciata)",
+  "category": "Rainbowfish",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "chilumba-aulonocara-stuartgranti": {
+  "name": "Aulonocara stuartgranti \"Chilumba\"",
+  "category": "Aulonocara (Peacocks)",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "chindongo-pseudotropheus-saulosi": {
+  "name": "Chindongo saulosi",
+  "category": "Mbuna",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "chocolate-bushynose": {
+  "name": "Chocolate Bushynose (Ancistrus sp.)",
+  "category": "Ancistrus",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "chocolate-cichlid": {
+  "name": "Chocolate Cichlid (Hypselecara temporalis)",
+  "category": "Other South American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "clown-lab-labidochromis-chisumulae": {
+  "name": "Clown Lab (Labidochromis chisumulae)",
+  "category": "Mbuna",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "clown-loach": {
+  "name": "Clown Loach (Chromobotia macracanthus)",
+  "category": "Loaches",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "clown-squeaker-cat": {
+  "name": "Clown Squeaker Cat (Synodontis decorus)",
+  "category": "Synodontis",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "colombian-jelly-catfish": {
+  "name": "Colombian Jelly Catfish (Batrochoglanis raninus)",
+  "category": "Other catfish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "colombian-oscar-astronotus-ocellatus": {
+  "name": "Wild Colombian Oscar (Astronotus ocellatus)",
+  "category": "Oscars",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "colombian-ram-mikrogeophagus-ramirezi": {
+  "name": "Colombian Ram (Mikrogeophagus ramirezi)",
+  "category": "Dwarf cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "common-krib-pelvicachromis-pulcher": {
+  "name": "Kribensis Cichlid (Pelvicachromis pulcher)",
+  "category": "West/East African cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "common-oto-otocinclus-macrospilus": {
+  "name": "Common Oto (Otocinclus macrospilus)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "congo-lamprologus": {
+  "name": "Congo Lamprologus (Lamprologus congoensis)",
+  "category": "West/East African cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "congo-tetra-phenacogrammus-interruptus": {
+  "name": "Congo Tetra (Phenacogrammus interruptus)",
+  "category": "African characins",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "copadichromis-azureus": {
+  "name": "Copadichromis azureus",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "copadichromis-borleyi-ob": {
+  "name": "OB Borleyi (Copadichromis borleyi)",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "copadichromis-borleyi-red-fin": {
+  "name": "Red Fin Borleyi \"Kadango\" (Copadichromis borleyi)",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "corydoras-delphax": {
+  "name": "Delphax Brochis (Brochis delphax)",
+  "category": "Brochis",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "costae-tetra-moenkhausia-costae": {
+  "name": "Costae Tetra (Moenkhausia costae)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "creamsicle-dalmatian-molly-poecilia-sphenops": {
+  "name": "Creamsicle Dalmatian Molly (Poecilia sphenops)",
+  "category": "Mollies",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "cryptic-cory-corydoras-crypticus": {
+  "name": "Cryptic Cory (Brochis crypticus)",
+  "category": "Brochis",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "cryptoheros-nanoluteus": {
+  "name": "Cryptoheros nanoluteus",
+  "category": "Central American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "cuban-cichlid-nandopsis-tetracanthus": {
+  "name": "Cuban Cichlid (Nandopsis tetracanthus)",
+  "category": "Central American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "cupid-cichlid-biotodoma-cupido": {
+  "name": "Cupid Cichlid (Biotodoma cupido)",
+  "category": "Other South American cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "cyprichromis-leptosoma-blue-flash": {
+  "name": "Cyprichromis leptosoma \"Blue Flash\"",
+  "category": "Other Lake Tanganyika cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "cyprichromis-leptosoma-tri-color": {
+  "name": "Cyprichromis leptosoma \"Tri-Color\"",
+  "category": "Other Lake Tanganyika cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "cyprichromis-leptosoma-yellow-head": {
+  "name": "Cyprichromis leptosoma “Yellow Head\"",
+  "category": "Other Lake Tanganyika cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "cyrtocara-moorii": {
+  "name": "Blue Dolphin (Cyrtocara moorii)",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "daffodil": {
+  "name": "Daffodil Cichlid (Neolamprologus pulcher)",
+  "category": "Lamprologines",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "daisys-ricefish-oryzias-woworae": {
+  "name": "Daisy's Blue Ricefish (Oryzias woworae)",
+  "category": "Misc other fish",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "daktari-metriaclima-sp": {
+  "name": "Daktari (Metriaclima sp. \"Daktari\")",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "dalmatian-molly": {
+  "name": "Dalmatian Molly (Poecilia sphenops)",
+  "category": "Mollies",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "dark-blue-moscow-guppy": {
+  "name": "Dark Blue Moscow Guppy (Poecilia reticulata)",
+  "category": "Guppies",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "deep-water-creek-m-splendida-splendida-rainbowfish": {
+  "name": "Deepwater Creek Rainbowfish (Melanotaenia splendida)",
+  "category": "Rainbowfish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "diamond-tetra": {
+  "name": "Diamond Tetra (Moenkhausia pittieri)",
+  "category": "South American tetras",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "dimidiochromis-strigatus": {
+  "name": "Sunset Hap (Dimidiochromis strigatus)",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "doritys-rainbowfish-glossolepis-dorityi": {
+  "name": "Dority's Rainbowfish (Glossolepis dorityi)",
+  "category": "Rainbowfish",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "double-red-apistogramma-agassizii": {
+  "name": "Apistogramma agassizii",
+  "category": "Dwarf cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "dragon-blood-peacock-aulonocara-sp": {
+  "name": "Dragon Blood Peacock (Aulonocara sp.)",
+  "category": "Aulonocara (Peacocks)",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "dragon-puffer-pao-palembangensis": {
+  "name": "Dragon Puffer (Pao palembangensis)",
+  "category": "Puffers",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "dwarf-flag-cichlid-laetacara-curviceps": {
+  "name": "Dwarf Flag Cichlid (Laetacara curviceps)",
+  "category": "Dwarf cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "dwarf-kamaka-rainbowfish-melanotaenia-kamaka": {
+  "name": "Kamaka Rainbowfish (Melanotaenia kamaka)",
+  "category": "Rainbowfish",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "dwarf-pencilfish-nannostomus-marginatus": {
+  "name": "Dwarf Pencilfish (Nannostomus marginatus)",
+  "category": "Anostomids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "dwarf-petricola-synodontis-lucipinnis": {
+  "name": "Dwarf Petricola (Synodontis lucipinnis)",
+  "category": "Synodontis",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "dwarf-pike-rio-tapajos-crenicichla-regani": {
+  "name": "Regan's Dwarf Pike Cichlid (Wallaciia regani)",
+  "category": "Pikes",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "dwarf-spotted-cory-corydoras-habrosus": {
+  "name": "Dwarf Spotted Cory (Hoplisoma habrosum)",
+  "category": "Hoplisoma",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "dwarf-spotted-rasbora-boraras-maculatus": {
+  "name": "Dwarf Rasbora (Boraras maculatus)",
+  "category": "Rasboras",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "eastern-hap-astatotilapia-calliptera": {
+  "name": "Eastern Hap (Astatotilapia calliptera)",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "el-silverado-endler": {
+  "name": "El Silverado Endler (Poecilia wingei \"El Silverado\")",
+  "category": "Endlers",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "electric-blue-acara": {
+  "name": "Electric Blue Acara (Andinoacara sp.)",
+  "category": "Other South American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "electric-blue-ahli-maleri-island-sciaenochromis-fryeri": {
+  "name": "Electric Blue Fryeri  \"German Strain\" (Sciaenochromis fryeri)",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "electric-blue-fryeri-sciaenochromis-fryeri": {
+  "name": "Electric Blue fryeri (Sciaenochromis fryeri)",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "electric-blue-jack-dempsey": {
+  "name": "Electric Blue Jack Dempsey (Rocio octofasciata)",
+  "category": "Central American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "electric-blue-ram-mikrogeophagus-ramirezi": {
+  "name": "Electric Blue Ram (Mikrogeophagus ramirezi)",
+  "category": "Dwarf cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "electric-blue-texas-cichlid-carpintis": {
+  "name": "Electric Blue Texas Cichlid (Herichthys carpintis)",
+  "category": "Central American cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "elegant-cory-corydoras-elegans": {
+  "name": "Elegant Gastrodermus (Gastrodermus elegans)",
+  "category": "Gastrodermus",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "elongatus-chailosi-metriaclima-sp": {
+  "name": "Elongatus Chailosi (Metriaclima sp.)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "elongatus-chewere-metriaclima-sp": {
+  "name": "Elongatus Chewere (Metriaclima sp.)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "elongatus-neon-spot-chindongo-sp": {
+  "name": "Elongatus Jewel Spot (Chindongo sp.)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "ember-tetra-hyphessobrycon-amandae": {
+  "name": "Ember Tetra (Hyphessobrycon amandae)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "emerald-green-cory-brochis-splendens": {
+  "name": "Emerald Green Cory (Brochis splendens)",
+  "category": "Brochis",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "emerald-rainbowfish-glossolepsis-wanamensis": {
+  "name": "Emerald Rainbowfish (Glossolepis wanamensis)",
+  "category": "Rainbowfish",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "emperor-tetra-nematobrycon-palmeri": {
+  "name": "Emperor Tetra (Nematobrycon palmeri)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "empire-gudgeon-hypseleotris-compressa": {
+  "name": "Empire Gudgeon (Hypseleotris compressa)",
+  "category": "Misc other fish",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "eretmodus-cyanostictus": {
+  "name": "Striped Goby Cichlid (Eretmodus cyanostictus)",
+  "category": "Other Lake Tanganyika cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "eretmodus-marksmithi": {
+  "name": "Clown Goby Cichlid (Eretmodus marksmithi)",
+  "category": "Other Lake Tanganyika cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "eureka-peacock-aulonocara-sp": {
+  "name": "Eureka Red Peacock (Aulonocara sp. \"Eureka\")",
+  "category": "Aulonocara (Peacocks)",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "everglades-pygmy-sunfish-elassoma-evergladei-green-swamp": {
+  "name": "Everglades Pygmy Sunfish (Elassoma evergladei \"Green Swamp\")",
+  "category": "Misc other fish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "exasperatus-cichlid-labidochromis-joanjohnsonae": {
+  "name": "Exasperatus Cichlid (Labidochromis joanjohnsonae)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "false-bandit-cory-corydoras-melini": {
+  "name": "False Bandit Hoplisoma (Hoplisoma melini)",
+  "category": "Hoplisoma",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "fenestrata-cichlid-las-playas": {
+  "name": "Fenestrata Cichlid \"Las Playas\" (Vieja fenestrata)",
+  "category": "Central American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "festivum-flag-cichlid-mesonauta-insignis": {
+  "name": "Orinoco Festivum (Mesonauta insignis)",
+  "category": "Other South American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "fire-ant-tetra": {
+  "name": "Fire Ant Tetra (Hyphessobrycon myrmex)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "fire-blue-ndiwe-protomelas-taeniolatus": {
+  "name": "Fire Blue Empress \"Ndiwe\" (Protomelas taeniolatus)",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "fire-fin-compressiceps-altolamprologus-compressiceps": {
+  "name": "Fire Fin Compressiceps (Altolamprologus compressiceps)",
+  "category": "Lamprologines",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "firefish-peacock-cichlid-aulonocara-sp": {
+  "name": "Firefish Peacock (Aulonocara sp.)",
+  "category": "Aulonocara (Peacocks)",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "firemouth": {
+  "name": "Firemouth Cichlid (Thorichthys meeki)",
+  "category": "Central American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "flame-von-rio-tetra": {
+  "name": "Flame Von Rio Tetra (Hyphessobrycon flammeus)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "flavescent-peacock-aulonocara-sp-steveni-usisya": {
+  "name": "Flavescent Peacock \"Usisya\" (Aulonocara stuartgranti)",
+  "category": "Aulonocara (Peacocks)",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "florida-flagfish-jordanella-floridae": {
+  "name": "Florida Flagfish (Jordanella floridae)",
+  "category": "Native cyprinids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "flying-fox-epalzeorhynchos-kalopterus": {
+  "name": "True Flying Fox (Epalzeorhynchos kalopterum)",
+  "category": "Other cyprinids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "french-blue-star-endler": {
+  "name": "French Blue Star Endler (Poecilia wingei)",
+  "category": "Endlers",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "gambusia-mosquito-fish-eats-mosquito-larvae": {
+  "name": "Mosquito Fish (Gambusia holbrooki)",
+  "category": "Other Livebearers",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "gardneri-killi-fundulopanchax-gardneri": {
+  "name": "Gardneri Killifish (Fundulopanchax gardneri)",
+  "category": "Killifish",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "geayi-bandit-cichlid": {
+  "name": "Geayi Bandit Cichlid (Guianacara geayi)",
+  "category": "Other South American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "geophagus-altifrons": {
+  "name": "Geophagus altifrons",
+  "category": "Eartheaters",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "geophagus-argyrostictus": {
+  "name": "Blue Lip Geophagus (Geophagus argyrostictus)",
+  "category": "Eartheaters",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "geophagus-mirabilis": {
+  "name": "Geophagus mirabilis",
+  "category": "Eartheaters",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "geophagus-pellegrini": {
+  "name": "Yellow Hump Geophagus (Geophagus pellegrini)",
+  "category": "Eartheaters",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "geophagus-sp-altamira": {
+  "name": "Altamira Geophagus (Geophagus sp. \"Altamira\")",
+  "category": "Eartheaters",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "geophagus-steindachneri-red-hump": {
+  "name": "Red Hump Geophagus (Geophagus steindachneri)",
+  "category": "Eartheaters",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "geophagus-sveni": {
+  "name": "Geophagus sveni",
+  "category": "Eartheaters",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "geophagus-winemilleri": {
+  "name": "Geophagus winemilleri",
+  "category": "Eartheaters",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "german-blue-ram-mikrogeophagus-ramirezi": {
+  "name": "German Blue Ram (Mikrogeophagus ramirezi)",
+  "category": "Dwarf cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "german-platinum-guppy": {
+  "name": "German Platinum Guppy (Poecilia reticulata)",
+  "category": "Guppies",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "german-yellow-blaze-otopharynx-lithobates": {
+  "name": "German Yellow Blaze (Otopharynx lithobates)",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "giant-otocinclus-hypoptopoma-gulare": {
+  "name": "Giant Oto (Hypoptopoma gulare)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "gill-spot-apisto-d37": {
+  "name": "Gill Spot Apisto D37 (Apistogramma sp. “D37”)",
+  "category": "Dwarf cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "glass-bloodfin-tetra-prionobrama-filigera": {
+  "name": "Glass Bloodfin Tetra (Prionobrama filigera)",
+  "category": "South American tetras",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "glo-light-tetra": {
+  "name": "Glowlight Tetra (Hemigrammus erythrozonus)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "gold-angelfish-pterophyllum-scalare": {
+  "name": "Gold Angelfish (Pterophyllum scalare)",
+  "category": "Angelfish",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "gold-barbs-barbodes-semifasciolatus": {
+  "name": "Gold Barb (Barbodes semifasciolatus)",
+  "category": "Barbs",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "gold-dust-molly-poecilia-sphenops": {
+  "name": "Gold Dust Molly (Poecilia sphenops)",
+  "category": "Mollies",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "gold-harbour-island-lethrinops-sp": {
+  "name": "Gold \"Harbour Island\" Lethrinops (Lethrinops sp.)",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "gold-head-compressiceps-altolamprologus-compressiceps": {
+  "name": "Gold Head Compressiceps (Altolamprologus compressiceps)",
+  "category": "Lamprologines",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "gold-kipili-neolamprologus-sexfasciatus": {
+  "name": "Gold Kipili (Neolamprologus sexfasciatus)",
+  "category": "Lamprologines",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "gold-lamprologus-ocellatus": {
+  "name": "Gold Ocellatus (Lamprologus ocellatus \"Gold\")",
+  "category": "Lamprologines",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "gold-laser-cory-corydoras-sp-cw010": {
+  "name": "Gold Laser Cory (Osteogaster sp. CW010)",
+  "category": "Osteogaster",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "gold-mbamba-bay-placidochromis-sp": {
+  "name": "Gold Mbamba Bay (Placidochromis sp. \"Gold Mbamba Bay\")",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "gold-neon-tetra-paracheirodon-innesi": {
+  "name": "Gold Neon Tetra (Paracheirodon innesi)",
+  "category": "South American tetras",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "gold-ram-mikrogeophagus-ramirezi": {
+  "name": "Gold Ram (Mikrogeophagus ramirezi)",
+  "category": "Dwarf cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "gold-ring-burmese-danio": {
+  "name": "Gold Ring Danio (Brachydanio tinwini)",
+  "category": "Danios",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "gold-severum-heros-efasciatus": {
+  "name": "Gold Severum (Heros efasciatus)",
+  "category": "Severums",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "gold-spot-pleco-l001": {
+  "name": "Gold Spot Pleco L001 (Pterygoplichthys joselimaianus)",
+  "category": "Other loricariids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "gold-syno-synodontis-nigrita": {
+  "name": "Mustard Synodontis (Synodontis nigrita)",
+  "category": "Synodontis",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "gold-tetra-hemigrammus-rodwayi": {
+  "name": "Gold Tetra (Hemigrammus rodwayi)",
+  "category": "South American tetras",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "gold-white-cloud-mountain-minnow": {
+  "name": "Gold White Cloud Mountain Minnow (Tanichthys albonubes)",
+  "category": "Tanichthys",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "golden-dwarf-cichlid-nannacara-anomala": {
+  "name": "Golden Dwarf Cichlid (Nannacara anomala)",
+  "category": "Dwarf cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "golden-jade-tiger-barb-puntigrus-tetrazona": {
+  "name": "Golden Jade Tiger Barb (Puntigrus tetrazona)",
+  "category": "Barbs",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "golden-topminnow-fundulus-chrysotus": {
+  "name": "Golden Topminnow (Fundulus chrysotus)",
+  "category": "Killifish",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "golden-vampire-pleco-leporacanthicus-heterodon": {
+  "name": "Golden Vampire Pleco (Leporacanthicus heterodon)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "green-dragon-bushynose-ancistrus-sp": {
+  "name": "Green Dragon Bushynose (Ancistrus sp.)",
+  "category": "Ancistrus",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "green-face-undu-point-aulonocara-saulosi": {
+  "name": "Green Face \"Undu Point\" (Aulonocara saulosi \"Undu Point\")",
+  "category": "Aulonocara (Peacocks)",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "green-fire-tetra-aphyocharax-rathbuni": {
+  "name": "Green Fire Tetra (Aphyocharax rathbuni)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "green-kambo-petrochromis-petrochromis-sp-green-kambo": {
+  "name": "Green Kambo Petrochromis (Petrochromis sp. \"Green Kambo\")",
+  "category": "Petrochromis",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "green-moscow-guppy-poecilia-reticulata": {
+  "name": "Green Moscow Guppy (Poecilia reticulata)",
+  "category": "Guppies",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "green-neon-tetra-paracheirodon-simulans": {
+  "name": "Green Neon Tetra (Paracheirodon simulans)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "green-rasbora-microdevario-kubotai": {
+  "name": "Green Rasbora (Microdevario kubotai)",
+  "category": "Rasboras",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "green-severum": {
+  "name": "Colombian Green Severum (Heros efasciatus)",
+  "category": "Severums",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "green-slender-tail-hap": {
+  "name": "Green Slender Tail Hap (Buccochromis lepturus \"Green\")",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "green-spot-bleekeri": {
+  "name": "Green Spot Bleekeri (Paratilapia polleni \"Bleekeri\")",
+  "category": "Madagascan cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "green-swordtail": {
+  "name": "Green Swordtail (Xiphophorus hellerii)",
+  "category": "Swordtails",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "green-terror-andinoacara-rivulatus": {
+  "name": "Green Terror (Andinoacara rivulatus)",
+  "category": "Other South American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "green-texas-cichlid-carpintis-escondido": {
+  "name": "Green Texas Cichlid (Herichthys carpintis)",
+  "category": "Central American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "gymnogeophagus-balzanii": {
+  "name": "Gymnogeophagus balzanii",
+  "category": "Eartheaters",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "gymnogeophagus-terrapurpura": {
+  "name": "Gymnogeophagus terrapurpura",
+  "category": "Eartheaters",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "head-and-tail-light-tetra": {
+  "name": "Head and Tail Light Tetra (Holopristis ocellifer)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "helianthus-neolamprologus-splendens": {
+  "name": "Helianthus (Neolamprologus splendens)",
+  "category": "Lamprologines",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "hemichromis-sp-moanda": {
+  "name": "Moanda Jewel Cichlid (Hemichromis sp. \"Moanda\")",
+  "category": "West/East African cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "hippo-point-salmon-ptyochromis-sp": {
+  "name": "Hippo Point Salmon (Ptyochromis sp.)",
+  "category": "Lake Victoria cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "honduran-red-point-amatitlania-sp": {
+  "name": "Honduran Red Point (Amatitlania sp.)",
+  "category": "Central American cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "honey-gourami-trichogaster-chuna": {
+  "name": "Honey Gourami (Trichogaster chuna)",
+  "category": "Gouramis",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "humpback-banjo-catfish-bunocephalus-verrucosus": {
+  "name": "Humpback Banjo Catfish (Bunocephalus verrucosus)",
+  "category": "Other catfish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "hyphessobrycon-procyon": {
+  "name": "Raccoon Tetra (Hyphessobrycon procyon)",
+  "category": "South American tetras",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "hyphessobrycon-vinaceus": {
+  "name": "Hyphessobrycon vinaceus",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "indian-glass-fish": {
+  "name": "Indian Glass Fish (Parambassis ranga)",
+  "category": "Misc other fish",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "inirida-severum-heros-sp-inirida": {
+  "name": "Inirida Severum (Heros sp. ‘Inirida’)",
+  "category": "Severums",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "israeli-strain-japan-blue-gold-lyretail-guppy": {
+  "name": "Israeli Strain Japan Blue Gold Lyretail Guppy (Poecilia reticulata)",
+  "category": "Guppies",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "jack-dempsey-cichlid-rocio-octofasciata": {
+  "name": "Jack Dempsey Cichlid (Rocio octofasciata)",
+  "category": "Central American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "jaguar-cichlid-parachromis-managuensis": {
+  "name": "Jaguar Cichlid (Parachromis managuensis)",
+  "category": "Central American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "jalo-reef-cynotilapia-sp": {
+  "name": "Jalo Reef Mbuna (Cynotilapia sp. \"Jalo Reef\")",
+  "category": "Mbuna",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "jalo-reef-placidochromis-sp": {
+  "name": "Jalo Reef Hap (Placidochromis sp.)",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "jenynsia-rare-uruguay-livebearer-f-1": {
+  "name": "Left-Sided Livebearer (Jenynsia onca)",
+  "category": "Other Livebearers",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "jewel-spotted-doradid": {
+  "name": "Jewel Spotted Doradid (Wertheimeria maculata)",
+  "category": "Other catfish",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "jewelled-golden-tetra": {
+  "name": "Jeweled Golden Tetra (Hyphessobrycon moniliger)",
+  "category": "South American tetras",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "julidochromis-marksmithi": {
+  "name": "\"Regani Kipili\" (Julidochromis marksmithi)",
+  "category": "Julidochromis",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "julidochromis-marlieri": {
+  "name": "Julidochromis marlieri",
+  "category": "Julidochromis",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "julidochromis-ornatus": {
+  "name": "Julidochromis ornatus ”Uvira”",
+  "category": "Julidochromis",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "julidochromis-regani-burundi": {
+  "name": "Regan's Julie (Julidochromis regani \"Burundi\")",
+  "category": "Julidochromis",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "julidochromis-regani-kipilli": {
+  "name": "Julidochromis regani \"Kipilli\"",
+  "category": "Julidochromis",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "julidochromis-regani-midnight": {
+  "name": "Regan's Julie (Julidochromis regani \"Midnight\")",
+  "category": "Julidochromis",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "julidochromis-regani-nsumbu": {
+  "name": "Regan's Julie (Julidochromis regani \"Nsumbu\")",
+  "category": "Julidochromis",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "julidochromis-transcriptus-bemba": {
+  "name": "Julidochromis transcriptus \"Bemba\"",
+  "category": "Julidochromis",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "julidochromis-transcriptus-gombe": {
+  "name": "Julidochromis transcriptus \"Gombe\"",
+  "category": "Julidochromis",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "junior-tetra-hyphessobrycon-robustulus": {
+  "name": "Junior Tetra (Hyphessobrycon robustulus)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "kaguna-red-altolamprologus-compressiceps": {
+  "name": "Altolamprologus compressiceps \"Kagunga Red Fin\"",
+  "category": "Other Lake Tanganyika cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "kenyii": {
+  "name": "Kenyi Cichlid (Pseudotropheus lombardoi)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "keyhole-cichlid-cleithracara-maronii": {
+  "name": "Keyhole Cichlid (Cleithracara maronii)",
+  "category": "Other South American cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "kigoma-7-stripe-frontosa-cyphotilapia-frontosa": {
+  "name": "Kigoma 7 Stripe Frontosa (Cyphotilapia frontosa)",
+  "category": "Frontosa",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "kipili-blue-face-neolamprologus-brichardi": {
+  "name": "Blue Face Princess \"Kipili\" (Neolamprologus brichardi \"Kipili\")",
+  "category": "Lamprologines",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "kohaku-koi-swordtail": {
+  "name": "Kohaku Koi Swordtail (Xiphophorus hellerii)",
+  "category": "Swordtails",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "koi-angelfish-pterophyllum-scalare": {
+  "name": "Koi Angelfish (Pterophyllum scalare)",
+  "category": "Angelfish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "koi-cyprinus-rubrofuscus": {
+  "name": "Assorted Koi (Cyprinus rubrofuscus)",
+  "category": "Misc other fish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "koi-veil-tail-angelfish": {
+  "name": "Koi Veil-Tail Angelfish (Pterophyllum scalare)",
+  "category": "Angelfish",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "kuhli-loach-pangio-semicincta": {
+  "name": "Kuhli Loach (Pangio semicincta)",
+  "category": "Loaches",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "kyoga-flameback-xystichromis-sp": {
+  "name": "Kyoga Flameback (Xystichromis sp.)",
+  "category": "Lake Victoria cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "l-052-butterfly-pleco-dekeyseria-pulcher-plecostomus": {
+  "name": "L052 Butterfly Pleco (Dekeyseria picta)",
+  "category": "Other loricariids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "l-066-king-tiger-f-1": {
+  "name": "L066 King Tiger Pleco (Hypancistrus seideli ‘L066’)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "l-129-wild-caught-hypancistrus-columbia-zebra-pleco": {
+  "name": "L129 Colombian Zebra Pleco (Hypancistrus debilittera)",
+  "category": "Other loricariids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "l-190-royal-pleco-panaque-nigrolineatus-plecostomus": {
+  "name": "L190 Royal Pleco (Panaque nigrolineatus)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "l-200-green-phantom-pleco-hemiancistrus-plecostomus": {
+  "name": "L200 Green Phantom Pleco (Hemiancistrus subviridis)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "l-201-wild-caught-hypancistrus-inspector-plecostomus": {
+  "name": "L201 Orinoco Snowball Angel Pleco (Hypancistrus sp.)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "l-240-vampire-pleco-leporacanthicus-galaxy-plecostomus": {
+  "name": "L240 Vampire Pleco (Leporacanthicus cf. galaxias)",
+  "category": "Other loricariids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "l002-tocantins-tiger-pleco": {
+  "name": "L002 Tocantins Tiger Pleco (Panaqolus sp. (L002))",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "l004-angelicus-pleco-hypancistrus-sp-l004": {
+  "name": "L004 Angelicus Pleco (Hypancistrus sp. (L004))",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "l010-xingu-lipbrooder-whiptail": {
+  "name": "L010 Xingu Lipbrooder Whiptail (Loricaria birindellii)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "l011-l035-red-fin-thresher-pleco-aphanotorulus-emarginatus": {
+  "name": "L011/L035 Red Fin Thresher Pleco (Aphanotorulus emarginatus)",
+  "category": "Other loricariids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "l014-goldie-pleco-scobinancistrus-aureatus": {
+  "name": "L014 Goldie Pleco (Scobinancistrus aureatus)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "l015-candy-striped-pleco-peckoltia-vittata": {
+  "name": "L015 Candy Striped Pleco (Peckoltia vittata)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "l020-polka-dot-pleco-oligancistrus-sp": {
+  "name": "L020 Polka Dot Pleco (Spectracanthicus zuanoni)",
+  "category": "Other loricariids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "l025-scarlet-cactus-pleco-pseudacanthicus-pirarara-1": {
+  "name": "L025 Scarlet Cactus Pleco (Pseudacanthicus pirarara)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "l027b-platinum-royal-pleco-panaque-armbrusteri": {
+  "name": "L027b Platinum Royal Pleco (Panaque armbrusteri)",
+  "category": "Other loricariids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "l027d-thunder-royal-pleco-panaque-armbrusteri": {
+  "name": "L027d Thunder Royal Pleco (Panaque armbrusteri)",
+  "category": "Other loricariids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "l034-medusa-pleco-ancistrus-ranunculus": {
+  "name": "L034 Medusa Pleco (Ancistrus ranunculus)",
+  "category": "Ancistrus",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "l037-araguaia-pleco-hypostomus-faveolus": {
+  "name": "L037 Honeycomb Pleco (Hypostomus faveolus)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "l047-magnum-pleco-baryancistrus-chrysolomus": {
+  "name": "L047 Magnum Pleco (Baryancistrus chrysolomus)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "l048-golden-cloud-pleco-scobinancistrus-pariolispos": {
+  "name": "L048 Golden Cloud Pleco (Scobinancistrus pariolispos)",
+  "category": "Other loricariids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "l075-para-pleco-peckoltia-sabaji": {
+  "name": "L075 Para Pleco (Peckoltia sabaji)",
+  "category": "Other loricariids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "l076-orange-seam-pleco-peckoltia-cavatica": {
+  "name": "L076 Orange Seam Pleco \"Portel\" (Peckoltia cavatica)",
+  "category": "Other loricariids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "l090c-ojo-chico-papa-pleco-panaque-bathyphilus": {
+  "name": "L090 Papa Lyretail Pleco (Panaque bathyphilus)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "l095-orange-cheek-pinecone-pleco-pseudorinelepis-sp-l095": {
+  "name": "L095 Orange Cheek Pinecone Pleco (Pseudorinelepis sp. (L095))",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "l104-clown-pleco-panaqolus-maccus": {
+  "name": "L104 Clown Pleco (Panaqolus maccus)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "l106-orange-seam-pleco-hemiancistrus-guahiborum": {
+  "name": "L106 Orange Seam Pleco (Hemiancistrus guahiborum)",
+  "category": "Other loricariids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "l114-demini-leopard-cactus-pleco": {
+  "name": "L114 Demini Leopard Cactus Pleco (Pseudacanthicus cf. leopardus)",
+  "category": "Other loricariids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "l127-lujans-pleco": {
+  "name": "L127 Lujans Pleco (Peckoltia lujani)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "l128-blue-phantom-pleco-hemiancistrus-sp": {
+  "name": "L128 Blue Phantom Pleco (Hemiancistrus sp. L128)",
+  "category": "Other loricariids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "l134-leopard-frog-pleco-peckoltia-compta": {
+  "name": "L134 Leopard Frog Pleco (Peckoltia compta)",
+  "category": "Other loricariids",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "l136-angelicus-pleco-hypancistrus-sp-l136": {
+  "name": "L136 Demini Angelicus Pleco (Hypancistrus sp. (L136))",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "l137-blue-eyed-red-fin-pleco": {
+  "name": "L137 Blue Eyed Red Fin Pleco (Hypostomus soniae)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "l204-flash-pleco-panaqolus-albivermis": {
+  "name": "L204 Flash Pleco (Panaqolus albivermis)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "l255-spotted-medusa-pleco-ancistrus-sp": {
+  "name": "L255 Spotted Medusa Pleco (Ancistrus sp. (L255))",
+  "category": "Ancistrus",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "l260-queen-arabesque-pleco-hypancistrus-sp-l260": {
+  "name": "L260 Queen Arabesque Pleco (Hypancistrus sp. (L260))",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "l264-sultan-pleco-leporacanthicus-joselimai": {
+  "name": "L264 Sultan Pleco (Leporacanthicus joselimai)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "l330-watermelon-pleco-panaque-nigrolineatus-laurafabianae": {
+  "name": "L330 Watermelon Pleco (Panaque nigrolineatus laurafabianae)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "l333-black-and-white-pleco-hypancistrus-seideli-l333": {
+  "name": "L333 Black and White Pleco (Hypancistrus seideli ‘L333’)",
+  "category": "Other loricariids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "l333-gurupa-pleco-hypancistrus-sp": {
+  "name": "L333 Gurupa Pleco (Hypancistrus seideli ‘L333’)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "l398-tanke-tiger-pleco-panaqolus-tankei-rio-xingu": {
+  "name": "L398 Tanke Tiger Pleco (Panaqolus tankei)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "l475-nhamunda-zebra-pleco": {
+  "name": "L475 Nhamunda Zebra Pleco (Hypancistrus sp. “Nhamunda”)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "l519-ancistrus-sp-rio-itenez": {
+  "name": "L519 Ancistrus sp. \"Rio Itenez”",
+  "category": "Ancistrus",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "labeotropheus-fuelleborni-katale-island": {
+  "name": "Katale Island (Labeotropheus fuelleborni)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "laetacara-araguaiae": {
+  "name": "Araguaia Dwarf Acara (Laetacara araguaiae)",
+  "category": "Dwarf cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "laetacara-fulvipinnis": {
+  "name": "Laetacara fulvipinnis",
+  "category": "Dwarf cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "lake-aytinjo-boesemani-rainbowfish-melanotaenia-boesemani": {
+  "name": "Lake Aytinjo Boesemani Rainbowfish (Melanotaenia boesemani)",
+  "category": "Rainbowfish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "lda028-panaque-pleco-panaqolus-cf-nocturnus": {
+  "name": "LDA028 Panaque Pleco (Panaqolus cf. nocturnus)",
+  "category": "Other loricariids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "least-killifish-heterandria-formosa": {
+  "name": "Least Killifish (Heterandria formosa)",
+  "category": "Other Livebearers",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "lemon-jake-peacock-aulonocara-freibergi": {
+  "name": "Lemon Jake Peacock (Aulonocara sp.)",
+  "category": "Aulonocara (Peacocks)",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "lemon-tetra": {
+  "name": "Lemon Tetra (Hyphessobrycon pulchripinnis)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "lepidiolamprologus-kendalli": {
+  "name": "Lepidiolamprologus kendalli",
+  "category": "Lamprologines",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "lethrinops-sp-mbasi": {
+  "name": "Lethrinops sp. Mbasi",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "likoma-metriaclima-aurora": {
+  "name": "Metriaclima aurora \"Likoma\"",
+  "category": "Mbuna",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "lion-sanga-cynotilapia-sp": {
+  "name": "Lion \"Sanga\" (Cynotilapia sp.)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "lipstick-tetra": {
+  "name": "Lipstick Tetra (Bario cosmops)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "long-fin-cherry-barb-puntius-titteya": {
+  "name": "Longfin Cherry Barb (Rohanella titteya)",
+  "category": "Barbs",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "longfin-albino-bushy-nose-pleco": {
+  "name": "Longfin Albino Bushynose (Ancistrus sp.)",
+  "category": "Ancistrus",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "longfin-chocolate-pleco": {
+  "name": "Longfin Chocolate Bushynose (Ancistrus sp.)",
+  "category": "Ancistrus",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "longfin-green-dragon-ancistrus-ancistrus-sp": {
+  "name": "Longfin Green Dragon Bushynose (Ancistrus sp.)",
+  "category": "Ancistrus",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "longfin-platinum-angelfish": {
+  "name": "Platinum Veil-Tail Angelfish (Pterophyllum scalare)",
+  "category": "Angelfish",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "longfin-serpae-tetra-hyphessobrycon-eques": {
+  "name": "Longfin Serpae Tetra (Megalamphodus eques)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "longnose-whiptail": {
+  "name": "Longnose Whiptail (Sturisoma rostratum)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "lyons-cichlid-amphilophus-lyonsi": {
+  "name": "Lyon's Cichlid (Amphilophus lyonsi)",
+  "category": "Central American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "macrophthalmus-tropheops-red-cheek": {
+  "name": "Red Cheek Tropheops (Tropheops sp.)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "madagascar-rainbow-bedotia-madagascariensis": {
+  "name": "Madagascar Rainbowfish (Bedotia madagascariensis)",
+  "category": "Silversides",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "maingano-pseudotropheus-cyaneorhabdos": {
+  "name": "Maingano Cichlid (Pseudotropheus cyaneorhabdos)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "maison-reef-metriaclima-fainzilberi": {
+  "name": "Maison Reef Zebra (Metriaclima fainzilberi)",
+  "category": "Mbuna",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "maisoni-chitimba-aulonocara-sp": {
+  "name": "Maisoni Chitimba (Aulonocara sp.)",
+  "category": "Aulonocara (Peacocks)",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "malawi-barracuda-rhamphochromis-macrophthalmus": {
+  "name": "Malawi Barracuda (Rhamphochromis macrophthalmus)",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "malawi-eyebiter-dimidiochromis-compressiceps": {
+  "name": "Malawi Eyebiter (Dimidiochromis compressiceps)",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "malawi-gar-lichnochromis-acuticeps": {
+  "name": "Malawi Gar (Lichnochromis acuticeps)",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "malawi-hawk-aristochromis-christyi": {
+  "name": "Malawi Hawk (Aristochromis christyi)",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "manderin-altolamprologus-compressiceps": {
+  "name": "\"Mandarin\" Kilima compressiceps (Altolamprologus compressiceps \"Mandarin\" Kilima)",
+  "category": "Other Lake Tanganyika cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "marajo-oscar-astronotus-ocellatus": {
+  "name": "Marajo Oscar (Astronotus ocellatus)",
+  "category": "Oscars",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "marble-angelfish": {
+  "name": "Marble Angelfish (Pterophyllum scalare)",
+  "category": "Angelfish",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "marble-hatchetfish-carnegiella-strigata": {
+  "name": "Marble Hatchetfish (Carnegiella strigata)",
+  "category": "Hatchetfish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "marble-molly": {
+  "name": "Marble Molly (Poecilia sphenops)",
+  "category": "Mollies",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "marbled-bichir-polypterus-polli": {
+  "name": "Marbled Bichir (Polypterus polli)",
+  "category": "Bichirs",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "marbled-fenestrata-cichlid": {
+  "name": "Marbled Fenestrata Cichlid (Vieja fenestrata)",
+  "category": "Central American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "marigold-platy": {
+  "name": "Marigold Platy (Xiphophorus maculatus)",
+  "category": "Platies",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "mascara-barb-dawkinsia-assimilis": {
+  "name": "Mascara Barb (Dawkinsia assimilis)",
+  "category": "Barbs",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "maulana-bicolor-peacock-aulonocara-sp": {
+  "name": "Maulana Bicolor Peacock (Aulonocara sp. \"Maulana\")",
+  "category": "Aulonocara (Peacocks)",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "mbamba-labidochromis-sp": {
+  "name": "Yellow Top Mbamba (Labidochromis sp. \"Mbamba\")",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "mbenji-blue-regal-aulonocara-koningsi": {
+  "name": "Blue Regal \"Mbenji\" Peacock (Aulonocara koningsi)",
+  "category": "Aulonocara (Peacocks)",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "mdoka-white-lips-placidochromis-phenochilus": {
+  "name": "Mdoka White Lips (Placidochromis phenochilus \"Mdoka\")",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "melanochromis-chipokae": {
+  "name": "Melanochromis chipokae",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "melanotaenia-affinis-pagwi": {
+  "name": "Pagwi Rainbowfish (Melanotaenia affinis \"Pagwi\")",
+  "category": "Rainbowfish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "melanotaenia-australis-rainbowfish": {
+  "name": "Western Rainbowfish (Melanotaenia australis)",
+  "category": "Rainbowfish",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "melanotaenia-maccullochi-stark-river": {
+  "name": "Melanotaenia maccullochi \"Stark River\"",
+  "category": "Rainbowfish",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "melanotaenia-mairasi": {
+  "name": "Mairasi Rainbowfish (Melanotaenia mairasi)",
+  "category": "Rainbowfish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "melanotaenia-sp-kali-jamas": {
+  "name": "Kali Jamas Rainbowfish (Melanotaenia sp. \"Kali Jamas\")",
+  "category": "Rainbowfish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "melanotaenia-trifasciata-goyder-river-rainbowfish": {
+  "name": "Goyder River Rainbowfish (Melanotaenia trifasciata)",
+  "category": "Rainbowfish",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "metriaclima-elongatus-bee-2-unsexed": {
+  "name": "Yellow Dingani Cichlid (Chindongo flavus)",
+  "category": "Mbuna",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "metriaclima-sp-msobo-magunga": {
+  "name": "Msobo Magunga (Metriaclima staufferi)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "midas-cichlid": {
+  "name": "Midas Cichlid (Amphilophus citrinellus)",
+  "category": "Central American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "midnight-demasoni-chindongo-sp-elongatus-mozambique": {
+  "name": "Midnight Demasoni (Chindongo sp. \"Elongatus Mozambique\")",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "midnight-peacock-likoma-aulonocara-hueseri": {
+  "name": "Midnight Peacock \"Likoma\" (Aulonocara hueseri)",
+  "category": "Aulonocara (Peacocks)",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "millennium-rainbowfish-glossolepis-pseudoincisus": {
+  "name": "Millennium Rainbowfish (Glossolepis pseudoincisus)",
+  "category": "Rainbowfish",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "mixed-swordtail": {
+  "name": "Assorted Swordtail (Xiphophorus hellerii)",
+  "category": "Swordtails",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "mloto-likoma-copadichromis-trewavasae": {
+  "name": "Mloto Likoma (Copadichromis trewavasae \"Mloto Likoma\")",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "moliro-firecracker-tropheus-1": {
+  "name": "Moliro Firecracker Tropheus (Tropheus sp. \"Firecracker\")",
+  "category": "Tropheus",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "nego-dagua-tetra-hyphessobrycon-negodagua": {
+  "name": "Nego Dagua Tetra (Hasemania negodagua)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "neolamprologus-brevis-ikola-sunspot": {
+  "name": "Neolamprologus brevis \"Ikola Sunspot\"",
+  "category": "Lamprologines",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "neolamprologus-brevis-katabe": {
+  "name": "Neolamprologus brevis \"Katabe\"",
+  "category": "Lamprologines",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "neolamprologus-cylindricus": {
+  "name": "Neolamprologus cylindricus",
+  "category": "Lamprologines",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "neolamprologus-hecqui": {
+  "name": "Lepidiolamprologus hecqui",
+  "category": "Lamprologines",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "neolamprologus-leleupi": {
+  "name": "Lemon Cichlid (Neolamprologus leleupi)",
+  "category": "Lamprologines",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "neolamprologus-leleupi-karilani": {
+  "name": "Lemon Cichlid (Neolamprologus leleupi \"Karilani\")",
+  "category": "Lamprologines",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "neolamprologus-leleupi-uvira": {
+  "name": "Lemon Cichlid (Neolamprologus leleupi \"Uvira\")",
+  "category": "Lamprologines",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "neolamprologus-multifasciatus": {
+  "name": "Neolamprologus multifasciatus",
+  "category": "Lamprologines",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "neolamprologus-similis": {
+  "name": "Neolamprologus similis",
+  "category": "Lamprologines",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "neolamprologus-tretocephalus": {
+  "name": "Neolamprologus tretocephalus",
+  "category": "Lamprologines",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "neon-blue-rasbora-sundadanio-goblinus": {
+  "name": "Neon Blue Rasbora (Sundadanio goblinus)",
+  "category": "Rasboras",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "neon-dwarf-rainbowfish-1": {
+  "name": "Neon Dwarf Rainbowfish (Melanotaenia praecox)",
+  "category": "Rainbowfish",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "neon-swordtail": {
+  "name": "Neon Swordtail (Xiphophorus hellerii)",
+  "category": "Swordtails",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "neon-tetra-paracheirodon-innesi": {
+  "name": "Neon Tetra (Paracheirodon innesi)",
+  "category": "South American tetras",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "ngara-flametail-aulonocara-stuartgranti": {
+  "name": "Ngara Flametail Peacock (Aulonocara stuartgranti)",
+  "category": "Aulonocara (Peacocks)",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "nicaraguan-cichlid": {
+  "name": "Nicaraguan Cichlid (Hypsophrys nicaraguensis)",
+  "category": "Central American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "nile-puffer-tetraodon-lineatus": {
+  "name": "Fahaka Puffer (Tetraodon lineatus)",
+  "category": "Puffers",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "nimbochromis-linni": {
+  "name": "Nimbochromis linni",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "nimbochromis-livingstonii": {
+  "name": "Nimbochromis livingstonii",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "nova-blue-longnose-otopharynx-sp": {
+  "name": "Nova Blue Longnose (Otopharynx sp.)",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "ob-ahli": {
+  "name": "OB \"Ahli\" (Sciaenochromis sp. \"Ahli\")",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "ob-peacock-aulonocara": {
+  "name": "OB Peacock (Aulonocara sp.)",
+  "category": "Aulonocara (Peacocks)",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "odessa-barb-pethia-padamya": {
+  "name": "Odessa Barb (Pethia padamya)",
+  "category": "Barbs",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "opal-apistogramma-borellii": {
+  "name": "Opal Umbrella Apisto (Apistogramma borellii \"Opal\")",
+  "category": "Dwarf cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "ophthalmotilapia-ventralis-red-cap": {
+  "name": "Ophthalmotilapia ventralis \"Red Cap\"",
+  "category": "Featherfins",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "orange-back-cobue-cynotilapia-zebroides": {
+  "name": "Orange Back Cobue (Cynotilapia zebroides \"Cobue\")",
+  "category": "Mbuna",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "orange-flash-cockatoo-apisto-apistogramma-cacatuoides": {
+  "name": "Orange Flash Cockatoo Apisto (Apistogramma cacatuoides)",
+  "category": "Dwarf cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "orca-woodcat-centromochlus-orca": {
+  "name": "Orca Woodcat (Centromochlus orca)",
+  "category": "Other Catfish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "orinoco-cupid-cichlid-biotodoma-wavrini": {
+  "name": "Orinoco Cupid Cichlid (Biotodoma wavrini)",
+  "category": "Dwarf cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "ornate-ctenopoma-microctenopoma-ansorgii": {
+  "name": "Ornate Ctenopoma (Microctenopoma ansorgii)",
+  "category": "Other labyrinth fish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "otopharynx-tetrastigma": {
+  "name": "Otopharynx tetrastigma",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "otter-point-aulonocara-jacobfreibergi": {
+  "name": "Otter Point Jake Peacock (Aulonocara jacobfreibergi)",
+  "category": "Aulonocara (Peacocks)",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "palmas-bichir": {
+  "name": "Palmas Bichir (Polypterus palmas)",
+  "category": "Bichirs",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "panda-angelfish-pterophyllum-scalare": {
+  "name": "Panda Angelfish (Pterophyllum scalare)",
+  "category": "Angelfish",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "panda-cory-corydoras-panda": {
+  "name": "Panda Hoplisoma (Hoplisoma panda)",
+  "category": "Hoplisoma",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "panda-garra-tank-raised": {
+  "name": "Panda Garra (Garra flavatra)",
+  "category": "Loaches",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "panda-tetra-aphyocharax-nattereri": {
+  "name": "Panda Tetra (Aphyocharax nattereri)",
+  "category": "South American tetras",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "panda-uaru": {
+  "name": "Panda Uaru (Uaru fernandezyepezi)",
+  "category": "Other South American cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "parachromis-friedrichsthalii": {
+  "name": "Yellow Jacket Cichlid \"Pantanos de Centla\" (Parachromis friedrichsthalii)",
+  "category": "Central American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "paratilapia-bleekeri-starry-night-cichlid": {
+  "name": "Starry Night Cichlid (Paratilapia polleni)",
+  "category": "Madagascan cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "parkinsoni-rainbow-melanotaenia-parkinsoni": {
+  "name": "Parkinsoni Rainbowfish (Melanotaenia parkinsoni)",
+  "category": "Rainbowfish",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "parnahyba-whiptail-loricaria-parnahybae": {
+  "name": "Parnahyba Whiptail (Loricaria parnahybae)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "pea-puffer-carinotetraodon-travancoricus": {
+  "name": "Dwarf Pea Puffer (Carinotetraodon travancoricus)",
+  "category": "Puffers",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "peacock-gudgeon-tateurndina-ocellicauda": {
+  "name": "Peacock Gudgeon (Tateurndina ocellicauda)",
+  "category": "Misc other fish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "pearl-cichlid-geophagus-brasiliensis": {
+  "name": "Pearl Cichlid (Geophagus brasiliensis)",
+  "category": "Eartheaters",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "penguin-tetra-thayeria-boehlkei": {
+  "name": "Penguin Tetra (Thayeria boehlkei)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "perlmutt-labidochromis-sp": {
+  "name": "Perlmutt (Labidochromis sp. \"Perlmutt\")",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "petrochromis-sp-red-bulu-point": {
+  "name": "Red Bulu Point Petrochromis (Petrochromis sp. \"Red Bulu Point\")",
+  "category": "Petrochromis",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "petrotilapia-microgalana-nkhata-orange": {
+  "name": "Petrotilapia microgalana \"Nkhata Orange\"",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "pictus-catfish-pimelodus-pictus": {
+  "name": "Polkadot Pictus Catfish (Pimelodus pictus)",
+  "category": "Other catfish",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "pimelodella-catfish": {
+  "name": "Pimelodella Catfish (Pimelodella sp.)",
+  "category": "Other catfish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "pineapple-swordtail": {
+  "name": "Pineapple Swordtail (Xiphophorus hellerii)",
+  "category": "Swordtails",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "pink-convict-cichlid-amatitlania-nigrofasciata": {
+  "name": "Pink Convict Cichlid (Amatitlania nigrofasciata)",
+  "category": "Central American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "pink-flash-sciaenochromis-sp": {
+  "name": "Pink Flash Hap (Sciaenochromis sp.)",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "placidochromis-electra-deep-water-hap": {
+  "name": "Deep Water Hap (Placidochromis electra)",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "placidochromis-johnstoni": {
+  "name": "Placidochromis johnstoni",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "placidochromis-sp-phenochilus-tanzania": {
+  "name": "Star Sapphire (Placidochromis sp. \"Phenochilus Tanzania\")",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "platinum-angelfish-pterophyllum-scalare": {
+  "name": "Platinum Angelfish (Pterophyllum scalare)",
+  "category": "Angelfish",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "platinum-hatchetfish-thoracocharax-stellatus": {
+  "name": "Silver Hatchetfish (Thoracocharax stellatus)",
+  "category": "Hatchetfish",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "prices-rainbowfish-chilatherina-pricei": {
+  "name": "Price's Rainbowfish (Chilatherina pricei)",
+  "category": "Rainbowfish",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "prionobrama-paraguayensis": {
+  "name": "Prionobrama paraguayensis",
+  "category": "South American tetras",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "pristella-tetra": {
+  "name": "Pristella Tetra (Pristella maxillaris)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "pristella-tetra-pristella-maxillaris": {
+  "name": "X-Ray Pristella Tetra (Pristella maxillaris)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "protomelas-ornatus": {
+  "name": "Ornate Hap (Protomelas ornatus)",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "protomelas-sp-spilonotus-tanzania": {
+  "name": "Insignus Cichlid (Protomelas sp. \"Spilonotus Tanzania\")",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "protomelas-taeniolatus-red-empress": {
+  "name": "Red Empress (Protomelas taeniolatus)",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "pseudacanthicus-sp-l273-titanicus-pleco": {
+  "name": "L273 Titanic Pleco (Pseudacanthicus sp. (L273))",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "pseudomugil-celebes-marosatherina-ladigesi": {
+  "name": "Celebes Rainbowfish (Marosatherina ladigesi)",
+  "category": "Blue-Eyes",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "pseudotropheus-johannii": {
+  "name": "Pseudotropheus johannii",
+  "category": "Mbuna",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "pseudotropheus-polit": {
+  "name": "Pseudotropheus polit",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "pundamilia-nyererei": {
+  "name": "Pundamilia nyererei",
+  "category": "Lake Victoria cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "purple-dragon-dumbo-ear-guppy-poecilia-reticulata": {
+  "name": "Purple Dragon Dumbo Ear Guppy (Poecilia reticulata)",
+  "category": "Guppies",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "purple-mbuna-mumbo-island": {
+  "name": "Purple Mbuna \"Mumbo Island\" (Melanochromis vermivorus)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "purple-pencilfish-nannostomus-rubrocaudatus": {
+  "name": "Purple Pencilfish (Nannostomus rubrocaudatus)",
+  "category": "Anostomids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "pygmy-cory-corydoras-pygmaeus": {
+  "name": "Pygmy Gastrodermus (Gastrodermus pygmaeus)",
+  "category": "Gastrodermus",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "rainbow-cichlid-herotilapia-multispinosus": {
+  "name": "Rainbow Cichlid (Herotilapia multispinosa)",
+  "category": "Central American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "rainbow-emperor-tetra-nematobrycon-lacortei": {
+  "name": "Rainbow Emperor Tetra (Nematobrycon lacortei)",
+  "category": "South American tetras",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "rainbow-shiner-tank-raised": {
+  "name": "Rainbow Shiner (Notropis chrosomus)",
+  "category": "Native cyprinids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "rasbora-heteromorpha": {
+  "name": "Harlequin Rasbora (Trigonostigma heteromorpha)",
+  "category": "Rasboras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "red-and-blue-colombian-tetra-hyphessobrycon-columbianus": {
+  "name": "Red and Blue Colombian Tetra (Hyphessobrycon columbianus)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "red-arc-pencilfish-nannostomus-mortenthaleri": {
+  "name": "Coral Red Pencilfish (Nannostomus mortenthaleri)",
+  "category": "Anostomids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "red-back-amapa-angelfish-pterophyllum-scalare": {
+  "name": "Red Back Amapa Angelfish (Pterophyllum scalare)",
+  "category": "Angelfish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "red-banded-leporinus": {
+  "name": "Red Banded Leporinus (Synaptolaemus latofasciatus)",
+  "category": "Anostomids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "red-bay-snook": {
+  "name": "Red Bay Snook (Petenia splendida)",
+  "category": "Central American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "red-blonde-guppy-poecilia-reticulata": {
+  "name": "Red Blonde Guppy (Poecilia reticulata)",
+  "category": "Guppies",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "red-calico-platy": {
+  "name": "Red Calico Platy (Xiphophorus maculatus)",
+  "category": "Platies",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "red-cap-lethrinops-sp": {
+  "name": "Red Cap Lethrinops (Lethrinops sp.)",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "red-cherry-tetra-hyphessobrycon-mzuel-17771": {
+  "name": "Red Cherry Tetra (Hyphessobrycon sp. \"Mzuel 17771\")",
+  "category": "South American tetras",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "red-devil-koi-angelfish-pterophyllum-scalare": {
+  "name": "Red Devil Koi Angelfish (Pterophyllum scalare)",
+  "category": "Angelfish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "red-dragon-mosaic-guppy": {
+  "name": "Red Dragon Mosaic Guppy (Poecilia reticulata)",
+  "category": "Guppies",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "red-empress-protomelas-taeniolatus-sanga-bay": {
+  "name": "Red Empress \"Sanga Bay\" (Protomelas taeniolatus \"Sanga Bay\")",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "red-eye-discus-symphysodon-tarzoo": {
+  "name": "Red Eye Discus (Symphysodon tarzoo)",
+  "category": "Discus",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "red-eye-puffer-carinotetraodon-irrubesco": {
+  "name": "Red Eye Puffer (Carinotetraodon irrubesco)",
+  "category": "Puffers",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "red-eye-tetra": {
+  "name": "Red Eye Tetra (Bario sanctaefilomenae)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "red-fin-borleyi-namalenje-copadichromis-borleyi": {
+  "name": "Red Fin Namalenje (Copadichromis borleyi \"Namalenje\")",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "red-fin-neolamprologus-caudopunctatus": {
+  "name": "Red Fin Caudopunctatus \"Kapampa\" (Neolamprologus caudopunctatus)",
+  "category": "Lamprologines",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "red-fin-serpae-tetra-hyphessobrycon-eques": {
+  "name": "Red Serpae Tetra (Megalamphodus eques)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "red-flamingo-guppy-poecilia-reticulata": {
+  "name": "Red Flamingo Guppy (Poecilia reticulata)",
+  "category": "Guppies",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "red-gold-macmasteri-apisto-apistogramma-macmasteri": {
+  "name": "Red Gold Macmasteri (Apistogramma macmasteri)",
+  "category": "Dwarf cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "red-head-tapajos-geophagus-sp": {
+  "name": "Red Head Tapajos (Geophagus pyrocephalus)",
+  "category": "Eartheaters",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "red-hook-silver-dollar-myloplus-rubripinnis": {
+  "name": "Red Hook Silver Dollar (Myloplus rubripinnis)",
+  "category": "Silver Dollars",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "red-irian-rainbowfish-1-5": {
+  "name": "Irian Red Rainbowfish (Glossolepis incisus)",
+  "category": "Rainbowfish",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "red-jewel-cichlid-rubricatochromis-paynei": {
+  "name": "Red Jewel Cichlid (Rubricatochromis paynei)",
+  "category": "West/East African cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "red-kachese-tropheus": {
+  "name": "Red Kachese Tropheus (Tropheus sp. “Kachese”)",
+  "category": "Tropheus",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "red-koi-angelfish-pterophyllum-scalare": {
+  "name": "Red Koi Angelfish (Pterophyllum scalare)",
+  "category": "Angelfish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "red-line-tetra-hemigrammus-rubrostriatus": {
+  "name": "Red Line Tetra (Hemigrammus rubrostriatus)",
+  "category": "South American tetras",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "red-lizard-whiptail-catfish-rineloricaria-sp-l10a": {
+  "name": "L010A Red Lizard Whiptail Catfish (Rineloricaria sp. (L010A))",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "red-moothbrooder-severum-heros-liberifer": {
+  "name": "Mouthbrooding Severum (Heros liberifer)",
+  "category": "Severums",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "red-mosaic-dumbo-ear-guppy-poecilia-reticulata": {
+  "name": "Red Dragon Dumbo Ear Guppy (Poecilia reticulata)",
+  "category": "Guppies",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "red-neck-apisto-apistogramma-macmasteri": {
+  "name": "Red Neck Apistogramma (Apistogramma macmasteri)",
+  "category": "Dwarf cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "red-neon-blue-eye-pseudomugil-luminatus": {
+  "name": "Red Neon Blue-Eye (Pseudomugil luminatus)",
+  "category": "Rainbowfish",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "red-nhamunda-heckel-discus-symphysodon-discus": {
+  "name": "Red Nhamunda Heckel Discus (Symphysodon discus)",
+  "category": "Discus",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "red-panda-barb-haludaria-fasciata": {
+  "name": "Red Panda Barb (Haludaria fasciata)",
+  "category": "Barbs",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "red-phantom-tetra-hyphessobrycon-sweglesi": {
+  "name": "Red Phantom Tetra (Megalamphodus sweglesi)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "red-pike-cichlid-crenicichla-sp": {
+  "name": "Red Atabapo Pike Cichlid (Crenicichla sp.)",
+  "category": "Pikes",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "red-rosetail-guppy-poecilia-reticulata": {
+  "name": "Red Rosetail Guppy (Poecilia reticulata)",
+  "category": "Guppies",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "red-saddle-tropheus": {
+  "name": "Red Saddle Tropheus (Tropheus sp. \"Red Saddle\")",
+  "category": "Tropheus",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "red-shoulder-manacapuru-angelfish-pterophyllum-scalare": {
+  "name": "Red Shoulder Manacapuru Angelfish (Pterophyllum scalare)",
+  "category": "Angelfish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "red-shoulder-peacock-aulonocara-sp": {
+  "name": "Red Shoulder Peacock (Aulonocara stuartgranti)",
+  "category": "Aulonocara (Peacocks)",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "red-shoulder-peacock-chiloelo-aulonocara-hansbaenschi": {
+  "name": "Red Shoulder Peacock \"Chiloelo\" (Aulonocara stuartgranti 'Chiloelo')",
+  "category": "Aulonocara (Peacocks)",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "red-shoulder-severum-heros-sp": {
+  "name": "Red Shoulder Severum (Heros sp.)",
+  "category": "Severums",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "red-spotted-cichlid": {
+  "name": "Red Spotted Cichlid (Vieja bifasciata)",
+  "category": "Central American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "red-spotted-severum-heros-efasciatus": {
+  "name": "Red Spotted Severum (Heros sp.)",
+  "category": "Severums",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "red-tail-penguin-tetra-rio-teles-pires": {
+  "name": "Red Tail Penguin Tetra 'Rio Teles Pires' (Thayeria sp. \"Rio Teles Pires\")",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "red-tiger-endlers": {
+  "name": "Red Tiger Endler (Poecilia cf. wingei)",
+  "category": "Endlers",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "red-top-albino-zebras": {
+  "name": "Red Top Albino Zebra (Metriaclima pyrsonotos)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "red-turquoise-discus-symphysodon-aequifasciata": {
+  "name": "Red Turquoise Discus (Symphysodon aequifasciata)",
+  "category": "Discus",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "red-velvet-oscar-astronotus-ocellatus": {
+  "name": "Red Oscar (Astronotus ocellatus)",
+  "category": "Oscars",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "red-velvet-wag-swordtail": {
+  "name": "Red Wag Swordtail (Xiphophorus hellerii)",
+  "category": "Swordtails",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "red-wag-platy": {
+  "name": "Red Wag Platy (Xiphophorus maculatus)",
+  "category": "Platies",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "red-zebra": {
+  "name": "OB Red Zebra (Metriaclima estherae)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "red-zebra-metriaclima-estherae": {
+  "name": "Red Zebra (Metriaclima estherae)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "retroculus-lapidifer": {
+  "name": "Retroculus lapidifer",
+  "category": "Eartheaters",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "retroculus-xinguensis": {
+  "name": "Retroculus xinguensis",
+  "category": "Eartheaters",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "rineloricaria-parva-common-whiptail": {
+  "name": "Common Whiptail (Rineloricaria parva)",
+  "category": "Other loricariids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "rio-negro-spotted-severum": {
+  "name": "Rio Negro Spotted Severum (Heros notatus)",
+  "category": "Severums",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "rio-sansonsito-umbee-cichlid": {
+  "name": "Rio Sansonsito Umbee Cichlid (Kronoheros umbriferus \"Rio Sansonsito\")",
+  "category": "Other South American cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "rio-tocantins-severum-heros-efasciatus-rio-tocantins": {
+  "name": "Rio Tocantins Severum (Heros efasciatus \"Rio Tocantins\")",
+  "category": "Severums",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "rio-vichada-altum-angelfish": {
+  "name": "Rio Vichada Altum Angelfish (Pterophyllum altum)",
+  "category": "Angelfish",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "rose-spotted-pleco-hypostomus-roseopunctatus": {
+  "name": "Rose-spotted Pleco (Hypostomus roseopunctatus)",
+  "category": "Other loricariids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "roseline-shark-tank-raised": {
+  "name": "Roseline Shark (Sahyadria denisonii)",
+  "category": "Barbs",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "rosy-barb": {
+  "name": "Longfin Rosy Barb (Pethia conchonius)",
+  "category": "Barbs",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "rosy-barb-pethia-conchonius": {
+  "name": "Rosy Glass Barb (Pethia conchonius)",
+  "category": "Barbs",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "rotkeil-severum-heros-sp": {
+  "name": "Red Shoulder Rotkeil Severum (Heros sp. \"Rotkeil\")",
+  "category": "Severums",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "royal-acara": {
+  "name": "Royal Acara (Aequidens diadema)",
+  "category": "Other South American cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "ruby-green-hap-haplochromis-sp-ruby-green": {
+  "name": "Ruby Green Hap (Haplochromis sp. 'Ruby Green')",
+  "category": "Lake Victoria cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "ruby-red-peacock-aulonocara-sp": {
+  "name": "German Ruby Red Peacock (Aulonocara sp. \"Maleri\")",
+  "category": "Aulonocara (Peacocks)",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "rummy-nose-tetras-petitella-bleheri": {
+  "name": "Rummynose Tetra (Petitella bleheri)",
+  "category": "South American tetras",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "rusty-cichlid-iodotropheus-sprengerae": {
+  "name": "Rusty Cichlid (Iodotropheus sprengerae)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "safran-peacock-aulonocara-sp": {
+  "name": "Safran Peacock (Aulonocara sp. \"Safran\")",
+  "category": "Aulonocara (Peacocks)",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "sailfin-red-hook-silver-dollar-myleus-setiger": {
+  "name": "Sailfin Red Hook Silver Dollar (Myleus setiger)",
+  "category": "Silver Dollars",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "sailfin-tetra-crenuchus-spilurus": {
+  "name": "Sailfin Tetra (Crenuchus spilurus)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "salt-and-pepper-cory-corydoras-paleatus": {
+  "name": "Peppered Cory (Hoplisoma paleatus)",
+  "category": "Hoplisoma",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "salvins-cichlid-tabasco-trichromis-salvini": {
+  "name": "Salvin's Cichlid \"Tabasco/Grijalva\" (Trichromis salvini)",
+  "category": "Central American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "sanke-koi-swordtail": {
+  "name": "Sanke Koi Swordtail (Xiphophorus hellerii)",
+  "category": "Swordtails",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "satanoperca-daemon": {
+  "name": "Satanoperca daemon",
+  "category": "Eartheaters",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "satanoperca-jurupari": {
+  "name": "Satanoperca jurupari",
+  "category": "Eartheaters",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "satanoperca-mapiritensis": {
+  "name": "Fine Spotted Eartheater (Satanoperca mapiritensis)",
+  "category": "Eartheaters",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "sawbwa-barb-sawbwa-resplendens-1": {
+  "name": "Sawbwa Barb (Sawbwa resplendens)",
+  "category": "Barbs",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "scarlet-badis": {
+  "name": "Scarlet Badis (Dario dario)",
+  "category": "Misc other fish",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "scissortail-rasbora-rasbora-trilineata": {
+  "name": "Scissortail Rasbora (Rasbora trilineata)",
+  "category": "Rasboras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "senegal-bichir-polypterus-senegalus": {
+  "name": "Senegal Bichir (Polypterus senegalus)",
+  "category": "Bichirs",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "sepik-rainbowfish-glossolepis-multisquamata": {
+  "name": "Multisquamata Rainbowfish (Glossolepis multisquamata)",
+  "category": "Rainbowfish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "siamese-algae-eater-crossocheilus-oblongus": {
+  "name": "Siamese Algae Eater (Crossocheilus oblongus)",
+  "category": "Other cyprinids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "signifer-rainbowfish-pseudomugil-signifer": {
+  "name": "Signifer Blue-Eye (Pseudomugil signifer)",
+  "category": "Blue-Eyes",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "silver-angelfish-pterophyllum-scalare": {
+  "name": "Silver Angelfish (Pterophyllum scalare)",
+  "category": "Angelfish",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "silver-arowana-osteoglossum-bicirrhosum": {
+  "name": "Silver Arowana (Osteoglossum bicirrhosum)",
+  "category": "Misc other fish",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "silver-dollar-metynnis-hypsauchen": {
+  "name": "Silver Dollar (Metynnis hypsauchen)",
+  "category": "Silver Dollars",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "silver-flying-fox-crossocheilus-reticulatus": {
+  "name": "Silver Flying Fox (Crossocheilus reticulatus)",
+  "category": "Other cyprinids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "silver-kuhli-loach-pangio-anguillaris": {
+  "name": "Silver Kuhli Loach (Pangio anguillaris)",
+  "category": "Loaches",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "silver-tip-tetra-hasemania-nana": {
+  "name": "Silver Tip Tetra (Hasemania nana)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "six-stripe-frontosa-cyphotilapia-frontosa-burundi-lake-tanganyika": {
+  "name": "Six Stripe Frontosa (Cyphotilapia frontosa \"Burundi\")",
+  "category": "Frontosa",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "skunk-hoplisoma-hoplisoma-granti": {
+  "name": "Grant’s Cory (Hoplisoma granti)",
+  "category": "Hoplisoma",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "slate-cory-corydoras-concolor": {
+  "name": "Slate Hoplisoma (Hoplisoma concolor)",
+  "category": "Hoplisoma",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "snow-white-platinum-guppy": {
+  "name": "Snow White Platinum Guppy (Poecilia reticulata)",
+  "category": "Guppies",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "socolofi": {
+  "name": "Socolofi Cichlid (Chindongo socolofi)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "south-american-bumblebee-cat-microglanis-sp": {
+  "name": "South American Bumblebee Cat (Microglanis sp.)",
+  "category": "Other catfish",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "south-american-leaf-fish-monocirrhus-polyacanthus": {
+  "name": "South American Leaf Fish (Monocirrhus polyacanthus)",
+  "category": "Misc other fish",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "south-american-puffer-colomesus-asellus": {
+  "name": "South American Puffer (Colomesus asellus)",
+  "category": "Puffers",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "spatuloricaria-evansii": {
+  "name": "Spatuloricaria evansii",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "spot-cheek-cichlid-thorichthys-maculipinnis": {
+  "name": "Ellioti Cichlid (Thorichthys maculipinnis)",
+  "category": "Central American cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "spotted-blue-eye-rainbowfish-gertrudae-aru-ii-pseudomugil-gertrudae": {
+  "name": "Spotted Blue-Eye (Pseudomugil gertrudae)",
+  "category": "Rainbowfish",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "spotted-congo-puffer-tetraodon-schoutedeni": {
+  "name": "Spotted Congo Puffer (Tetraodon schoutedeni)",
+  "category": "Puffers",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "spotted-highfin-hoplisoma": {
+  "name": "Spotted Highfin Hoplisoma (Hoplisoma brevirostris)",
+  "category": "Hoplisoma",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "staeck-endler": {
+  "name": "Staeck Endler (Poecilia cf. wingei)",
+  "category": "Endlers",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "sterbas-cory-corydoras-sterbai": {
+  "name": "Sterba’s Cory (Hoplisoma sterbai)",
+  "category": "Hoplisoma",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "strawberry-peacock-aulonocara-sp": {
+  "name": "Strawberry Peacock (Aulonocara sp.)",
+  "category": "Aulonocara (Peacocks)",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "striped-leporinus-brevidens-striatus": {
+  "name": "Striped Leporinus (Brevidens striatus)",
+  "category": "Anostomids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "sulfur-head-peacock-cichlid-aulonocara-maylandi": {
+  "name": "Sulfurhead Peacock (Aulonocara maylandi)",
+  "category": "Aulonocara (Peacocks)",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "sumbu-dwarf-altolamprologus-compressiceps": {
+  "name": "Sumbu Dwarf Compressiceps (Altolamprologus compressiceps \"Sumbu\")",
+  "category": "Lamprologines",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "sumo-loach-schistura-balteata": {
+  "name": "Sumo Loach (Schistura balteata)",
+  "category": "Loaches",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "sunburst-platy": {
+  "name": "Sunburst Platy (Xiphophorus maculatus)",
+  "category": "Platies",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "sungai-klasam-rainbowfish-melanotaenia-fredericki-sorong": {
+  "name": "Sungai Klasam Rainbowfish (Melanotaenia fredericki \"Sorong\")",
+  "category": "Rainbowfish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "sunset-dwarf-rainbowfish-melanotaenia-parva": {
+  "name": "Sunset Dwarf Rainbowfish (Melanotaenia parva)",
+  "category": "Rainbowfish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "sunspot-brevis-lamprologus-brevis": {
+  "name": "Neolamprologus brevis",
+  "category": "Lamprologines",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "super-red-ancistrus-bristlenose-pleco": {
+  "name": "Super Red Bushynose (Ancistrus sp.)",
+  "category": "Ancistrus",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "super-red-ob-peacock-aulonocara-sp": {
+  "name": "Super Red OB Peacock (Aulonocara sp.)",
+  "category": "Aulonocara (Peacocks)",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "swallowtail-peacock-aulonocara-sp": {
+  "name": "Swallowtail Peacock (Aulonocara sp. \"Swallowtail\")",
+  "category": "Aulonocara (Peacocks)",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "swedish-hongi-labidochromis-sp": {
+  "name": "Swedish Red Top Hongi (Labidochromis sp.)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "synodontis-angelicus-hybrid-1": {
+  "name": "Angelicus Eupterus Hybrid (Synodontis angelicus X eupterus)",
+  "category": "Synodontis",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "synodontis-eupterus-featherfin-squeaker": {
+  "name": "Featherfin Squeaker Cat (Synodontis eupterus)",
+  "category": "Synodontis",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "synodontis-multipunctatus": {
+  "name": "Cuckoo Catfish (Synodontis multipunctatus)",
+  "category": "Synodontis",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "synodontis-petricola-1": {
+  "name": "Synodontis petricola",
+  "category": "Synodontis",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "synspilum-vieja-melanura": {
+  "name": "Synspilum (Vieja melanura)",
+  "category": "Other South American cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "taiwan-reef-hap-protomelas": {
+  "name": "Taiwan Reef Hap (Protomelas sp. \"Steveni Taiwan\")",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "tefe-green-discus": {
+  "name": "Tefe Green Discus (Symphysodon tarzoo)",
+  "category": "Discus",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "telmatochromis-vittatus": {
+  "name": "Telmatochromis vittatus",
+  "category": "Other Lake Tanganyika cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "tequila-sunrise-guppy-poecilia-reticulata": {
+  "name": "Tequila Sunrise Guppy (Poecilia reticulata)",
+  "category": "Guppies",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "tetraodon-mbu-mbu-pufferfish": {
+  "name": "Mbu Pufferfish (Tetraodon mbu)",
+  "category": "Puffers",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "tetraodon-miurus-potato-pufferfish": {
+  "name": "Potato Pufferfish (Tetraodon miurus)",
+  "category": "Puffers",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "thickskin-obliquidens-haplochromis": {
+  "name": "Thickskin Obliquidens (Haplochromis sp. 44)",
+  "category": "Lake Victoria cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "threadfin-acara-acarichthys-heckelii": {
+  "name": "Threadfin Acara (Acarichthys heckelii)",
+  "category": "Eartheaters",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "threadfin-cichlid": {
+  "name": "Threadfin Cichlid (Petrochromis trewavasae)",
+  "category": "Petrochromis",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "threadfin-rainbowfish-iriatherina-werneri": {
+  "name": "Threadfin Rainbowfish (Iriatherina werneri)",
+  "category": "Rainbowfish",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "three-lined-cory-corydoras-trilineatus": {
+  "name": "Three Lined Cory (Hoplisoma trilineatum)",
+  "category": "Hoplisoma",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "three-ray-bushynose": {
+  "name": "Three Ray Bushynose (Ancistrus triradiatus)",
+  "category": "Other loricariids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "three-spot-torpedo-exochochromis-anagenys": {
+  "name": "Three-Spot Torpedo Hap (Exochochromis anagenys)",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "thumbi-west-ob-labeotropheus-trewavasae": {
+  "name": "Thumbi West OB (Labeotropheus trewavasae)",
+  "category": "Mbuna",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "tiger-barb": {
+  "name": "Tiger Barb (Puntigrus tetrazona)",
+  "category": "Barbs",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "tiger-nasuta-ophthalmotilapia-nasuta-not-done": {
+  "name": "Tiger Nasuta (Ophthalmotilapia nasuta)",
+  "category": "Featherfins",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "tiger-oscar-astronotus-ocellatus": {
+  "name": "Tiger Oscar (Astronotus ocellatus)",
+  "category": "Oscars",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "tomato-hap-haplochromis-sp-35": {
+  "name": "Tomato Hap (Haplochromis sp. 35)",
+  "category": "Lake Victoria cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "triangle-cichlid-uaru-amphiacanthoides": {
+  "name": "Triangle Cichlid (Uaru amphiacanthoides)",
+  "category": "Other South American cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "trimac-cichlid-amphilophus-trimaculatus": {
+  "name": "Trimac Cichlid (Amphilophus trimaculatus)",
+  "category": "Central American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "tropheus-duboisi": {
+  "name": "Tropheus duboisi",
+  "category": "Tropheus",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "tropheus-sp-ikola": {
+  "name": "Tropheus sp. \"Ikola\"",
+  "category": "Tropheus",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "tropheus-sp-kipili": {
+  "name": "Tropheus sp. 'Kipili'",
+  "category": "Tropheus",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "true-blue-regal-peacock-aulonocara-koningsi": {
+  "name": "Blue Regal Peacock (Aulonocara koningsi)",
+  "category": "Aulonocara (Peacocks)",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "true-parrot-cichlid-hoplarchus-psittacus": {
+  "name": "True Parrot Cichlid (Hoplarchus psittacus)",
+  "category": "Other South American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "turkis-peacock-aulonocara-sp-turkis": {
+  "name": "Turkis Peacock (Aulonocara sp. \"Turkis\")",
+  "category": "Aulonocara (Peacocks)",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "turquoise-rainbowfish": {
+  "name": "Turquoise Rainbowfish (Melanotaenia lacustris)",
+  "category": "Rainbowfish",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "turquoise-severum-heros-efasciatus": {
+  "name": "Green Turquoise Severum (Heros efasciatus)",
+  "category": "Severums",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "twig-catfish": {
+  "name": "Twig Catfish (Farlowella acus)",
+  "category": "Other loricariids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "two-tone-concolor-hoplisoma-hoplisoma-sp-cw217": {
+  "name": "Two Tone Concolor Hoplisoma (Hoplisoma sp. (Cw217))",
+  "category": "Hoplisoma",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "umbee-cichlid-kronoheros-umbriferus": {
+  "name": "Umbee Cichlid (Kronoheros umbriferus)",
+  "category": "Other South American cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "upside-down-catfish": {
+  "name": "Upside-Down Catfish (Synodontis nigriventris)",
+  "category": "Synodontis",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "uruguay-bushynose-ancistrus-cirrhosus": {
+  "name": "Uruguay Bushynose (Ancistrus taunayi)",
+  "category": "Ancistrus",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "vc-10-placidochromis-milomo": {
+  "name": "VC-10 (Placidochromis milomo)",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "veil-angels": {
+  "name": "Assorted Veil-Tail Angelfish (Pterophyllum scalare)",
+  "category": "Angelfish",
+  "available": true,
+  "checked": "2026-12-18"
+ },
+ "venezuelan-cory-corydoras-venezuelanus": {
+  "name": "Venezuelan Cory (Osteogaster sp. “Venezuelanus”)",
+  "category": "Osteogaster",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "venezuelan-striped-pike-crenicichla-sp-venezuela": {
+  "name": "Venezuelan Striped Pike (Crenicichla sp. ‘Venezuela’)",
+  "category": "Pikes",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "venustus": {
+  "name": "Giraffe Cichlid (Nimbochromis venustus)",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "von-rio-tetra": {
+  "name": "Orange Von Rio Tetra (Hyphessobrycon flammeus)",
+  "category": "South American tetras",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "walteri-otopharynx-sp": {
+  "name": "Walteri Hap (Otopharynx lithobates \"Walteri\")",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "walteri-peacock-aulonocara-sp": {
+  "name": "Walteri Peacock (Aulonocara sp. \"Walteri\")",
+  "category": "Aulonocara (Peacocks)",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "wapoga-rainbowfish-chilatherina-alleni": {
+  "name": "Alleni Wapoga Rainbowfish (Chilatherina alleni \"Wapoga\")",
+  "category": "Rainbowfish",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "white-blaze-copadichromis-chrysonotos": {
+  "name": "White Blaze Copadichromis (Copadichromis chrysonotus)",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "white-cloud-mountain-minnow": {
+  "name": "White Cloud Mountain Minnow (Tanichthys albonubes)",
+  "category": "Tanichthys",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "white-cloud-tanichthys-micagemmae": {
+  "name": "Vietnamese Cardinal Minnow (Tanichthys micagemmae)",
+  "category": "Tanichthys",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "white-knight-hap-sciaenochromis-sp": {
+  "name": "White Knight Hap (Sciaenochromis sp.)",
+  "category": "Haplochromine",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "white-lab-labidochromis-caeruleus": {
+  "name": "White Lab \"Nkhata Bay\" (Labidochromis caeruleus)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "white-tail-acei-pseudotropheus-sp-acei-ngara": {
+  "name": "White Tail Acei (Pseudotropheus elegans)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "white-top-hara-cynotilapia-sp": {
+  "name": "White Top Hara (Cynotilapia sp. \"Hara\")",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "white-zebra-labidochromis-sp-lundo-island": {
+  "name": "Zebra White Lab Lundo Island (Labidochromis caeruleus \"Lundo Island\")",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "wild-hypostomus-luteus-phase-1-large": {
+  "name": "Golden Sailfin Pleco Phase 1 (Hypostomus luteus)",
+  "category": "Other loricariids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "wizard-whiptail": {
+  "name": "Wizard Whiptail (Loricaria lata)",
+  "category": "Other loricariids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "wolf-cichlid-parachromis-dovii": {
+  "name": "Wolf Cichlid (Parachromis dovii)",
+  "category": "Central American cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "wysiwyg-koi-plakat-betta-betta-splendens": {
+  "name": "Koi Plakat Betta (Betta splendens)",
+  "category": "Bettas",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "xenotilapia-flavipinnis-cape-kabogo": {
+  "name": "Xenotilapia flavipinnis 'Cape Kabogo'",
+  "category": "Other Lake Tanganyika cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "yellow-blaze-otopharynx-lithobates": {
+  "name": "Yellow Blaze (Otopharynx lithobates)",
+  "category": "Haplochromine",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "yellow-calvus-altolamprologus-calvus-f1": {
+  "name": "Yellow Calvus (Altolamprologus calvus)",
+  "category": "Lamprologines",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "yellow-congo-tetra-alestopetersius-caudalis": {
+  "name": "Yellow Congo Tetra (Alestopetersius caudalis)",
+  "category": "African characins",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "yellow-fin-chalceus-chalceus-erythrurus": {
+  "name": "Yellow Fin Chalceus (Chalceus erythrurus)",
+  "category": "South American tetras",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "yellow-fin-gastrodermus": {
+  "name": "Yellow Fin Gastrodermus (Gastrodermus sp. (C123))",
+  "category": "Gastrodermus",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "yellow-firemouth-cichlid-thorichthys-pasionis": {
+  "name": "Yellow Firemouth Cichlid (Thorichthys pasionis)",
+  "category": "Central American cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "yellow-head-nkhata-bay-aulonocara-sp": {
+  "name": "Yellow Head Peacock \"Nkhata Bay\" (Aulonocara sp. \"Chitande Type North\")",
+  "category": "Aulonocara (Peacocks)",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "yellow-labs": {
+  "name": "Yellow Lab (Labidochromis caeruleus)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "yellow-melini-brochis-brochis-sp-cw220": {
+  "name": "Yellow Melini Brochis (Brochis sp. CW220)",
+  "category": "Brochis",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "yellow-rock-kribensis-paralabidochromis-sauvagei": {
+  "name": "Yellow Rock Kribensis (Paralabidochromis sauvagei)",
+  "category": "Lake Victoria cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "yellow-tail-acei": {
+  "name": "Yellow Tail Acei (Pseudotropheus elegans)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "yellow-tiger-king-cobra-guppy-poecilia-reticulata": {
+  "name": "Yellow Tiger King Cobra Guppy (Poecilia reticulata)",
+  "category": "Guppies",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "yo-yo-loach-botia-lohachata": {
+  "name": "Yo Yo Loach (Botia lohachata)",
+  "category": "Loaches",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "yssichromis-sp-blue-tipped": {
+  "name": "Yssichromis sp. ‘Blue Tipped’",
+  "category": "Lake Victoria cichlids",
+  "available": false,
+  "checked": "2026-12-17"
+ },
+ "zebra-compressiceps-altolamprologus-compressiceps-zebra": {
+  "name": "Zebra Compressiceps (Altolamprologus compressiceps ‘Zebra’)",
+  "category": "Lamprologines",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "zebra-gold-mbuna": {
+  "name": "Zebra Gold Mbuna (Metriaclima sp.)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "zebra-obliquidens-dominate-male-3": {
+  "name": "Zebra Obliquidens (Astatotilapia latifasciata)",
+  "category": "Lake Victoria cichlids",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "zebra-pike-cichlid-crenicichla-zebrina": {
+  "name": "Zebra Pike Cichlid (Crenicichla zebrina)",
+  "category": "Pikes",
+  "available": true,
+  "checked": "2026-12-17"
+ },
+ "zebra-slim-ob-metriaclima-tarakiki": {
+  "name": "Zebra Slim OB (Metriaclima tarakiki)",
+  "category": "Mbuna",
+  "available": true,
+  "checked": "2026-12-17"
+ }
+}

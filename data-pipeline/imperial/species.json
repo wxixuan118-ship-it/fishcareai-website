@@ -1,0 +1,112 @@
+{
+ "_doc": "Imperial Tropicals products per site page. Each group lists product handles in order of preference, sold-out ones included so they come back when restocked; a page shows the first `max` that are in stock (check_stock.py). Pages are live URLs only (no 301/410 in nginx.conf). Batch 1 = species care guides. Not for fish-health, saltwater, goldfish/koi, or not-compatible pages.",
+ "groups": {
+  "oscar": {
+   "max": 2,
+   "products": [
+    "tiger-oscar-astronotus-ocellatus",
+    "albino-red-tiger-oscar-astronotus-ocellatus"
+   ]
+  },
+  "rainbowfish": {
+   "max": 4,
+   "products": [
+    "boesemani-rainbowfish-melanotaenia-boesemani",
+    "neon-dwarf-rainbowfish-1",
+    "red-irian-rainbowfish-1-5",
+    "turquoise-rainbowfish",
+    "threadfin-rainbowfish-iriatherina-werneri",
+    "axelrodi-rainbowfish-melanotaenia-herbertaxelrodi",
+    "melanotaenia-trifasciata-goyder-river-rainbowfish",
+    "parkinsoni-rainbow-melanotaenia-parkinsoni"
+   ]
+  },
+  "boesemani": {
+   "max": 1,
+   "products": ["boesemani-rainbowfish-melanotaenia-boesemani"]
+  },
+  "dwarf-neon-rainbow": {
+   "max": 1,
+   "products": ["neon-dwarf-rainbowfish-1"]
+  },
+  "angelfish": {
+   "max": 4,
+   "products": [
+    "silver-angelfish-pterophyllum-scalare",
+    "marble-angelfish",
+    "platinum-angelfish-pterophyllum-scalare",
+    "koi-veil-tail-angelfish",
+    "black-angel-fish-pterophyllum-scalare",
+    "gold-angelfish-pterophyllum-scalare",
+    "panda-angelfish-pterophyllum-scalare",
+    "veil-angels"
+   ]
+  },
+  "guppy": {
+   "max": 4,
+   "products": [
+    "assorted-fancy-guppy",
+    "german-platinum-guppy",
+    "red-dragon-mosaic-guppy",
+    "blue-metal-snakeskin-guppy-poecilia-reticulata",
+    "tequila-sunrise-guppy-poecilia-reticulata",
+    "red-flamingo-guppy-poecilia-reticulata"
+   ]
+  },
+  "molly": {
+   "max": 2,
+   "products": [
+    "black-molly",
+    "creamsicle-dalmatian-molly-poecilia-sphenops"
+   ]
+  },
+  "swordtail": {
+   "max": 3,
+   "products": [
+    "green-swordtail",
+    "brick-swordtail",
+    "neon-swordtail",
+    "mixed-swordtail"
+   ]
+  },
+  "pleco": {
+   "max": 3,
+   "products": [
+    "albino-bushy-nose",
+    "longfin-albino-bushy-nose-pleco",
+    "green-dragon-bushynose-ancistrus-sp",
+    "longfin-chocolate-pleco",
+    "l134-leopard-frog-pleco-peckoltia-compta"
+   ]
+  },
+  "corydoras": {
+   "max": 2,
+   "products": [
+    "bronze-cory-corydoras-aeneus",
+    "gold-laser-cory-corydoras-sp-cw010"
+   ]
+  },
+  "discus": {
+   "max": 1,
+   "products": ["red-eye-discus-symphysodon-tarzoo"]
+  }
+ },
+ "pages": {
+  "guides/oscar-fish-care": "oscar",
+  "guides/oscar-fish-care/types": "oscar",
+  "guides/oscar-fish-care/tank-mates": "oscar",
+  "guides/rainbow-fish-care": "rainbowfish",
+  "guides/rainbow-fish-care/types": "rainbowfish",
+  "guides/rainbow-fish-care/tank-mates": "rainbowfish",
+  "guides/rainbow-fish-care/boesemani": "boesemani",
+  "guides/rainbow-fish-care/dwarf-neon": "dwarf-neon-rainbow",
+  "guides/angelfish-care": "angelfish",
+  "guides/angelfish-tank-mates": "angelfish",
+  "guides/guppy-fish-care": "guppy",
+  "guides/molly-fish-care": "molly",
+  "guides/swordtail-fish-care-and-breeding": "swordtail",
+  "guides/pleco-care-guide": "pleco",
+  "guides/corydoras-care-guide": "corydoras",
+  "guides/discus-fish-care-requirements": "discus"
+ }
+}
