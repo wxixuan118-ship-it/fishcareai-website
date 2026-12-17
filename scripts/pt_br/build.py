@@ -57,7 +57,7 @@ def head(p, url, blocks, ads):
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"/>
 <style>{CSS}</style>
 <link rel="stylesheet" href="/assets/fc-clearwater.css?v=20261212"/>
-<script defer src="/assets/site-compliance.js?v=20261207c"></script>
+<script defer src="/assets/site-compliance.js?v=20261218"></script>
 </head>
 """
 
