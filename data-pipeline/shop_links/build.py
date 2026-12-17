@@ -17,12 +17,29 @@ the Amazon Associate sentence must not cover another store.
 Product cards are a separate component (buying box).
 """
 import html
+import re
 import sys
 from pathlib import Path
 from urllib.parse import quote, urlencode
 
 ROOT = Path(__file__).resolve().parents[2]
-TAG = 'fishcareai-20'
+# Amazon tracking IDs, one per page type, so Associates reports show which pages sell
+# (created 2026-12-17). fishcareai-20 stays for the fish-health test-kit link in
+# assets/app-cta.js. Keep in step with assets/calc-shop.js and with hand-edited pages
+# outside the markers (guides/aquarium-heater, guides/canister-filter,
+# guides/betta-fish-care/temperature): scripts/amazon_tags.py rewrites those.
+TAG_CALC = 'fishcareai-calc-20'        # calculators/ and tools/
+TAG_SPECIES = 'fishcareai-species-20'  # guides/<species>-fish-care/ and goldfish-care/
+TAG_GEAR = 'fishcareai-gear-20'        # every other guide and aquascaping page
+SPECIES_GUIDE = re.compile(r'^guides/[a-z-]*fish-care(/|$)')
+
+
+def tag_for(page):
+    if page.startswith(('calculators/', 'tools/')):
+        return TAG_CALC
+    if SPECIES_GUIDE.match(page):
+        return TAG_SPECIES
+    return TAG_GEAR
 VERSION = '20261213'
 
 # key: (label, Amazon search)
@@ -261,10 +278,10 @@ def render_box(page, heading, links, prefix='shop'):
     for key, note in links:
         label, query = CATEGORIES[key]
         if key in PRODUCTS:
-            url = f'https://www.amazon.com/dp/{PRODUCTS[key]}?' + urlencode({'tag': TAG})
+            url = f'https://www.amazon.com/dp/{PRODUCTS[key]}?' + urlencode({'tag': tag_for(page)})
             action, aria = 'Check price on Amazon', f'Check the price of {label} on Amazon'
         else:
-            url = 'https://www.amazon.com/s?' + urlencode({'k': query, 'tag': TAG})
+            url = 'https://www.amazon.com/s?' + urlencode({'k': query, 'tag': tag_for(page)})
             action, aria = 'See options on Amazon', f'See {label} on Amazon'
         items.append(
             f'<li><div><strong>{esc(label)}</strong><span>{esc(note)}</span></div>'

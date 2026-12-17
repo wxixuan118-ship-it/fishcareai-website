@@ -8,8 +8,9 @@
  */
 (function () {
   'use strict';
-  // Swap for a dedicated Amazon tracking ID once it exists in Associates Central.
-  var TAG = 'fishcareai-20';
+  // Calculator and tool pages' own Amazon tracking ID (2026-12-17). Same as TAG_CALC in
+  // data-pipeline/shop_links/build.py.
+  var TAG = 'fishcareai-calc-20';
   var TANKS = [5, 10, 20, 29, 40, 55, 75, 90, 125, 150, 180];
   var KITS = [5, 10, 20, 29];
   var CSS_VERSION = '20261213';
