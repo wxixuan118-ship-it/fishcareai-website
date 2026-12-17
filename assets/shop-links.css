@@ -26,7 +26,8 @@
 :is(#sl,.shop-links) li>a::after{content:"\2197";margin-left:6px;font-size:.9em}
 :is(#sl,.shop-links) li>a:hover{background:#B4EBFF!important;border-color:#B4EBFF!important}
 :is(#sl,.shop-links) a:focus-visible{outline:2px solid var(--sl-accent);outline-offset:2px}
-:is(#sl,.shop-links) p.sl-note{order:2;margin-top:10px;padding-top:9px;border-top:1px solid var(--sl-line);font-size:.74rem;line-height:1.5;color:var(--sl-muted)!important}
+/* Disclosure shows above the links (2026-12-17). */
+:is(#sl,.shop-links) p.sl-note{order:0;margin:0 0 6px;padding:0;border-top:0;font-size:.74rem;line-height:1.5;color:var(--sl-muted)!important}
 :is(#sl,.shop-links) .sl-note strong{color:var(--sl-text)!important;font-weight:650}
 :is(#sl,.shop-links) .sl-note a{color:var(--sl-accent)!important;text-decoration:underline}
 /* Model tables inside a box: same card, links as the same small outlined pills. */

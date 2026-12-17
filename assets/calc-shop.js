@@ -53,15 +53,17 @@
     if (!el || !items.length) return;
     css();
     var html = '<aside class="shop-links calc-shop" data-placement="calc-' + page + '" aria-label="' + esc(heading) + '">' +
-      '<p class="sl-heading">' + esc(heading) + '</p><ul>' +
+      '<p class="sl-heading">' + esc(heading) + '</p>' +
+      // Disclosure before the links, as in data-pipeline/shop_links/build.py.
+      '<p class="sl-note"><strong>Paid links.</strong> As an Amazon Associate I earn from qualifying purchases. ' +
+      'These links open Amazon search results; we haven’t tested or checked the products listed there. ' +
+      '<a href="/affiliate-disclosure/">Affiliate disclosure</a></p><ul>' +
       items.map(function (it, i) {
         return '<li><div><strong>' + esc(it.label) + '</strong><span>' + esc(it.why) + '</span></div>' +
           '<a href="' + esc(amz(it.q)) + '" target="_blank" rel="sponsored nofollow noopener" data-pick="' + esc(slug(it.id || it.q)) +
           '" data-pos="' + (i + 1) + '" aria-label="See ' + esc(it.label) + ' on Amazon (paid link, opens in a new tab)">See options on Amazon</a></li>';
       }).join('') +
-      '</ul><p class="sl-note"><strong>Paid links.</strong> As an Amazon Associate I earn from qualifying purchases. ' +
-      'These links open Amazon search results; we haven’t tested or checked the products listed there. ' +
-      '<a href="/affiliate-disclosure/">Affiliate disclosure</a></p></aside>';
+      '</ul></aside>';
     el.insertAdjacentHTML(where || 'beforeend', html);
     var aside = where === 'afterend' ? el.nextElementSibling : el.lastElementChild;
     if ('IntersectionObserver' in window && typeof window.gtag === 'function') {
