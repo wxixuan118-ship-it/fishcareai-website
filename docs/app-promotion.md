@@ -45,9 +45,11 @@
 
 ## 4. 链接和埋点
 
-- iOS → App Store，带 `pt`（provider token）和 `ct=fc_<页面类别>`；安卓 → Google Play，带 `referrer=utm_...&utm_content=<位置>`；电脑 → `/app/?...#for-<人群>` + 二维码。
+- 1.4.0 起每个卡片属于五个来源之一（`SOURCES`：`health`、`freshwater`、`reef`、`koi`、`identify`，由 `sourceOf(人群)` 决定），来源决定按钮文案（Track My Fish’s Recovery / Manage My Aquarium / Track My Reef Tank / Protect My Koi / Identify My Fish）、旁边的 “First tank free” / “First pond free”，以及电脑端按钮的落地页（`/aquarium-app/`、`/saltwater-aquarium-app/`、`/koi-pond-app/`；health 去 `/app/#for-sick-fish`，identify 去 `/identify/`）。
+- iOS → App Store，带 `pt`（provider token）和 `ct=<来源>`；安卓 → Google Play，带 `referrer=utm_source=website&utm_medium=web&utm_campaign=<来源>&utm_content=<位置>`；电脑 → 落地页按钮 + 二维码（二维码仍是通用的 `ct=fc_qr`）。商店专属页获批前都用通用商店页。
+- 浮动条（`site-compliance.js` 的 `appSource()`）和四个工具页内联的 `fcAppHook` 用同一套来源。
 - GA4 事件：`app_cta_view`、`app_cta_click`（旧名，保持历史连续）和 `app_promo_view`、`app_promo_click`、`app_store_click`、`google_play_click`。
-- 参数：`placement`（位置）、`variant`（软卡片为 `soft-<人群>-<app-store|play|qr>`；鱼病页电脑端的测水框为 `water-checker`）、`page_category`、`page_type`、`destination`。
+- 参数：`source`、`cta_text`（1.4.0 起），`placement`（位置）、`variant`（软卡片为 `soft-<人群>-<app-store|play|qr>`；鱼病页电脑端的测水框为 `water-checker`）、`page_category`、`page_type`、`destination`。
 
 ## 5. 改文案的规矩
 

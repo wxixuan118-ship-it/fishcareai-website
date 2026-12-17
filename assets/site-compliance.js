@@ -895,10 +895,10 @@
     return 'desktop';
   }
 
-  // Page category drives the App Store campaign (ct=fc_<category>) and the
-  // page_category / page_type event params. Keep in step with pageInfo() in
-  // /assets/app-cta.js. Apple only reports a campaign after 5 first-time
-  // downloads, so ct stays at category level; placement goes to GA4 only.
+  // Page category drives the page_category / page_type event params. Keep in
+  // step with pageInfo() in /assets/app-cta.js. The store campaign is the
+  // page's CTA source (appSource()), like the in-page boxes.
+  var APP_LANDING = { 'aquarium-app': 'freshwater', 'saltwater-aquarium-app': 'reef', 'koi-pond-app': 'koi' };
   function pageInfo(path) {
     var seg = path.replace(/^\/+|\/+$/g, '').split('/');
     var s0 = seg[0] || '', s1 = seg[1] || '';
@@ -914,18 +914,34 @@
       return { category: 'tools', type: s0 === 'tools' && s1 ? 'tool_' + s1.replace(/-/g, '_') : s0 === 'identify' ? 'fish_identifier' : s1 ? 'tank_size_calculator' : s0 + '_hub' };
     }
     if (s0 === 'app') return { category: 'app_page', type: 'app_landing' };
+    if (APP_LANDING[s0]) return { category: 'app_page', type: 'landing_' + APP_LANDING[s0] };
     return { category: 'other', type: s0 ? s0.replace(/-/g, '_') : 'home' };
   }
   var PAGE = pageInfo(location.pathname);
 
+  // One of the five CTA sources (health, freshwater, reef, koi, identify), by
+  // path, in the same order as audienceOf() / sourceOf() in /assets/app-cta.js.
+  function appSource(path) {
+    var s0 = path.split('/')[1] || '';
+    if (APP_LANDING[s0]) return APP_LANDING[s0];
+    if (s0 === 'identify') return 'identify';
+    var salt = /saltwater|reef|marine|tang|clownfish|grouper|firefish|goby|damsel|lionfish|wrasse|anthias|blenny|cardinalfish/.test(path);
+    if (/^\/(fish-health|aquarium-fish-diseases)\//.test(path) || /(symptom|treatment|disease|ich-|fin-rot)/.test(path)) return salt ? 'reef' : 'health';
+    if (/^\/compatibility\//.test(path) || /tank-mates|stocking|compatib/.test(path)) return 'freshwater';
+    if (/koi|pond/.test(path)) return 'koi';
+    if (salt) return 'reef';
+    return 'freshwater';
+  }
+  var APP_SOURCE = appSource(location.pathname);
+
   function appStoreLink() {
-    var params = 'ct=fc_' + PAGE.category + '&mt=8';
+    var params = 'ct=' + APP_SOURCE + '&mt=8';
     if (APP_PROVIDER_TOKEN) params = 'pt=' + APP_PROVIDER_TOKEN + '&' + params;
     return APP_STORE_URL + '?' + params;
   }
 
   function playLink(placement) {
-    var ref = 'utm_source=fishcareai.com&utm_medium=web&utm_campaign=fc_' + PAGE.category + '&utm_content=' + placement;
+    var ref = 'utm_source=website&utm_medium=web&utm_campaign=' + APP_SOURCE + '&utm_content=' + placement;
     return PLAY_URL + '&referrer=' + encodeURIComponent(ref);
   }
 
@@ -938,7 +954,8 @@
       var p = {
         placement: placement, button_location: placement, variant: variant, page_path: location.pathname,
         page_category: PAGE.category, page_type: PAGE.type, destination: destination,
-        campaign: 'website_app_promotion', view_type: 'insert', device: appPlatform()
+        campaign: 'website_app_promotion', view_type: 'insert', device: appPlatform(),
+        source: APP_SOURCE, cta_text: 'Get it free'
       };
       if (name !== 'app_cta_view') p.transport_type = 'beacon';
       window.gtag('event', name, p);
@@ -1000,10 +1017,10 @@
     // fishkeepers. The app's "I only want to identify fish" mode is for them.
     if (/^\/identify(\/|$)/.test(path)) return 'Name fish you catch or spot from a photo &amp; log your finds';
     if (/^\/(fish-health|aquarium-fish-diseases)\//.test(path) || /(symptom|treatment|disease|ich-|fin-rot)/.test(path)) return 'Free health check for a sick fish';
-    if (/^\/compatibility\//.test(path) || /tank-mates|stocking|compatib/.test(path)) return 'Check new fish against your own tank, free';
+    if (/^\/compatibility\//.test(path) || /tank-mates|stocking|compatib/.test(path)) return 'Ask FishCare about your own tank';
     if (/koi|pond/.test(path)) return 'Koi feeding by water temperature &amp; pond reminders';
     if (/saltwater|reef|marine|tang|clownfish|grouper|firefish|goby|damsel|lionfish|wrasse/.test(path)) return 'Chart alkalinity, calcium &amp; salinity';
-    if (/cycle|cycling|new-tank|set-up-a-fish-tank/.test(path)) return 'A free cycle coach for your new tank';
+    if (/cycle|cycling|new-tank|set-up-a-fish-tank/.test(path)) return 'Log ammonia, nitrite &amp; nitrate as you cycle';
     if (/(^|[\/-])water|nitrate|ammonia|nitrite|cloudy|-ph(\/|-|$)|aquarium-log|black-beard-algae|rid-of-algae/.test(path)) return 'Snap a test strip, see what it means';
     if (/^\/aquascaping\//.test(path)) return 'Free care plan for your first tank';
     if (/^\/(guides|species|tools|calculators|tank-sizes|tanks)\//.test(path)) return 'Free care plan &amp; reminders for your first tank';
@@ -1012,9 +1029,9 @@
 
   function setupAppBanner() {
     var path = window.location.pathname;
-    // /app/ is the download page. Koi and pond pages are included: both live app
+    // /app/ and the three app landing pages are download pages. Koi and pond pages are included: both live app
     // versions have a Pond tank type.
-    if (/^\/(?:app\/|admin\/|delete-account\/|tools\/|calculators\/|__forms\.html$|yandex_[^/]+\.html$)/.test(path)) return;
+    if (/^\/(?:app\/|aquarium-app\/|saltwater-aquarium-app\/|koi-pond-app\/|admin\/|delete-account\/|tools\/|calculators\/|__forms\.html$|yandex_[^/]+\.html$)/.test(path)) return;
     if (document.getElementById('fishcare-app-bar') || appBannerSnoozed()) return;
 
     var platform = appPlatform();

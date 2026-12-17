@@ -117,7 +117,7 @@ p{margin-bottom:.85rem;color:var(--mu)}p:last-child{margin-bottom:0}
 @media(max-width:640px){.calc-grid{grid-template-columns:1fr}.artc{padding:22px 18px}}
 </style>
 <meta name="google-adsense-account" content="ca-pub-6697313643773879">
-<script defer src="/assets/site-compliance.js?v=20261207c"></script><script defer src="/assets/app-cta.js?v=20261207c"></script>
+<script defer src="/assets/site-compliance.js?v=20261218"></script><script defer src="/assets/app-cta.js?v=20261218"></script>
 <style id="mobile-fit">@media(max-width:860px){.artlay>*,.sp-layout>*,.wrap>*,.content>*,.layout>*,main>*{min-width:0}.artc img,main figure img{max-width:100%;height:auto}.fig-scroll{max-width:100%;overflow-x:auto}.artc table,main .card table,.content table,.cmp-table{display:block;max-width:100%;overflow-x:auto}.artc p,.artc li,.artc td,main .card p{overflow-wrap:anywhere}}</style><style>
 <style>
 .st-h{font-size:.95rem;font-weight:700;color:var(--pd);margin:2px 0 10px}
@@ -205,7 +205,7 @@ p{margin-bottom:.85rem;color:var(--mu)}p:last-child{margin-bottom:0}
           <li>A record of every change and reading, with a nitrate chart</li>
           <li>Filter maintenance reminders on their own cycle</li>
         </ul>
-        <a href="/app/?utm_source=web&amp;utm_medium=water-change-schedule">Get the app</a>
+        <a href="/aquarium-app/">Manage My Aquarium →</a><span class="app-note" style="display:inline-block;margin-left:12px;font-size:.82rem;font-weight:600;color:#fff">First tank free</span>
         <div class="app-qr-slot" data-app-qr="84" style="margin-top:14px" hidden><!-- App Store + Google Play QR codes, filled by /assets/app-cta.js on desktop --></div>
         <p class="app-fine">Free to download for iPhone, iPad and Android. Care plans, reminders and records are free for your first tank.</p>
       </div>
@@ -308,15 +308,17 @@ p{margin-bottom:.85rem;color:var(--mu)}p:last-child{margin-bottom:0}
     var android = !ios && /Android/.test(ua);
     var variant = ios ? 'app-store' : android ? 'play' : 'app-page';
     var a = box.querySelector('a');
-    // ct / referrer params match /assets/app-cta.js (Analytics 2.0): tools category campaign.
-    if (ios) a.href = 'https://apps.apple.com/app/fishcare-ai/id6793299571?pt=128992060&ct=fc_tools&mt=8';
-    else if (android) a.href = 'https://play.google.com/store/apps/details?id=com.fishcareai.app&referrer=' + encodeURIComponent('utm_source=fishcareai.com&utm_medium=web&utm_campaign=fc_tools&utm_content=' + placement);
-    else a.href += '&src=fc_tools';
-    var dest = ios ? 'app_store' : android ? 'google_play' : 'app_page';
+    // Source attribution matches /assets/app-cta.js: App Store ct=<source>, Play referrer utm_campaign=<source>.
+    var source = 'freshwater', label = 'Manage My Aquarium';
+    if (ios) a.href = 'https://apps.apple.com/app/fishcare-ai/id6793299571?pt=128992060&ct=' + source + '&mt=8';
+    else if (android) a.href = 'https://play.google.com/store/apps/details?id=com.fishcareai.app&referrer=' + encodeURIComponent('utm_source=website&utm_medium=web&utm_campaign=' + source + '&utm_content=' + placement);
+    else a.href = '/aquarium-app/';
+    a.textContent = label + ' \u2192';
+    var dest = ios ? 'app_store' : android ? 'google_play' : 'landing_page';
     var tool = location.pathname.replace(/^\/tools\/|\/$/g, '').replace(/-/g, '_');
     function ev(n){ try { if (typeof window.gtag !== 'function') return;
       var p = { placement: placement, button_location: placement, variant: variant, page_path: location.pathname,
-        page_category: 'tools', page_type: 'tool_' + tool, destination: dest, campaign: 'website_app_promotion', view_type: 'visible_on_result' };
+        page_category: 'tools', page_type: 'tool_' + tool, destination: dest, campaign: 'website_app_promotion', view_type: 'visible_on_result', source: source, cta_text: label };
       if (n === 'app_cta_click') p.transport_type = 'beacon';
       window.gtag('event', n, p);
       window.gtag('event', n === 'app_cta_view' ? 'app_promo_view' : 'app_promo_click', p);

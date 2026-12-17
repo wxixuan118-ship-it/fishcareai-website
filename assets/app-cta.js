@@ -32,15 +32,26 @@
  * with a small "What's included" link to /app/. site-compliance.js picks the
  * floating bar's line from the same audiences.
  *
- * Copy here describes app 1.2.0 (App Store and Google Play). Free: the first
- * tank or pond with its health checks, care plans, reminders, records, cycle
- * coach, quarantine and tank-mate checks; 3 test reads, 5 Ask FishCare
- * questions and 1 AI photo look a month; 30 days of water history. FishCare
- * Plus: more tanks, unlimited reads/questions/photo looks and the full history.
- * Do not merge this before 1.2.0 is released in BOTH stores; while Android is
- * in a staged rollout most Android users still get 1.0.2. Check
- * ../fishcare-ai-app/src (Scan.tsx, StripScan.tsx, Ask.tsx, App.tsx
- * FREE_HISTORY_DAYS) before changing what it promises.
+ * Every box also has a source (SOURCES: health, freshwater, reef, koi,
+ * identify), picked from its audience by sourceOf(). The source sets the button
+ * ("Track My Reef Tank"), the "First tank free" / "First pond free" note, the
+ * desktop landing page (/aquarium-app/, /saltwater-aquarium-app/,
+ * /koi-pond-app/) and the store attribution: App Store ct=<source> (with pt),
+ * Google Play referrer utm_source=website&utm_campaign=<source>. Every view and
+ * click event carries source and cta_text. Custom store pages are not approved
+ * yet, so all sources open the generic store listing.
+ *
+ * Copy here describes what is live in BOTH stores (app 1.3.x): tanks and ponds
+ * with care plans and reminders, water test logging, test strip photo reading
+ * (not for ponds), AI photo health checks and fish ID, Ask FishCare, guest use
+ * and FishCare Plus. Free: the first tank or pond; 3 test reads, 5 Ask FishCare
+ * questions and 1 AI photo look a month; 30 days of water history. Plus still
+ * has a daily cap, so say "no monthly limit", never "unlimited". Pond salt and
+ * temperature-based feeding are free. Do not describe 1.4.0 features (new
+ * paywalls, the in-app fish guide, reef trend chart, recovery photo compare)
+ * until 1.4.0 is live in both stores. Check ../fishcare-ai-app/src (Scan.tsx,
+ * StripScan.tsx, Ask.tsx, App.tsx FREE_HISTORY_DAYS) before changing what it
+ * promises.
  */
 (function () {
   'use strict';
@@ -74,65 +85,86 @@
   var APP = platform === 'ios' ? 'The FishCare AI app for iPhone and iPad'
     : platform === 'android' ? 'The FishCare AI Android app'
     : 'The FishCare AI app for ' + (PLAY_LIVE ? 'iPhone, iPad and Android' : 'iPhone and iPad');
-  var BUTTON = target === 'play' ? 'Free on Google Play →' : 'Free on the App Store →';
   // Device line for the fine print, so the card body can stay about the reader.
   var FREE = 'Free to download for ' + (platform === 'ios' ? 'iPhone and iPad' : platform === 'android' ? 'Android' : (PLAY_LIVE ? 'iPhone, iPad and Android' : 'iPhone and iPad')) + '. ';
+
+  // The five CTA sources (PRD 1.4.0 "官网落地页 CTA 方案"). One action per page:
+  //   button   the button text on every device
+  //   note     shown next to the button (tank and pond sources only)
+  //   page     where the button goes on desktop (phones go to the store);
+  //            the QR codes sit next to it
+  // Custom store product pages are not approved yet: every source opens the
+  // generic listing, attributed by ct / referrer (storeLink()).
+  var SOURCES = {
+    health: { button: 'Track My Fish’s Recovery', note: 'First tank free', page: '/app/#for-sick-fish' },
+    freshwater: { button: 'Manage My Aquarium', note: 'First tank free', page: '/aquarium-app/' },
+    reef: { button: 'Track My Reef Tank', note: 'First tank free', page: '/saltwater-aquarium-app/' },
+    koi: { button: 'Protect My Koi', note: 'First pond free', page: '/koi-pond-app/' },
+    identify: { button: 'Identify My Fish', note: '', page: '/identify/' }
+  };
 
   // One soft card per audience. anchor = the card id on /app/ (#who-its-for).
   // plus = what the fine print says needs FishCare Plus.
   var AUDIENCES = {
     sick: {
-      heading: '🩺 Still not sure what is wrong?',
-      body: 'Tick the symptoms in FishCare AI and add your water readings. You get a risk level, what to do first, and a follow-up check to see if it is working.',
-      plus: 'Health checks are free for your first tank, with one AI photo look a month. FishCare Plus adds more tanks and unlimited photo looks.',
+      heading: '🩺 Keep track of how your fish recovers',
+      body: 'Add your tank to FishCare AI, log each water test and run an AI photo health check when something changes. Reminders keep water changes and the next test on schedule.',
+      plus: 'Free for your first tank, with one AI photo health check a month. FishCare Plus adds more tanks and removes the monthly limit.',
       anchor: 'for-sick-fish'
+    },
+    // Saltwater disease pages: the reef action, written for a sick fish.
+    reefHealth: {
+      heading: '🪸 Keep your reef water steady while fish recover',
+      body: 'Log salinity, alkalinity, calcium and temperature in FishCare AI and see each reading against its target range. Run an AI photo health check when something changes.',
+      plus: 'Free for your first tank, with 30 days of history and one AI photo health check a month. FishCare Plus adds more tanks, keeps every reading and removes the monthly limit.',
+      anchor: 'for-saltwater'
     },
     water: {
       heading: '💧 Tired of matching test colors by eye?',
       body: 'Snap the strip or color card. FishCare AI reads it, charts each value against the safe range and reminds you when to test again.',
-      plus: 'Free: 3 test reads a month and 30 days of history for your first tank. FishCare Plus reads every test and keeps the full history.',
+      plus: 'Free: 3 test reads a month and 30 days of history for your first tank. FishCare Plus removes the monthly limit and keeps the full history.',
       anchor: 'for-water-testing'
     },
     cycle: {
-      heading: '🧪 Not sure when your tank is cycled?',
-      body: 'The cycle coach in FishCare AI tells you what to test, charts ammonia, nitrite and nitrate, and shows when the tank is ready for fish.',
-      plus: 'The cycle coach is free for your first tank. FishCare Plus adds more tanks.',
+      heading: '🧪 Cycling a new tank?',
+      body: 'Log ammonia, nitrite and nitrate in FishCare AI as the tank cycles and see each reading against its safe range. A reminder tells you when to test again.',
+      plus: 'Free for your first tank, with 30 days of history. FishCare Plus adds more tanks and keeps the full history.',
       anchor: 'for-new-tanks'
     },
     stock: {
       heading: '🐟 About to add a fish?',
-      body: 'Check it against your own tank before you buy: FishCare AI looks at the tank\'s size, water type and the fish already in it. A quarantine plan covers the first weeks.',
-      plus: 'Tank-mate checks and quarantine are free for your first tank. FishCare Plus adds more tanks.',
+      body: 'Add your tank to FishCare AI and ask FishCare before you buy: answers use your tank\'s size, water type and the fish already in it. A care plan with reminders keeps the tank on track.',
+      plus: 'Free for your first tank, with 5 Ask FishCare questions a month. FishCare Plus adds more tanks and removes the monthly limit.',
       anchor: 'for-stocking'
     },
     feeding: {
       heading: '⏰ Never wonder "did I feed them?"',
       body: 'FishCare AI reminds you when to feed and when to change the water, and keeps a record for each tank. Not sure how much to feed? Ask FishCare answers from your tank\'s own details.',
-      plus: 'Care plans, reminders and records are free for your first tank, with 5 Ask FishCare questions a month. FishCare Plus adds more tanks and unlimited questions.',
+      plus: 'Care plans, reminders and records are free for your first tank, with 5 Ask FishCare questions a month. FishCare Plus adds more tanks and removes the monthly limit.',
       anchor: 'for-daily-care'
     },
     plan: {
       heading: '📋 Got the numbers? Keep the tank on track',
-      body: 'Add this tank to FishCare AI for a care plan, reminders and water records sized to it. 14 calculators for volume, heaters, substrate and more are built in.',
+      body: 'Add this tank to FishCare AI for a care plan with feeding, water change and test reminders, and a log of every water test.',
       plus: 'Free for your first tank. FishCare Plus adds more tanks and the full water history.',
       anchor: 'for-daily-care'
     },
     care: {
       heading: '📅 Let your phone remember the tank chores',
-      body: 'FishCare AI gives each tank a care plan with feeding and water-change reminders and a water record. If a fish looks unwell, run a health check.',
-      plus: 'Care plans, reminders, records and health checks are free for your first tank. FishCare Plus adds more tanks.',
+      body: 'FishCare AI gives each tank a care plan with feeding and water-change reminders and a water test log. If a fish looks unwell, run an AI photo health check.',
+      plus: 'Care plans, reminders and records are free for your first tank. FishCare Plus adds more tanks.',
       anchor: 'for-daily-care'
     },
     pond: {
       heading: '🎏 Keeping koi or a pond?',
-      body: 'FishCare AI has a pond home built for koi: feeding matched to water temperature, pond salt dosed in safe steps, and reminders for tests and maintenance.',
-      plus: 'Free for your first pond. FishCare Plus adds more ponds and tanks.',
+      body: 'FishCare AI has a pond home for koi: a care plan with maintenance reminders, a log of your water tests, feeding guided by water temperature and pond salt dosed in safe steps.',
+      plus: 'Free for your first pond, including temperature-based feeding and pond salt. FishCare Plus adds more ponds and tanks.',
       anchor: 'for-ponds'
     },
     salt: {
-      heading: '🪸 Running a saltwater or reef tank?',
-      body: 'Log salinity, alkalinity, calcium, magnesium and phosphate in FishCare AI and see each one charted against its target range, with reminders for tests and water changes.',
-      plus: 'Free for your first tank, with 30 days of history. FishCare Plus adds more tanks and the full history.',
+      heading: '🪸 Put your reef on a chart',
+      body: 'Log salinity, alkalinity, calcium, magnesium and phosphate in FishCare AI and see each one against its target range, with reminders for tests and water changes.',
+      plus: 'Free for your first tank, with 30 days of history. FishCare Plus adds more tanks and keeps every reading.',
       anchor: 'for-saltwater'
     },
     // /identify/ pages. Anglers, divers and fishkeepers want different things
@@ -151,9 +183,9 @@
       anchor: 'for-fish-id'
     },
     idTank: {
-      heading: '🐠 Found out what it is? See if it fits your tank',
-      body: 'FishCare AI names the fish from a photo, then checks it against your own tank: size, water and the fish already in it. Add it and you get a care plan with reminders.',
-      plus: 'Tank-mate checks and care plans are free for your first tank, with 5 identifications a month. FishCare Plus adds more tanks and removes the monthly limit.',
+      heading: '🐠 Found out what it is? Look after it',
+      body: 'FishCare AI names the fish from a photo. Add it to your tank for a care plan with reminders, and ask FishCare whether it suits the fish you already keep.',
+      plus: 'Free for your first tank, with 5 identifications a month. FishCare Plus adds more tanks and removes the monthly limit.',
       anchor: 'for-fish-id'
     },
     idOther: {
@@ -163,6 +195,15 @@
       anchor: 'for-fish-id'
     }
   };
+
+  // Which of the five sources an audience belongs to.
+  function sourceOf(audience) {
+    if (audience === 'sick') return 'health';
+    if (audience === 'salt' || audience === 'reefHealth') return 'reef';
+    if (audience === 'pond') return 'koi';
+    if (/^id[A-Z]/.test(audience)) return 'identify';
+    return 'freshwater';
+  }
 
   // Audience for an /identify/ page, by slug.
   function identifyAudience(slug) {
@@ -271,10 +312,10 @@
     if (toolSlug && Object.prototype.hasOwnProperty.call(TOOLS, toolSlug)) toolName = toolSlug;
   }
 
-  // Page category drives the App Store campaign (ct=fc_<category>) and the
-  // page_category / page_type event params. Keep in step with pageInfo() in
-  // /assets/site-compliance.js. Apple only reports a campaign after 5
-  // first-time downloads, so ct stays at category level; placement is GA4-only.
+  // Page category drives the page_category / page_type event params (the
+  // store campaign is the source, see storeLink()). Keep in step with
+  // pageInfo() in /assets/site-compliance.js.
+  var LANDING = { 'aquarium-app': 'freshwater', 'saltwater-aquarium-app': 'reef', 'koi-pond-app': 'koi' };
   function pageInfo(path) {
     var seg = path.replace(/^\/+|\/+$/g, '').split('/');
     var s0 = seg[0] || '', s1 = seg[1] || '';
@@ -290,17 +331,33 @@
       return { category: 'tools', type: s0 === 'tools' && s1 ? 'tool_' + s1.replace(/-/g, '_') : s0 === 'identify' ? 'fish_identifier' : s1 ? 'tank_size_calculator' : s0 + '_hub' };
     }
     if (s0 === 'app') return { category: 'app_page', type: 'app_landing' };
+    if (LANDING[s0]) return { category: 'app_page', type: 'landing_' + LANDING[s0] };
     return { category: 'other', type: s0 ? s0.replace(/-/g, '_') : 'home' };
   }
   var PAGE = pageInfo(location.pathname);
+  // Source for groups and links that are not tied to one audience.
+  var PAGE_SOURCE = LANDING[location.pathname.split('/')[1]] ||
+    (/^\/identify\//.test(location.pathname) ? 'identify' : sourceOf(audienceOf(location.pathname)));
 
-  function storeLink(placement) {
-    if (target === 'play') {
-      return PLAY_URL + '&referrer=' + encodeURIComponent('utm_source=fishcareai.com&utm_medium=web&utm_campaign=fc_' + PAGE.category + '&utm_content=' + placement);
+  // Store link for this device, attributed to one of the five sources.
+  // App Store: pt (provider token) + ct=<source> (App Analytics > Campaigns;
+  // Apple shows a campaign once it has 5 first-time downloads). Google Play:
+  // the install referrer, utm_campaign=<source>, utm_content=<placement>.
+  function storeLink(placement, source, store) {
+    source = SOURCES[source] ? source : 'freshwater';
+    if ((store || target) === 'play') {
+      return PLAY_URL + '&referrer=' + encodeURIComponent('utm_source=website&utm_medium=web&utm_campaign=' + source + '&utm_content=' + placement);
     }
-    var params = 'ct=fc_' + PAGE.category + '&mt=8';
+    var params = 'ct=' + source + '&mt=8';
     if (PROVIDER_TOKEN) params = 'pt=' + PROVIDER_TOKEN + '&' + params;
     return STORE_URL + '?' + params;
+  }
+
+  // Where a desktop button goes: the source's landing page (or /app/ card).
+  // No link back to the page the visitor is already on.
+  function sourcePage(source) {
+    var page = (SOURCES[source] || SOURCES.freshwater).page;
+    return page.split('#')[0] === location.pathname ? null : page;
   }
 
   function appPageLink(placement, anchor) {
@@ -338,18 +395,21 @@
     if (/apps\.apple\.com/.test(href)) return 'app_store';
     if (/play\.google\.com/.test(href)) return 'google_play';
     if (/^\/app\/|fishcareai\.com\/app\//.test(href)) return 'app_page';
+    if (/^\/(aquarium-app|saltwater-aquarium-app|koi-pond-app)\//.test(href)) return 'landing_page';
     return 'web_tool';
   }
 
   // Sends the legacy name (app_cta_*, keeps history continuous) and the
   // Analytics 2.0 name (app_promo_* / app_store_click / google_play_click).
-  function track(name, placement, variant, destination) {
+  // source = one of SOURCES; cta_text = the button text the visitor saw.
+  function track(name, placement, variant, destination, source, ctaText) {
     try {
       if (typeof window.gtag !== 'function') return;
       var p = {
         placement: placement, button_location: placement, variant: variant, page_path: location.pathname,
         page_category: PAGE.category, page_type: PAGE.type, destination: destination,
-        campaign: 'website_app_promotion', view_type: 'visible_50', device: platform
+        campaign: 'website_app_promotion', view_type: 'visible_50', device: platform,
+        source: source || 'freshwater', cta_text: ctaText || ''
       };
       if (name === 'app_cta_click') p.transport_type = 'beacon';
       window.gtag('event', name, p);
@@ -359,52 +419,93 @@
     } catch (e) {}
   }
 
-  function instrument(box, links, placement, variant) {
+  function instrument(box, links, placement, variant, source, ctaText) {
+    ctaText = ctaText || (SOURCES[source] || SOURCES.freshwater).button;
+    box.setAttribute('data-cta-source', source || 'freshwater');
     Array.prototype.forEach.call(links, function (link) {
-      link.addEventListener('click', function () { track('app_cta_click', placement, variant, destinationOf(link.getAttribute('href') || '')); });
+      link.addEventListener('click', function () { track('app_cta_click', placement, variant, destinationOf(link.getAttribute('href') || ''), source, ctaText); });
     });
     if (!('IntersectionObserver' in window)) return;
     var observer = new IntersectionObserver(function (entries) {
       if (!entries.some(function (entry) { return entry.isIntersecting; })) return;
       observer.disconnect();
       var first = links[0];
-      track('app_cta_view', placement, variant, first ? destinationOf(first.getAttribute('href') || '') : '');
+      track('app_cta_view', placement, variant, first ? destinationOf(first.getAttribute('href') || '') : 'qr', source, ctaText);
     }, { threshold: 0.5 });
     observer.observe(box);
   }
 
+  // Fish-health boxes that do not hand off to the symptom checker (saltwater
+  // pages: the checker is freshwater-only) become the reef box on every
+  // device; any other static box becomes the health box.
   function initStaticBoxes() {
     var boxes = document.querySelectorAll('[data-app-cta]');
     Array.prototype.forEach.call(boxes, function (box) {
       var placement = box.getAttribute('data-app-cta');
       var link = box.querySelector('a');
       if (!link) return;
-      if (HANDOFF.indexOf(placement) !== -1 && !SALT_RE.test(location.pathname)) {
+      var salt = SALT_RE.test(location.pathname);
+      if (HANDOFF.indexOf(placement) !== -1 && !salt) {
         initHandoffBox(box, link, placement);
         return;
       }
-      var toStore = target === 'app-store' || target === 'play';
-      if (toStore) {
-        var heading = box.querySelector('h3, h4');
-        var body = box.querySelector('p');
-        if (heading) heading.textContent = AUDIENCES.sick.heading;
-        if (body) body.textContent = AUDIENCES.sick.body + ' ' + FREE + AUDIENCES.sick.plus;
-        link.textContent = BUTTON;
-        link.href = storeLink(placement);
-      } else if (target === 'qr' && !box.querySelector('.app-qr-pair')) {
-        var qrs = qrPair(84, 'Or get the app: scan with your phone camera');
+      if (!target) return;
+      var audience = salt ? 'reefHealth' : 'sick';
+      var source = sourceOf(audience);
+      var copy = AUDIENCES[audience];
+      var heading = box.querySelector('h3, h4');
+      var body = box.querySelector('p');
+      if (heading) heading.textContent = copy.heading;
+      if (body) body.textContent = copy.body + ' ' + FREE + copy.plus;
+      setButton(link, placement, source);
+      link.insertAdjacentElement('afterend', noteEl(source));
+      if (target === 'qr' && !box.querySelector('.app-qr-pair')) {
+        var qrs = qrPair(84, 'Scan with your phone camera to get the app');
         qrs.style.marginTop = '16px';
         qrs.style.textAlign = 'left';
         qrs.firstChild.style.justifyContent = 'flex-start';
         box.appendChild(qrs);
       }
-      instrument(box, [link], placement, toStore ? target : 'water-checker');
+      instrument(box, link.getAttribute('href') ? [link] : [], placement, 'static-' + audience + '-' + target, source);
     });
+  }
+
+  // A button for one source on this device: the store on phones, the source's
+  // landing page on desktop (null = hidden: already on that page).
+  function setButton(link, placement, source) {
+    var label = (SOURCES[source] || SOURCES.freshwater).button + ' →';
+    link.textContent = label;
+    if (target === 'qr') {
+      var page = sourcePage(source);
+      if (page) {
+        link.href = page;
+        link.removeAttribute('target');
+      } else {
+        link.removeAttribute('href');
+        link.hidden = true;
+      }
+    } else {
+      link.href = storeLink(placement, source);
+      link.target = '_blank';
+      link.rel = 'noopener';
+    }
+    return link;
+  }
+
+  // "First tank free" / "First pond free" next to the button.
+  function noteEl(source) {
+    var note = document.createElement('span');
+    note.className = 'app-cta-note';
+    note.textContent = (SOURCES[source] || {}).note || '';
+    note.style.cssText = 'display:inline-block;margin:8px 0 0 12px;font-size:.82rem;font-weight:600;color:#fff;vertical-align:middle';
+    if (!note.textContent) note.hidden = true;
+    return note;
   }
 
   // A static health box turned into a link to the symptom checker, on every
   // device. Tracked as tool_handoff_* so it does not count as an app click;
-  // the app click is counted on the checker's result.
+  // the app click is counted on the checker's result ("Track My Fish's
+  // Recovery", source health).
   function initHandoffBox(box, link, placement) {
     var sym = symptomOf(location.pathname);
     var heading = box.querySelector('h3, h4');
@@ -416,8 +517,9 @@
     link.href = checkerLink(location.pathname, placement);
     link.removeAttribute('target');
     box.setAttribute('data-handoff', 'symptom-checker');
+    box.setAttribute('data-cta-source', 'health');
     var p = { placement: placement, page_path: location.pathname, page_category: PAGE.category, page_type: PAGE.type,
-      tool: 'fish_symptom_checker', symptom: sym ? sym[1] : 'none', device: platform };
+      tool: 'fish_symptom_checker', symptom: sym ? sym[1] : 'none', device: platform, source: 'health', cta_text: 'Check My Fish' };
     function ev(name) { try { if (typeof window.gtag === 'function') window.gtag('event', name, p); } catch (e) {} }
     link.addEventListener('click', function () { ev('tool_handoff_click'); });
     if (!('IntersectionObserver' in window)) return;
@@ -430,26 +532,38 @@
   }
 
   // Hand-written link groups ([data-app-links="<placement>"], e.g. the homepage
-  // band): [data-store] becomes the store button on phones and a /app/ link on
-  // desktop, a[data-anchor] go to that card on /app/, [data-qr] shows on desktop
-  // only and [data-free] gets the device line.
+  // band and the landing pages): [data-store] becomes the store button on
+  // phones, a[data-anchor] go to that card on /app/, [data-qr] shows on desktop
+  // only, [data-free] gets the device line and [data-note] the "First tank
+  // free" note. data-source="<source>" sets the button text and attribution;
+  // on desktop a sourced group shows its QR codes instead of the button.
+  // Groups without data-source keep the old desktop link to /app/.
   function initLinkGroups() {
     var groups = document.querySelectorAll('[data-app-links]');
     Array.prototype.forEach.call(groups, function (group) {
       var placement = group.getAttribute('data-app-links');
+      var source = group.getAttribute('data-source');
+      var sourced = !!SOURCES[source];
+      if (!sourced) source = PAGE_SOURCE;
       var links = [];
       var store = group.querySelector('[data-store]');
       if (store) {
         if (target === 'app-store' || target === 'play') {
-          store.href = storeLink(placement);
+          store.href = storeLink(placement, source);
           store.target = '_blank';
           store.rel = 'noopener';
-          store.textContent = BUTTON;
+          store.textContent = sourced ? SOURCES[source].button + ' →' : (target === 'play' ? 'Free on Google Play →' : 'Free on the App Store →');
+          links.push(store);
+        } else if (sourced && target === 'qr' && group.querySelector('[data-qr]')) {
+          store.hidden = true;
+        } else if (sourced) {
+          setButton(store, placement, source);
+          if (store.getAttribute('href')) links.push(store);
         } else {
           store.href = appPageLink(placement);
           store.textContent = 'See the app →';
+          links.push(store);
         }
-        links.push(store);
       }
       Array.prototype.forEach.call(group.querySelectorAll('a[data-anchor]'), function (a) {
         a.href = appPageLink(placement, a.getAttribute('data-anchor'));
@@ -460,22 +574,26 @@
         qr.hidden = target !== 'qr';
         if (target === 'qr' && !qr.querySelector('.app-qr-pair')) {
           qr.innerHTML = '';
-          qr.appendChild(qrPair(Number(qr.getAttribute('data-qr')) || 96, 'Scan with your phone camera'));
+          qr.appendChild(qrPair(Number(qr.getAttribute('data-qr')) || 96, qr.getAttribute('data-note') || 'Scan with your phone camera'));
         }
       }
       var free = group.querySelector('[data-free]');
       if (free) free.textContent = FREE.trim();
-      instrument(group, links, placement, 'links-' + (target || 'none'));
+      var note = group.querySelector('[data-note]');
+      if (note && sourced) note.textContent = SOURCES[source].note;
+      instrument(group, links, placement, 'links-' + (target || 'none'), source,
+        sourced ? null : (store && store.textContent.replace(/\s*\u2192$/, '')) || 'app links');
     });
   }
 
   function buildBox(placement, audience) {
     var copy = AUDIENCES[audience] || AUDIENCES.care;
+    var source = sourceOf(audience);
     var box = document.createElement('div');
     box.className = 'app-cta-tool app-cta-soft';
     box.setAttribute('data-app-cta-auto', placement);
     box.setAttribute('data-audience', audience);
-    box.style.cssText = 'margin:16px 0;padding:18px 20px;border-radius:12px;background:linear-gradient(135deg,#0F3D5E,#2E9E7D);color:#fff;text-align:left;' +
+    box.style.cssText = 'margin:16px 0;padding:18px 20px;border-radius:12px;background:linear-gradient(135deg,#0F3D5E,#2E9E7D);color:#fff;text-align:left;max-width:100%;box-sizing:border-box;' +
       (target === 'qr' ? 'display:flex;flex-wrap:wrap;align-items:center;gap:16px' : '');
     var text = document.createElement('div');
     text.style.cssText = target === 'qr' ? 'flex:1 1 260px;min-width:0' : '';
@@ -489,40 +607,44 @@
     text.appendChild(body);
     box.appendChild(text);
     var link = document.createElement('a');
-    var linkCss = 'display:inline-block;padding:9px 16px;border-radius:8px;background:#fff;color:#0F3D5E;font-weight:700;font-size:.88rem;text-decoration:none';
-    var links = [link];
-    if (target === 'qr') {
-      link.href = appPageLink(placement, copy.anchor);
-      link.textContent = 'See how it works →';
-      link.style.cssText = linkCss;
+    // Phones: a full-width, thumb-sized button. Desktop: an inline button
+    // beside the QR codes.
+    var linkCss = target === 'qr'
+      ? 'display:inline-block;padding:9px 16px;border-radius:8px;background:#fff;color:#0F3D5E;font-weight:700;font-size:.88rem;text-decoration:none'
+      : 'display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;box-sizing:border-box;padding:10px 16px;border-radius:10px;background:#fff;color:#0F3D5E;font-weight:700;font-size:1rem;text-align:center;text-decoration:none';
+    var links = [];
+    setButton(link, placement, source);
+    link.style.cssText = linkCss;
+    if (link.getAttribute('href')) {
       text.appendChild(link);
-      box.appendChild(qrPair(92, 'Scan with your phone camera'));
-    } else {
-      link.href = storeLink(placement);
-      link.target = '_blank';
-      link.rel = 'noopener';
-      link.textContent = BUTTON;
-      link.style.cssText = linkCss;
-      text.appendChild(link);
-      var more = document.createElement('a');
-      more.href = appPageLink(placement, copy.anchor);
-      more.textContent = "What's included";
-      more.style.cssText = 'display:inline-block;margin-left:14px;font-size:.82rem;color:#fff;text-decoration:underline;text-underline-offset:2px';
-      text.appendChild(more);
-      links.push(more);
+      links.push(link);
     }
+    var row = document.createElement('div');
+    row.style.cssText = target === 'qr' ? 'display:inline' : 'margin-top:8px;font-size:.82rem';
+    var note = noteEl(source);
+    if (target !== 'qr') note.style.margin = '0 14px 0 0';
+    row.appendChild(note);
+    if (target !== 'qr') {
+      var more = document.createElement('a');
+      // Tank and pond sources: their landing page; health and identify: the /app/ card.
+      var page = /^(freshwater|reef|koi)$/.test(source) ? sourcePage(source) : null;
+      more.href = page || appPageLink(placement, copy.anchor);
+      more.textContent = "What's included";
+      more.style.cssText = 'display:inline-block;font-size:.82rem;color:#fff;text-decoration:underline;text-underline-offset:2px';
+      row.appendChild(more);
+      links.push(more);
+      more.style.setProperty('color', '#fff', 'important');
+      more.style.setProperty('background', 'transparent', 'important');
+    }
+    text.appendChild(row);
+    if (target === 'qr') box.appendChild(qrPair(92, 'Scan with your phone camera'));
     // Article styles colour links with !important on some pages; keep the button readable.
     link.style.setProperty('color', '#0F3D5E', 'important');
-    // Some pages style every link in the box as the white button; keep the text link a text link.
-    if (links[1]) {
-      links[1].style.setProperty('color', '#fff', 'important');
-      links[1].style.setProperty('background', 'transparent', 'important');
-    }
     var fine = document.createElement('p');
     fine.style.cssText = 'margin:10px 0 0;font-size:.74rem;line-height:1.45;color:rgba(255,255,255,.72)';
     fine.textContent = FREE + copy.plus;
     text.appendChild(fine);
-    instrument(box, links, placement, 'soft-' + audience + '-' + target);
+    instrument(box, links, placement, 'soft-' + audience + '-' + target, source);
     return box;
   }
 
@@ -586,6 +708,8 @@
       : /^\/(guides|species|amphibians|tank-sizes|tanks)\/.+/.test(path) || /^\/aquascaping\//.test(path) ? 'guide-care' : null;
     if (!kind) return;
     var audience = audienceOf(path);
+    // A saltwater disease guide is a reef page (the symptom checker is freshwater-only).
+    if (audience === 'sick' && SALT_RE.test(path)) audience = 'reefHealth';
     // Tank-size pages use <article> for small cards; only take an article that holds the text.
     var art = document.querySelector('article');
     var root = art && art.querySelectorAll('h2').length >= 2 ? art : document.querySelector('main');
@@ -596,6 +720,15 @@
       // After the first section, which holds the verdict.
       topBlock(headings[0], root).insertAdjacentElement('afterend', buildBox('compat', audience));
       return;
+    }
+    // Saltwater guides: the reef box goes after the first core answer (the
+    // first h2 section), once per page.
+    if (audience === 'salt' || audience === 'reefHealth') {
+      var second = headings[1] && topBlock(headings[1], root);
+      if (second && second !== topBlock(headings[0], root)) {
+        second.insertAdjacentElement('beforebegin', buildBox('guide-reef', audience));
+        return;
+      }
     }
     var faq = faqHeading(headings);
     var faqBlock = faq && topBlock(faq, root);
@@ -640,7 +773,7 @@
     if (!root || root.querySelector('[data-app-cta-auto="fish-health-end"]')) return;
     var faq = faqHeading(root.querySelectorAll('h2'));
     if (!faq) return;
-    topBlock(faq, root).insertAdjacentElement('beforebegin', buildBox('fish-health-end', 'sick'));
+    topBlock(faq, root).insertAdjacentElement('beforebegin', buildBox('fish-health-end', SALT_RE.test(location.pathname) ? 'reefHealth' : 'sick'));
   }
 
   // Freshwater fish-health symptom pages: one paid link to the liquid test kit,
