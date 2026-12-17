@@ -159,7 +159,11 @@
   // Switzerland, Google's certified consent message (AdSense > Privacy &
   // messaging, IAB TCF v2.2) collects ad consent when adsbygoogle.js loads.
   // A visitor who declined in the site banner gets non-personalised ads.
+  // Switched off 2026-12-17: the AdSense account was closed. While this is
+  // false no ad script, slot or Google consent message loads on any page.
+  var ADS_ENABLED = false;
   function enableAds() {
+    if (!ADS_ENABLED) return;
     if (document.documentElement.dataset.adsenseContent !== 'true') return;
     if (readConsent() === 'denied') {
       (window.adsbygoogle = window.adsbygoogle || []).requestNonPersonalizedAds = 1;
@@ -502,8 +506,9 @@
         '@media print{' + c + '{display:none}}';
       document.head.appendChild(css);
     }
-    box.innerHTML = '<p>Optional cookies for analytics and personalised ads. '
-      + 'Decline keeps analytics off and ads non-personalised. <a href="/privacy/">Privacy</a></p>'
+    box.innerHTML = (ADS_ENABLED
+      ? '<p>Optional cookies for analytics and personalised ads. Decline keeps analytics off and ads non-personalised. '
+      : '<p>Optional cookies for analytics. Decline keeps analytics off. ') + '<a href="/privacy/">Privacy</a></p>'
       + '<div class="fcc-btns">'
       + '<button type="button" data-consent="no">Decline</button>'
       + '<button type="button" data-consent="yes">Accept all</button>'
