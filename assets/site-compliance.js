@@ -64,6 +64,42 @@
   // activation email there; nothing is delivered until that link is clicked.
   var FEEDBACK_ENDPOINT = 'https://formsubmit.co/ajax/support@fishcareai.com';
 
+  // ── Our own visits ────────────────────────────────────────────────────────
+  // No ads, GA4, Clarity or Umami for our own browsers and tools. Open any page
+  // once with ?noads=1 to mark a browser (?noads=0 undoes it). Scripts and
+  // Claude's built-in browser are recognised without it. Keep every ad script,
+  // whatever the network, behind OWN_VISIT: one placed directly in a page's
+  // HTML (as the homepage once had) would bypass this check.
+  var OWN_VISIT_KEY = 'fc_no_ads';
+  var noAdsParam = null;
+  try { noAdsParam = new URLSearchParams(location.search).get('noads'); } catch (e) {}
+  var OWN_VISIT = (function () {
+    var own = noAdsParam === '1' || navigator.webdriver === true ||
+      /HeadlessChrome|\bClaude\//.test(navigator.userAgent);
+    try {
+      if (noAdsParam === '1') localStorage.setItem(OWN_VISIT_KEY, '1');
+      else if (noAdsParam === '0') localStorage.removeItem(OWN_VISIT_KEY);
+      if (localStorage.getItem(OWN_VISIT_KEY) === '1') own = true;
+    } catch (e) {}
+    return own;
+  })();
+
+  // Confirms the choice, so it is clear on a phone that the browser was marked.
+  function confirmNoAds() {
+    if (noAdsParam !== '1' && noAdsParam !== '0') return;
+    var box = document.createElement('div');
+    box.setAttribute('role', 'status');
+    box.style.cssText = 'position:fixed;left:16px;top:16px;z-index:99999;max-width:calc(100vw - 32px);box-sizing:border-box;' +
+      'padding:10px 14px;border-radius:8px;background:#0f2233;color:#eafbff;border:1px solid rgba(255,255,255,.25);' +
+      'font:14px/1.4 system-ui,-apple-system,sans-serif';
+    box.textContent = noAdsParam === '1' ? 'Ads and analytics are off in this browser.'
+      : 'Ads and analytics are back to normal in this browser.';
+    document.body.appendChild(box);
+    setTimeout(function () { if (box.parentNode) box.parentNode.removeChild(box); }, 6000);
+  }
+  if (document.body) confirmNoAds();
+  else document.addEventListener('DOMContentLoaded', confirmNoAds);
+
   // ── Analytics / Ads ───────────────────────────────────────────────────────
   window.dataLayer = window.dataLayer || [];
   window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
@@ -104,7 +140,7 @@
   }
 
   function loadUmami() {
-    if (document.getElementById('fishcare-umami')) return;
+    if (OWN_VISIT || document.getElementById('fishcare-umami')) return;
     var s = document.createElement('script');
     s.id = 'fishcare-umami'; s.defer = true; s.src = UMAMI_SRC;
     s.setAttribute('data-website-id', UMAMI_WEBSITE_ID);
@@ -141,6 +177,7 @@
   }
 
   function enableAnalytics() {
+    if (OWN_VISIT) return;
     loadScript('https://www.googletagmanager.com/gtag/js?id=G-1L92P7VP30', 'fishcare-ga');
     window.gtag('js', new Date());
     window.gtag('config', 'G-1L92P7VP30', { anonymize_ip: true });
@@ -163,7 +200,7 @@
   // false no ad script, slot or Google consent message loads on any page.
   var ADS_ENABLED = false;
   function enableAds() {
-    if (!ADS_ENABLED) return;
+    if (!ADS_ENABLED || OWN_VISIT) return;
     if (document.documentElement.dataset.adsenseContent !== 'true') return;
     if (readConsent() === 'denied') {
       (window.adsbygoogle = window.adsbygoogle || []).requestNonPersonalizedAds = 1;
