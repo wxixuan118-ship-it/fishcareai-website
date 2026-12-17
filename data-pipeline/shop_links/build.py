@@ -77,6 +77,13 @@ CATEGORIES = {
     'feeding-tongs': ('Long feeding tongs', 'aquarium feeding tongs long'),
     'marine-carnivore-pellets': ('Large marine carnivore pellets', 'marine carnivore fish pellets large'),
     'fish-vitamins': ('Vitamin and HUFA supplements', 'marine fish food vitamin supplement'),
+    'tank-75': ('75-gallon aquariums', '75 gallon aquarium'),
+    'feeding-tweezers': ('Aquarium feeding tweezers', 'aquarium feeding tweezers'),
+    'powerhead': ('Powerheads and wavemakers', 'aquarium powerhead wavemaker'),
+    'protein-skimmer': ('Protein skimmers', 'aquarium protein skimmer'),
+    'koi-wheat-germ': ('Wheat germ koi food', 'wheat germ koi food'),
+    'koi-food': ('Koi staple and growth food', 'koi fish food pellets'),
+    'pond-thermometer': ('Pond thermometers', 'pond thermometer'),
     # Campaign products (PRODUCT_PAGES). The search is a fallback only.
     'coospider-uv-600': ('Coospider 600 GPH filter with UV light', 'coospider aquarium filter uv 600gph'),
     'coospider-jup-01': ('Coospider JUP-01 filter with 9 W UV light', 'coospider jup-01'),
@@ -248,6 +255,28 @@ PAGES = {
     'calculators/guppy-tank-size': ('What a guppy tank needs', '  </div>\n\n  <!-- SPECS SIDEBAR -->', [
         ('sponge-filter', 'Match it to your tank size. It needs an air pump and airline.'),
         ('heater', 'Choose one rated for your tank that can hold 76–78°F.'),
+    ]),
+    # Added 2026-12-17 from GSC: pages with clicks and a buying need but no box.
+    'guides/oscar-fish-care/size-growth': ('A tank and filter for a grown oscar', '<h2 id="faq">', [
+        ('tank-75', 'The table above puts one adult at 75 gallons, or 125 with tank mates. Check that the stand and floor can take the filled weight.'),
+        ('canister-filter', 'Look for one rated for at least twice your tank volume. Oscars produce a lot of waste.'),
+    ]),
+    'guides/oscar-fish-care/not-eating': ('Test the water before changing food', '<h2 id="faq">', [
+        ('api-test-kit', 'For ammonia, nitrite, nitrate and pH. Fix the water first: as the steps above say, appetite usually comes back once the cause is gone.'),
+    ]),
+    'guides/puffer-fish-care/not-eating': ('For testing and target-feeding', '<h2 id="hiding">', [
+        ('api-test-kit', 'For freshwater puffers: ammonia, nitrite, nitrate and pH. Brackish species also need a hydrometer or refractometer for specific gravity.'),
+        ('feeding-tweezers', 'For putting food in front of the fish, as described above. Choose long ones with blunt tips.'),
+    ]),
+    'guides/tang-fish-care/tank-size': ('Flow, skimming and a lid for a tang tank', '<h2 id="faq">', [
+        ('powerhead', 'The setup above calls for 20 times the tank volume per hour or more. Add up the rated flow of all pumps.'),
+        ('protein-skimmer', 'Choose one rated above your tank\'s volume.'),
+        ('mesh-lid', 'Tangs jump when startled. Measure the tank and cover gaps around equipment.'),
+    ]),
+    'tools/koi-feeding-calculator': ('Food and a thermometer for feeding by temperature', '<h2 style="color:#fff;margin:26px 0 12px">Overfeeding, Oxygen and Water Quality', [
+        ('pond-thermometer', 'Feeding goes by water temperature, so measure the pond, not the air.'),
+        ('koi-wheat-germ', 'For roughly 50–59 °F, as in the season guide above.'),
+        ('koi-food', 'Staple or growth food for warmer water. Buy a pellet size your koi can take and a bag you will use within the season.'),
     ]),
     'calculators/oscar-fish-tank-size': ('Filters strong enough for an oscar', '  </div>\n\n  <!-- SPECS SIDEBAR -->', [
         ('canister-filter', 'Results may include small models. Look for one rated for at least twice your tank volume: 150 gallons or more for a 75-gallon tank.'),
