@@ -36,7 +36,7 @@ def ld(o): return '<script type="application/ld+json">' + json.dumps(o, ensure_a
 def head(p, url, blocks, ads):
     img = SITE + p["image"]
     return f"""<!DOCTYPE html>
-<html lang="pt-BR" data-global-chrome="false"{' data-adsense-content="true"' if ads else ''} data-cms-sync="off">
+<html lang="pt-BR" data-global-chrome="false"{' data-content-page="true"' if ads else ''} data-cms-sync="off">
 <head>
 <meta charset="utf-8"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
@@ -57,7 +57,7 @@ def head(p, url, blocks, ads):
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"/>
 <style>{CSS}</style>
 <link rel="stylesheet" href="/assets/fc-clearwater.css?v=20261212"/>
-<script defer src="/assets/site-compliance.js?v=20261218"></script>
+<script defer src="/assets/site-compliance.js?v=20261219"></script>
 </head>
 """
 

@@ -1,7 +1,6 @@
 (function () {
   'use strict';
 
-  var ADSENSE_CLIENT   = 'ca-pub-6697313643773879';
   var CLARITY_PROJECT_ID = 'xqyo3mgsli';
 
   // ── Single source of truth for all navigation items ───────────────────────
@@ -65,11 +64,9 @@
   var FEEDBACK_ENDPOINT = 'https://formsubmit.co/ajax/support@fishcareai.com';
 
   // ── Our own visits ────────────────────────────────────────────────────────
-  // No ads, GA4, Clarity or Umami for our own browsers and tools. Open any page
+  // No GA4, Clarity or Umami for our own browsers and tools. Open any page
   // once with ?noads=1 to mark a browser (?noads=0 undoes it). Scripts and
-  // Claude's built-in browser are recognised without it. Keep every ad script,
-  // whatever the network, behind OWN_VISIT: one placed directly in a page's
-  // HTML (as the homepage once had) would bypass this check.
+  // Claude's built-in browser are recognised without it.
   var OWN_VISIT_KEY = 'fc_no_ads';
   var noAdsParam = null;
   try { noAdsParam = new URLSearchParams(location.search).get('noads'); } catch (e) {}
@@ -92,21 +89,20 @@
     box.style.cssText = 'position:fixed;left:16px;top:16px;z-index:99999;max-width:calc(100vw - 32px);box-sizing:border-box;' +
       'padding:10px 14px;border-radius:8px;background:#0f2233;color:#eafbff;border:1px solid rgba(255,255,255,.25);' +
       'font:14px/1.4 system-ui,-apple-system,sans-serif';
-    box.textContent = noAdsParam === '1' ? 'Ads and analytics are off in this browser.'
-      : 'Ads and analytics are back to normal in this browser.';
+    box.textContent = noAdsParam === '1' ? 'Analytics is off in this browser.'
+      : 'Analytics is back to normal in this browser.';
     document.body.appendChild(box);
     setTimeout(function () { if (box.parentNode) box.parentNode.removeChild(box); }, 6000);
   }
   if (document.body) confirmNoAds();
   else document.addEventListener('DOMContentLoaded', confirmNoAds);
 
-  // ── Analytics / Ads ───────────────────────────────────────────────────────
+  // ── Analytics ───────────────────────────────────────────────────────
   window.dataLayer = window.dataLayer || [];
   window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
   // Consent Mode defaults. Analytics is denied everywhere until the visitor
-  // accepts. Ad signals are denied by default only in the EEA, UK and
-  // Switzerland, where Google's certified CMP (TCF v2.2) asks first; elsewhere
-  // ads are allowed until the visitor declines in the site banner.
+  // accepts. The site shows no ads; the ad signals only tell Google Analytics
+  // what it may do, and are denied by default in the EEA, UK and Switzerland.
   var CONSENT_REGIONS = ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR',
     'HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE',
     'IS','LI','NO','GB','CH'];
@@ -192,254 +188,12 @@
     loadScript('https://www.clarity.ms/tag/' + encodeURIComponent(CLARITY_PROJECT_ID), 'fishcare-clarity');
   }
 
-  // Ads are not gated on the site's own banner. In the EEA, UK and
-  // Switzerland, Google's certified consent message (AdSense > Privacy &
-  // messaging, IAB TCF v2.2) collects ad consent when adsbygoogle.js loads.
-  // A visitor who declined in the site banner gets non-personalised ads.
-  // Switched off 2026-12-17: the AdSense account was closed. While this is
-  // false no ad script, slot or Google consent message loads on any page.
-  var ADS_ENABLED = false;
-  function enableAds() {
-    if (!ADS_ENABLED || OWN_VISIT) return;
-    if (document.documentElement.dataset.adsenseContent !== 'true') return;
-    if (readConsent() === 'denied') {
-      (window.adsbygoogle = window.adsbygoogle || []).requestNonPersonalizedAds = 1;
-    }
-    // Content gate: never serve ads on a thin page, whatever the account says.
-    var main = document.querySelector('main') || document.body;
-    var bodyWords = (main.textContent || '').trim().split(/\s+/).filter(Boolean).length;
-    if (bodyWords < 650) return;
-    setupAdLayout();
-    insertHeaderAd();
-    insertTopAd();
-    insertEndAd();
-    // Some pages (the homepage) already include adsbygoogle.js in their HTML.
-    if (document.querySelector('script[src*="pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"]')) return;
-    loadScript(
-      'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + ADSENSE_CLIENT,
-      'fishcare-adsense', { crossorigin: 'anonymous' }
-    );
-  }
-
-  // Ad layout. AdSense (Auto ads) is set to: bottom anchor, side rails, and a
-  // few in-page banners (max 6, 730px apart; no vignettes, auto multiplex or
-  // intent-driven links; one manual multiplex closes long articles). In-page ads get a labelled, spaced-out slot so they
-  // read as a break between sections, not part of the text; unfilled slots
-  // collapse. The bottom anchor pushes the app bar and floating buttons up.
-  function setupAdLayout() {
-    if (document.getElementById('fishcare-ad-layout-css')) return;
-    var css = document.createElement('style');
-    css.id = 'fishcare-ad-layout-css';
-    var slot = '.google-auto-placed';
-    css.textContent =
-      ':root{--fc-anchor-h:0px}' +
-      slot + '{clear:both;display:block;width:100%;max-width:100%;box-sizing:border-box;position:relative;' +
-      'margin:2.75rem auto!important;padding:1.9rem 0 1.1rem!important;text-align:center;' +
-      'border-top:1px solid rgba(128,140,160,.22);border-bottom:1px solid rgba(128,140,160,.22)}' +
-      slot + '::before{content:"Advertisement";position:absolute;top:.65rem;left:0;right:0;' +
-      'font:600 10.5px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;' +
-      'letter-spacing:.12em;text-transform:uppercase;color:rgba(128,140,160,.9)}' +
-      // Vertical margins only: on phones Google gives full-width ads a negative
-      // left margin to line them up with the screen. Overriding it pushed the ad
-      // past the right edge and made the page scroll sideways.
-      slot + ' ins.adsbygoogle{margin-top:0!important;margin-bottom:0!important}' +
-      slot + ' ins.adsbygoogle:not([data-ad-status]){min-height:250px}' +
-      slot + ':has(ins.adsbygoogle[data-ad-status="unfilled"]){display:none!important}' +
-      '.fc-top-ad{clear:both;display:block;box-sizing:border-box;position:relative;text-align:center;margin:1.5rem auto 1.75rem;' +
-      'padding:1.45rem 0 .7rem;border-top:1px solid rgba(128,140,160,.22);border-bottom:1px solid rgba(128,140,160,.22)}' +
-      '.fc-top-ad::before{content:"Advertisement";position:absolute;top:.45rem;left:0;right:0;' +
-      'font:600 10px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;' +
-      'letter-spacing:.12em;text-transform:uppercase;color:rgba(128,140,160,.9)}' +
-      '.fc-top-ad ins.adsbygoogle{display:inline-block;margin:0 auto;vertical-align:top}' +
-      '.fc-top-ad:has(ins.adsbygoogle[data-ad-status="unfilled"]){display:none!important}' +
-      '@media print{.fc-top-ad{display:none!important}}' +
-      '.fc-end-ad{clear:both;display:block;box-sizing:border-box;position:relative;width:100%;margin:3rem auto 1.5rem;' +
-      'padding:1.9rem 0 1rem;border-top:1px solid rgba(128,140,160,.22)}' +
-      '.fc-end-ad::before{content:"Sponsored";position:absolute;top:.65rem;left:0;right:0;text-align:center;' +
-      'font:600 10.5px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;' +
-      'letter-spacing:.12em;text-transform:uppercase;color:rgba(128,140,160,.9)}' +
-      '.fc-end-ad:has(ins.adsbygoogle[data-ad-status="unfilled"]){display:none!important}' +
-      '@media print{.fc-end-ad{display:none!important}}' +
-      '.fc-header-ad{display:block;box-sizing:border-box;position:relative;width:100%;text-align:center;' +
-      'padding:1.35rem 0 .75rem;margin:0;clear:both;border-bottom:1px solid rgba(128,140,160,.18)}' +
-      '.fc-header-ad::before{content:"Advertisement";position:absolute;top:.4rem;left:0;right:0;' +
-      'font:600 10px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;' +
-      'letter-spacing:.12em;text-transform:uppercase;color:rgba(128,140,160,.9)}' +
-      '.fc-header-ad ins.adsbygoogle{display:inline-block;vertical-align:top}' +
-      '.fc-header-ad:has(ins.adsbygoogle[data-ad-status="unfilled"]){display:none!important}' +
-      '@media (max-width:1023px){.fc-header-ad{display:none!important}}' +
-      '@media print{.fc-header-ad{display:none!important}}' +
-      'html.fc-left-rail #fishcare-app-bar.fcab-desktop{display:none!important}' +
-      '#fishcare-app-bar,#fishcare-fab,#fishcare-feedback.ffab-panel,#fc-consent{' +
-      'translate:0 calc(-1 * var(--fc-anchor-h));transition:translate .25s ease}' +
-      // No stacked ads. Auto ads also drops slots inside the footer, after it,
-      // between hidden blocks and right next to our own banners, where no
-      // content separates them (three in a row, seen 2026-12-13). These rules
-      // exist before the slot does, so it has no width and is not filled.
-      'footer ' + slot + ',body>footer~' + slot + ',' + slot + '+' + slot + ',' +
-      '.fc-header-ad+' + slot + ',.fc-top-ad+' + slot + ',.fc-end-ad+' + slot + ',' +
-      '.hide+' + slot + '{display:none!important}' +
-      // The multiplex already closes the article: no second ad before the footer.
-      'main:has(.fc-end-ad)~' + slot + '{display:none!important}' +
-      '@media print{' + slot + '{display:none!important}}';
-    document.head.appendChild(css);
-    trackAnchorAd();
-  }
-
-  // Desktop header banner (ad unit "fishcareai-desktop-header"): one 728x90
-  // strip between the site nav and the page's title area, on screens 1024px
-  // and wider only. Phones keep just the in-content banner below the intro.
-  var HEADER_AD_SLOT = '3685811054';
-  function insertHeaderAd() {
-    if (window.innerWidth < 1024 || document.querySelector('.fc-header-ad')) return false;
-    // No ad before the H1: the strip goes right under the page's title band
-    // (hero), on the reading surface. Pages without a title band, or with a
-    // very tall one, get the in-content banner instead (see insertTopAd).
-    var h1 = document.querySelector('h1');
-    if (!h1) return false;
-    var band = h1.closest('.hero,.guide-hero,.guide-photo-hero,.sp-hero,.wiki-hero,body>header,main>header,main>section:first-child');
-    if (!band || !band.parentNode) return false;
-    var r = band.getBoundingClientRect();
-    if (r.height > 1100 || !band.nextElementSibling) return false;
-    var box = document.createElement('div');
-    box.className = 'fc-header-ad fc-header-ad--below';
-    box.style.minHeight = 'calc(90px + 2.1rem)';
-    box.innerHTML = '<ins class="adsbygoogle" style="display:inline-block;width:728px;height:90px"' +
-      ' data-ad-client="' + ADSENSE_CLIENT + '" data-ad-slot="' + HEADER_AD_SLOT + '" data-full-width-responsive="false"></ins>';
-    band.parentNode.insertBefore(box, band.nextSibling);
-    (window.adsbygoogle = window.adsbygoogle || []).push({});
-    return true;
-  }
-
-  // Top-of-content banner (ad unit "fishcareai-top-banner"). One fixed-size
-  // slot right after the first real intro paragraph of <main>: never above
-  // the title, never in front of a calculator or table, and its height is
-  // reserved so the text does not jump when the ad arrives. The size is
-  // picked from the column width: 728x90, 468x60, or 320x100 on phones.
-  // Pages without an intro paragraph use the fallback below.
-  var TOP_AD_SLOT = '2226097566';
-  function insertTopAd() {
-    if (document.querySelector('.fc-top-ad')) return;
-    // Desktop gets the banner under the title band instead; this one is its
-    // fallback there (pages with no title band), so it is still one ad.
-    if (window.innerWidth >= 1024 && document.querySelector('.fc-header-ad')) return;
-    var main = document.querySelector('main');
-    if (!main) return;
-    var ps = main.querySelectorAll('p');
-    var h1El = document.querySelector('h1');
-    var h1Bottom = h1El ? h1El.getBoundingClientRect().bottom + window.scrollY : 0;
-    var target = null;
-    for (var i = 0; i < ps.length && i < 40; i++) {
-      var p = ps[i];
-      if (p.closest('nav,table,li,blockquote,aside,details,form,figure,header,footer,[role="tablist"],.calc,.card-grid,.faq,.sharecite,[class*="cta"],[class*="partner"],[class*="shop"],[class*="affiliate"],[class*="buy"]')) continue;
-      var words = (p.textContent || '').trim().split(/\s+/).length;
-      if (words < 25) continue;
-      var top = p.getBoundingClientRect().top + window.scrollY;
-      if (top > 2600) return; // no intro near the top: leave it to Auto ads
-      if (h1Bottom && top < h1Bottom) continue; // never above the page title
-      target = p;
-      break;
-    }
-    // Fallback for pages that open with cards or tables instead of an intro
-    // paragraph (e.g. compatibility hubs): after the first content block
-    // that sits directly in <main>, as long as more content follows it.
-    if (!target) {
-      var skip = /cta|partner|shop|affiliate|buy|calc|faq|sharecite|back-link|breadcrumb/i;
-      for (var k = 0; k < main.children.length && k < 8; k++) {
-        var el = main.children[k];
-        if (!/^(SECTION|DIV|ARTICLE)$/.test(el.tagName) || skip.test(el.className || '')) continue;
-        if (el.querySelector('form,input,select,button')) continue;
-        if (el.getBoundingClientRect().height < 80) continue;
-        if (h1Bottom && el.getBoundingClientRect().bottom + window.scrollY < h1Bottom) continue; // never above the page title
-        if (el.getBoundingClientRect().top + window.scrollY > 2600) return;
-        var next = el.nextElementSibling;
-        if (!next) return;
-        if (skip.test(next.className || '')) continue; // never right above a promo box
-        target = el;
-        break;
-      }
-    }
-    if (!target) return;
-    var w = target.parentNode.getBoundingClientRect().width;
-    var size = w >= 728 ? [728, 90] : w >= 468 ? [468, 60] : w >= 320 ? [320, 100] : null;
-    if (!size) return;
-    var box = document.createElement('div');
-    box.className = 'fc-top-ad';
-    box.style.minHeight = 'calc(' + size[1] + 'px + 2.15rem)';
-    // Fixed size, pinned inline: without display:inline-block in the style
-    // attribute and full-width-responsive off, AdSense stretches the slot to a
-    // full-width square (375x375) on phones.
-    box.innerHTML = '<ins class="adsbygoogle" style="display:inline-block;width:' + size[0] + 'px;height:' + size[1] + 'px"' +
-      ' data-ad-client="' + ADSENSE_CLIENT + '" data-ad-slot="' + TOP_AD_SLOT + '" data-full-width-responsive="false"></ins>';
-    target.parentNode.insertBefore(box, target.nextSibling);
-    (window.adsbygoogle = window.adsbygoogle || []).push({});
-  }
-
-  // End-of-article multiplex (ad unit "fishcareai-end-multiplex"): one grid
-  // of sponsored links as the last block of <main>, after the article, its
-  // FAQ and the site's own "Keep reading" links, so it only shows to readers
-  // who have finished. Long pages only, so it never sits near the top ad.
-  var END_AD_SLOT = '9006363997';
-  function insertEndAd() {
-    if (document.querySelector('.fc-end-ad')) return;
-    var main = document.querySelector('main');
-    if (!main) return;
-    if (main.getBoundingClientRect().height < window.innerHeight * 2.5) return;
-    var box = document.createElement('div');
-    box.className = 'fc-end-ad';
-    box.innerHTML = '<ins class="adsbygoogle" style="display:block" data-ad-format="autorelaxed"' +
-      ' data-ad-client="' + ADSENSE_CLIENT + '" data-ad-slot="' + END_AD_SLOT + '"></ins>';
-    main.appendChild(box);
-    (window.adsbygoogle = window.adsbygoogle || []).push({});
-  }
-
-  function trackAnchorAd() {
-    if (!window.MutationObserver || !document.body) return;
-    var root = document.documentElement;
-    var last = -1, queued = false;
-    function measure() {
-      queued = false;
-      var h = 0;
-      var a = document.querySelector('ins.adsbygoogle[data-anchor-status="displayed"]');
-      if (a && a.getAttribute('data-anchor-shown') !== 'false') {
-        var r = a.getBoundingClientRect();
-        if (r.height > 0 && r.bottom >= window.innerHeight - 4) h = Math.round(r.height);
-      }
-      if (h !== last) { last = h; root.style.setProperty('--fc-anchor-h', h + 'px'); }
-      // A displayed left side rail sits where the desktop QR card is.
-      var leftRail = false;
-      Array.prototype.forEach.call(document.querySelectorAll('ins.adsbygoogle'), function (el) {
-        if (el === a || leftRail) return;
-        var r = el.getBoundingClientRect();
-        if (r.height > 200 && r.width > 0 && r.left < 340 &&
-            getComputedStyle(el).position === 'fixed' && getComputedStyle(el).display !== 'none') leftRail = true;
-      });
-      root.classList.toggle('fc-left-rail', leftRail);
-    }
-    function schedule() {
-      if (queued) return;
-      queued = true;
-      (window.requestAnimationFrame || setTimeout)(measure);
-    }
-    new MutationObserver(schedule).observe(document.body, {
-      childList: true, subtree: true, attributes: true,
-      attributeFilter: ['data-anchor-status', 'data-anchor-shown', 'style']
-    });
-    window.addEventListener('resize', schedule);
-  }
-
   // ── Consent management ────────────────────────────────────────────────────
-  // Two sources of consent, never both shown to one visitor:
-  //  * EEA/UK/Switzerland on pages with ads: Google's certified CMP (TCF
-  //    v2.2) asks. Ads follow the TC string; analytics follows TCF purposes
-  //    1 (store information) and 8 (measure content performance). The site
-  //    banner is not shown. Stored as "tcf-granted" / "tcf-denied".
-  //  * Everyone else (and EEA visitors on pages without ads, where Google's
-  //    CMP does not load): the site banner. "granted" turns analytics on;
-  //    "denied" keeps analytics off and asks for non-personalised ads.
+  // The site banner asks visitors in the EEA, UK and Switzerland. "granted"
+  // turns analytics on; "denied" keeps it off. "tcf-granted" / "tcf-denied"
+  // are choices stored by a former consent tool and are still honoured.
   // Nothing is pre-ticked.
   var CONSENT_KEY = 'fc_consent_v1';
-  var TCF_WAIT_MS = 4000;
 
   function readConsent() {
     try { return localStorage.getItem(CONSENT_KEY); } catch (e) { return null; }
@@ -455,7 +209,7 @@
     document.documentElement.classList.remove('fc-consent-open');
   }
 
-  // Site-banner choice: covers analytics and (outside TCF) ad signals.
+  // Site-banner choice.
   function applyConsent(granted) {
     if (typeof window.gtag === 'function') {
       window.gtag('consent', 'update', {
@@ -466,11 +220,10 @@
       });
     }
     if (granted) enableAnalytics();
-    else (window.adsbygoogle = window.adsbygoogle || []).requestNonPersonalizedAds = 1;
     hideConsent();
   }
 
-  // TCF choice: analytics only. Ads read the TC string themselves.
+  // Analytics only: the regional default, or a choice from the former tool.
   var analyticsOn = false;
   function applyAnalyticsConsent(granted) {
     if (typeof window.gtag === 'function') {
@@ -483,35 +236,6 @@
   function recordConsent(granted) {
     storeConsent(granted ? 'granted' : 'denied');
     applyConsent(granted);
-  }
-
-  // Calls back once with true when Google's CMP is present and GDPR applies
-  // to this visitor, false otherwise (no CMP within TCF_WAIT_MS, or GDPR does
-  // not apply). Keeps listening for later TCF choices.
-  function watchTcf(cb) {
-    var decided = false, waited = 0;
-    function once(v) { if (!decided) { decided = true; cb(v); } }
-    function listen() {
-      try {
-        window.__tcfapi('addEventListener', 2, function (tc, ok) {
-          if (!ok || !tc || tc.gdprApplies === false) { once(false); return; }
-          if (tc.gdprApplies !== true) return;
-          once(true);
-          if (tc.eventStatus === 'tcloaded' || tc.eventStatus === 'useractioncomplete') {
-            var p = (tc.purpose && tc.purpose.consents) || {};
-            var granted = !!(p[1] && p[8]);
-            storeConsent(granted ? 'tcf-granted' : 'tcf-denied');
-            applyAnalyticsConsent(granted);
-          }
-        });
-      } catch (e) { once(false); }
-    }
-    (function poll() {
-      if (typeof window.__tcfapi === 'function') { listen(); return; }
-      if (waited >= TCF_WAIT_MS) { once(false); return; }
-      waited += 250;
-      setTimeout(poll, 250);
-    })();
   }
 
   function showConsent() {
@@ -543,9 +267,7 @@
         '@media print{' + c + '{display:none}}';
       document.head.appendChild(css);
     }
-    box.innerHTML = (ADS_ENABLED
-      ? '<p>Optional cookies for analytics and personalised ads. Decline keeps analytics off and ads non-personalised. '
-      : '<p>Optional cookies for analytics. Decline keeps analytics off. ') + '<a href="/privacy/">Privacy</a></p>'
+    box.innerHTML = '<p>Optional cookies for analytics. Decline keeps analytics off. <a href="/privacy/">Privacy</a></p>'
       + '<div class="fcc-btns">'
       + '<button type="button" data-consent="no">Decline</button>'
       + '<button type="button" data-consent="yes">Accept all</button>'
@@ -560,30 +282,21 @@
   }
 
   function initConsent() {
-    enableAds();
-    // Google's CMP only loads with the ad script, so only wait for it then.
-    var adsOnPage = !!document.querySelector('script[src*="pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"]');
     var choice = readConsent();
     if (choice === 'granted') applyConsent(true);
     else if (choice === 'denied') applyConsent(false);
     else if (choice === 'tcf-granted' || choice === 'tcf-denied') {
-      // Earlier TCF choice: honour it now; Google's CMP re-reports it (or a
-      // changed one) on pages where it loads.
       applyAnalyticsConsent(choice === 'tcf-granted');
-      watchTcf(function () {});
-    } else if (adsOnPage) {
-      // Google's CMP knows the visitor's region from the IP address.
-      watchTcf(function (tcfApplies) { if (!tcfApplies && !readConsent()) bannerOrDefault(); });
     } else {
       bannerOrDefault();
     }
   }
 
   // Outside the EEA, UK and Switzerland there is no site banner: analytics
-  // runs by default and ads stay personalised. The choice can still be
+  // runs by default. The choice can still be
   // changed from the privacy page ("cookie settings"), and a stored Decline
-  // is always honoured. Where Google's CMP has not answered (pages without
-  // ads), the device time zone decides; an unknown zone keeps the banner.
+  // is always honoured. The device time zone decides the region; an unknown
+  // zone keeps the banner.
   function inConsentRegion() {
     var tz = '';
     try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
@@ -599,12 +312,6 @@
 
   // Lets the privacy page reopen the consent choice ("Cookie settings").
   window.fishcareOpenConsent = function () {
-    var choice = readConsent() || '';
-    if (choice.indexOf('tcf-') === 0 && window.googlefc) {
-      window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
-      window.googlefc.callbackQueue.push(function () { window.googlefc.showRevocationMessage(); });
-      return;
-    }
     try { localStorage.removeItem(CONSENT_KEY); } catch (e) {}
     showConsent();
   };
@@ -1099,16 +806,16 @@
     // homepage search field. Show it only once the visitor has scrolled past
     // the hero, or immediately on pages too short to have a hero.
     // Only one bottom prompt at a time: the bar waits until the consent box
-    // is answered (and hides if the consent box opens later). On pages with
-    // ads it appears later (a third of the way down, at most ~3 screens), and on phones it tucks
+    // is answered (and hides if the consent box opens later). On content
+    // pages it appears later (a third of the way down, at most ~3 screens), and on phones it tucks
     // away while the visitor scrolls down to read, coming back on scroll-up
-    // and near the end of the page, so bar + anchor ad don't cover the text.
+    // and near the end of the page, so the bar doesn't cover the text.
     var root = document.documentElement;
-    var adsPage = root.dataset.adsenseContent === 'true';
+    var contentPage = root.dataset.contentPage === 'true';
     var mobile = platform !== 'desktop';
-    if (adsPage && mobile) root.classList.add('fcab-compact');
+    if (contentPage && mobile) root.classList.add('fcab-compact');
     function threshold() {
-      if (!adsPage) return 400;
+      if (!contentPage) return 400;
       // A third of the way down, but never later than about three screens.
       var depth = (root.scrollHeight - window.innerHeight) * 0.33;
       return Math.max(400, Math.min(depth, window.innerHeight * 3));

@@ -618,7 +618,7 @@ def render_page(p):
         render_methodology(p),
     ])
     return f"""<!DOCTYPE html>
-<html lang="en" data-adsense-content="true">
+<html lang="en" data-content-page="true">
 <head>
 <meta charset="utf-8"/>
 <meta name="apple-itunes-app" content="app-id=6793299571">
@@ -639,8 +639,7 @@ def render_page(p):
 {schema_blocks(p)}
 <style>{CSS}</style>
 <link rel="stylesheet" href="/assets/fishcare-glass-redesign.css?v=20260823-screenshot"/>
-<meta name="google-adsense-account" content="ca-pub-6697313643773879">
-<script defer src="/assets/site-compliance.js?v=20261218"></script>
+<script defer src="/assets/site-compliance.js?v=20261219"></script>
 <script defer src="/assets/app-cta.js?v=20261218"></script>
 </head>
 <body>

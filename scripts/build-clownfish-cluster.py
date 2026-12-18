@@ -37,7 +37,7 @@ FOOTER = ('<footer>© 2026 FishCare AI · {name}<nav class="legal-links" aria-la
 def head(title, desc, canonical, image, schema):
     t = html.unescape(title)
     return f"""<!DOCTYPE html>
-<html lang="en" data-adsense-content="true">
+<html lang="en" data-content-page="true">
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
@@ -56,8 +56,7 @@ def head(title, desc, canonical, image, schema):
 <link rel="preload" as="image" href="{image}" fetchpriority="high"/>
 <link rel="stylesheet" href="/assets/fishcare-glass-redesign.css?v=20260823-screenshot"/>
 <link rel="stylesheet" href="/assets/clownfish-health.css?v=20261008"/>
-<meta name="google-adsense-account" content="ca-pub-6697313643773879"/>
-<script defer src="/assets/site-compliance.js?v=20261218"></script><script defer src="/assets/app-cta.js?v=20261218"></script>
+<script defer src="/assets/site-compliance.js?v=20261219"></script><script defer src="/assets/app-cta.js?v=20261218"></script>
 <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>
 </head>
 <body>

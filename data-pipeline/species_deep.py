@@ -207,7 +207,7 @@ def render_page(c: dict, shell: str) -> str:
     related = "\n".join(f'  <a href="{esc(r["href"])}">{esc(r["label"])}</a>' for r in c["related"])
 
     return f"""<!doctype html>
-<html lang="en" data-adsense-content="true">
+<html lang="en" data-content-page="true">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">

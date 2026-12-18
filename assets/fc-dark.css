@@ -855,7 +855,6 @@ html.fc-dark body :is(.ft,footer) :is(h3,h4,h5){color:#fff!important}
 html.fc-dark body :is(#sl,.shop-links,.sl-note){
   --sl-line:var(--ft-line);--sl-text:var(--ft-ink);--sl-muted:var(--ft-mu);--sl-accent:var(--ft-link);
 }
-html.fc-dark body .fc-header-ad{background:transparent!important;border-bottom:1px solid var(--ft-line)!important}
 
 @media(max-width:720px){
   html.fc-dark body :is(.hero,.guide-hero,.phero) h1{max-width:none!important}

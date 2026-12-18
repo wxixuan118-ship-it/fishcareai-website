@@ -1048,7 +1048,7 @@ def build_page(sp: dict) -> str:
     )
 
     return f"""<!DOCTYPE html>
-<html lang="en" data-adsense-content="true">
+<html lang="en" data-content-page="true">
 <head>
 <meta charset="UTF-8"/>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
@@ -1085,8 +1085,7 @@ def build_page(sp: dict) -> str:
 }}</script>
 <style>{CSS}</style>
 <link rel="stylesheet" href="/assets/fishcare-glass-redesign.css?v=20260801-global-nav"/>
-<meta name="google-adsense-account" content="ca-pub-6697313643773879">
-<script defer src="/assets/site-compliance.js?v=20261218"></script>
+<script defer src="/assets/site-compliance.js?v=20261219"></script>
 </head>
 <body>
 <nav class="nb">

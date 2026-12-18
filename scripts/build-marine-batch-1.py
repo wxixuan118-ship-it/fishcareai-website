@@ -153,7 +153,7 @@ def page(p):
     tools_act = ' act' if is_tool else ''
 
     return f"""<!DOCTYPE html>
-<html lang="en" data-adsense-content="true" data-cms-sync="off">
+<html lang="en" data-content-page="true" data-cms-sync="off">
 <head>
 <meta charset="utf-8"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
@@ -173,8 +173,7 @@ def page(p):
 {style}
 {EXTRA_CSS}
 {GLASS}
-<meta name="google-adsense-account" content="ca-pub-6697313643773879">
-<script defer src="/assets/site-compliance.js?v=20261218"></script>{scripts}
+<script defer src="/assets/site-compliance.js?v=20261219"></script>{scripts}
 <style id="mobile-fit">@media(max-width:860px){{.artlay>*,.sp-layout>*,.wrap>*,.content>*,.layout>*,main>*{{min-width:0}}.artc img,main figure img{{max-width:100%;height:auto}}.fig-scroll{{max-width:100%;overflow-x:auto}}.artc table,main .card table,.content table,.cmp-table{{display:block;max-width:100%;overflow-x:auto}}.artc p,.artc li,.artc td,main .card p{{overflow-wrap:anywhere}}}}</style></head>
 <body>
 <nav class="nb">

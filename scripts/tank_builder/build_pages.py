@@ -135,7 +135,7 @@ def sel(i, label, opts):
 
 presets = "".join(f'<button type="button" data-pre="{i}"><strong>{e(p["name"])}</strong><span>{e(p["note"])}</span><em>' + ", ".join(f'{n} {e(F[k]["n"].lower())}' for k, n in p["fish"].items()) + "</em></button>" for i, p in enumerate(PRESETS))
 page = f'''<!DOCTYPE html>
-<html lang="en" data-adsense-content="true" class="fc-dark">
+<html lang="en" data-content-page="true" class="fc-dark">
 <head>
 <meta charset="UTF-8"/>
 <meta name="apple-itunes-app" content="app-id=6793299571">

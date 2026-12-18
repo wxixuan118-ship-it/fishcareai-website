@@ -120,7 +120,7 @@ html .ftk .ftk-card a.pg{font-size:.8rem;color:var(--ft-link,#7FD0F7)!important;
 .ftk-how{max-width:720px;line-height:1.65}.ftk-how p+p{margin-top:10px}.ftk-how a{color:var(--ft-link,#7FD0F7)}
 
 .ftk-mob{display:none}
-.ftk-undo{position:fixed;z-index:210;left:50%;bottom:calc(24px + var(--fc-anchor-h,0px));transform:translateX(-50%);background:#F3F9FC;color:#0B2E4F;border-radius:12px;padding:6px 8px 6px 16px;display:flex;gap:10px;align-items:center;font-size:.9rem;font-weight:600;box-shadow:0 12px 32px rgba(0,0,0,.4);max-width:calc(100vw - 32px);width:max-content;line-height:1.35}
+.ftk-undo{position:fixed;z-index:210;left:50%;bottom:24px;transform:translateX(-50%);background:#F3F9FC;color:#0B2E4F;border-radius:12px;padding:6px 8px 6px 16px;display:flex;gap:10px;align-items:center;font-size:.9rem;font-weight:600;box-shadow:0 12px 32px rgba(0,0,0,.4);max-width:calc(100vw - 32px);width:max-content;line-height:1.35}
 .ftk-undo button{border:0;background:#0B2E4F;color:#fff;border-radius:8px;min-height:40px;padding:0 14px;font-weight:700;cursor:pointer}
 
 /* ---------- species page ---------- */
@@ -138,7 +138,7 @@ html .ftk ul.ftk-rows li::before{display:none}
 .ftk-say{font-size:.9rem}.ftk-say a{color:var(--ft-link,#7FD0F7)}
 .ftk-fit-out{min-height:24px}
 
-.ftk-bar{position:fixed;z-index:95;right:92px;bottom:24px;translate:0 calc(-1*var(--fc-anchor-h,0px));display:flex;align-items:center;gap:12px;background:#103352;border:1px solid var(--ln2);border-radius:14px;padding:10px 12px 10px 14px;box-shadow:0 14px 36px rgba(0,0,0,.45);text-decoration:none!important;color:var(--ink)!important}
+.ftk-bar{position:fixed;z-index:95;right:92px;bottom:24px;display:flex;align-items:center;gap:12px;background:#103352;border:1px solid var(--ln2);border-radius:14px;padding:10px 12px 10px 14px;box-shadow:0 14px 36px rgba(0,0,0,.45);text-decoration:none!important;color:var(--ink)!important}
 .ftk-bar strong{display:block;font-size:.88rem;color:var(--ink)}.ftk-bar small{color:var(--txt);font-size:.78rem}
 .ftk-dot{width:12px;height:12px;border-radius:50%;background:var(--good);flex:none}
 .ftk-dot[data-lv=warn]{background:var(--warn);border-radius:4px}.ftk-dot[data-lv=bad]{background:var(--bad);border-radius:2px}
@@ -152,7 +152,7 @@ html .ftk ul.ftk-rows li::before{display:none}
   .ftk-mob.ftk-show,.ftk-bar.ftk-show{visibility:visible;opacity:1}
   .ftk-mob strong{display:block;color:var(--ink);font-size:.92rem}.ftk-mob small{font-size:.8rem}
   .ftk-mob button{margin-left:auto}
-  .ftk-undo{bottom:calc(84px + var(--fc-anchor-h,0px))}
+  .ftk-undo{bottom:84px}
   .ftk-bar-t{flex:1;min-width:0}
 }
 @media(max-width:600px){
@@ -171,8 +171,6 @@ html .ftk ul.ftk-rows li::before{display:none}
 /* four cards: one row or two pairs, never 3 + 1 */
 .ftk-species .ftk-cards{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 @media(max-width:1180px){.ftk-species .ftk-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
-/* Auto ads must not land between a fish and its buttons */
-.ftk-cols .google-auto-placed,.ftk-species .google-auto-placed,.ftk-presets .google-auto-placed,.ftk-cols .fc-top-ad{display:none!important}
 /* every nested link inside the block: readable on the panel */
 html .ftk .ftk-more{display:inline-block;margin-top:12px;font-size:.9rem;font-weight:700;color:var(--ft-link,#7FD0F7)!important}
 .ftk-how h3{font-size:1.02rem!important;margin:20px 0 6px!important}

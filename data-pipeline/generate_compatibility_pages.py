@@ -839,7 +839,7 @@ def make_page(slug_a, slug_b):
     </div>'''
 
     return f"""<!DOCTYPE html>
-<html lang="en" data-adsense-content="true">
+<html lang="en" data-content-page="true">
 <head>
 <meta charset="utf-8"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
@@ -865,8 +865,7 @@ def make_page(slug_a, slug_b):
 <script type="application/ld+json">{faq_schema}</script>
 <style>{CSS}</style>
 <link rel="stylesheet" href="/assets/fishcare-glass-redesign.css?v=20260815-compat"/>
-<meta name="google-adsense-account" content="ca-pub-6697313643773879">
-<script defer src="/assets/site-compliance.js?v=20261218"></script><script defer src="/assets/app-cta.js?v=20261218"></script>
+<script defer src="/assets/site-compliance.js?v=20261219"></script><script defer src="/assets/app-cta.js?v=20261218"></script>
 <style id="mobile-fit">@media(max-width:860px){{.artlay>*,.sp-layout>*,.wrap>*,.content>*,.layout>*,main>*{{min-width:0}}.artc img,main figure img{{max-width:100%;height:auto}}.fig-scroll{{max-width:100%;overflow-x:auto}}.artc table,main .card table,.content table,.cmp-table{{display:block;max-width:100%;overflow-x:auto}}.artc p,.artc li,.artc td,main .card p{{overflow-wrap:anywhere}}}}</style></head>
 <body>
 <nav class="nb fishcare-global-nav" id="fishcare-global-navigation" aria-label="Main navigation"><a class="brand" href="/" aria-label="FishCare AI home"><img class="fishcare-logo-img" src="/assets/fishcare-logo.svg" alt="FishCare AI" width="142" height="36"></a><div class="nlinks" id="fishcare-nlinks"><a class="nl" href="/">Home</a><a class="nl" href="/guides/">Guides</a><a class="nl" href="/species">Encyclopedia</a><a class="nl act" href="/compatibility/" aria-current="page">Compatibility</a><a class="nl" href="/fish-health/">Fish Health</a><a class="nl" href="/identify/">Fish ID</a><a class="nl" href="/about/">About</a><a class="nl nl-app-btn" href="/app/">📱 App</a></div><button type="button" class="hbg" aria-label="Open navigation menu" aria-controls="fishcare-nlinks" aria-expanded="false"><span></span><span></span><span></span></button></nav>
@@ -1033,7 +1032,7 @@ def make_index(all_pairs):
     )
 
     return f"""<!DOCTYPE html>
-<html lang="en" data-adsense-content="true">
+<html lang="en" data-content-page="true">
 <head>
 <meta charset="utf-8"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
@@ -1059,8 +1058,7 @@ def make_index(all_pairs):
 @media(max-width:760px){{.g3,.g2{{grid-template-columns:1fr}}}}
 </style>
 <link rel="stylesheet" href="/assets/fishcare-glass-redesign.css?v=20260815-compat"/>
-<meta name="google-adsense-account" content="ca-pub-6697313643773879">
-<script defer src="/assets/site-compliance.js?v=20261218"></script><script defer src="/assets/app-cta.js?v=20261218"></script>
+<script defer src="/assets/site-compliance.js?v=20261219"></script><script defer src="/assets/app-cta.js?v=20261218"></script>
 <style id="mobile-fit">@media(max-width:860px){{.artlay>*,.sp-layout>*,.wrap>*,.content>*,.layout>*,main>*{{min-width:0}}.artc img,main figure img{{max-width:100%;height:auto}}.fig-scroll{{max-width:100%;overflow-x:auto}}.artc table,main .card table,.content table,.cmp-table{{display:block;max-width:100%;overflow-x:auto}}.artc p,.artc li,.artc td,main .card p{{overflow-wrap:anywhere}}}}</style></head>
 <body>
 <nav class="nb fishcare-global-nav" id="fishcare-global-navigation" aria-label="Main navigation"><a class="brand" href="/" aria-label="FishCare AI home"><img class="fishcare-logo-img" src="/assets/fishcare-logo.svg" alt="FishCare AI" width="142" height="36"></a><div class="nlinks" id="fishcare-nlinks"><a class="nl" href="/">Home</a><a class="nl" href="/guides/">Guides</a><a class="nl" href="/species">Encyclopedia</a><a class="nl act" href="/compatibility/" aria-current="page">Compatibility</a><a class="nl" href="/fish-health/">Fish Health</a><a class="nl" href="/identify/">Fish ID</a><a class="nl" href="/about/">About</a><a class="nl nl-app-btn" href="/app/">📱 App</a></div><button type="button" class="hbg" aria-label="Open navigation menu" aria-controls="fishcare-nlinks" aria-expanded="false"><span></span><span></span><span></span></button></nav>

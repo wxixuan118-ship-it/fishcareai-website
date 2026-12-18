@@ -340,7 +340,7 @@ def render(species: str) -> str:
     intro = "".join(f"<p>{p}</p>" for p in h["intro"])
 
     return f"""<!DOCTYPE html>
-<html lang="en" data-adsense-content="true">
+<html lang="en" data-content-page="true">
 <head>
 <meta charset="UTF-8">
 <title>{html.escape(h["title"])}</title>
@@ -464,7 +464,7 @@ def render(species: str) -> str:
 
 {schemas}
 
-<script src="/assets/site-compliance.js?v=20261218"></script>
+<script src="/assets/site-compliance.js?v=20261219"></script>
 
 </body>
 </html>

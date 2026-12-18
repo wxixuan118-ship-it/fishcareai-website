@@ -168,4 +168,3 @@ html body .cw-about .con>*:last-child{margin-bottom:0!important}
   html body .cw-profiles .g4{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 }
 
-html body .fc-header-ad{background:transparent!important;border-bottom:1px solid var(--cw-line)!important}

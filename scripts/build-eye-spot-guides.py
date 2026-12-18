@@ -30,8 +30,8 @@ def between(text: str, start: str, end: str, include_start: bool = True) -> str:
 
 
 # Shared chrome from the fin rot guide.
-STYLES = between(TEMPLATE, "<style>:root", '<meta name="google-adsense-account"')
-SCRIPTS_HEAD = between(TEMPLATE, '<meta name="google-adsense-account"', "<style id=\"mobile-fit\">")
+STYLES = between(TEMPLATE, "<style>:root", '<script defer src="/assets/site-compliance.js')
+SCRIPTS_HEAD = between(TEMPLATE, '<script defer src="/assets/site-compliance.js', "<style id=\"mobile-fit\">")
 MOBILE_AND_REM = between(TEMPLATE, '<style id="mobile-fit">', "</head>")
 NAV = between(TEMPLATE, '<nav class="nb fishcare-global-nav"', "\n\n<main>")
 FOOTER = between(TEMPLATE, '<footer class="ft">', "\n\n<script>")
@@ -400,7 +400,7 @@ def render(g: dict) -> str:
     toc = "".join(f'      <a href="{here}#{sid}">{h2}</a>\n' for sid, h2 in toc_items)
 
     return f"""<!DOCTYPE html>
-<html lang="en" data-adsense-content="true" data-cms-sync="off">
+<html lang="en" data-content-page="true" data-cms-sync="off">
 <head>
 <meta charset="utf-8"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>

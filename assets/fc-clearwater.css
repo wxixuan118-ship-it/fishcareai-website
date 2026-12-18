@@ -196,13 +196,6 @@ html body .fc-btn.fc-alt{background:transparent;color:var(--cw-p)!important;bord
 html body .guide-content figure,html body .aimg{border-radius:var(--cw-r);overflow:hidden;border:1px solid var(--cw-line);background:var(--cw-card)}
 html body .guide-content figcaption{font-size:.86rem;color:var(--cw-mu);padding:10px 14px;position:static}
 
-/* leaderboard now sits under the title band, on the reading surface */
-html body .fc-header-ad{background:transparent!important;border-bottom:1px solid var(--cw-line)!important}
-
-/* ---------- Ad slots: quiet frame that matches the page ---------- */
-html body .google-auto-placed,html body .fc-end-ad,html body [class*="fc-ad"]{
-  background:transparent!important;border-color:var(--cw-line)!important;color:var(--cw-mu);
-}
 
 /* ---------- Mobile ---------- */
 @media(max-width:720px){
