@@ -88,6 +88,28 @@ CATEGORIES = {
     'discus-food': ('Discus pellets and granules', 'discus fish food pellets'),
     'feeding-cone': ('Feeding cones and rings', 'aquarium worm feeder cone'),
     'micro-pellets': ('Micro pellets for small fish', 'micro pellets fish food small'),
+    # Species care guides.
+    'goldfish-food': ('Sinking goldfish pellets', 'sinking goldfish food pellets'),
+    'goldfish-gel': ('Goldfish gel food', 'goldfish gel food'),
+    'tank-40': ('40-gallon aquariums', '40 gallon aquarium'),
+    'tank-20-long': ('20-gallon long aquariums', '20 gallon long aquarium'),
+    'intake-sponge': ('Pre-filter sponges', 'aquarium filter intake sponge'),
+    'pond-aerator': ('Pond air pumps', 'pond aerator air pump'),
+    'pond-deicer': ('Floating pond de-icers', 'floating pond deicer'),
+    'pond-pump': ('Koi pond pumps', 'koi pond pump'),
+    'pond-uv': ('Pond UV clarifiers', 'pond uv clarifier'),
+    'pond-filter': ('Koi pond filters', 'koi pond filter'),
+    'pond-test-kit': ('Liquid pond test kits', 'pond water liquid test kit'),
+    'pond-conditioner': ('Pond water conditioners', 'pond water conditioner dechlorinator'),
+    'filter-socks': ('Filter socks', 'aquarium filter socks'),
+    'auto-top-off': ('Auto top-off systems', 'aquarium auto top off system'),
+    'refractometer': ('Refractometers', 'aquarium salinity refractometer'),
+    'marine-salt': ('Marine salt mix', 'marine salt mix aquarium'),
+    'heater-guard': ('Heater guards', 'aquarium heater guard'),
+    'nori': ('Plain dried nori for fish', 'dried seaweed sheets marine fish'),
+    'seaweed-clip': ('Seaweed clips', 'aquarium seaweed clip'),
+    'herbivore-pellets': ('Spirulina and herbivore pellets', 'marine herbivore spirulina pellets'),
+    'spirulina-flakes': ('Flakes with spirulina', 'spirulina flake fish food'),
     # Tank-size pages (tank-sizes/, tanks/).
     'tank-5': ('5-gallon aquariums', '5 gallon aquarium'),
     'kit-10': ('10-gallon aquarium starter kits', '10 gallon aquarium starter kit'),
@@ -400,6 +422,138 @@ PAGES.update({
     ]),
 })
 
+
+# Species care guides, second batch (2026-12-18). Each note repeats its own page.
+PAGES.update({
+    'guides/discus-fish-care/requirements': ('For testing and steady heat', '<h2 id="water-changes-frequency-and-method">', [
+        ('api-test-kit', 'A liquid kit. Strips are not accurate enough for the tight limits discus need.'),
+        ('heater', 'Submersible, with a thermostat. Over 55 gallons, use two set to the same temperature.'),
+        ('thermometer', 'Check the water with it. Do not rely on the heater dial.'),
+    ]),
+    'guides/discus-fish-care/tank-size': ('A tank and filters for a discus group', '<h2 id="use-the-tank-size-calculator">', [
+        ('tank-75', 'Easier to keep stable than a 55 for a group of six.'),
+        ('canister-filter', 'For a 75 gallon tank, at least 150–225 GPH.'),
+        ('sponge-filter', 'Backup filtration and surface movement in warm water.'),
+    ]),
+    'guides/goldfish-care/feeding': ('A staple food for goldfish', '</section><section id="avoid">', [
+        ('goldfish-food', 'Choose a complete food made for goldfish, in a size your fish can swallow.'),
+    ]),
+    'guides/goldfish-care/tank-setup': ('For a first goldfish tank', '<h2>Maintain without resetting the filter</h2>', [
+        ('tank-40', 'For a first fancy goldfish, 30–40 gallons is a starting point. Choose a long one.'),
+        ('filter', 'Protect the intake, and cycle the filter before adding fish where you can.'),
+        ('water-conditioner', 'Check that it treats both chlorine and chloramine.'),
+    ]),
+    'guides/goldfish-care/pond': ('For summer oxygen and winter ice', '</section><section id="movement">', [
+        ('pond-thermometer', 'Lets you follow the water through heat waves and cold spells.'),
+        ('pond-aerator', 'Adds oxygen. Levels matter most at dawn and during heat waves.'),
+        ('pond-deicer', 'Keeps a gap in the ice for gas exchange. It does not heat the pond.'),
+    ]),
+    'guides/grouper-fish-care/tank-size': ('Filtration and feeding for a grouper tank', '<h2 id="faq">', [
+        ('protein-skimmer', 'Look for one rated at twice the tank volume.'),
+        ('filter-socks', 'Changed twice a week, so a spare set helps.'),
+        ('feeding-tongs', 'Keeps your hand away from a large predator at feeding time.'),
+    ]),
+    'guides/grouper-fish-care/water-parameters': ('Equipment that holds these numbers', '<h2 id="freshwater">', [
+        ('protein-skimmer', 'Rated for twice the tank volume. The most important piece for a grouper.'),
+        ('filter-socks', 'Change them twice a week, especially the day after a feed.'),
+        ('auto-top-off', 'Replaces evaporated water so salinity does not climb.'),
+    ]),
+    'guides/koi-fish-care/feeding': ('Koi food by season, and a thermometer', '<h2 id="how-often">', [
+        ('koi-food', 'For summer, 32–40% protein. Use 3 mm pellets under 6 inches, 5–7 mm for adults.'),
+        ('koi-wheat-germ', 'For spring and autumn, when the water is between 50 and 60°F.'),
+        ('pond-thermometer', 'Read it at mid-depth. Stop feeding below 50°F.'),
+    ]),
+    'guides/koi-fish-care/pond-setup': ('Pump, air and UV for a koi pond', '<h2 id="winter-predators">', [
+        ('pond-pump', 'Size it after head loss: a 2,000-gallon pond needs 1,000–2,000 GPH.'),
+        ('pond-aerator', 'Runs all year, day and night. Add a second air stone before a heat wave.'),
+        ('pond-uv', 'About 10 watts per 1,000 gallons for green water. It does not replace a filter.'),
+    ]),
+    'guides/koi-fish-care/water-parameters': ('For the weekly pond test', '<h2 id="faq">', [
+        ('pond-test-kit', 'Covers ammonia, nitrite and pH in most kits. Check whether KH is included.'),
+        ('pond-conditioner', 'Treat all top-up water. Chloramine does not gas off on standing.'),
+        ('pond-thermometer', 'Koi are comfortable at 59–77°F.'),
+    ]),
+    'guides/oscar-fish-care/tank-size': ('A tank, filter and lid for one oscar', '<h2 id="mistakes">', [
+        ('tank-75', 'The working minimum for one adult. Look for a 48 × 18 inch footprint.'),
+        ('canister-filter', 'Aim for 450–600 GPH of real flow in a 75 gallon tank.'),
+        ('lid', 'A tight, weighted one. Oscars jump.'),
+    ]),
+    'guides/parrot-fish-care/tank-size': ('A tank, filter and lid for blood parrots', '<h2 id="cycling">', [
+        ('tank-55', 'Room for a pair. One fish needs at least 30 gallons.'),
+        ('canister-filter', 'About 350 GPH on the box for a 55 gallon tank. Baffle the outflow.'),
+        ('lid', 'Startled cichlids jump.'),
+    ]),
+    'guides/puffer-fish-care/tank-size': ('For a pea puffer tank', '<h2 id="mistakes">', [
+        ('tank-20-long', 'Holds a calmer group of pea puffers than a 20 tall.'),
+        ('sponge-filter', 'Gentle flow for small tanks. Larger puffers need a canister or a sump.'),
+        ('lid', 'Always. Puffers follow food to the surface and startle easily.'),
+    ]),
+    'guides/puffer-fish-care/water-parameters': ('For mixing and measuring brackish water', '<h2 id="cycling">', [
+        ('refractometer', 'Measures specific gravity, so you can raise it by 0.002 a week at most.'),
+        ('marine-salt', 'For brackish species only. Aquarium salt and table salt will not do.'),
+        ('heater-guard', 'A puffer resting on a hot heater burns, and large ones can crack the glass.'),
+    ]),
+    'guides/rainbow-fish-care/tank-size': ('A tank, flow and lid for a rainbowfish school', '<h2 id="planted">', [
+        ('tank-55', 'Fits 8–10 boesemani or turquoise rainbowfish.'),
+        ('powerhead', 'A small one, for tanks of 4 feet or more. Rainbowfish play in the flow.'),
+        ('lid', 'A tight one. Rainbowfish jump, especially at dawn.'),
+    ]),
+    'guides/snakehead-fish-care/tank-size': ('A filter and lid for a snakehead tank', '<h2 id="mistakes">', [
+        ('canister-filter', 'The hoses seal cleanly through a lid. Guard the intake.'),
+        ('lid', 'Solid, not mesh, and weighted or latched. Leave 2–4 inches of air under it.'),
+    ]),
+    'guides/snakehead-fish-care/water-parameters': ('For weekly tests and the winter cooldown', '<h2 id="cycling">', [
+        ('api-test-kit', 'Test ammonia, nitrite and nitrate weekly with a liquid kit.'),
+        ('thermometer', 'Shows whether the winter cooldown stays within 2–3°F a day.'),
+        ('water-conditioner', 'Dechlorinate everything, including top-off water.'),
+    ]),
+    'guides/tang-fish-care/food': ('Nori, clips and pellets for tangs', '<h2 id="not-eating">', [
+        ('nori', 'Half a sheet a day. Plain supermarket sushi nori is the same seaweed, if unseasoned.'),
+        ('seaweed-clip', 'Holds the sheet in place while the fish graze.'),
+        ('herbivore-pellets', 'Small sinking or slow-sinking ones. Soak them first.'),
+    ]),
+    'guides/tang-fish-care/water-parameters': ('Equipment that keeps a tang tank steady', '<h2 id="faq">', [
+        ('auto-top-off', 'Use it with RO/DI water so salinity does not creep up.'),
+        ('heater-controller', 'Runs two heaters at a set 77°F. Look for one with an alarm.'),
+        ('refractometer', 'Aim for 1.025 specific gravity.'),
+    ]),
+    'guides/telescope-goldfish-care/feeding': ('Food a telescope can find', '</section><section id="station">', [
+        ('goldfish-food', 'Small enough to swallow whole, with fish or krill near the top of the ingredients.'),
+        ('goldfish-gel', 'Soft and easy to place in a dish. Choose a complete recipe.'),
+    ]),
+    'guides/telescope-goldfish-care/tank-size': ('From the equipment checklist', '</section><section id="faq">', [
+        ('api-test-kit', 'A liquid kit for ammonia, nitrite, nitrate and pH.'),
+        ('tank-40', 'Enough for a compatible pair. One telescope needs around 30 gallons.'),
+        ('intake-sponge', 'Stops a slow fish or loose fins being pulled against the filter.'),
+    ]),
+    'guides/telescope-goldfish-care/water-parameters': ('For checking these readings', '</section><section id="response">', [
+        ('api-test-kit', 'Covers ammonia, nitrite, nitrate and pH.'),
+        ('thermometer', 'Check it in the day and overnight before deciding on a heater.'),
+    ]),
+    'guides/angelfish-care': ('A tank, heater and staple food for angelfish', '<h2 id="growth-development">', [
+        ('tank-55', 'For a group of four to six. Check that it is about 20 inches tall.'),
+        ('heater', 'Keep the water at 76–84°F, and check it with a separate thermometer.'),
+        ('angelfish-food', 'A quality cichlid pellet or flake as the everyday staple.'),
+    ]),
+    'guides/goldfish-care': ('A test kit and staple food for goldfish', '<h2 id="types-of-goldfish-fancy-breeds-and-varieties">', [
+        ('api-test-kit', 'Ammonia and nitrite should be undetectable.'),
+        ('goldfish-food', 'A complete food made for goldfish. Sinking pellets help slow feeders.'),
+    ]),
+    'guides/koi-fish-care': ('Filter, air and food for a koi pond', '<h2 id="water-quality">', [
+        ('pond-filter', 'Buy one rated for at least twice your pond volume.'),
+        ('pond-aerator', 'Extra oxygen for warm weather and heavily stocked ponds.'),
+        ('koi-food', 'The main food in warm water. Do not feed below 50°F.'),
+    ]),
+    'guides/molly-fish-care': ('Staple food and a heater for mollies', '</section>\n<section id="types">', [
+        ('spirulina-flakes', 'Look for algae or spirulina in the ingredients.'),
+        ('heater', 'An adjustable one sized for the tank. Check it with a separate thermometer.'),
+    ]),
+    'guides/oscar-fish-care': ('A tank, filter and food for an oscar', '<h2 id="price">', [
+        ('tank-75', 'The working minimum for one adult. A pair needs 125 gallons.'),
+        ('canister-filter', 'Aim for 6–8 times the tank volume per hour.'),
+        ('oscar-food', 'Quality cichlid pellets as the staple. Avoid feeder fish.'),
+    ]),
+})
 
 
 def esc(value):
