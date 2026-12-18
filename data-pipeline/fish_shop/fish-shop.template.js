@@ -1,0 +1,125 @@
+/*
+ * Imperial Tropicals (live fish) affiliate box on compatibility, fish-health, guide
+ * and calculator pages. Built by data-pipeline/fish_shop/build.py; edit the template.
+ * Loaded by app-cta.js. Clicks go to GA4 as buying_box_click, like shop-links.js.
+ */
+(function () {
+  'use strict';
+  var FISH = /*FISH*/{};
+  var PAGES = /*PAGES*/{};
+  var SICK = /disease|not-eating|hole-in-the-head|white-spots|black-spots|color-change|swimming-problems|(^|\/)ich/;
+  var path = location.pathname.replace(/\/?$/, '/');
+
+  function link(handle) {
+    return 'https://imperialtropicals.com/discount/FISHCAREAI?redirect=' +
+      encodeURIComponent('/products/' + handle + '?aff=34') + '&aff=34';
+  }
+  function prefixed(slug) {
+    return Object.keys(FISH).filter(function (k) { return slug.indexOf(k + '-') === 0; })
+      .sort(function (a, b) { return b.length - a.length; })[0];
+  }
+
+  function plan() {
+    var m = path.match(/^\/compatibility\/([^/]+)\/$/);
+    if (m) {
+      var pair = m[1].split('-and-');
+      // Never sell a fish for a pairing the page advises against.
+      var chip = document.querySelector('.verdict-chip');
+      if (pair.length > 1 && (!chip || /not compatible/i.test(chip.textContent))) return null;
+      var caution = chip && /caution/i.test(chip.textContent);
+      return { place: 'fish-compat', keys: pair, each: pair.length > 1 ? 2 : 3,
+        note: caution ? 'This pair needs caution, so read the risks on this page before you buy.' : '' };
+    }
+    m = path.match(/^\/fish-health\/([^/]+)\/$/);
+    if (m) return { place: 'fish-health-fish', keys: [prefixed(m[1])], each: 2, end: true,
+      note: 'Wait until the tank is healthy and the water tests clean, and quarantine new fish first.' };
+    if (SICK.test(path.split('/').slice(3).join('/'))) return null;
+    var page = Object.keys(PAGES).filter(function (p) { return path.indexOf(p) === 0; })
+      .sort(function (a, b) { return b.length - a.length; })[0];
+    if (page) return { place: page.indexOf('/calc') === 0 ? 'fish-calc' : 'fish-guide', keys: [PAGES[page]], each: 3,
+      note: 'Make sure your tank is cycled and big enough first.' };
+    return null;
+  }
+
+  // The spot goes before a heading's own block, so it never lands inside a card; a
+  // wrapper that holds several sections is not a block.
+  function block(el, root) {
+    while (el.parentElement && el.parentElement !== root && el.parentElement.querySelectorAll('h2').length < 2) el = el.parentElement;
+    return el;
+  }
+  function anchor(p) {
+    var main = document.querySelector('article.artc') || document.querySelector('main') || document.querySelector('article');
+    if (!main) return null;
+    if (p.place === 'fish-compat') {
+      var card = main.querySelector('.quant') || main.querySelector('.card');
+      if (card) return block(card, main).nextElementSibling;
+    }
+    if (p.place === 'fish-calc') {
+      // Under the result and whatever boxes already sit there, inside the calculator card.
+      var el = document.getElementById('result');
+      if (!el) return null;
+      while (el.nextElementSibling && el.nextElementSibling.matches('[data-app-cta-auto],.shop-links')) el = el.nextElementSibling;
+      return { under: el };
+    }
+    var heads = Array.prototype.slice.call(main.querySelectorAll('h2'));
+    var end = heads.filter(function (h) { return /faq|frequently asked/i.test(h.id + ' ' + h.textContent); })[0];
+    var spot = p.end ? end : (heads[2] || end);
+    return spot ? block(spot, main) : null;
+  }
+
+  function track(name, p, params) {
+    try {
+      if (typeof window.gtag !== 'function') return;
+      params.placement = p.place;
+      params.link_type = 'affiliate';
+      params.page_path = location.pathname;
+      window.gtag('event', name, params);
+    } catch (e) {}
+  }
+
+  function run() {
+    var p = plan();
+    if (!p || document.querySelector('[data-fish-shop]')) return;
+    var found = p.keys.filter(function (k) { return k && FISH[k]; });
+    var items = [];
+    found.forEach(function (k) { items = items.concat(FISH[k].p.slice(0, p.each)); });
+    var before = items.length && anchor(p);
+    if (!before) return;
+    if (!document.querySelector('link[href*="/assets/shop-links.css"]')) {
+      var css = document.createElement('link');
+      css.rel = 'stylesheet';
+      css.href = '/assets/shop-links.css?v=20261213';
+      document.head.appendChild(css);
+    }
+    var names = found.map(function (k) { return FISH[k].n; }).join(' and ');
+    var box = document.createElement('aside');
+    box.className = 'shop-links';
+    box.setAttribute('data-fish-shop', p.place);
+    box.setAttribute('aria-label', names + ' at Imperial Tropicals');
+    box.innerHTML = '<p class="sl-heading">' + (p.end ? 'Restocking later? ' : '') + names + ' at Imperial Tropicals</p>' +
+      '<p class="sl-note"><strong>Paid links.</strong> We may earn a commission if you buy, at no extra cost to you. ' +
+      'The links apply 5% off (code FISHCAREAI). ' + p.note + ' <a href="/affiliate-disclosure/">Affiliate disclosure</a></p><ul>' +
+      items.map(function (it) {
+        return '<li><div><strong>' + it[0] + '</strong><span>See price and stock on the store page.</span></div><a href="' + link(it[1]) +
+          '" data-category="imperial-' + it[1] + '" target="_blank" rel="sponsored nofollow noopener" aria-label="View ' + it[0].replace(/"/g, '&quot;') +
+          ' at Imperial Tropicals (paid link, opens in a new tab)">View fish</a></li>';
+      }).join('') + '</ul>';
+    if (before.under) before.under.insertAdjacentElement('afterend', box);
+    else before.parentElement.insertBefore(box, before);
+    var links = Array.prototype.slice.call(box.querySelectorAll('a[data-category]'));
+    links.forEach(function (a, i) {
+      a.addEventListener('click', function () {
+        track('buying_box_click', p, { product_id: 'category:' + a.getAttribute('data-category'), position: i + 1, transport_type: 'beacon' });
+      });
+    });
+    if (!('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (es) {
+      if (!es.some(function (e) { return e.isIntersecting; })) return;
+      io.disconnect();
+      track('buying_box_view', p, { product_ids: links.map(function (a) { return 'category:' + a.getAttribute('data-category'); }).join(',') });
+    }, { threshold: 0.5 });
+    io.observe(box);
+  }
+
+  run();
+})();

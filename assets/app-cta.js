@@ -847,6 +847,15 @@
     });
   }
 
+  // Live-fish affiliate box (assets/fish-shop.js picks the fish and the spot).
+  function loadFishShop() {
+    if (!/^\/(compatibility|fish-health|guides|calculators)\/[^/]+/.test(location.pathname)) return;
+    var s = document.createElement('script');
+    s.src = '/assets/fish-shop.js?v=20261219';
+    s.async = true;
+    document.body.appendChild(s);
+  }
+
   function init() {
     initQrSlots();
     initStaticBoxes();
@@ -856,6 +865,7 @@
     placeIdentifyBox();
     placeFishHealthEnd();
     placeHealthShop();
+    loadFishShop();
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
