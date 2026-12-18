@@ -107,6 +107,8 @@
       items.push({ label: t + ' gallon aquarium stands', q: t + ' gallon aquarium stand', why: 'The water alone weighs about ' + Math.round(t * 8.3) + ' lb: use a stand rated for the filled tank.' });
       // After the result and the app box that app-cta.js keeps right under it.
       var anchor = result.nextElementSibling && result.nextElementSibling.hasAttribute('data-app-cta-auto') ? result.nextElementSibling : result;
+      // The live-fish box (fish-shop.js) stays above this one.
+      if (anchor.nextElementSibling && anchor.nextElementSibling.hasAttribute('data-fish-shop')) anchor = anchor.nextElementSibling;
       current = box(anchor, 'tank-size', 'Shopping for a ' + t + ' gallon tank?', items, 'afterend');
     }
     new MutationObserver(sync).observe(result, { childList: true, subtree: true, characterData: true });

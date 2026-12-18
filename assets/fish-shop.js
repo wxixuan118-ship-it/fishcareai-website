@@ -27,12 +27,12 @@
       var chip = document.querySelector('.verdict-chip');
       if (pair.length > 1 && (!chip || /not compatible/i.test(chip.textContent))) return null;
       var caution = chip && /caution/i.test(chip.textContent);
-      return { place: 'fish-compat', keys: pair, each: pair.length > 1 ? 2 : 3,
+      return { place: 'fish-compat', keys: pair, each: pair.length > 1 ? 2 : 3, caution: caution,
         note: caution ? 'This pair needs caution, so read the risks on this page before you buy.' : '' };
     }
     m = path.match(/^\/fish-health\/([^/]+)\/$/);
     if (m) return { place: 'fish-health-fish', keys: [prefixed(m[1])], each: 2, end: true,
-      note: 'Wait until the tank is healthy and the water tests clean, and quarantine new fish first.' };
+      note: 'Wait until the tank is healthy, and quarantine new fish.' };
     if (SICK.test(path.split('/').slice(3).join('/'))) return null;
     var page = Object.keys(PAGES).filter(function (p) { return path.indexOf(p) === 0; })
       .sort(function (a, b) { return b.length - a.length; })[0];
@@ -51,19 +51,36 @@
     var main = document.querySelector('article.artc') || document.querySelector('main') || document.querySelector('article');
     if (!main) return null;
     if (p.place === 'fish-compat') {
-      var card = main.querySelector('.quant') || main.querySelector('.card');
-      if (card) return block(card, main).nextElementSibling;
+      // The verdict is in the page header, so the box follows it. A caution pair shows
+      // its first card (the risks) before the box.
+      var card = main.querySelector('.card');
+      if (card) return p.caution ? { under: block(card, main) } : block(card, main);
     }
     if (p.place === 'fish-calc') {
-      // Under the result and whatever boxes already sit there, inside the calculator card.
+      // Under the result and its app box, above the Amazon box (calc-shop.js keeps it there).
       var el = document.getElementById('result');
       if (!el) return null;
-      while (el.nextElementSibling && el.nextElementSibling.matches('[data-app-cta-auto],.shop-links')) el = el.nextElementSibling;
+      if (el.nextElementSibling && el.nextElementSibling.matches('[data-app-cta-auto]')) el = el.nextElementSibling;
       return { under: el };
     }
     var heads = Array.prototype.slice.call(main.querySelectorAll('h2'));
     var end = heads.filter(function (h) { return /faq|frequently asked/i.test(h.id + ' ' + h.textContent); })[0];
-    var spot = p.end ? end : (heads[2] || end);
+    var spot;
+    if (p.end) {
+      // Fish-health: straight after the treatment section, so the box never delays the fix.
+      var fix = -1;
+      heads.forEach(function (h, i) {
+        if (fix < 0 && (h.id === 'fix' || /what to do|treat|what helps|how to (fix|help)/i.test(h.textContent))) fix = i;
+      });
+      spot = heads[(fix < 0 ? 1 : fix) + 1] || end;
+      if (end && heads.indexOf(spot) > heads.indexOf(end)) spot = end;
+    } else {
+      // Guides: after the introduction, or after the first section when there is none.
+      var range = document.createRange();
+      range.setStart(main, 0);
+      if (heads[0]) range.setEndBefore(heads[0]);
+      spot = range.toString().replace(/\s+/g, ' ').length > 400 ? heads[0] : heads[1] || end;
+    }
     return spot ? block(spot, main) : null;
   }
 
@@ -91,16 +108,21 @@
       css.href = '/assets/shop-links.css?v=20261213';
       document.head.appendChild(css);
     }
+    // One short row per fish, also on phones, so the box can sit high on the page.
+    var style = document.createElement('style');
+    style.textContent = ':is(#sl,.shop-links)[data-fish-shop] li{flex-wrap:nowrap;padding:6px 0}' +
+      ':is(#sl,.shop-links)[data-fish-shop] li>a{min-height:40px}';
+    document.head.appendChild(style);
     var names = found.map(function (k) { return FISH[k].n; }).join(' and ');
     var box = document.createElement('aside');
     box.className = 'shop-links';
     box.setAttribute('data-fish-shop', p.place);
     box.setAttribute('aria-label', names + ' at Imperial Tropicals');
     box.innerHTML = '<p class="sl-heading">' + (p.end ? 'Restocking later? ' : '') + names + ' at Imperial Tropicals</p>' +
-      '<p class="sl-note"><strong>Paid links.</strong> We may earn a commission if you buy, at no extra cost to you. ' +
-      'The links apply 5% off (code FISHCAREAI). ' + p.note + ' <a href="/affiliate-disclosure/">Affiliate disclosure</a></p><ul>' +
+      '<p class="sl-note"><strong>Paid links.</strong> We may earn a commission. 5% off with code FISHCAREAI, applied by the link. ' +
+      p.note + ' <a href="/affiliate-disclosure/">Affiliate disclosure</a></p><ul>' +
       items.map(function (it) {
-        return '<li><div><strong>' + it[0] + '</strong><span>See price and stock on the store page.</span></div><a href="' + link(it[1]) +
+        return '<li><div><strong>' + it[0] + '</strong></div><a href="' + link(it[1]) +
           '" data-category="imperial-' + it[1] + '" target="_blank" rel="sponsored nofollow noopener" aria-label="View ' + it[0].replace(/"/g, '&quot;') +
           ' at Imperial Tropicals (paid link, opens in a new tab)">View fish</a></li>';
       }).join('') + '</ul>';

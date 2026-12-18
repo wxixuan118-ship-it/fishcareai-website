@@ -851,7 +851,7 @@
   function loadFishShop() {
     if (!/^\/(compatibility|fish-health|guides|calculators)\/[^/]+/.test(location.pathname)) return;
     var s = document.createElement('script');
-    s.src = '/assets/fish-shop.js?v=20261219';
+    s.src = '/assets/fish-shop.js?v=20261219b';
     s.async = true;
     document.body.appendChild(s);
   }
