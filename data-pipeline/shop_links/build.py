@@ -30,6 +30,7 @@ ROOT = Path(__file__).resolve().parents[2]
 # guides/betta-fish-care/temperature): scripts/amazon_tags.py rewrites those.
 TAG_CALC = 'fishcareai-calc-20'        # calculators/ and tools/
 TAG_SPECIES = 'fishcareai-species-20'  # guides/<species>-fish-care/ and goldfish-care/
+TAG_COMPAT = 'fishcareai-compat-20'    # compatibility/ (boxes come from compat.py)
 TAG_GEAR = 'fishcareai-gear-20'        # every other guide and aquascaping page
 SPECIES_GUIDE = re.compile(r'^guides/[a-z-]*fish-care(/|$)')
 
@@ -37,6 +38,8 @@ SPECIES_GUIDE = re.compile(r'^guides/[a-z-]*fish-care(/|$)')
 def tag_for(page):
     if page.startswith(('calculators/', 'tools/')):
         return TAG_CALC
+    if page.startswith('compatibility/'):
+        return TAG_COMPAT
     if SPECIES_GUIDE.match(page):
         return TAG_SPECIES
     return TAG_GEAR
@@ -113,6 +116,8 @@ CATEGORIES = {
     # Tank-size pages (tank-sizes/, tanks/).
     'tank-5': ('5-gallon aquariums', '5 gallon aquarium'),
     'kit-10': ('10-gallon aquarium starter kits', '10 gallon aquarium starter kit'),
+    'tank-20': ('20-gallon aquariums', '20 gallon aquarium'),
+    'tank-125': ('125-gallon aquariums', '125 gallon aquarium'),
     'tank-29': ('29-gallon aquariums', '29 gallon aquarium'),
     'tank-40-breeder': ('40-gallon breeder tanks', '40 gallon breeder aquarium'),
     'tank-50': ('50-gallon aquariums', '50 gallon aquarium'),
