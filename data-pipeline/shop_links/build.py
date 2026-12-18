@@ -88,6 +88,27 @@ CATEGORIES = {
     'discus-food': ('Discus pellets and granules', 'discus fish food pellets'),
     'feeding-cone': ('Feeding cones and rings', 'aquarium worm feeder cone'),
     'micro-pellets': ('Micro pellets for small fish', 'micro pellets fish food small'),
+    # Tank-size pages (tank-sizes/, tanks/).
+    'tank-5': ('5-gallon aquariums', '5 gallon aquarium'),
+    'kit-10': ('10-gallon aquarium starter kits', '10 gallon aquarium starter kit'),
+    'tank-29': ('29-gallon aquariums', '29 gallon aquarium'),
+    'tank-40-breeder': ('40-gallon breeder tanks', '40 gallon breeder aquarium'),
+    'tank-50': ('50-gallon aquariums', '50 gallon aquarium'),
+    'tank-55': ('55-gallon aquariums', '55 gallon aquarium'),
+    'hob-filter-10': ('Filters for 10–20 gallons', 'hang on back aquarium filter 10 20 gallon'),
+    'hob-filter-20': ('Hang-on-back filters for 20–40 gallons', 'hang on back aquarium filter 20 40 gallon'),
+    'hob-filter-30': ('Hang-on-back filters for 30–55 gallons', 'hang on back aquarium filter 30 55 gallon'),
+    'heater-25': ('25 W adjustable heaters', '25W adjustable aquarium heater'),
+    'heater-50': ('50 W adjustable heaters', '50W adjustable aquarium heater'),
+    'heater-100': ('100 W adjustable heaters', '100W adjustable aquarium heater'),
+    'heater-150': ('150 W adjustable heaters', '150W adjustable aquarium heater'),
+    'heater-200': ('200 W adjustable heaters', '200W adjustable aquarium heater'),
+    'heater-250': ('250 W adjustable heaters', '250W adjustable aquarium heater'),
+    'heater-controller': ('Heater controllers', 'aquarium heater temperature controller'),
+    'stand-30x12': ('Stands for 29-gallon tanks', '29 gallon aquarium stand 30 x 12'),
+    'stand-36x18': ('Stands for 40-gallon breeders', '40 gallon breeder aquarium stand 36 x 18'),
+    'stand-55': ('Stands for 55-gallon tanks', '55 gallon aquarium stand 48 inch'),
+    'stand-75': ('Stands for 75-gallon tanks', '75 gallon aquarium stand 48 x 18'),
     # Campaign products (PRODUCT_PAGES). The search is a fallback only.
     'coospider-uv-600': ('Coospider 600 GPH filter with UV light', 'coospider aquarium filter uv 600gph'),
     'coospider-jup-01': ('Coospider JUP-01 filter with 9 W UV light', 'coospider jup-01'),
@@ -311,6 +332,74 @@ PAGES = {
         ('canister-filter', 'Results may include small models. Look for one rated for at least twice your tank volume: 150 gallons or more for a 75-gallon tank.'),
     ]),
 }
+
+
+# Tank-size pages: the box closes the equipment section, and every size repeats that section's
+# figures. No tanks for 100 and 125 gallons: those are mostly sold by local stores.
+EQUIPMENT_END = '</section>\n<section class="ts-card" id="water">'
+PAGES.update({
+    'tank-sizes/5-gallon-fish-tank': ('Equipment sized for a 5 gallon tank', EQUIPMENT_END, [
+        ('tank-5', 'About 60 lb once it is running, so a solid, level desk or dresser will hold it.'),
+        ('sponge-filter', 'Gentle and shrimp-safe. Needs a small air pump; aim for about 20–30 GPH.'),
+        ('heater-25', 'Enough for a betta in most rooms. Skip larger heaters and fixed “preset” ones.'),
+    ]),
+    'tank-sizes/10-gallon-fish-tank': ('Equipment sized for a 10 gallon tank', EQUIPMENT_END, [
+        ('kit-10', 'Check the filter and heater in the box against the sizes above.'),
+        ('hob-filter-10', 'About 40–60 GPH. Add a pre-filter sponge to the intake for shrimp and fry.'),
+        ('heater-50', 'One adjustable 50 W heater covers almost every home.'),
+    ]),
+    'tank-sizes/20-gallon-fish-tank': ('Equipment sized for a 20 gallon tank', EQUIPMENT_END, [
+        ('tank-kit', 'Check whether it is a 20 high or a 20 long: the light and stand differ.'),
+        ('hob-filter-20', 'About 80–120 GPH of rated flow. Go toward the top for goldfish or livebearers.'),
+        ('heater-100', 'One covers most homes. Check it with a separate thermometer.'),
+    ]),
+    'tank-sizes/29-gallon-fish-tank': ('Equipment sized for a 29 gallon tank', EQUIPMENT_END, [
+        ('tank-29', 'Same 30 × 12 inch footprint as a 20 long, but 18 inches tall.'),
+        ('hob-filter-30', 'About 120–180 GPH of rated flow. Go toward the top for goldfish or cichlids.'),
+        ('heater-150', 'One suits most homes. A goldfish tank needs none.'),
+        ('stand-30x12', 'About 320 lb running: use a purpose-built stand, not household furniture.'),
+    ]),
+    'tank-sizes/40-gallon-fish-tank': ('Equipment sized for a 40 breeder', EQUIPMENT_END, [
+        ('tank-40-breeder', 'Look for the 36 × 18 inch footprint.'),
+        ('canister-filter', 'About 160–240 GPH of rated flow. Go to the top for goldfish and cichlids.'),
+        ('heater-200', 'One 200 W heater suits most homes. Goldfish tanks need none.'),
+        ('stand-36x18', 'A 36 × 12 stand leaves the edges of a breeder unsupported.'),
+    ]),
+    'tank-sizes/50-gallon-fish-tank': ('Equipment sized for a 50 gallon tank', EQUIPMENT_END, [
+        ('tank-50', 'Check the footprint first: 50s come in 36-inch and 48-inch lengths.'),
+        ('canister-filter', 'Look for about 300–400 GPH on the box to get a true 200–300 GPH.'),
+        ('heater-150', 'Enough in a 70°F room. A cool room or 84°F water may need 250 W.'),
+    ]),
+    'tank-sizes/55-gallon-fish-tank': ('Equipment sized for a 55 gallon tank', EQUIPMENT_END, [
+        ('tank-55', 'The standard 4-foot size. Plan the stand and the floor before you buy.'),
+        ('canister-filter', 'About 220–330 GPH. Go toward the top for rainbowfish, mbuna or livebearers.'),
+        ('heater-150', 'Two at opposite ends heat more evenly, and one is a backup.'),
+        ('stand-55', 'About 600 lb running: the stand must be built for a 55 and sit level.'),
+    ]),
+    'tanks/75-gallon-fish-tank': ('Equipment sized for a 75 gallon tank', EQUIPMENT_END, [
+        ('tank-75', 'Plan the stand and the floor before you buy.'),
+        ('canister-filter', 'One rated for 150+ gallons, or two medium ones: about 300–450 GPH in all.'),
+        ('heater-150', 'Most keepers fit two, at opposite ends. Guard them in oscar or cichlid tanks.'),
+        ('stand-75', 'Look for 48 × 18 inches. A 55 stand is 5 inches too shallow.'),
+    ]),
+    'tank-sizes/100-gallon-fish-tank': ('Equipment sized for a 100 gallon tank', EQUIPMENT_END, [
+        ('canister-filter', 'Two mid-size canisters let you clean one at a time. Ignore “up to 100 gallons” labels.'),
+        ('heater-250', 'Two, at opposite ends, cover warm discus water or a cool room.'),
+        ('thermometer', 'A digital one at each end shows whether the heaters agree.'),
+    ]),
+    'tanks/125-gallon-fish-tank': ('Equipment sized for a 125 gallon tank', EQUIPMENT_END, [
+        ('canister-filter', 'Two at opposite ends, about 500–750 GPH in all. Go toward the top for oscars.'),
+        ('heater-200', 'Usually two, at opposite ends. Discus at 84°F or a cold room need more.'),
+        ('heater-controller', 'Protects against a heater that sticks on, the bigger risk at this size.'),
+    ]),
+    'tanks': ('Shop by tank size', '<div><section><h2>Weight Considerations and Floor Support</h2>', [
+        ('kit-10', 'A small first tank. Check the filter and heater that come in the box.'),
+        ('tank-kit', 'More room for a community than a 10, and steadier water.'),
+        ('tank-55', 'A 4-foot tank. It weighs about 600 lb running.'),
+        ('stand', 'Match the stand to the exact footprint of the tank.'),
+    ]),
+})
+
 
 
 def esc(value):
