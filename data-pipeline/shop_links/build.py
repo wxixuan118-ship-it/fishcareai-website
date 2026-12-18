@@ -84,6 +84,10 @@ CATEGORIES = {
     'koi-wheat-germ': ('Wheat germ koi food', 'wheat germ koi food'),
     'koi-food': ('Koi staple and growth food', 'koi fish food pellets'),
     'pond-thermometer': ('Pond thermometers', 'pond thermometer'),
+    'angelfish-food': ('Angelfish and cichlid pellets', 'angelfish food pellets'),
+    'discus-food': ('Discus pellets and granules', 'discus fish food pellets'),
+    'feeding-cone': ('Feeding cones and rings', 'aquarium worm feeder cone'),
+    'micro-pellets': ('Micro pellets for small fish', 'micro pellets fish food small'),
     # Campaign products (PRODUCT_PAGES). The search is a fallback only.
     'coospider-uv-600': ('Coospider 600 GPH filter with UV light', 'coospider aquarium filter uv 600gph'),
     'coospider-jup-01': ('Coospider JUP-01 filter with 9 W UV light', 'coospider jup-01'),
@@ -277,6 +281,31 @@ PAGES = {
         ('pond-thermometer', 'Feeding goes by water temperature, so measure the pond, not the air.'),
         ('koi-wheat-germ', 'For roughly 50–59 °F, as in the season guide above.'),
         ('koi-food', 'Staple or growth food for warmer water. Buy a pellet size your koi can take and a bag you will use within the season.'),
+    ]),
+    # Added 2026-12-17 from 90 days of GSC food and treatment queries. No medicine links:
+    # the treatment pages get the testing and water-change kit their day-0 steps call for.
+    'guides/what-do-angelfish-eat': ('A staple food for angelfish', '<h2 id="feeding-angelfish-fry">', [
+        ('angelfish-food', 'Choose a cichlid pellet or tropical flake with a named fish or shrimp protein near the start of the ingredients, and little dust.'),
+    ]),
+    'guides/puffer-fish-care/food': ('For target-feeding hard-shelled food', '<h2 id="snails">', [
+        ('feeding-tweezers', 'Puffers rarely take pellets, so you will be feeding snails, clams and shrimp pieces as in the table above. Long tweezers with blunt tips keep your fingers away from the beak.'),
+    ]),
+    'guides/discus-fish-care/food': ('Pellets and a feeding cone for discus', '<h2 id="feeding-frequency-and-portions">', [
+        ('discus-food', 'Look for a food made for discus with 45% or more crude protein. Mix it with bloodworms at first if your fish are reluctant.'),
+        ('feeding-cone', 'Holds bloodworms in one place so less ends up in the gravel.'),
+    ]),
+    'guides/rainbow-fish-care/food': ('Food small enough for rainbowfish', '<h2 id="schedule">', [
+        ('micro-pellets', 'Choose 0.5–1 mm pellets with about 40% protein or more. As the table explains, larger pellets get spat out and foul the water.'),
+    ]),
+    'guides/fin-rot-treatment': ('For the day-0 test and daily water changes', '<h2 id="antibiotics">', [
+        ('api-test-kit', 'Day 0 starts with ammonia, nitrite and nitrate. Retest before each water change.'),
+        ('water-conditioner', 'Treat every bucket of tap water before it goes in.'),
+        ('quarantine-tank', 'A small separate tank for the fish if you have to start medicine.'),
+    ]),
+    'guides/cloudy-eye-treatment': ('For the day-0 test and daily water changes', '<h2 id="antibiotics">', [
+        ('api-test-kit', 'Day 0 starts with ammonia, nitrite, nitrate and pH. Keep the pH steady from change to change.'),
+        ('water-conditioner', 'Treat every bucket of tap water before it goes in.'),
+        ('quarantine-tank', 'A small hospital tank, in case the eye gets worse and you have to start medicine.'),
     ]),
     'calculators/oscar-fish-tank-size': ('Filters strong enough for an oscar', '  </div>\n\n  <!-- SPECS SIDEBAR -->', [
         ('canister-filter', 'Results may include small models. Look for one rated for at least twice your tank volume: 150 gallons or more for a 75-gallon tank.'),
