@@ -862,7 +862,7 @@
       'align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.35);' +
       'transition:transform .15s ease;text-decoration:none;padding:0}' +
       '#fishcare-fab .ffab-btn:hover{transform:scale(1.08)}' +
-      '#fishcare-fab .ffab-coffee{background:#FFDD00;color:#000;font-size:24px}' +
+      '#fishcare-fab .ffab-coffee{background:#173952;color:#fff;font-size:19px}' +
       '#fishcare-fab .ffab-feedback{background:#fff!important;color:#0F3D6E!important;border:0!important;padding:0!important}' +
       '#fishcare-feedback.ffab-panel{position:fixed;right:20px;bottom:150px;z-index:1001;width:320px;max-width:calc(100vw - 32px);' +
       'background:rgba(4,25,41,.98);color:#fff;border:1px solid rgba(125,235,255,.35);border-radius:16px;' +
@@ -978,7 +978,30 @@
     }
     ensureContentSchema();
     initConsent();
-    setupAppBanner();
+    // Pages with their own app card, sticky bar and shopping boxes (care-actions.js).
+    // app-cta.js reads the context and skips its app boxes there.
+    var pathKey = location.pathname.replace(/(?:index\.html)?\/?$/, '');
+    var context = {
+      '/guides': 'guides', '/guides/betta-fish-care': 'betta',
+      '/tools': 'tools', '/tools/water-parameter-checker': 'water',
+      '/compatibility': 'compatibility', '/compatibility/betta-fish-and-goldfish': 'pair',
+      '/fish-health': 'health', '/fish-health/betta-fish-black-spots': 'spots'
+    }[pathKey];
+    if (/^\/identify\/(reef|florida|gulf-of-mexico)-fish-identification$/.test(pathKey)) context = 'field';
+    if (!context) {
+      setupAppBanner();
+    } else if (!document.body.getAttribute('data-fc-context')) {
+      document.body.setAttribute('data-fc-context', context);
+      var css = document.createElement('link');
+      css.rel = 'stylesheet';
+      css.href = '/assets/care-actions.css?v=20261219a';
+      document.head.appendChild(css);
+      var script = document.createElement('script');
+      script.setAttribute('data-context', context);
+      script.src = '/assets/care-actions.js?v=20261219a';
+      script.onerror = setupAppBanner;
+      document.body.appendChild(script);
+    }
     registerServiceWorker();
   }
 

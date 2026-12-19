@@ -849,15 +849,92 @@
 
   // Live-fish affiliate box (assets/fish-shop.js picks the fish and the spot).
   function loadFishShop() {
-    if (!/^\/(compatibility|fish-health|guides|calculators)\/[^/]+/.test(location.pathname)) return;
+    if (!/^\/(compatibility|fish-health|guides|calculators)\//.test(location.pathname)) return;
+    if (/^\/guides\/betta-fish-care\/?$/.test(location.pathname)) return;
     var s = document.createElement('script');
     s.src = '/assets/fish-shop.js?v=20261219b';
+    s.onload = function () {
+      if (!document.querySelector('[data-fish-shop]')) loadDirectory();
+    };
     s.async = true;
     document.body.appendChild(s);
   }
 
+  // Freshwater compatibility, guide and tank-size pages with no product match in
+  // fish-shop.js: one Imperial Tropicals store link instead. Saltwater species, sick-fish
+  // guides and /fish-health/ pages get nothing. On a pair the page advises against, the
+  // copy points to other fish and never to this pair.
+  function loadDirectory() {
+    var parts = location.pathname.replace(/(?:index\.html)?\/?$/, '').split('/');
+    var group = parts[1], slug = parts[2] || '', sub = parts[3] || '';
+    var freshwater = /(?:^|-)(?:betta-fish|angelfish|guppy|goldfish|discus|oscar|molly|swordtail|platy|danio|pleco|tetra|barb|gourami|loach|rasbora|cichlid|cory|corydoras|ram|rainbowfish|otocinclus|silver-dollar|senegal-bichir|african-butterfly-fish|rainbow-shark)$/;
+    var compat = group === 'compatibility' && !sub && (!slug || slug.split('-and-').every(function (s) { return s !== 'flame-angelfish' && freshwater.test(s); }));
+    var guide = group === 'guides' && (!sub || /^(types|male-vs-female|tank-mates)$/.test(sub)) &&
+      /^(?:(?:angelfish|betta|betta-fish|guppy|guppy-fish|molly|molly-fish|discus|discus-fish|oscar|oscar-fish|goldfish|rainbow-fish|zebra-danio-fish|cardinal-tetra|neon-tetra|corydoras|bristlenose-pleco|german-blue-ram|otocinclus|julii-cory|panda-cory|pygmy-cory|swordtail|platy|pleco)-care(?:-guide)?|angelfish-tank-mates|swordtail-fish-care-and-breeding)$/.test(slug);
+    var calculator = group === 'calculators' && /^(angelfish|betta-fish|discus-fish|goldfish|guppy|molly-fish|oscar-fish|rainbow-fish|swordtail-fish|zebra-danio)-tank-size$/.test(slug);
+    if (!compat && !guide && !calculator) return;
+
+    var chip = document.querySelector('.verdict-chip');
+    var avoid = slug.indexOf('-and-') !== -1 && !/^[^a-z]*compatible\b/i.test(chip ? chip.textContent : '');
+    var root = document.querySelector('main article,article.artc,main,.artc,.article') || document;
+    var headings = Array.prototype.slice.call(root.querySelectorAll('h2'));
+    var result = document.querySelector('#result');
+    var anchor = calculator ? result && (result.closest('.calc-wrap') || result)
+      : compat ? document.querySelector('main > .card,main > section,.sec') || headings[1]
+      : (headings.filter(function (h) { return /buying|where to buy|how much.*cost|choosing|tank mates/i.test(h.textContent); })[0] || {}).nextElementSibling || headings[2];
+    if (!anchor) return;
+    // After the app box, whichever of the two loads first.
+    var next = anchor.nextElementSibling;
+    if (next && next.matches('#care-promo,[data-app-cta-auto]')) anchor = next;
+
+    var title = avoid ? 'Explore other freshwater fish' : 'Looking for your next freshwater fish?';
+    var body = avoid ? 'Review the compatibility verdict above before choosing a different tank mate.'
+      : calculator ? 'Check adult size and group needs before stocking a fully cycled tank.'
+      : 'Check stock, shipping to your area and the live arrival policy before ordering.';
+    var box = document.createElement('aside');
+    box.id = 'live-fish';
+    box.setAttribute('data-imperial', group);
+    box.setAttribute('aria-label', 'Imperial Tropicals, paid link');
+    box.style.cssText = 'clear:both;grid-column:1/-1;box-sizing:border-box;display:flex;align-items:center;flex-wrap:wrap;gap:18px;margin:24px auto;max-width:min(970px,calc(100vw - 32px));padding:clamp(18px,3vw,28px);background:linear-gradient(115deg,#092338,#104d55);border:1px solid #37717a;border-radius:18px;text-align:left;scroll-margin-top:96px';
+    box.innerHTML = '<div style="flex:1 1 265px"><span style="color:#83e8d8;font:750 11px system-ui;letter-spacing:1.3px">IMPERIAL TROPICALS · LIVE FISH</span>' +
+      '<div role="heading" aria-level="3" style="color:#fff;font:750 24px/1.2 system-ui;margin:9px 0">' + title + '</div>' +
+      '<div style="color:#c8dfeb;font:15px/1.5 system-ui">' + body + '</div>' +
+      '<div style="color:#bdd4df;font:12px/1.5 system-ui;margin-top:12px">Paid link. We may earn a commission. 5% off with code FISHCAREAI, applied by the link. <a href="/affiliate-disclosure/" style="color:#9ce6fc!important">Affiliate disclosure</a></div></div>' +
+      '<a data-category="imperial-freshwater" href="https://imperialtropicals.com/discount/FISHCAREAI?aff=34" target="_blank" rel="sponsored nofollow noopener" aria-label="Browse freshwater fish at Imperial Tropicals (paid link, opens in a new tab)" style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;box-sizing:border-box;padding:12px 17px;background:#ffb547!important;color:#231806!important;border-radius:11px;font:750 14px system-ui;text-decoration:none!important">Browse freshwater fish ↗</a>';
+    if (guide && anchor.tagName === 'H2') anchor.insertAdjacentElement('beforebegin', box);
+    else anchor.insertAdjacentElement('afterend', box);
+
+    // Same events as fish-shop.js.
+    var placement = { compatibility: 'fish-compat', guides: 'fish-guide', calculators: 'fish-calc' }[group] + '-store';
+    function ev(name, params) {
+      try {
+        if (typeof window.gtag !== 'function') return;
+        params.placement = placement;
+        params.link_type = 'affiliate';
+        params.page_path = location.pathname;
+        window.gtag('event', name, params);
+      } catch (e) {}
+    }
+    box.querySelector('a[data-category]').addEventListener('click', function () {
+      ev('buying_box_click', { product_id: 'category:imperial-freshwater', position: 1, transport_type: 'beacon' });
+    });
+    if (!('IntersectionObserver' in window)) return;
+    var observer = new IntersectionObserver(function (entries) {
+      if (!entries.some(function (entry) { return entry.isIntersecting; })) return;
+      observer.disconnect();
+      ev('buying_box_view', { product_ids: 'category:imperial-freshwater' });
+    }, { threshold: 0.5 });
+    observer.observe(box);
+  }
+
   function init() {
     initQrSlots();
+    // Pages with their own app card from care-actions.js (see site-compliance.js init()).
+    if (document.body.getAttribute('data-fc-context')) {
+      placeHealthShop();
+      loadFishShop();
+      return;
+    }
     initStaticBoxes();
     initLinkGroups();
     if (toolName) initToolBox();

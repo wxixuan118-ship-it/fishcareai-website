@@ -17,6 +17,9 @@
   }
 
   function setup(box) {
+    // Pages with a partner box include this script twice; count each box once.
+    if (box.getAttribute('data-tracked')) return;
+    box.setAttribute('data-tracked', '1');
     var links = Array.prototype.slice.call(box.querySelectorAll('a[data-category]'));
     function id(link) { return 'category:' + link.getAttribute('data-category'); }
 
