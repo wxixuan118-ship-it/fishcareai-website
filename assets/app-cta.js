@@ -34,24 +34,20 @@
  *
  * Every box also has a source (SOURCES: health, freshwater, reef, koi,
  * identify), picked from its audience by sourceOf(). The source sets the button
- * ("Track My Reef Tank"), the "First tank free" / "First pond free" note, the
+ * ("Track My Reef Tank"), the "Free to download" note, the
  * desktop landing page (/aquarium-app/, /saltwater-aquarium-app/,
  * /koi-pond-app/) and the store attribution: App Store ct=<source> (with pt),
  * Google Play referrer utm_source=website&utm_campaign=<source>. Every view and
  * click event carries source and cta_text. Custom store pages are not approved
  * yet, so all sources open the generic store listing.
  *
- * Copy here describes what is live in BOTH stores (app 1.3.x): tanks and ponds
- * with care plans and reminders, water test logging, test strip photo reading
- * (not for ponds), AI photo health checks and fish ID, Ask FishCare, guest use
- * and FishCare Plus. Free: the first tank or pond; 3 test reads, 5 Ask FishCare
- * questions and 1 AI photo look a month; 30 days of water history. Plus still
- * has a daily cap, so say "no monthly limit", never "unlimited". Pond salt and
- * temperature-based feeding are free. Do not describe 1.4.0 features (new
- * paywalls, the in-app fish guide, reef trend chart, recovery photo compare)
- * until 1.4.0 is live in both stores. Check ../fishcare-ai-app/src (Scan.tsx,
- * StripScan.tsx, Ask.tsx, App.tsx FREE_HISTORY_DAYS) before changing what it
- * promises.
+ * Copy here must match app 1.5.0 (hard paywall): the download is free, a first
+ * health check for a sick fish is free to run and shows the risk level and first
+ * steps, and everything else needs a subscription (FishCare Plus, or FishCare
+ * Identify for identifying fish only). People who joined before 1.5.0 keep their
+ * old free access, so never tell existing users they lose it. Plus still has a
+ * daily cap: say "no monthly limit", never "unlimited". Never promise a free tank
+ * or free identifications.
  */
 (function () {
   'use strict';
@@ -96,10 +92,10 @@
   // Custom store product pages are not approved yet: every source opens the
   // generic listing, attributed by ct / referrer (storeLink()).
   var SOURCES = {
-    health: { button: 'Track My Fish’s Recovery', note: 'First tank free', page: '/app/#for-sick-fish' },
-    freshwater: { button: 'Manage My Aquarium', note: 'First tank free', page: '/aquarium-app/' },
-    reef: { button: 'Track My Reef Tank', note: 'First tank free', page: '/saltwater-aquarium-app/' },
-    koi: { button: 'Protect My Koi', note: 'First pond free', page: '/koi-pond-app/' },
+    health: { button: 'Track My Fish’s Recovery', note: 'Free to download', page: '/app/#for-sick-fish' },
+    freshwater: { button: 'Manage My Aquarium', note: 'Free to download', page: '/aquarium-app/' },
+    reef: { button: 'Track My Reef Tank', note: 'Free to download', page: '/saltwater-aquarium-app/' },
+    koi: { button: 'Protect My Koi', note: 'Free to download', page: '/koi-pond-app/' },
     identify: { button: 'Identify My Fish', note: '', page: '/identify/' }
   };
 
@@ -109,62 +105,62 @@
     sick: {
       heading: '🩺 Keep track of how your fish recovers',
       body: 'Add your tank to FishCare AI, log each water test and run an AI photo health check when something changes. Reminders keep water changes and the next test on schedule.',
-      plus: 'Free for your first tank, with one AI photo health check a month. FishCare Plus adds more tanks and removes the monthly limit.',
+      plus: 'A first health check is free, with the risk level and first steps. The full plan and follow-ups need FishCare Plus.',
       anchor: 'for-sick-fish'
     },
     // Saltwater disease pages: the reef action, written for a sick fish.
     reefHealth: {
       heading: '🪸 Keep your reef water steady while fish recover',
       body: 'Log salinity, alkalinity, calcium and temperature in FishCare AI and see each reading against its target range. Run an AI photo health check when something changes.',
-      plus: 'Free for your first tank, with 30 days of history and one AI photo health check a month. FishCare Plus adds more tanks, keeps every reading and removes the monthly limit.',
+      plus: 'A first health check is free, with the risk level and first steps. The full plan, reef log and charts need FishCare Plus.',
       anchor: 'for-saltwater'
     },
     water: {
       heading: '💧 Tired of matching test colors by eye?',
       body: 'Snap the strip or color card. FishCare AI reads it, charts each value against the safe range and reminds you when to test again.',
-      plus: 'Free: 3 test reads a month and 30 days of history for your first tank. FishCare Plus removes the monthly limit and keeps the full history.',
+      plus: 'Test photo reading, charts and reminders are part of a FishCare Plus subscription.',
       anchor: 'for-water-testing'
     },
     cycle: {
       heading: '🧪 Cycling a new tank?',
       body: 'Log ammonia, nitrite and nitrate in FishCare AI as the tank cycles and see each reading against its safe range. A reminder tells you when to test again.',
-      plus: 'Free for your first tank, with 30 days of history. FishCare Plus adds more tanks and keeps the full history.',
+      plus: 'Tank logs, charts and reminders are part of a FishCare Plus subscription.',
       anchor: 'for-new-tanks'
     },
     stock: {
       heading: '🐟 About to add a fish?',
       body: 'Add your tank to FishCare AI and ask FishCare before you buy: answers use your tank\'s size, water type and the fish already in it. A care plan with reminders keeps the tank on track.',
-      plus: 'Free for your first tank, with 5 Ask FishCare questions a month. FishCare Plus adds more tanks and removes the monthly limit.',
+      plus: 'Tanks, care plans and Ask FishCare are part of a FishCare Plus subscription.',
       anchor: 'for-stocking'
     },
     feeding: {
       heading: '⏰ Never wonder "did I feed them?"',
       body: 'FishCare AI reminds you when to feed and when to change the water, and keeps a record for each tank. Not sure how much to feed? Ask FishCare answers from your tank\'s own details.',
-      plus: 'Care plans, reminders and records are free for your first tank, with 5 Ask FishCare questions a month. FishCare Plus adds more tanks and removes the monthly limit.',
+      plus: 'Care plans, reminders, records and Ask FishCare are part of a FishCare Plus subscription.',
       anchor: 'for-daily-care'
     },
     plan: {
       heading: '📋 Got the numbers? Keep the tank on track',
       body: 'Add this tank to FishCare AI for a care plan with feeding, water change and test reminders, and a log of every water test.',
-      plus: 'Free for your first tank. FishCare Plus adds more tanks and the full water history.',
+      plus: 'Care plans, reminders and the water log are part of a FishCare Plus subscription.',
       anchor: 'for-daily-care'
     },
     care: {
       heading: '📅 Let your phone remember the tank chores',
       body: 'FishCare AI gives each tank a care plan with feeding and water-change reminders and a water test log. If a fish looks unwell, run an AI photo health check.',
-      plus: 'Care plans, reminders and records are free for your first tank. FishCare Plus adds more tanks.',
+      plus: 'Care plans, reminders and records are part of a FishCare Plus subscription.',
       anchor: 'for-daily-care'
     },
     pond: {
       heading: '🎏 Keeping koi or a pond?',
       body: 'FishCare AI has a pond home for koi: a care plan with maintenance reminders, a log of your water tests, feeding guided by water temperature and pond salt dosed in safe steps.',
-      plus: 'Free for your first pond, including temperature-based feeding and pond salt. FishCare Plus adds more ponds and tanks.',
+      plus: 'Pond care plans, feeding by temperature and pond salt are part of a FishCare Plus subscription.',
       anchor: 'for-ponds'
     },
     salt: {
       heading: '🪸 Put your reef on a chart',
       body: 'Log salinity, alkalinity, calcium, magnesium and phosphate in FishCare AI and see each one against its target range, with reminders for tests and water changes.',
-      plus: 'Free for your first tank, with 30 days of history. FishCare Plus adds more tanks and keeps every reading.',
+      plus: 'The reef log, charts and reminders are part of a FishCare Plus subscription.',
       anchor: 'for-saltwater'
     },
     // /identify/ pages. Anglers, divers and fishkeepers want different things
@@ -173,25 +169,25 @@
     idCatch: {
       heading: '🎣 Keep a log of every fish you catch',
       body: 'Photograph the fish before you let it go. FishCare AI gives the likely species and its look-alikes, and saves the photo with the place, the date and your notes on bait or size.',
-      plus: '5 identifications a month with a free account. FishCare Plus removes the monthly limit.',
+      plus: 'Identifying fish in the app needs a subscription.',
       anchor: 'for-fish-id'
     },
     idDive: {
       heading: '🤿 Name the fish from your last dive',
       body: 'Pick an underwater photo from your library. FishCare AI gives the likely species and its look-alikes, and saves each sighting with the dive site, the date and your notes.',
-      plus: '5 identifications a month with a free account. FishCare Plus removes the monthly limit.',
+      plus: 'Identifying fish in the app needs a subscription.',
       anchor: 'for-fish-id'
     },
     idTank: {
       heading: '🐠 Found out what it is? Look after it',
       body: 'FishCare AI names the fish from a photo. Add it to your tank for a care plan with reminders, and ask FishCare whether it suits the fish you already keep.',
-      plus: 'Free for your first tank, with 5 identifications a month. FishCare Plus adds more tanks and removes the monthly limit.',
+      plus: 'Identifying fish and keeping a tank in the app need a subscription.',
       anchor: 'for-fish-id'
     },
     idOther: {
       heading: '🐟 Spotted a fish too?',
       body: 'FishCare AI names freshwater, saltwater and reef fish from a photo and keeps every find in one log with the place, the date and your notes.',
-      plus: 'It identifies fish only. 5 identifications a month with a free account. FishCare Plus removes the monthly limit.',
+      plus: 'It identifies fish only, and needs a subscription.',
       anchor: 'for-fish-id'
     }
   };
@@ -492,7 +488,7 @@
     return link;
   }
 
-  // "First tank free" / "First pond free" next to the button.
+  // "Free to download" next to the button.
   function noteEl(source) {
     var note = document.createElement('span');
     note.className = 'app-cta-note';
@@ -534,8 +530,8 @@
   // Hand-written link groups ([data-app-links="<placement>"], e.g. the homepage
   // band and the landing pages): [data-store] becomes the store button on
   // phones, a[data-anchor] go to that card on /app/, [data-qr] shows on desktop
-  // only, [data-free] gets the device line and [data-note] the "First tank
-  // free" note. data-source="<source>" sets the button text and attribution;
+  // only, [data-free] gets the device line and [data-note] the "Free to
+  // download" note. data-source="<source>" sets the button text and attribution;
   // on desktop a sourced group shows its QR codes instead of the button.
   // Groups without data-source keep the old desktop link to /app/.
   function initLinkGroups() {
@@ -552,7 +548,7 @@
           store.href = storeLink(placement, source);
           store.target = '_blank';
           store.rel = 'noopener';
-          store.textContent = sourced ? SOURCES[source].button + ' →' : (target === 'play' ? 'Free on Google Play →' : 'Free on the App Store →');
+          store.textContent = sourced ? SOURCES[source].button + ' →' : (target === 'play' ? 'Get it on Google Play →' : 'Get it on the App Store →');
           links.push(store);
         } else if (sourced && target === 'qr' && group.querySelector('[data-qr]')) {
           store.hidden = true;

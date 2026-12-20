@@ -662,7 +662,7 @@
         placement: placement, button_location: placement, variant: variant, page_path: location.pathname,
         page_category: PAGE.category, page_type: PAGE.type, destination: destination,
         campaign: 'website_app_promotion', view_type: 'insert', device: appPlatform(),
-        source: APP_SOURCE, cta_text: 'Get it free'
+        source: APP_SOURCE, cta_text: 'Get the app'
       };
       if (name !== 'app_cta_view') p.transport_type = 'beacon';
       window.gtag('event', name, p);
@@ -723,15 +723,15 @@
     // Identify pages are read by anglers, divers and snorkelers as much as by
     // fishkeepers. The app's "I only want to identify fish" mode is for them.
     if (/^\/identify(\/|$)/.test(path)) return 'Name fish you catch or spot from a photo &amp; log your finds';
-    if (/^\/(fish-health|aquarium-fish-diseases)\//.test(path) || /(symptom|treatment|disease|ich-|fin-rot)/.test(path)) return 'Free health check for a sick fish';
+    if (/^\/(fish-health|aquarium-fish-diseases)\//.test(path) || /(symptom|treatment|disease|ich-|fin-rot)/.test(path)) return 'Check a sick fish: risk level and first steps';
     if (/^\/compatibility\//.test(path) || /tank-mates|stocking|compatib/.test(path)) return 'Ask FishCare about your own tank';
     if (/koi|pond/.test(path)) return 'Koi feeding by water temperature &amp; pond reminders';
     if (/saltwater|reef|marine|tang|clownfish|grouper|firefish|goby|damsel|lionfish|wrasse/.test(path)) return 'Chart alkalinity, calcium &amp; salinity';
     if (/cycle|cycling|new-tank|set-up-a-fish-tank/.test(path)) return 'Log ammonia, nitrite &amp; nitrate as you cycle';
     if (/(^|[\/-])water|nitrate|ammonia|nitrite|cloudy|-ph(\/|-|$)|aquarium-log|black-beard-algae|rid-of-algae/.test(path)) return 'Snap a test strip, see what it means';
-    if (/^\/aquascaping\//.test(path)) return 'Free care plan for your first tank';
-    if (/^\/(guides|species|tools|calculators|tank-sizes|tanks)\//.test(path)) return 'Free care plan &amp; reminders for your first tank';
-    return 'Free health checks &amp; reminders';
+    if (/^\/aquascaping\//.test(path)) return 'Care plans &amp; reminders for your tank';
+    if (/^\/(guides|species|tools|calculators|tank-sizes|tanks)\//.test(path)) return 'Care plans &amp; reminders for your tank';
+    return 'Health checks, care plans &amp; reminders';
   }
 
   function setupAppBanner() {
@@ -774,7 +774,7 @@
         '<img class="fcab-icon" src="/assets/pwa/apple-touch-icon.png" alt="" width="42" height="42">' +
         '<div class="fcab-text"><p class="fcab-name">' + name + '</p>' +
         '<p class="fcab-sub">' + sub + '</p></div>' +
-        '<a class="fcab-cta fcab-link" href="' + href + '" target="_blank" rel="noopener">Get it free</a>' +
+        '<a class="fcab-cta fcab-link" href="' + href + '" target="_blank" rel="noopener">Get the app</a>' +
         '<button class="fcab-close" type="button" aria-label="Dismiss">&times;</button>';
     }
 

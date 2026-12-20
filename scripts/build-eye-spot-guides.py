@@ -382,7 +382,7 @@ def render(g: dict) -> str:
   <p>{g['reminder']['lead']}</p>
   <div class="rem-row"><div><label for="rem-start">Started on</label><input type="date" id="rem-start"></div><button type="button" id="rem-ics">Add to my calendar (.ics)</button></div>
   <ul class="rem-list" id="rem-list"></ul>
-  <div class="rem-app"><p>Not sure what you are looking at? Take a photo in the FishCare AI app for iPhone, iPad and Android: the health check reads the symptoms, tells you how urgent it is and schedules follow-up check-ins every 12 to 48 hours depending on how the fish is doing. You can also log a medicine plan with a reminder for every dose. Free for your first tank.</p>
+  <div class="rem-app"><p>Not sure what you are looking at? Take a photo in the FishCare AI app for iPhone, iPad and Android: the health check reads the symptoms, tells you how urgent it is and schedules follow-up check-ins every 12 to 48 hours depending on how the fish is doing. You can also log a medicine plan with a reminder for every dose. Reminders and the full plan need a FishCare Plus subscription.</p>
   <a href="/app/?utm_source=web&amp;utm_medium={g['slug']}-reminder">See the app</a></div>
 </div>
 """

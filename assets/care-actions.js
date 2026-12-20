@@ -120,7 +120,7 @@ if(id==='field'){
     return img;
   }
   const title = row => row.cells[1].querySelector('strong')?.textContent || row.cells[1].textContent;
-  const banner = make('section','fg-hero',`<div><small>Photo identification</small><h2>${headline}</h2><p>${description}</p>${app}${web}<p class="fg-free">iOS & Android · 5 identifications a month with a free account</p></div><figure><figcaption>Species spotlight · <b></b></figcaption></figure>`);
+  const banner = make('section','fg-hero',`<div><small>Photo identification</small><h2>${headline}</h2><p>${description}</p>${app}${web}<p class="fg-free">iOS & Android · Free to download, subscription needed to identify</p></div><figure><figcaption>Species spotlight · <b></b></figcaption></figure>`);
   banner.querySelector('figure').prepend(picture(featured));
   banner.querySelector('b').textContent = title(featured);
   hero.querySelectorAll('.try-btn').forEach(a => a.hidden = true);
@@ -328,14 +328,14 @@ if(id==='betta'){
 }
 (()=>{
 const pages={
- guides:['Care routines','Turn a care guide into a weekly routine','Set feeding and water change reminders for your tank. Keep a record of what you did and when.','Set up my care plan','care-plans','Get care reminders','First tank free','main .fc-intro'],
- betta:['Betta care','When was your last water change?','Give your betta a care schedule. Log water changes and check what’s due next in FishCare AI.','Plan my betta care','care-plans','Plan your betta care','First tank free','#tank-size'],
- compatibility:['Tank mates','Check more than one pair','Add the fish you already keep to a tank in FishCare AI. Check a possible addition against your current community.','Check my tank mates','freshwater-home','Check your tank mates','First tank free','.sec'],
- pair:['Tank mates','Looking for a different match?','Keep your betta and goldfish in separate setups. Check other candidates against the fish in your tank before bringing them home.','Check other tank mates','freshwater-home','Compare other tank mates','First tank free · Extra tanks require Plus','main > .card'],
- tools:['Aquarium log','Keep your readings in one place','Log pH, ammonia and nitrate over time. Compare readings before and after a water change.','Start my tank log','water-history','Track water changes','First tank free · 30 days of water history','.main > .group'],
- water:['Water history','How will your next test compare?','Enter today’s readings in FishCare AI and compare them with your next test. The website does not transfer results automatically.','Start my water log','water-history','Compare your water tests','30 days of water history free','#calc-result'],
- health:['Health checks','Keep track of changing symptoms','Record what you notice and follow a care plan over time. For urgent concerns, contact an aquatic veterinarian.','Start a health check','health-check-symptoms','Track symptoms over time','First tank free · Photo checks have monthly limits','#symptoms'],
- spots:['Betta health','Are the spots changing?','Record changes in your betta’s appearance and behavior. Review your notes at the next check or share them with your vet.','Track my betta’s symptoms','health-check-result','Track changes in your betta','First tank free · Photo checks have monthly limits','#seek-help']
+ guides:['Care routines','Turn a care guide into a weekly routine','Set feeding and water change reminders for your tank. Keep a record of what you did and when.','Set up my care plan','care-plans','Get care reminders','Free to download · FishCare Plus subscription','main .fc-intro'],
+ betta:['Betta care','When was your last water change?','Give your betta a care schedule. Log water changes and check what’s due next in FishCare AI.','Plan my betta care','care-plans','Plan your betta care','Free to download · FishCare Plus subscription','#tank-size'],
+ compatibility:['Tank mates','Check more than one pair','Add the fish you already keep to a tank in FishCare AI. Check a possible addition against your current community.','Check my tank mates','freshwater-home','Check your tank mates','Free to download · FishCare Plus subscription','.sec'],
+ pair:['Tank mates','Looking for a different match?','Keep your betta and goldfish in separate setups. Check other candidates against the fish in your tank before bringing them home.','Check other tank mates','freshwater-home','Compare other tank mates','Free to download · FishCare Plus subscription','main > .card'],
+ tools:['Aquarium log','Keep your readings in one place','Log pH, ammonia and nitrate over time. Compare readings before and after a water change.','Start my tank log','water-history','Track water changes','Free to download · FishCare Plus subscription','.main > .group'],
+ water:['Water history','How will your next test compare?','Enter today’s readings in FishCare AI and compare them with your next test. The website does not transfer results automatically.','Start my water log','water-history','Compare your water tests','Free to download · FishCare Plus subscription','#calc-result'],
+ health:['Health checks','Keep track of changing symptoms','Record what you notice and follow a care plan over time. For urgent concerns, contact an aquatic veterinarian.','Start a health check','health-check-symptoms','Track symptoms over time','First check free · Full plan needs FishCare Plus','#symptoms'],
+ spots:['Betta health','Are the spots changing?','Record changes in your betta’s appearance and behavior. Review your notes at the next check or share them with your vet.','Track my betta’s symptoms','health-check-result','Track changes in your betta','First check free · Full plan needs FishCare Plus','#seek-help']
 };
 const [label,title,desc,cta,shot,short,note,selector]=pages[id];
 const group={betta:'guides',pair:'compatibility',water:'tools',spots:'health'}[id]||id;
