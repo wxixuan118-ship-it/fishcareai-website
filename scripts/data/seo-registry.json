@@ -1,6 +1,6 @@
 {
  "site": "https://www.fishcareai.com",
- "generated": "2026-12-13",
+ "generated": "2026-12-22",
  "url_rules": {
   "static": "Directory pages end in '/': /guides/x/, /compatibility/a-and-b/, /calculators/x/",
   "species-app": "No trailing slash: /species/x, /fish-health/x, /fish-health/fish/x (x/ 308s to x)",
@@ -122683,15 +122683,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "cd2f55b5bf2bb967",
+   "lastmod": "2026-12-22",
+   "hash": "01bd517eb33545a9",
    "title": "Betta Fish Care Guide: Tank Size, Water, Food & Lifespan",
    "description": "Complete betta fish care guide covering tank size, warm clean water, feeding, health, tank mates, and how long bettas live in a well-maintained aquarium.",
    "canonical": "https://www.fishcareai.com/guides/betta-fish-care/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/betta-fish-care/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/betta-fish-care/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/betta-fish-care/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -122716,15 +122733,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "4bdd297be4c0ed73",
+   "lastmod": "2026-12-22",
+   "hash": "14506162b831cc5e",
    "title": "What Do Betta Fish Eat? Betta Fish Feeding Guide & Schedule",
    "description": "Betta fish are carnivores. Best pellets, frozen and live foods, how much to feed, a weekly schedule with a fast day, and what to do when a betta won",
    "canonical": "https://www.fishcareai.com/guides/betta-fish-care/feeding/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/betta-fish-care/feeding/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/betta-fish-care/feeding/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/betta-fish-care/feeding/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -122748,15 +122782,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "1217e705736aa7c4",
+   "lastmod": "2026-12-22",
+   "hash": "5c2b6ce534217eab",
    "title": "Male vs Female Betta Fish: How to Tell the Difference",
    "description": "Male vs female betta fish compared: fin length, egg spot, beard size, body shape and behaviour, which cues are reliable, and how to sex a short-finned plakat.",
    "canonical": "https://www.fishcareai.com/guides/betta-fish-care/male-vs-female/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/betta-fish-care/male-vs-female/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/betta-fish-care/male-vs-female/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/betta-fish-care/male-vs-female/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -122862,15 +122913,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-08",
-   "hash": "25a7a0788cb420ec",
+   "lastmod": "2026-12-22",
+   "hash": "fc4d05d332d6e2ef",
    "title": "Betta Fish Heater & Temperature: 76–81°F, What Size to Buy",
    "description": "Betta fish need 76–81°F, ideally 78–80°F. Which betta fish heater to buy for a 5, 10 or 20 gallon tank, where to put it and how to fix a tank that drifts.",
    "canonical": "https://www.fishcareai.com/guides/betta-fish-care/temperature/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/betta-fish-care/temperature/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/betta-fish-care/temperature/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/betta-fish-care/temperature/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -122944,15 +123012,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "293db76b68bb9022",
+   "lastmod": "2026-12-22",
+   "hash": "b4e5b0edf36341c3",
    "title": "Black Beard Algae: How to Identify and Kill BBA",
    "description": "Black beard algae identified and treated: what causes BBA, how to kill it with hydrogen peroxide and siamese algae eaters, and how it differs from brown algae.",
    "canonical": "https://www.fishcareai.com/guides/black-beard-algae/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/black-beard-algae/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/black-beard-algae/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/black-beard-algae/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -123730,15 +123815,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "19c6abc2e139dea7",
+   "lastmod": "2026-12-22",
+   "hash": "6ae7e536933daa31",
    "title": "Fin Rot Treatment: Day-by-Day Plan and When to Use Antibiotics",
    "description": "Fin rot treatment day by day: clean water first, when to recheck, when antibiotics are needed, how long fins take to grow back and when to stop treating.",
    "canonical": "https://www.fishcareai.com/guides/fin-rot-treatment/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/fin-rot-treatment/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/fin-rot-treatment/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/fin-rot-treatment/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -125099,15 +125201,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "b9b5ef8cb91b5bc5",
+   "lastmod": "2026-12-22",
+   "hash": "110a482c903c1890",
    "title": "Guppy Care Guide: Tank, Diet, Lifespan & Breeding",
    "description": "Complete guppy care guide covering tank size, water parameters, temperature, diet, lifespan, breeding, fry, tank mates, diseases and maintenance.",
    "canonical": "https://www.fishcareai.com/guides/guppy-fish-care/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/guppy-fish-care/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/guppy-fish-care/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/guppy-fish-care/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -125160,15 +125279,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "7f95f06395a9f670",
+   "lastmod": "2026-12-22",
+   "hash": "2f46450098316d7e",
    "title": "How Long Do Betta Fish Live? Lifespan & Longevity Tips",
    "description": "Most pet bettas live 2–5 years. Compare lifespan in heated tanks, bowls and cold water, learn aging signs, and see what helps bettas live longer.",
    "canonical": "https://www.fishcareai.com/guides/how-long-do-betta-fish-live/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/how-long-do-betta-fish-live/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/how-long-do-betta-fish-live/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/how-long-do-betta-fish-live/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -125308,15 +125444,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "b43155e7357479d8",
+   "lastmod": "2026-12-22",
+   "hash": "ba0b620f4d6a5060",
    "title": "How to Lower Ammonia in an Aquarium: Fast Steps & Safe Levels",
    "description": "How to lower ammonia in a fish tank: what to do in the first hour, safe ppm levels, why pH and temperature change how toxic it is, and how to stop it coming back.",
    "canonical": "https://www.fishcareai.com/guides/how-to-lower-ammonia-in-aquarium/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/how-to-lower-ammonia-in-aquarium/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/how-to-lower-ammonia-in-aquarium/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/how-to-lower-ammonia-in-aquarium/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -125406,15 +125559,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "e0d56be5f63a8d1a",
+   "lastmod": "2026-12-22",
+   "hash": "f52cf74f61a90ec9",
    "title": "How to Set Up a Fish Tank: Step-by-Step Beginner Guide",
    "description": "How to set up a fish tank in 8 steps: choose the tank and location, install the filter and heater, treat the water, cycle the tank, then add fish.",
    "canonical": "https://www.fishcareai.com/guides/how-to-set-up-a-fish-tank/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/how-to-set-up-a-fish-tank/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/how-to-set-up-a-fish-tank/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/how-to-set-up-a-fish-tank/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -125615,15 +125785,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "9ec982433c2fadff",
+   "lastmod": "2026-12-22",
+   "hash": "e05b5e2ea60f7a48",
    "title": "Koi Fish Care for Beginners: Pond Setup, Water & Feeding",
    "description": "Koi fish care for beginners: step-by-step pond setup with exact dimensions, a feeding chart by season, water quality targets and an indoor tank option.",
    "canonical": "https://www.fishcareai.com/guides/koi-fish-care/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/koi-fish-care/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/koi-fish-care/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/koi-fish-care/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -125846,15 +126033,32 @@
    "reason": "",
    "sitemap": "guides",
    "app_listed": false,
-   "lastmod": "2026-12-07",
-   "hash": "e2f53b451f60b0df",
-   "title": "Koi Pond Size, Depth & Setup Guide (Gallons per Koi) | FishCare AI",
+   "lastmod": "2026-12-22",
+   "hash": "cdc1dce26f03d101",
+   "title": "Koi Pond Size, Depth & Setup Guide (Gallons per Koi)",
    "description": "How big and how deep a koi pond needs to be: 250-500 gallons per koi, 1,000 gallon minimum, 3-4 ft depth. Step-by-step koi pond setup, filtration, aeration and cost.",
    "canonical": "https://www.fishcareai.com/guides/koi-fish-care/pond-setup/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "en",
-   "hreflang": [],
-   "alternates": [],
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/koi-fish-care/pond-setup/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/koi-fish-care/pond-setup/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/koi-fish-care/pond-setup/"
+    ]
+   ],
    "h1": 1,
    "og": true,
    "schema": [
@@ -130342,10 +130546,10 @@
    "reason": "",
    "sitemap": "static",
    "app_listed": false,
-   "lastmod": "2026-12-12",
-   "hash": "9e470806e48b13a5",
+   "lastmod": "2026-12-22",
+   "hash": "aa7d75934361af6a",
    "title": "FishCare AI em português: guias e calculadora de aquário",
-   "description": "Guias de aquarismo em português e calculadora de litros: ciclagem, íctio, betta, kinguio, oscar, acará-bandeira, acará-disco, molinésia e carpa koi.",
+   "description": "Guias de aquarismo em português e calculadora de litros: ciclagem, algas, betta, kinguio, oscar, acará-bandeira, acará-disco, molinésia e carpa koi.",
    "canonical": "https://www.fishcareai.com/pt-br/",
    "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
    "lang": "pt-BR",
@@ -130426,6 +130630,156 @@
    ]
   },
   {
+   "url": "https://www.fishcareai.com/pt-br/guides/betta-fish-care/",
+   "file": "pt-br/guides/betta-fish-care/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-22",
+   "hash": "d5e658245e9871cd",
+   "title": "Peixe betta: como cuidar, aquário ideal, comida e frio",
+   "description": "Como cuidar de peixe betta: aquário de 20 litros ou mais, água de 24 a 27 °C, filtro suave, ração certa, rotina semanal e sinais de betta doente.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/betta-fish-care/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/betta-fish-care/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/betta-fish-care/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/betta-fish-care/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
+   "url": "https://www.fishcareai.com/pt-br/guides/betta-fish-care/feeding/",
+   "file": "pt-br/guides/betta-fish-care/feeding/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-22",
+   "hash": "ce782e7c4b8d0363",
+   "title": "O que o peixe betta come: ração, vivos e quantos grãos",
+   "description": "O peixe betta come ração rica em proteína, artêmia, dáfnia e larvas. Veja quantos grãos dar por dia, o que dar sem ração e quanto ele fica sem comer.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/betta-fish-care/feeding/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/betta-fish-care/feeding/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/betta-fish-care/feeding/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/betta-fish-care/feeding/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
+   "url": "https://www.fishcareai.com/pt-br/guides/betta-fish-care/male-vs-female/",
+   "file": "pt-br/guides/betta-fish-care/male-vs-female/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-22",
+   "hash": "6e5e4179a40bd2f8",
+   "title": "Betta macho e fêmea: diferenças e se podem ficar juntos",
+   "description": "Como identificar betta macho e fêmea pela barba, pelo ponto branco de ovos e pelas nadadeiras, inclusive no plakat, e se o casal pode ficar junto.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/betta-fish-care/male-vs-female/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/betta-fish-care/male-vs-female/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/betta-fish-care/male-vs-female/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/betta-fish-care/male-vs-female/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
    "url": "https://www.fishcareai.com/pt-br/guides/betta-fish-care/tank-mates/",
    "file": "pt-br/guides/betta-fish-care/tank-mates/index.html",
    "owner": "static",
@@ -130436,8 +130790,8 @@
    "reason": "",
    "sitemap": "static",
    "app_listed": false,
-   "lastmod": "2026-12-12",
-   "hash": "66389e28b3bce873",
+   "lastmod": "2026-12-22",
+   "hash": "0309c2332db9be5b",
    "title": "Peixes compatíveis com betta: lista por litros do aquário",
    "description": "Quais peixes podem viver com betta? Lista de 20 espécies por litros do aquário, com as que funcionam, as que exigem cuidado e as que nunca devem ir junto.",
    "canonical": "https://www.fishcareai.com/pt-br/guides/betta-fish-care/tank-mates/",
@@ -130476,6 +130830,56 @@
    ]
   },
   {
+   "url": "https://www.fishcareai.com/pt-br/guides/betta-fish-care/temperature/",
+   "file": "pt-br/guides/betta-fish-care/temperature/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-22",
+   "hash": "6402a0c46d8fbb2a",
+   "title": "Temperatura ideal para peixe betta: mínima, máxima e frio",
+   "description": "A temperatura ideal para peixe betta é de 24 a 27 °C. Veja a mínima e a máxima, quantos watts de aquecedor usar e o que fazer se a água esfriar.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/betta-fish-care/temperature/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/betta-fish-care/temperature/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/betta-fish-care/temperature/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/betta-fish-care/temperature/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
    "url": "https://www.fishcareai.com/pt-br/guides/betta-fish-care/types/",
    "file": "pt-br/guides/betta-fish-care/types/index.html",
    "owner": "static",
@@ -130486,8 +130890,8 @@
    "reason": "",
    "sitemap": "static",
    "app_listed": false,
-   "lastmod": "2026-12-12",
-   "hash": "6fe5271e44be9a60",
+   "lastmod": "2026-12-22",
+   "hash": "448134e057a06c77",
    "title": "Tipos de betta: caudas, cores e qual escolher",
    "description": "Conheça os tipos de betta: 13 formatos de cauda, do véu ao plakat, cores como koi, dragon e marble, betta gigante e espécies selvagens.",
    "canonical": "https://www.fishcareai.com/pt-br/guides/betta-fish-care/types/",
@@ -130526,6 +130930,56 @@
    ]
   },
   {
+   "url": "https://www.fishcareai.com/pt-br/guides/black-beard-algae/",
+   "file": "pt-br/guides/black-beard-algae/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-22",
+   "hash": "9682e441460a61fa",
+   "title": "Alga peteca no aquário: causas e como eliminar de vez",
+   "description": "Alga peteca: o que causa os tufos escuros, se faz mal aos peixes, a dose de água oxigenada 10 volumes por litro, quem come e como evitar que volte.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/black-beard-algae/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/black-beard-algae/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/black-beard-algae/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/black-beard-algae/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
    "url": "https://www.fishcareai.com/pt-br/guides/cloudy-aquarium-water/",
    "file": "pt-br/guides/cloudy-aquarium-water/index.html",
    "owner": "static",
@@ -130536,8 +130990,8 @@
    "reason": "",
    "sitemap": "static",
    "app_listed": false,
-   "lastmod": "2026-12-12",
-   "hash": "777b8f8494902b3f",
+   "lastmod": "2026-12-22",
+   "hash": "01fb935e84b9d6c2",
    "title": "Água do aquário turva: o que pode ser e o que fazer",
    "description": "Água do aquário turva, branca, verde ou amarelada? Veja o que cada cor indica, o que fazer, em quanto tempo clareia e quando é emergência.",
    "canonical": "https://www.fishcareai.com/pt-br/guides/cloudy-aquarium-water/",
@@ -130586,8 +131040,8 @@
    "reason": "",
    "sitemap": "static",
    "app_listed": false,
-   "lastmod": "2026-12-12",
-   "hash": "d420e0a441da5e0f",
+   "lastmod": "2026-12-22",
+   "hash": "61d6599d6406c9e2",
    "title": "Peixe-palhaço: como criar em aquário, litros e cuidados",
    "description": "Como criar peixe-palhaço em aquário marinho: a partir de 110 litros, 23 a 27 °C, salinidade, alimentação, espécies e se ele precisa de anêmona.",
    "canonical": "https://www.fishcareai.com/pt-br/guides/clownfish-care-guide/",
@@ -130826,6 +131280,56 @@
    ]
   },
   {
+   "url": "https://www.fishcareai.com/pt-br/guides/fin-rot-treatment/",
+   "file": "pt-br/guides/fin-rot-treatment/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-22",
+   "hash": "5371dc3adcb37377",
+   "title": "Podridão das nadadeiras: tratamento dia a dia e remédio",
+   "description": "Podridão das nadadeiras no betta e em outros peixes: como reconhecer, plano de 14 dias, quando usar remédio e quanto tempo a nadadeira leva para crescer.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/fin-rot-treatment/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/fin-rot-treatment/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/fin-rot-treatment/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/fin-rot-treatment/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
    "url": "https://www.fishcareai.com/pt-br/guides/goldfish-care/",
    "file": "pt-br/guides/goldfish-care/index.html",
    "owner": "static",
@@ -130836,8 +131340,8 @@
    "reason": "",
    "sitemap": "static",
    "app_listed": false,
-   "lastmod": "2026-12-12",
-   "hash": "f4f485dc23405c2a",
+   "lastmod": "2026-12-22",
+   "hash": "7e01d0425edbaf67",
    "title": "Como cuidar de kinguio: aquário, litros, ração e temperatura",
    "description": "Como cuidar de kinguio, o peixe-dourado: a partir de 110 litros, 20 a 24 °C, filtro, ração, trocas de água, companheiros e sinais de doença.",
    "canonical": "https://www.fishcareai.com/pt-br/guides/goldfish-care/",
@@ -130886,8 +131390,8 @@
    "reason": "",
    "sitemap": "static",
    "app_listed": false,
-   "lastmod": "2026-12-12",
-   "hash": "931ebfb292f0a0e5",
+   "lastmod": "2026-12-22",
+   "hash": "805d0922156cb15d",
    "title": "Tipos de kinguio: cometa, oranda, telescópio e mais 12",
    "description": "Conheça os tipos de kinguio e aprenda a diferenciar cometa, oranda, telescópio, ranchu e cabeça-de-leão. Veja quais vivem em aquário ou lago.",
    "canonical": "https://www.fishcareai.com/pt-br/guides/goldfish-care/types/",
@@ -130926,6 +131430,106 @@
    ]
   },
   {
+   "url": "https://www.fishcareai.com/pt-br/guides/guppy-fish-care/",
+   "file": "pt-br/guides/guppy-fish-care/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-22",
+   "hash": "2c5ba9c15931b8f3",
+   "title": "Lebiste (guppy): cuidados, tamanho, pH, temperatura e cria",
+   "description": "Peixe lebiste, ou guppy: aquário de 40 litros, 22 a 28 °C, pH 6,8 a 7,8, tamanho, alimentação, macho e fêmea, gravidez e cuidados com os filhotes.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/guppy-fish-care/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/guppy-fish-care/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/guppy-fish-care/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/guppy-fish-care/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
+   "url": "https://www.fishcareai.com/pt-br/guides/how-long-do-betta-fish-live/",
+   "file": "pt-br/guides/how-long-do-betta-fish-live/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-22",
+   "hash": "a15f6f4eeae9d11d",
+   "title": "Peixe betta vive quanto tempo? Anos, idade e velhice",
+   "description": "O peixe betta vive de 2 a 5 anos, em geral perto de 3. Veja quanto vive no aquário, na beteira e na água fria, e como saber se o betta está velho.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/how-long-do-betta-fish-live/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/how-long-do-betta-fish-live/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/how-long-do-betta-fish-live/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/how-long-do-betta-fish-live/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
    "url": "https://www.fishcareai.com/pt-br/guides/how-to-cycle-a-fish-tank/",
    "file": "pt-br/guides/how-to-cycle-a-fish-tank/index.html",
    "owner": "static",
@@ -130936,8 +131540,8 @@
    "reason": "",
    "sitemap": "static",
    "app_listed": false,
-   "lastmod": "2026-12-12",
-   "hash": "dc0e2024b5a607bd",
+   "lastmod": "2026-12-22",
+   "hash": "0cecd11501f72e92",
    "title": "Ciclagem de aquário: passo a passo e quanto tempo leva",
    "description": "Como fazer a ciclagem do aquário sem peixes: dose de amônia, testes, tabela semana a semana, quanto tempo leva e como saber se o aquário ciclou.",
    "canonical": "https://www.fishcareai.com/pt-br/guides/how-to-cycle-a-fish-tank/",
@@ -130976,6 +131580,106 @@
    ]
   },
   {
+   "url": "https://www.fishcareai.com/pt-br/guides/how-to-lower-ammonia-in-aquarium/",
+   "file": "pt-br/guides/how-to-lower-ammonia-in-aquarium/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-22",
+   "hash": "b6f5e165cd120845",
+   "title": "Amônia alta no aquário: o que fazer e como baixar rápido",
+   "description": "Amônia alta no aquário? Troque 50% da água, use condicionador e pare a ração por 24 h. Veja os níveis em ppm, o efeito do pH e como achar a causa.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/how-to-lower-ammonia-in-aquarium/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/how-to-lower-ammonia-in-aquarium/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/how-to-lower-ammonia-in-aquarium/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/how-to-lower-ammonia-in-aquarium/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
+   "url": "https://www.fishcareai.com/pt-br/guides/how-to-set-up-a-fish-tank/",
+   "file": "pt-br/guides/how-to-set-up-a-fish-tank/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-22",
+   "hash": "a1d372f6d489adb8",
+   "title": "Como montar um aquário de água doce: passo a passo",
+   "description": "Como montar um aquário de água doce para iniciantes: lista do que comprar, tamanho, peso, 8 passos na ordem certa e quando colocar os peixes.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/how-to-set-up-a-fish-tank/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/how-to-set-up-a-fish-tank/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/how-to-set-up-a-fish-tank/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/how-to-set-up-a-fish-tank/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
    "url": "https://www.fishcareai.com/pt-br/guides/ich-treatment/",
    "file": "pt-br/guides/ich-treatment/index.html",
    "owner": "static",
@@ -130986,8 +131690,8 @@
    "reason": "",
    "sitemap": "static",
    "app_listed": false,
-   "lastmod": "2026-12-12",
-   "hash": "58678afd9ebbc06f",
+   "lastmod": "2026-12-22",
+   "hash": "b0cd6badffda48a2",
    "title": "Íctio: tratamento dia a dia da doença dos pontos brancos",
    "description": "Tratamento do íctio em peixes de água doce, dia a dia: remédio, sal, temperatura, TPA, quando repetir a dose e quando parar com segurança.",
    "canonical": "https://www.fishcareai.com/pt-br/guides/ich-treatment/",
@@ -131026,6 +131730,56 @@
    ]
   },
   {
+   "url": "https://www.fishcareai.com/pt-br/guides/koi-fish-care/",
+   "file": "pt-br/guides/koi-fish-care/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-22",
+   "hash": "00c11b7021486790",
+   "title": "Carpa koi: como cuidar, tamanho, lago e variedades",
+   "description": "Carpa koi: quanto cresce, quantos litros precisa, se pode viver em aquário, alimentação, principais variedades e a rotina de cuidados no lago.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/koi-fish-care/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/koi-fish-care/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/koi-fish-care/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/koi-fish-care/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
    "url": "https://www.fishcareai.com/pt-br/guides/koi-fish-care/feeding/",
    "file": "pt-br/guides/koi-fish-care/feeding/index.html",
    "owner": "static",
@@ -131036,8 +131790,8 @@
    "reason": "",
    "sitemap": "static",
    "app_listed": false,
-   "lastmod": "2026-12-12",
-   "hash": "c25b480c61de71ed",
+   "lastmod": "2026-12-22",
+   "hash": "b85699ef1d2b2fb5",
    "title": "Alimentação da carpa koi: qual ração e quantas vezes por dia",
    "description": "Quantas vezes alimentar a carpa koi conforme a temperatura da água, qual ração escolher, quanta comida dar e o que fazer quando ela não come.",
    "canonical": "https://www.fishcareai.com/pt-br/guides/koi-fish-care/feeding/",
@@ -131086,8 +131840,8 @@
    "reason": "",
    "sitemap": "static",
    "app_listed": false,
-   "lastmod": "2026-12-12",
-   "hash": "10e2044cfd9a0772",
+   "lastmod": "2026-12-22",
+   "hash": "ac037834ba446865",
    "title": "Quanto tempo vive uma carpa koi? Idade em lago e aquário",
    "description": "A carpa koi bem cuidada vive de 25 a 35 anos. Veja quanto ela dura em lago pequeno, lago filtrado e aquário, e o que encurta ou prolonga a vida.",
    "canonical": "https://www.fishcareai.com/pt-br/guides/koi-fish-care/lifespan/",
@@ -131126,6 +131880,56 @@
    ]
   },
   {
+   "url": "https://www.fishcareai.com/pt-br/guides/koi-fish-care/pond-setup/",
+   "file": "pt-br/guides/koi-fish-care/pond-setup/index.html",
+   "owner": "static",
+   "section": "pt-br",
+   "locale": "pt-BR",
+   "status": "served",
+   "indexable": true,
+   "reason": "",
+   "sitemap": "static",
+   "app_listed": false,
+   "lastmod": "2026-12-22",
+   "hash": "0784ba4e2942f190",
+   "title": "Lago para carpas: como fazer, tamanho e profundidade",
+   "description": "Como fazer um lago para carpas em casa: litros por peixe, profundidade de 90 cm a 1,20 m, manta, bomba, filtro, conta do volume e os 8 passos da obra.",
+   "canonical": "https://www.fishcareai.com/pt-br/guides/koi-fish-care/pond-setup/",
+   "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+   "lang": "pt-BR",
+   "hreflang": [
+    "en",
+    "pt-BR",
+    "x-default"
+   ],
+   "alternates": [
+    [
+     "en",
+     "https://www.fishcareai.com/guides/koi-fish-care/pond-setup/"
+    ],
+    [
+     "pt-BR",
+     "https://www.fishcareai.com/pt-br/guides/koi-fish-care/pond-setup/"
+    ],
+    [
+     "x-default",
+     "https://www.fishcareai.com/guides/koi-fish-care/pond-setup/"
+    ]
+   ],
+   "h1": 1,
+   "og": true,
+   "schema": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question"
+   ]
+  },
+  {
    "url": "https://www.fishcareai.com/pt-br/guides/molly-fish-care/",
    "file": "pt-br/guides/molly-fish-care/index.html",
    "owner": "static",
@@ -131136,8 +131940,8 @@
    "reason": "",
    "sitemap": "static",
    "app_listed": false,
-   "lastmod": "2026-12-12",
-   "hash": "fa091c85d961bccd",
+   "lastmod": "2026-12-22",
+   "hash": "6b11034e1bbaef4b",
    "title": "Molinésia (peixe molly): cuidados, tipos e reprodução",
    "description": "Como cuidar da molinésia, o peixe molly: aquário de 75 litros, água dura, 22 a 28 °C, tipos, molly grávida, filhotes e por que ela morre cedo.",
    "canonical": "https://www.fishcareai.com/pt-br/guides/molly-fish-care/",
@@ -131436,8 +132240,8 @@
    "reason": "",
    "sitemap": "static",
    "app_listed": false,
-   "lastmod": "2026-12-12",
-   "hash": "36817e2c2eda3ee7",
+   "lastmod": "2026-12-22",
+   "hash": "a0f4f1e379a7e21c",
    "title": "Peixe-espada de aquário: macho e fêmea, cuidados e cria",
    "description": "Peixe-espada de água doce: diferença entre macho e fêmea, aquário de 75 litros, água, alimentação, gestação de 28 a 42 dias e cria dos filhotes.",
    "canonical": "https://www.fishcareai.com/pt-br/guides/swordtail-fish-care-and-breeding/",
@@ -131536,8 +132340,8 @@
    "reason": "",
    "sitemap": "static",
    "app_listed": false,
-   "lastmod": "2026-12-12",
-   "hash": "280f3e4cd2f09e87",
+   "lastmod": "2026-12-22",
+   "hash": "bbba0c813dc6b046",
    "title": "Calculadora de litros do aquário: volume real em litros",
    "description": "Calcule quantos litros tem o seu aquário pelas medidas em cm. Veja o volume total, os litros úteis com substrato, o peso da água e a TPA de 30%.",
    "canonical": "https://www.fishcareai.com/pt-br/tools/aquarium-size-calculator/",

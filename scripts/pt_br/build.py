@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Build the Brazilian Portuguese pages under /pt-br/ from scripts/pt_br/*.py.
 
-    python3 scripts/pt_br/build.py && npm run seo && npm run seo:check
+    python3 scripts/pt_br/build.py && python3 scripts/apply_dark.py pt-br/
+    # then i18n_hreflang.py and seo_registry.py, both twice (the first pass only registers new pages)
 
 Scope is deliberate: only pages whose Portuguese search term was confirmed.
 This is not a mirror of the English site. Rules enforced here:
@@ -15,7 +16,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from guides_more import PAGES as GUIDES, SECTIONS
 from tools import CALC
 ROOT = Path(__file__).resolve().parents[2]
-SITE, PRE, DATE, DATE_BR = "https://www.fishcareai.com", "/pt-br", "2026-12-12", "12 de dezembro de 2026"
+SITE, PRE, DATE = "https://www.fishcareai.com", "/pt-br", "2026-12-12"
 ALL = [CALC] + GUIDES
 e = lambda s: html.escape(s, quote=True)
 NAV = [(f"{PRE}/", "Início"), (CALC["path"], "Calculadora de litros"), ("/guides/how-to-cycle-a-fish-tank/", "Ciclagem"),
@@ -80,6 +81,10 @@ def cards(cur):
     own = next(s for _, s in SECTIONS if cur in s)
     return grid([x for x in dict.fromkeys(own + SECTIONS[0][1]) if x != cur][:6])
 
+def date_br(p):
+    y, m, d = p.get("date", DATE).split("-")
+    return f"{int(d)} de dezembro de {y}" if m == "12" else sys.exit("date_br: add month " + m)
+
 def page(p):
     url = SITE + PRE + p["path"]
     org = {"@type": "Organization", "name": "FishCare AI", "url": SITE + "/"}
@@ -89,7 +94,7 @@ def page(p):
     if p.get("kind") == "tool":
         blocks.append({"@context": "https://schema.org", "@type": "WebApplication", "name": p["h1"], "url": url, "description": p["description"], "inLanguage": "pt-BR", "applicationCategory": "UtilityApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "publisher": org})
     else:
-        blocks.append({"@context": "https://schema.org", "@type": "Article", "headline": p["h1"], "description": p["description"], "inLanguage": "pt-BR", "datePublished": DATE, "dateModified": DATE, "image": SITE + p["image"], "mainEntityOfPage": url,
+        blocks.append({"@context": "https://schema.org", "@type": "Article", "headline": p["h1"], "description": p["description"], "inLanguage": "pt-BR", "datePublished": p.get("date", DATE), "dateModified": p.get("date", DATE), "image": SITE + p["image"], "mainEntityOfPage": url,
             "author": {"@type": "Organization", "name": "Equipe editorial FishCare AI", "url": SITE + "/editorial-policy/"},
             "publisher": {**org, "logo": {"@type": "ImageObject", "url": SITE + "/assets/fishcare-logo.svg"}}})
     blocks.append({"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "pt-BR", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faq"]]})
@@ -102,7 +107,7 @@ def page(p):
 <div class="breadcrumb"><a href="{PRE}/">Início</a><span>/</span><span>{e(p['crumb'])}</span></div>
 <div class="tag">{p['tag']}</div>
 <h1>{e(p['h1'])}</h1>
-{lede}<div class="guide-meta">{"".join(f"<span>{m}</span>" for m in p['meta'])}<span>Atualizado em {DATE_BR}</span></div>
+{lede}<div class="guide-meta">{"".join(f"<span>{m}</span>" for m in p['meta'])}<span>Atualizado em {date_br(p)}</span></div>
 </div></section>
 <div class="artlay"><article class="artc">{p['body']}
 <h2 id="faq">Perguntas frequentes</h2>{faq}
@@ -116,7 +121,7 @@ def page(p):
     return out
 
 HOME = {"title": "FishCare AI em português: guias e calculadora de aquário", "kind": "home", "path": "/",
-        "description": "Guias de aquarismo em português e calculadora de litros: ciclagem, íctio, betta, kinguio, oscar, acará-bandeira, acará-disco, molinésia e carpa koi.",
+        "description": "Guias de aquarismo em português e calculadora de litros: ciclagem, algas, betta, kinguio, oscar, acará-bandeira, acará-disco, molinésia e carpa koi.",
         "h1": "Cuide melhor do seu aquário", "image": "/assets/encyclopedia/real/betta-fish-wikimedia-real.jpg"}
 def home():
     url = f"{SITE}{PRE}/"
@@ -129,9 +134,9 @@ def home():
 <h2 id="guias">O que você precisa resolver?</h2>{"".join(f"<h3>{e(t)}</h3>{grid(x)}" for t, x in SECTIONS)}
 <h2>Vai montar o primeiro aquário?</h2>
 <ol><li>Descubra quantos litros de água cabem de verdade na <a href="{PRE}{CALC['path']}">calculadora de litros do aquário</a>.</li>
-<li>Faça a <a href="{PRE}/guides/how-to-cycle-a-fish-tank/">ciclagem do aquário</a> antes de comprar os peixes. Do zero, leva de 4 a 8 semanas.</li>
+<li>Siga o passo a passo de <a href="{PRE}/guides/how-to-set-up-a-fish-tank/">como montar um aquário</a> e faça a <a href="{PRE}/guides/how-to-cycle-a-fish-tank/">ciclagem do aquário</a> antes de comprar os peixes. Do zero, leva de 4 a 8 semanas.</li>
 <li>Se a <a href="{PRE}/guides/cloudy-aquarium-water/">água ficar turva</a> no caminho, veja pela cor se é normal.</li>
-<li>Escolha espécies que combinam. Se a ideia é ter um betta, comece pelos <a href="{PRE}/guides/betta-fish-care/tank-mates/">peixes compatíveis com betta</a>.</li>
+<li>Escolha espécies que combinam. Se a ideia é ter um betta, veja <a href="{PRE}/guides/betta-fish-care/">como cuidar de peixe betta</a> e os <a href="{PRE}/guides/betta-fish-care/tank-mates/">peixes compatíveis</a>.</li>
 <li>Faça quarentena dos peixes novos e aprenda a reconhecer o <a href="{PRE}/guides/ich-treatment/">íctio, a doença dos pontos brancos</a>.</li></ol>
 <h2>Como escrevemos</h2>
 <p>Cada guia mostra as fontes consultadas e separa o que vem de publicação técnica do que é prática comum entre aquaristas. Nosso conteúdo não substitui um veterinário.</p>
