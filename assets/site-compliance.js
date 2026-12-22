@@ -881,6 +881,13 @@
       '#fishcare-feedback .ffab-actions button:disabled{opacity:.6;cursor:default}' +
       '#fishcare-feedback .ffab-status{min-height:1em;margin:0 0 8px;font-size:.82rem;color:#7debff}' +
       '#fishcare-feedback .ffab-hp{position:absolute;left:-9999px}' +
+      '#fishcare-fab .ffab-coral{width:auto;height:46px;padding:0 18px;gap:9px;border-radius:999px;background:#0b6fa4!important;' +
+      'color:#fff!important;font:600 14px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;white-space:nowrap}' +
+      '#fishcare-fab .ffab-coral svg{flex:0 0 auto}#fishcare-fab .ffab-coral[aria-busy=true]{opacity:.7;cursor:progress}' +
+      // The hosted widget brings its own button; ours replaces it so it doesn't cover this stack.
+      '#coral-fab{display:none!important}#coral-drawer{bottom:20px!important}' +
+      '@media(max-width:620px){#fishcare-fab .ffab-coral{padding:0!important}#fishcare-fab .ffab-coral:not(.ffab-coral-fail) span{display:none}#fishcare-fab .ffab-btn.ffab-coral-fail{width:auto;padding:0 14px!important}#coral-drawer{right:12px!important}}' +
+      '@media print{#fishcare-fab,#coral-drawer{display:none!important}}' +
       '@media(max-width:620px){#fishcare-fab{right:10px;bottom:14px;gap:8px}#fishcare-fab .ffab-coffee{display:none}#fishcare-fab .ffab-btn{width:40px;height:40px;opacity:.88}' +
       '#fishcare-feedback.ffab-panel{right:12px;bottom:70px}}';
     document.head.appendChild(css);
@@ -916,6 +923,8 @@
 
     document.body.appendChild(wrap);
     document.body.appendChild(panel);
+
+    setupCoral(wrap);
 
     var toggle = wrap.querySelector('.ffab-feedback');
     var status = panel.querySelector('.ffab-status');
@@ -959,6 +968,55 @@
         status.innerHTML = 'Could not send. Please email <a style="color:#7debff" ' +
           'href="mailto:support@fishcareai.com">support@fishcareai.com</a>.';
       }).then(function () { send.disabled = false; });
+    });
+  }
+
+  // ── "Ask Coral" chat assistant ────────────────────────────────────────────
+  // The widget and its iframe load on the first click only, so pages where
+  // nobody opens the chat make no request to coral.fishcareai.com.
+  function setupCoral(wrap) {
+    if (/^\/(?:delete-account|unsubscribe)(?:\/|$)/.test(window.location.pathname)) return;
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'ffab-btn ffab-coral';
+    btn.setAttribute('aria-label', 'Ask Coral, the AI aquarium assistant');
+    btn.title = 'Ask Coral';
+    btn.innerHTML =
+      '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">' +
+      '<path d="M11 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM19 2l.8 2.2L22 5l-2.2.8L19 8l-.8-2.2L16 5l2.2-.8z"/></svg><span>Ask Coral</span>';
+    wrap.insertBefore(btn, wrap.firstChild);
+
+    function drawer() { return document.getElementById('coral-drawer'); }
+    function label(text) { btn.querySelector('span').textContent = text; }
+    function open() {
+      drawer().classList.add('open');
+      try {
+        if (typeof window.gtag === 'function') window.gtag('event', 'coral_open', { page_path: location.pathname, page_category: PAGE.category });
+      } catch (e) {}
+    }
+    btn.addEventListener('click', function () {
+      if (btn.getAttribute('aria-busy') === 'true') return;
+      if (drawer()) { open(); return; }
+      btn.setAttribute('aria-busy', 'true');
+      btn.classList.remove('ffab-coral-fail');
+      label('Opening…');
+      var s = document.createElement('script');
+      s.src = 'https://coral.fishcareai.com/embed/coral-widget.js';
+      s.onload = function () {
+        btn.removeAttribute('aria-busy');
+        label('Ask Coral');
+        if (drawer()) open();
+      };
+      s.onerror = function () {
+        s.remove();
+        btn.classList.add('ffab-coral-fail');
+        btn.removeAttribute('aria-busy');
+        label('Unavailable, try again');
+      };
+      document.body.appendChild(s);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && drawer()) drawer().classList.remove('open');
     });
   }
 
