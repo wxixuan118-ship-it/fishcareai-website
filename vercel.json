@@ -615,7 +615,7 @@
     },
     {
       "source": "/wiki/x-ray-tetra/",
-      "destination": "/species/x-ray-tetra",
+      "destination": "/species/pristella-tetra",
       "statusCode": 301
     },
     {
@@ -1020,7 +1020,7 @@
     },
     {
       "source": "/wiki/x-ray-tetra",
-      "destination": "/species/x-ray-tetra",
+      "destination": "/species/pristella-tetra",
       "statusCode": 301
     },
     {

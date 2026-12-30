@@ -144,7 +144,7 @@ PAGE = {
         ("Add substrate", "About 10–12 lb of rinsed gravel or sand for 1.5 inches, or a plant substrate for a planted tank."),
         ("Install filter and heater", "A sponge filter with a small air pump is ideal: gentle flow and shrimp-safe. Add a 25 W adjustable heater for a betta."),
         ("Add plants and décor", "Live plants make a small tank far more stable. Anubias, java fern and mosses suit low light. See the <a href=\"/guides/aquarium-plant-care/\">plant care guide</a>."),
-        ("Fill and condition the water", "Dose dechlorinator for about 4.5 gallons. See <a href=\"/guides/how-to-prepare-water-for-fish-tank/\">preparing water for a fish tank</a>."),
+        ("Fill and condition the water", "Dose dechlorinator for about 4.5 gallons. See <a href=\"/guides/what-kind-of-water-for-fish-tank/\">preparing water for a fish tank</a>."),
         ("Cycle the tank", "Even a 5 gallon must be cycled before adding a betta — usually 3–6 weeks. See <a href=\"/guides/how-to-cycle-a-fish-tank/\">how to cycle a fish tank</a> and the <a href=\"/tools/aquarium-cycle-tracker/\">cycle tracker</a>."),
         ("Confirm water parameters", "Ammonia and nitrite at zero within 24 hours of dosing, nitrate present. See <a href=\"/guides/aquarium-water-parameters/\">aquarium water parameters</a>."),
         ("Add the betta or shrimp", "Acclimate slowly — small tanks have little margin for temperature or pH shock."),

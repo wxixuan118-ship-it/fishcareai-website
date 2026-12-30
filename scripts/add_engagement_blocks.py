@@ -273,7 +273,7 @@ QUIZ_CALLOUTS = {
     '/guides/how-to-cycle-a-fish-tank/': 'ready',
     '/guides/new-tank-syndrome/': 'ready',
     '/guides/how-to-set-up-a-fish-tank/': 'ready',
-    '/guides/how-to-prepare-water-for-fish-tank/': 'ready',
+    '/guides/what-kind-of-water-for-fish-tank/': 'ready',
     '/guides/how-to-take-care-of-a-fish-for-kids/': 'trivia',
     '/guides/fish-care-chart/': 'trivia',
 }

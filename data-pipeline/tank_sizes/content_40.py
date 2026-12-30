@@ -174,7 +174,7 @@ PAGE = {
         ("Add substrate", "About 70–80 lb of gravel or sand for a 2-inch layer — more than people expect. Sand suits corydoras, kuhlis and rams; bare bottom suits goldfish."),
         ("Install filter and heater", "A canister or a hang-on-back filter rated for 40–75 gallons. With 18 inches of depth, aim the outlet across the tank so water reaches the front corners. A 200 W heater, or two 100 W, in the flow."),
         ("Add hardscape and plants", "The wide floor allows a real foreground, midground and background. Give cichlids caves or flat stones at one end and open sand at the other. See the <a href=\"/guides/aquarium-plant-care/\">plant care guide</a>."),
-        ("Fill and condition the water", "Fill over a plate and dose dechlorinator for about 36 gallons. See <a href=\"/guides/how-to-prepare-water-for-fish-tank/\">preparing water for a fish tank</a>."),
+        ("Fill and condition the water", "Fill over a plate and dose dechlorinator for about 36 gallons. See <a href=\"/guides/what-kind-of-water-for-fish-tank/\">preparing water for a fish tank</a>."),
         ("Cycle the tank", "Establish filter bacteria first — usually 4–6 weeks. See <a href=\"/guides/how-to-cycle-a-fish-tank/\">how to cycle a fish tank</a> and the <a href=\"/tools/aquarium-cycle-tracker/\">cycle tracker</a>."),
         ("Confirm water parameters", "Ammonia and nitrite at zero within 24 hours of dosing, nitrate present. Check GH and KH if you plan rams or other soft-water fish — see <a href=\"/guides/aquarium-water-parameters/\">aquarium water parameters</a>."),
         ("Add fish in stages", "School and bottom group first, cichlids or centerpiece last. Adding everything at once risks <a href=\"/guides/new-tank-syndrome/\">new tank syndrome</a>."),

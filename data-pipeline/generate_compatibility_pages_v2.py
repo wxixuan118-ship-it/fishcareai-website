@@ -103,7 +103,7 @@ WIKI_FINAL = {
     "tiger-barb": "/species/tiger-barb",
     "watchman-goby": "/species/watchman-goby",
     "weather-loach": "/species/weather-loach",
-    "x-ray-tetra": "/species/x-ray-tetra",
+    "x-ray-tetra": "/species/pristella-tetra",
     "yellow-tang": "/species/yellow-tang",
     "yoyo-loach": "/species/yoyo-loach",
     "zebra-danio": "/guides/zebra-danio-fish-care/",

@@ -564,7 +564,7 @@
     "speciesSlug": "forktail-blue-eye",
     "condition": "Coughing",
     "slug": "forktail-blue-eye-coughing",
-    "url": "https://www.fishcareai.com/fish-health/forktail-blue-eye-coughing",
+    "url": "https://www.fishcareai.com/fish-health/fish/forktail-rainbowfish",
     "hubUrl": "/aquarium-fish-diseases/forktail-blue-eye-diseases/"
   },
   {
@@ -572,7 +572,7 @@
     "speciesSlug": "forktail-blue-eye",
     "condition": "Fin Rot",
     "slug": "forktail-blue-eye-fin-rot",
-    "url": "https://www.fishcareai.com/fish-health/forktail-blue-eye-fin-rot",
+    "url": "https://www.fishcareai.com/fish-health/forktail-rainbowfish-fin-rot",
     "hubUrl": "/aquarium-fish-diseases/forktail-blue-eye-diseases/"
   },
   {
@@ -580,7 +580,7 @@
     "speciesSlug": "forktail-blue-eye",
     "condition": "Losing Color",
     "slug": "forktail-blue-eye-losing-color",
-    "url": "https://www.fishcareai.com/fish-health/forktail-blue-eye-losing-color",
+    "url": "https://www.fishcareai.com/fish-health/forktail-rainbowfish-losing-color",
     "hubUrl": "/aquarium-fish-diseases/forktail-blue-eye-diseases/"
   },
   {
@@ -1140,8 +1140,8 @@
     "speciesSlug": "maroon-clownfish",
     "condition": "Losing Color",
     "slug": "maroon-clownfish-losing-color",
-    "url": "https://www.fishcareai.com/aquarium-fish-diseases/maroon-clownfish-diseases/#color",
-    "hubUrl": "/aquarium-fish-diseases/maroon-clownfish-diseases/"
+    "url": "https://www.fishcareai.com/aquarium-fish-diseases/clownfish/#symptoms",
+    "hubUrl": "/aquarium-fish-diseases/clownfish/"
   },
   {
     "species": "Molly",
@@ -6228,80 +6228,80 @@
     "speciesSlug": "tomato-clownfish",
     "condition": "Aggressive",
     "slug": "tomato-clownfish-aggressive",
-    "url": "https://www.fishcareai.com/aquarium-fish-diseases/tomato-clownfish-diseases/#behavior",
-    "hubUrl": "/aquarium-fish-diseases/tomato-clownfish-diseases/"
+    "url": "https://www.fishcareai.com/aquarium-fish-diseases/clownfish/#symptoms",
+    "hubUrl": "/aquarium-fish-diseases/clownfish/"
   },
   {
     "species": "Tomato Clownfish",
     "speciesSlug": "tomato-clownfish",
     "condition": "Rapid Breathing",
     "slug": "tomato-clownfish-rapid-breathing",
-    "url": "https://www.fishcareai.com/aquarium-fish-diseases/tomato-clownfish-diseases/#breathing",
-    "hubUrl": "/aquarium-fish-diseases/tomato-clownfish-diseases/"
+    "url": "https://www.fishcareai.com/aquarium-fish-diseases/clownfish/#gills",
+    "hubUrl": "/aquarium-fish-diseases/clownfish/"
   },
   {
     "species": "Tomato Clownfish",
     "speciesSlug": "tomato-clownfish",
     "condition": "Red Streaks",
     "slug": "tomato-clownfish-red-streaks",
-    "url": "https://www.fishcareai.com/aquarium-fish-diseases/tomato-clownfish-diseases/#skin",
-    "hubUrl": "/aquarium-fish-diseases/tomato-clownfish-diseases/"
+    "url": "https://www.fishcareai.com/aquarium-fish-diseases/clownfish/#symptoms",
+    "hubUrl": "/aquarium-fish-diseases/clownfish/"
   },
   {
     "species": "Tomato Clownfish",
     "speciesSlug": "tomato-clownfish",
     "condition": "Rubbing",
     "slug": "tomato-clownfish-rubbing",
-    "url": "https://www.fishcareai.com/aquarium-fish-diseases/tomato-clownfish-diseases/#behavior",
-    "hubUrl": "/aquarium-fish-diseases/tomato-clownfish-diseases/"
+    "url": "https://www.fishcareai.com/aquarium-fish-diseases/clownfish/#symptoms",
+    "hubUrl": "/aquarium-fish-diseases/clownfish/"
   },
   {
     "species": "Tomato Clownfish",
     "speciesSlug": "tomato-clownfish",
     "condition": "Sinking",
     "slug": "tomato-clownfish-sinking",
-    "url": "https://www.fishcareai.com/aquarium-fish-diseases/tomato-clownfish-diseases/#swimming",
-    "hubUrl": "/aquarium-fish-diseases/tomato-clownfish-diseases/"
+    "url": "https://www.fishcareai.com/aquarium-fish-diseases/clownfish/#symptoms",
+    "hubUrl": "/aquarium-fish-diseases/clownfish/"
   },
   {
     "species": "Tomato Clownfish",
     "speciesSlug": "tomato-clownfish",
     "condition": "Spots On Fins",
     "slug": "tomato-clownfish-spots-on-fins",
-    "url": "https://www.fishcareai.com/aquarium-fish-diseases/tomato-clownfish-diseases/#skin",
-    "hubUrl": "/aquarium-fish-diseases/tomato-clownfish-diseases/"
+    "url": "https://www.fishcareai.com/aquarium-fish-diseases/clownfish/#symptoms",
+    "hubUrl": "/aquarium-fish-diseases/clownfish/"
   },
   {
     "species": "Tomato Clownfish",
     "speciesSlug": "tomato-clownfish",
     "condition": "Sunken Belly",
     "slug": "tomato-clownfish-sunken-belly",
-    "url": "https://www.fishcareai.com/aquarium-fish-diseases/tomato-clownfish-diseases/#appetite",
-    "hubUrl": "/aquarium-fish-diseases/tomato-clownfish-diseases/"
+    "url": "https://www.fishcareai.com/aquarium-fish-diseases/clownfish/#symptoms",
+    "hubUrl": "/aquarium-fish-diseases/clownfish/"
   },
   {
     "species": "Tomato Clownfish",
     "speciesSlug": "tomato-clownfish",
     "condition": "Swimming Sideways",
     "slug": "tomato-clownfish-swimming-sideways",
-    "url": "https://www.fishcareai.com/aquarium-fish-diseases/tomato-clownfish-diseases/#swimming",
-    "hubUrl": "/aquarium-fish-diseases/tomato-clownfish-diseases/"
+    "url": "https://www.fishcareai.com/aquarium-fish-diseases/clownfish/#symptoms",
+    "hubUrl": "/aquarium-fish-diseases/clownfish/"
   },
   {
     "species": "Tomato Clownfish",
     "speciesSlug": "tomato-clownfish",
     "condition": "Torn Fins",
     "slug": "tomato-clownfish-torn-fins",
-    "url": "https://www.fishcareai.com/aquarium-fish-diseases/tomato-clownfish-diseases/#fins",
-    "hubUrl": "/aquarium-fish-diseases/tomato-clownfish-diseases/"
+    "url": "https://www.fishcareai.com/aquarium-fish-diseases/clownfish/#symptoms",
+    "hubUrl": "/aquarium-fish-diseases/clownfish/"
   },
   {
     "species": "Tomato Clownfish",
     "speciesSlug": "tomato-clownfish",
     "condition": "White Spots",
     "slug": "tomato-clownfish-white-spots",
-    "url": "https://www.fishcareai.com/aquarium-fish-diseases/tomato-clownfish-diseases/#skin",
-    "hubUrl": "/aquarium-fish-diseases/tomato-clownfish-diseases/"
+    "url": "https://www.fishcareai.com/aquarium-fish-diseases/clownfish/#symptoms",
+    "hubUrl": "/aquarium-fish-diseases/clownfish/"
   },
   {
     "species": "Tropheus Cichlid",

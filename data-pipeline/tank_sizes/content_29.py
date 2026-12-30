@@ -172,7 +172,7 @@ PAGE = {
         ("Add substrate", "About 35–45 lb of gravel or sand for a 2-inch layer. Slope it up toward the back for a sense of depth."),
         ("Install filter and heater", "A hang-on-back filter rated for 30–55 gallons or a small canister, with the intake low and the outlet high so the whole water column circulates. Mount a 150 W heater near the outlet."),
         ("Add hardscape and plants", "Use the height: tall stems or vallisneria at the back, vertical driftwood for angelfish to weave through, low plants in front. See the <a href=\"/guides/aquarium-plant-care/\">plant care guide</a>."),
-        ("Fill and condition the water", "Fill over a plate and dose dechlorinator for about 26 gallons. See <a href=\"/guides/how-to-prepare-water-for-fish-tank/\">preparing water for a fish tank</a>."),
+        ("Fill and condition the water", "Fill over a plate and dose dechlorinator for about 26 gallons. See <a href=\"/guides/what-kind-of-water-for-fish-tank/\">preparing water for a fish tank</a>."),
         ("Cycle the tank", "Establish filter bacteria first — usually 3–6 weeks. See <a href=\"/guides/how-to-cycle-a-fish-tank/\">how to cycle a fish tank</a> and the <a href=\"/tools/aquarium-cycle-tracker/\">cycle tracker</a>."),
         ("Confirm water parameters", "Ammonia and nitrite at zero within 24 hours of dosing, nitrate present. Check pH and hardness against your chosen species — see <a href=\"/guides/aquarium-water-parameters/\">aquarium water parameters</a>."),
         ("Add fish in stages", "School and bottom group first, centerpiece last. Adding everything at once risks <a href=\"/guides/new-tank-syndrome/\">new tank syndrome</a>."),
