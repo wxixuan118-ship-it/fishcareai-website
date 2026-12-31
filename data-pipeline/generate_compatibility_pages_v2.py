@@ -575,7 +575,9 @@ def deep_sections(sa, sb, a, b, result, min_tank):
     pred = ""
     small, big = (a, b) if a["size"] <= b["size"] else (b, a)
     if big.get("eats_small"):
-        pred = f" {big['name']} reaches {big['size']} in and will eat anything under roughly {big['size'] * 0.5:.1f} in, which puts juvenile {small['name']} in range."
+        pred = f" {big['name']} reaches {big['size']} in and can swallow fish under roughly {big['size'] * 0.34:.1f} in, which puts juvenile {small['name']} in range."
+        if small["size"] <= big["size"] * 0.25:
+            pred = pred.replace(f"puts juvenile {small['name']} in range", f"includes a full-grown {small['name']}")
     feeding = f'''<section class="card"><h2>Feeding Both Species</h2>
 <p>{feed_open}{pred}</p>
 <ul>

@@ -637,7 +637,16 @@ def profile_note(x, y, m, min_tank):
     same catalogue blurb pasted onto ~90 pages."""
     big, small = (x, y) if x["size"] >= y["size"] else (y, x)
     ratio = (big["size"] / small["size"]) if small["size"] else 1
-    if y.get("eats_small") and ratio >= 1.8:
+    if y is small and x.get("eats_small") and y.get("eats_small") and ratio >= 1.8:
+        return (f"At {ratio:.1f}× the length of {y['name']}, {x['name']} sets the tank size "
+                "and holds the advantage in any dispute.")
+    # Same gape rule as compat_quant.swallow: past about a third of the predator's
+    # length an adult is not prey, so the note must not say it is.
+    if y is big and y.get("eats_small") and ratio >= 1.8 and small["size"] / big["size"] > 0.34:
+        return (f"{y['name']} is the larger fish here ({big['size']} in against {small['size']} in). "
+                f"An adult {x['name']} is too big for it to swallow, "
+                f"but a young one under about {big['size'] * 0.34:.1f} in is not.")
+    if y is big and y.get("eats_small") and ratio >= 1.8:
         return (f"{y['name']} is the larger fish here ({big['size']} in against {small['size']} in), "
                 f"so {x['name']} sits inside its prey range rather than beside it.")
     if x["temperament"] == "aggressive" and y["temperament"] != "aggressive":
