@@ -48,12 +48,15 @@ for k, sp in FACTS.items():
 hubs = sorted({f["hub"] for f in fish.values()})
 score = {}
 for h in hubs:
-    for slug, b in re.findall(r'(?s)class="pair" href="/compatibility/([^"]+)/">.*?<b[^>]*>(.*?)</b>', page(h)):
+    for slug, b in re.findall(r'(?s)class="pair" (?:href="/compatibility/|data-pair=")([a-z0-9-]+)/?">.*?<b[^>]*>(.*?)</b>', page(h)):
         m = re.match(r"(\d+)/100 · (.+)", text(b))
         if m: score[slug] = (V[m[2]], int(m[1]))
+old = json.loads((R / "assets/fc-tank-data.js").read_text().split("window.FC_TANK_DATA=")[1].rstrip().rstrip(";"))["pairs"]
 pairs, missing = {}, []
 for a, b in itertools.combinations(hubs, 2):
     slug = f"{a}-and-{b}"; x = page(slug)
+    if not x and slug in score and f"{a}|{b}" in old:
+        pairs[f"{a}|{b}"] = [*score[slug], old[f"{a}|{b}"][2], 0]; continue  # page retired (410): keep the verdict, no link
     if not x or slug not in score:
         missing.append(slug); continue
     v, n = score[slug]

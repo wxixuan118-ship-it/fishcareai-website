@@ -53,7 +53,7 @@
   function pair(a, b) {
     var x = F[a].hub, y = F[b].hub; if (x === y) return { v: 'same' };
     var k = [x, y].sort(), r = D.pairs[k.join('|')];
-    return r ? { v: r[0], score: r[1], why: r[2], url: '/compatibility/' + k[0] + '-and-' + k[1] + '/' } : { v: 'none' };
+    return r ? { v: r[0], score: r[1], why: r[2], url: r[3] === 0 ? '' : '/compatibility/' + k[0] + '-and-' + k[1] + '/' } : { v: 'none' };
   }
   function water(list) {
     if (!list.length) return null;

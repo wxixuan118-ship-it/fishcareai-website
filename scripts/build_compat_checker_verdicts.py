@@ -62,6 +62,13 @@ def main():
             missing.append(path)
             continue
         verdicts['|'.join(sorted((ma, mb)))] = [st, html.escape(sm, quote=False), path]
+    # Pairs whose page was retired (410) keep their last verdict, without a link.
+    old = re.search(r'const PAIR_VERDICTS=(\{.*?\});\n', open(CHECKER, encoding='utf-8').read())
+    removed = set(open('data-pipeline/compat_removed_pairs.txt', encoding='utf-8').read().split())
+    for k, v in (json.loads(old.group(1)) if old else {}).items():
+        if k not in verdicts and '-and-'.join(k.split('|')) in removed:
+            verdicts[k] = v[:2]
+    verdicts = dict(sorted(verdicts.items()))
     lens = {}
     for name, sl in eng.FISH:
         src = LEN_SRC.get(sl, sl)

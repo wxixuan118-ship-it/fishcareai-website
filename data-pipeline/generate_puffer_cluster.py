@@ -1406,7 +1406,7 @@ PEA_BODY = """    <p>The pea puffer (<em>Carinotetraodon travancoricus</em>) is 
       <tr><td><a href="/compatibility/otocinclus-and-pea-puffer/">Otocinclus</a></td><td>Best option &mdash; peaceful, stays low, ignores the puffer</td></tr>
       <tr><td><a href="/compatibility/kuhli-loach-and-pea-puffer/">Kuhli loach</a></td><td>Workable in 20 gal+ &mdash; nocturnal and hidden</td></tr>
       <tr><td><a href="/compatibility/pea-puffer-and-pygmy-corydoras/">Pygmy corydoras</a></td><td>Sometimes works &mdash; watch for nipped barbels</td></tr>
-      <tr><td><a href="/compatibility/ember-tetra-and-pea-puffer/">Ember tetra</a></td><td>Risky &mdash; fast enough, but fins get sampled</td></tr>
+      <tr><td>Ember tetra</td><td>Risky &mdash; fast enough, but fins get sampled</td></tr>
       <tr><td><a href="/compatibility/chili-rasbora-and-pea-puffer/">Chili rasbora</a></td><td>Risky &mdash; small enough to be seen as food by a large female</td></tr>
       <tr><td><a href="/compatibility/betta-fish-and-pea-puffer/">Betta fish</a></td><td>No &mdash; long fins are a guaranteed target</td></tr>
       <tr><td><a href="/compatibility/guppy-and-pea-puffer/">Guppy</a></td><td>No &mdash; slow and long-finned</td></tr>
@@ -2012,8 +2012,8 @@ MATES_BODY = """    <p>The short version: <strong>most puffers should be kept al
       <tr><td><a href="/compatibility/kuhli-loach-and-pea-puffer/">Kuhli loach</a></td><td>Good</td><td>Nocturnal, hides, fast when it moves</td></tr>
       <tr><td><a href="/compatibility/pea-puffer-and-pygmy-corydoras/">Pygmy corydoras</a></td><td>Fair</td><td>Works in groups; watch for nipped barbels</td></tr>
       <tr><td><a href="/compatibility/pea-puffer-and-zebra-danio/">Zebra danio</a></td><td>Fair</td><td>Fast enough to stay clear, but boisterous</td></tr>
-      <tr><td><a href="/compatibility/harlequin-rasbora-and-pea-puffer/">Harlequin rasbora</a></td><td>Risky</td><td>Fast, but fins are still a target</td></tr>
-      <tr><td><a href="/compatibility/ember-tetra-and-pea-puffer/">Ember tetra</a></td><td>Risky</td><td>Small enough for a large female to try</td></tr>
+      <tr><td>Harlequin rasbora</td><td>Risky</td><td>Fast, but fins are still a target</td></tr>
+      <tr><td>Ember tetra</td><td>Risky</td><td>Small enough for a large female to try</td></tr>
     </table></div>
 
     <h2 id="never">Fish That Never Work With Puffers</h2>
