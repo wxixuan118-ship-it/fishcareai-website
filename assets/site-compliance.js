@@ -6,6 +6,7 @@
   // ── Single source of truth for all navigation items ───────────────────────
   var NAV_ITEMS = [
     { label: 'Home',          href: '/',                                    section: 'home' },
+    { label: 'AI Fish Doctor',href: '/ai-fish-doctor/',                     section: 'ai-fish-doctor' },
     { label: 'Tools', href: '/tools/', section: 'tools' },
     { label: 'Guides',        href: '/guides/',                             section: 'guides' },
     { label: 'Encyclopedia',  href: '/species',                             section: 'species' },
@@ -27,6 +28,7 @@
     { label: 'Tank Size Calculators', href: '/calculators/' },
   ];
   var FOOTER_TOOLS = [
+    { label: 'AI Fish Doctor (Coral)',  href: '/ai-fish-doctor/' },
     { label: 'Tank Size Calculator',    href: '/tools/aquarium-size-calculator/' },
     { label: 'Stocking Calculator',     href: '/tools/fish-tank-stocking-calculator/' },
     { label: 'Compatibility Checker',   href: '/tools/fish-compatibility-checker/' },
@@ -815,10 +817,11 @@
     var mobile = platform !== 'desktop';
     if (contentPage && mobile) root.classList.add('fcab-compact');
     function threshold() {
-      if (!contentPage) return 400;
-      // A third of the way down, but never later than about three screens.
-      var depth = (root.scrollHeight - window.innerHeight) * 0.33;
-      return Math.max(400, Math.min(depth, window.innerHeight * 3));
+      if (!contentPage) return 650;
+      // Show only after the visitor has meaningfully scrolled (55% down),
+      // so the floating app bar never competes with the hero or Coral.
+      var depth = (root.scrollHeight - window.innerHeight) * 0.55;
+      return Math.max(650, Math.min(depth, window.innerHeight * 3.5));
     }
     var shown = false;
     function maybeShow() {
@@ -842,7 +845,7 @@
       }
     }, { passive: true });
     if (root.scrollHeight <= window.innerHeight + 300) {
-      setTimeout(maybeShow, 4000);
+      setTimeout(maybeShow, 18000);
     }
   }
 
@@ -881,14 +884,16 @@
       '#fishcare-feedback .ffab-actions button:disabled{opacity:.6;cursor:default}' +
       '#fishcare-feedback .ffab-status{min-height:1em;margin:0 0 8px;font-size:.82rem;color:#7debff}' +
       '#fishcare-feedback .ffab-hp{position:absolute;left:-9999px}' +
-      '#fishcare-fab .ffab-coral{width:auto;height:46px;padding:0 18px;gap:9px;border-radius:999px;background:#0b6fa4!important;' +
-      'color:#fff!important;font:600 14px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;white-space:nowrap}' +
+      '#fishcare-fab .ffab-coral{width:auto;height:46px;padding:0 18px;gap:9px;border-radius:999px;background:linear-gradient(135deg,#0ea5e9 0%,#0369a1 100%)!important;' +
+      'color:#fff!important;font:600 14px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;white-space:nowrap;box-shadow:0 8px 24px rgba(14,165,233,.42)}' +
       '#fishcare-fab .ffab-coral svg{flex:0 0 auto}#fishcare-fab .ffab-coral[aria-busy=true]{opacity:.7;cursor:progress}' +
       // The hosted widget brings its own button; ours replaces it so it doesn't cover this stack.
       '#coral-fab{display:none!important}#coral-drawer{bottom:20px!important}' +
-      '@media(max-width:620px){#fishcare-fab .ffab-coral{padding:0!important}#fishcare-fab .ffab-coral:not(.ffab-coral-fail) span{display:none}#fishcare-fab .ffab-btn.ffab-coral-fail{width:auto;padding:0 14px!important}#coral-drawer{right:12px!important}}' +
-      '@media print{#fishcare-fab,#coral-drawer{display:none!important}}' +
-      '@media(max-width:620px){#fishcare-fab{right:10px;bottom:14px;gap:8px}#fishcare-fab .ffab-coffee{display:none}#fishcare-fab .ffab-btn{width:40px;height:40px;opacity:.88}' +
+      '#coral-prompt-tip{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 12px;background:#eef8ff;border-bottom:1px solid #cce6f7;color:#0b3a55;font:500 12.5px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}' +
+      '#coral-prompt-tip button{flex:0 0 auto;border:0;border-radius:999px;background:#0ea5e9;color:#fff;padding:4px 10px;font:600 11.5px/1.2 inherit;cursor:pointer}' +
+      '@media(max-width:620px){#fishcare-fab .ffab-coral{height:40px;padding:0 13px!important;font-size:12.5px}#coral-drawer{right:12px!important}}' +
+      '@media print{#fishcare-fab,#coral-drawer,.fc-coral-inline{display:none!important}}' +
+      '@media(max-width:620px){#fishcare-fab{right:10px;bottom:14px;gap:8px}#fishcare-fab .ffab-coffee{display:none}#fishcare-fab .ffab-btn:not(.ffab-coral){width:40px;height:40px;opacity:.88}' +
       '#fishcare-feedback.ffab-panel{right:12px;bottom:70px}}';
     document.head.appendChild(css);
 
@@ -971,32 +976,71 @@
     });
   }
 
-  // ── "Ask Coral" chat assistant ────────────────────────────────────────────
-  // The widget and its iframe load on the first click only, so pages where
-  // nobody opens the chat make no request to coral.fishcareai.com.
+  function trackBoth(eventName, props) {
+    try {
+      if (typeof window.gtag === 'function') window.gtag('event', eventName, props || {});
+    } catch (e) {}
+    try {
+      if (window.umami && typeof window.umami.track === 'function') window.umami.track(eventName, props || {});
+    } catch (e) {}
+  }
+
+  // ── "Ask Coral" chat assistant (visible on mobile + contextual auto-prompt) ─
   function setupCoral(wrap) {
-    if (/^\/(?:delete-account|unsubscribe)(?:\/|$)/.test(window.location.pathname)) return;
+    if (/^\/(?:delete-account|unsubscribe|ai-fish-doctor)(?:\/|$)/.test(window.location.pathname)) return;
+    var defaultLabel = PAGE.category === 'health' ? 'AI Fish Doctor'
+      : PAGE.category === 'compat' || PAGE.category === 'tools' ? 'AI Tank Help'
+      : 'Ask AI Coral';
     var btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'ffab-btn ffab-coral';
-    btn.setAttribute('aria-label', 'Ask Coral, the AI aquarium assistant');
-    btn.title = 'Ask Coral';
+    btn.setAttribute('aria-label', defaultLabel + ' — AI aquarium assistant');
+    btn.title = defaultLabel;
     btn.innerHTML =
-      '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">' +
-      '<path d="M11 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM19 2l.8 2.2L22 5l-2.2.8L19 8l-.8-2.2L16 5l2.2-.8z"/></svg><span>Ask Coral</span>';
+      '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">' +
+      '<path d="M11 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM19 2l.8 2.2L22 5l-2.2.8L19 8l-.8-2.2L16 5l2.2-.8z"/></svg><span>' + defaultLabel + '</span>';
     wrap.insertBefore(btn, wrap.firstChild);
 
     function drawer() { return document.getElementById('coral-drawer'); }
     function label(text) { btn.querySelector('span').textContent = text; }
-    function open() {
-      drawer().classList.add('open');
-      try {
-        if (typeof window.gtag === 'function') window.gtag('event', 'coral_open', { page_path: location.pathname, page_category: PAGE.category });
-      } catch (e) {}
+
+    function applyPromptToDrawer(promptText) {
+      var d = drawer();
+      if (!d || !promptText) return;
+      var iframe = d.querySelector('iframe');
+      if (iframe) {
+        var targetSrc = 'https://coral.fishcareai.com/coral/?embed=1&q=' + encodeURIComponent(promptText);
+        if (iframe.src !== targetSrc) iframe.src = targetSrc;
+      }
+      var existing = d.querySelector('#coral-prompt-tip');
+      if (existing) existing.remove();
+      var tip = document.createElement('div');
+      tip.id = 'coral-prompt-tip';
+      tip.innerHTML = '<span>Prompt ready: <strong></strong></span><button type="button">Copy</button>';
+      tip.querySelector('strong').textContent = promptText.slice(0, 72) + (promptText.length > 72 ? '…' : '');
+      tip.querySelector('button').addEventListener('click', function () {
+        var b = this;
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(promptText).then(function () {
+            b.textContent = 'Copied ✓';
+            setTimeout(function () { b.textContent = 'Copy'; }, 1600);
+          });
+        }
+      });
+      var bar = d.querySelector('#coral-drawer-bar');
+      if (bar && bar.nextSibling) d.insertBefore(tip, bar.nextSibling);
     }
-    btn.addEventListener('click', function () {
+
+    function openCoral(promptText, source) {
+      var d = drawer();
+      if (d) {
+        if (promptText) applyPromptToDrawer(promptText);
+        d.classList.add('open');
+        trackBoth('coral_open', { page_path: location.pathname, page_category: PAGE.category, source: source || 'fab' });
+        if (window.__fcRevealPwaSave) window.__fcRevealPwaSave('coral_open');
+        return;
+      }
       if (btn.getAttribute('aria-busy') === 'true') return;
-      if (drawer()) { open(); return; }
       btn.setAttribute('aria-busy', 'true');
       btn.classList.remove('ffab-coral-fail');
       label('Opening…');
@@ -1004,8 +1048,8 @@
       s.src = 'https://coral.fishcareai.com/embed/coral-widget.js';
       s.onload = function () {
         btn.removeAttribute('aria-busy');
-        label('Ask Coral');
-        if (drawer()) open();
+        label(defaultLabel);
+        if (drawer()) openCoral(promptText, source);
       };
       s.onerror = function () {
         s.remove();
@@ -1014,14 +1058,255 @@
         label('Unavailable, try again');
       };
       document.body.appendChild(s);
-    });
+    }
+
+    window.openFishCareCoral = openCoral;
+    btn.addEventListener('click', function () { openCoral('', 'fab'); });
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && drawer()) drawer().classList.remove('open');
     });
   }
 
+  // ── Contextual Inline Coral Prompt Bar + No-Signup "My Tank" + PWA Save ───
+  function setupContextualCoralAndTank() {
+    var path = window.location.pathname;
+    if (/^\/(?:admin|app|aquarium-app|saltwater-aquarium-app|koi-pond-app|ai-fish-doctor|delete-account|unsubscribe|privacy|terms|disclaimer|contact|about|editorial-policy|affiliate-disclosure)(?:\/|$)/.test(path)) return;
+    if (document.getElementById('fc-coral-inline')) return;
+
+    var h1 = document.querySelector('main h1, article h1, .hero h1, h1');
+    if (!h1) return;
+    var rawTitle = (h1.textContent || '').replace(/\s+/g, ' ').trim();
+    var topic = rawTitle.replace(/\s*[:|–—-].*$/, '').replace(/FishCare\s*AI/i, '').trim().slice(0, 48) || 'my aquarium';
+
+    // My Tank localStorage helper
+    var TANK_KEY = 'fc_my_tank_v1';
+    function readTank() {
+      try {
+        var obj = JSON.parse(localStorage.getItem(TANK_KEY) || '{}');
+        return { species: Array.isArray(obj.species) ? obj.species : [] };
+      } catch (e) { return { species: [] }; }
+    }
+    function saveTank(tank) {
+      try { localStorage.setItem(TANK_KEY, JSON.stringify(tank)); } catch (e) {}
+    }
+
+    // Guess species label for My Tank on species / compatibility / guide / calculator pages
+    var canSaveSpecies = /^(species|compat|guides|tools)$/.test(PAGE.category) && path !== '/' && !/^\/(species|compatibility|guides|tools|calculators)\/?$/.test(path);
+    var speciesLabel = topic.replace(/\b(Care Guide|Compatibility|Tank Size|Calculator|Tank Mates|Profile|Guide|Diseases)\b/gi, '').trim();
+    if (speciesLabel.length < 3 || speciesLabel.length > 34) canSaveSpecies = false;
+
+    // Context-specific 1-click starter prompts
+    var prompts;
+    var headline;
+    if (PAGE.category === 'health') {
+      headline = 'Need help with a sick fish? Ask Coral AI (Free)';
+      prompts = [
+        'My fish has symptoms like "' + topic + '" — what should I check first?',
+        'Give me emergency water change & quarantine steps',
+        'Which aquarium medications are safe for plants & snails?'
+      ];
+    } else if (PAGE.category === 'compat') {
+      headline = 'Unsure about tank mates? Ask Coral AI about your tank';
+      prompts = [
+        'Can ' + topic + ' live peacefully in a community tank?',
+        'Best tank mates & minimum tank size for ' + topic,
+        'Check my full aquarium stocking & compatibility'
+      ];
+    } else if (PAGE.type === 'fish_identifier') {
+      headline = 'Have a fish photo? Ask Coral AI to identify & check care';
+      prompts = [
+        'How do I identify this fish from a photo?',
+        'Is this species beginner-friendly & community safe?',
+        'What tank size & water parameters does it need?'
+      ];
+    } else if (PAGE.category === 'species' || PAGE.category === 'guides' || PAGE.category === 'tools') {
+      headline = 'Questions about ' + topic + '? Ask Coral AI instantly';
+      prompts = [
+        'Ideal tank size, temp & pH for ' + topic + '?',
+        'Best tank mates for ' + topic + '?',
+        'Top beginner mistakes to avoid with ' + topic
+      ];
+    } else {
+      headline = 'Meet Coral · Free AI Fish Doctor & Tank Assistant';
+      prompts = [
+        'Check my fish symptoms or water parameters',
+        'Can my fish species live together safely?',
+        'Help me plan a beginner freshwater tank'
+      ];
+    }
+
+    var css = document.createElement('style');
+    css.id = 'fc-coral-inline-css';
+    css.textContent =
+      '.fc-coral-inline{margin:16px auto 20px;max-width:860px;padding:14px 16px;border-radius:16px;' +
+      'background:linear-gradient(135deg,rgba(14,165,233,.10),rgba(11,111,164,.06));' +
+      'border:1px solid rgba(14,165,233,.28);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;text-align:left}' +
+      '.fc-ci-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}' +
+      '.fc-ci-title{display:flex;align-items:center;gap:7px;font-weight:700;font-size:14px;color:inherit}' +
+      '.fc-ci-dot{width:8px;height:8px;border-radius:50%;background:#10b981;box-shadow:0 0 0 3px rgba(16,185,129,.22)}' +
+      '.fc-ci-tank-btn{border:1px solid rgba(14,165,233,.4);background:rgba(14,165,233,.12);color:#0369a1;' +
+      'border-radius:999px;padding:5px 11px;font:600 12px/1.2 inherit;cursor:pointer;transition:background .15s}' +
+      '.fc-ci-tank-btn:hover{background:rgba(14,165,233,.22)}' +
+      '.fc-ci-tank-btn.saved{background:#10b981;border-color:#10b981;color:#fff}' +
+      '.fc-ci-chips{display:flex;flex-wrap:wrap;gap:7px}' +
+      '.fc-ci-chip{border:1px solid rgba(14,165,233,.32);background:#fff;color:#0b3a55;border-radius:999px;' +
+      'padding:7px 12px;font:500 12.5px/1.25 inherit;cursor:pointer;transition:transform .12s,border-color .12s,background .12s;text-align:left}' +
+      '.fc-ci-chip:hover{border-color:#0ea5e9;background:#f0f9ff;transform:translateY(-1px)}' +
+      '.fc-ci-my-tank{margin-top:9px;padding-top:9px;border-top:1px dashed rgba(14,165,233,.25);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;font-size:12px}' +
+      '.fc-ci-pwa{margin-top:10px;padding:9px 12px;border-radius:12px;background:rgba(16,185,129,.10);border:1px solid rgba(16,185,129,.35);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;font-size:12.5px}' +
+      '.fc-ci-pwa[hidden]{display:none}' +
+      '.fc-ci-pwa button{border:0;border-radius:999px;padding:5px 11px;font:600 12px/1.2 inherit;cursor:pointer}' +
+      '.fc-ci-pwa-save{background:#0ea5e9;color:#fff}.fc-ci-pwa-x{background:transparent;color:inherit;opacity:.65}';
+    document.head.appendChild(css);
+
+    var box = document.createElement('section');
+    box.id = 'fc-coral-inline';
+    box.className = 'fc-coral-inline';
+    box.setAttribute('aria-label', 'Ask Coral AI Assistant');
+
+    var tank = readTank();
+    var alreadySaved = canSaveSpecies && tank.species.indexOf(speciesLabel) !== -1;
+
+    var html =
+      '<div class="fc-ci-top">' +
+        '<div class="fc-ci-title"><span class="fc-ci-dot" aria-hidden="true"></span><span>' + headline + '</span></div>' +
+        (canSaveSpecies
+          ? '<button type="button" class="fc-ci-tank-btn' + (alreadySaved ? ' saved' : '') + '" id="fc-add-tank">' +
+              (alreadySaved ? '✓ In My Tank' : '+ Save to My Tank') +
+            '</button>'
+          : '') +
+      '</div>' +
+      '<div class="fc-ci-chips">' +
+        prompts.map(function (q, i) {
+          return '<button type="button" class="fc-ci-chip" data-idx="' + i + '">✨ ' + q.replace(/</g, '&lt;') + '</button>';
+        }).join('') +
+      '</div>' +
+      '<div class="fc-ci-my-tank" id="fc-tank-summary" ' + (tank.species.length ? '' : 'hidden') + '></div>' +
+      '<div class="fc-ci-pwa" id="fc-pwa-save" hidden>' +
+        '<span>📲 <strong>Save FishCare AI</strong> to your Home Screen for 1-tap tank checks &amp; Coral AI</span>' +
+        '<div><button type="button" class="fc-ci-pwa-save" id="fc-pwa-btn">Save App</button> <button type="button" class="fc-ci-pwa-x" id="fc-pwa-x" aria-label="Dismiss">✕</button></div>' +
+      '</div>';
+    box.innerHTML = html;
+
+    // Insert cleanly right after the intro paragraph below H1 (or right after H1's header container)
+    var anchor = h1.parentElement && /HEADER|DIV|SECTION/.test(h1.parentElement.tagName) && h1.parentElement.children.length <= 5
+      ? h1.parentElement
+      : h1;
+    if (anchor.parentNode) anchor.parentNode.insertBefore(box, anchor.nextSibling);
+
+    function renderTankSummary() {
+      var cur = readTank();
+      var el = box.querySelector('#fc-tank-summary');
+      if (!el) return;
+      if (!cur.species.length) { el.hidden = true; return; }
+      el.hidden = false;
+      el.innerHTML =
+        '<span>🐠 <strong>My Tank (' + cur.species.length + '):</strong> ' + cur.species.join(', ').replace(/</g, '&lt;') + '</span>' +
+        '<button type="button" class="fc-ci-tank-btn" id="fc-check-tank-ai">Ask Coral to check my tank →</button>';
+      el.querySelector('#fc-check-tank-ai').addEventListener('click', function () {
+        var q = 'Check compatibility, minimum tank size, and water parameters for my tank: ' + cur.species.join(', ');
+        trackBoth('coral_my_tank_check', { species_count: cur.species.length });
+        if (window.openFishCareCoral) window.openFishCareCoral(q, 'my_tank');
+      });
+    }
+    renderTankSummary();
+
+    Array.prototype.forEach.call(box.querySelectorAll('.fc-ci-chip'), function (chip) {
+      chip.addEventListener('click', function () {
+        var idx = parseInt(chip.getAttribute('data-idx'), 10) || 0;
+        var q = prompts[idx] || '';
+        trackBoth('coral_inline_prompt_click', { page_category: PAGE.category, prompt_idx: idx });
+        if (window.openFishCareCoral) window.openFishCareCoral(q, 'inline_chip');
+      });
+    });
+
+    var addBtn = box.querySelector('#fc-add-tank');
+    if (addBtn) {
+      addBtn.addEventListener('click', function () {
+        var cur = readTank();
+        var i = cur.species.indexOf(speciesLabel);
+        if (i === -1) {
+          cur.species.push(speciesLabel);
+          if (cur.species.length > 12) cur.species.shift();
+          saveTank(cur);
+          addBtn.classList.add('saved');
+          addBtn.textContent = '✓ In My Tank';
+          trackBoth('tank_add_species', { species: speciesLabel, count: cur.species.length });
+          revealPwaSave('tank_add');
+        } else {
+          cur.species.splice(i, 1);
+          saveTank(cur);
+          addBtn.classList.remove('saved');
+          addBtn.textContent = '+ Save to My Tank';
+        }
+        renderTankSummary();
+      });
+    }
+
+    // Non-intrusive post-action PWA Save Card (3x dedup: standalone / saved / 14d snooze)
+    var deferredPrompt = null;
+    window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); deferredPrompt = e; });
+    window.addEventListener('appinstalled', function () {
+      try { localStorage.setItem('fc_a2hs_saved_v1', '1'); } catch (e) {}
+      trackBoth('pwa_installed', { source: 'browser' });
+    });
+    function isStandalone() {
+      return Boolean(window.navigator.standalone) || (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches);
+    }
+    if (isStandalone()) {
+      try {
+        if (!sessionStorage.getItem('fc_pwa_launch')) {
+          sessionStorage.setItem('fc_pwa_launch', '1');
+          trackBoth('pwa_launch', { page_category: PAGE.category });
+        }
+      } catch (e) {}
+    }
+    function revealPwaSave(trigger) {
+      try {
+        if (isStandalone()) return;
+        if (localStorage.getItem('fc_a2hs_saved_v1') === '1') return;
+        if (Number(localStorage.getItem('fc_a2hs_snooze_v1') || '0') > Date.now()) return;
+      } catch (e) {}
+      var pwaEl = box.querySelector('#fc-pwa-save');
+      if (!pwaEl || !pwaEl.hidden) return;
+      pwaEl.hidden = false;
+      trackBoth('a2hs_shown', { trigger: trigger, page_category: PAGE.category });
+    }
+    window.__fcRevealPwaSave = revealPwaSave;
+
+    var pwaBtn = box.querySelector('#fc-pwa-btn');
+    var pwaX = box.querySelector('#fc-pwa-x');
+    if (pwaBtn) {
+      pwaBtn.addEventListener('click', function () {
+        trackBoth('a2hs_install_click', { mode: deferredPrompt ? 'native' : 'guide' });
+        if (deferredPrompt) {
+          var ev = deferredPrompt; deferredPrompt = null;
+          ev.prompt();
+          ev.userChoice.then(function (c) {
+            trackBoth('a2hs_install_outcome', { outcome: c.outcome });
+            if (c.outcome === 'accepted') {
+              try { localStorage.setItem('fc_a2hs_saved_v1', '1'); } catch (e) {}
+              box.querySelector('#fc-pwa-save').innerHTML = '<span>✨ <strong>Saved!</strong> FishCare AI is now 1 tap away on your Home Screen.</span>';
+            }
+          });
+        } else {
+          try { localStorage.setItem('fc_a2hs_saved_v1', '1'); } catch (e) {}
+          box.querySelector('#fc-pwa-save').innerHTML = '<span>📲 In Safari/Chrome, tap <strong>Share ⎙ → Add to Home Screen</strong> (or press <strong>⌘D / Ctrl+D</strong>).</span>';
+        }
+      });
+    }
+    if (pwaX) {
+      pwaX.addEventListener('click', function () {
+        try { localStorage.setItem('fc_a2hs_snooze_v1', String(Date.now() + 14 * 864e5)); } catch (e) {}
+        trackBoth('a2hs_dismissed', { page_category: PAGE.category });
+        box.querySelector('#fc-pwa-save').hidden = true;
+      });
+    }
+  }
+
   function init() {
     setupFloatingActions();
+    setupContextualCoralAndTank();
     if (globalChromeEnabled()) {
       setupGlobalNavigation();
       setupGlobalFooter();

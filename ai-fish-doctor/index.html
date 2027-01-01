@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Fish Doctor &amp; Aquarium Assistant (Coral) — Free | FishCare AI</title>
+  <meta name="description" content="Ask Coral, FishCare AI's free aquarium assistant and AI fish doctor. Upload a photo or describe symptoms, water parameters, or tank mates for instant guidance.">
+  <link rel="canonical" href="https://www.fishcareai.com/ai-fish-doctor/">
+  <meta property="og:title" content="AI Fish Doctor &amp; Aquarium Assistant (Coral) | FishCare AI">
+  <meta property="og:description" content="Instant AI help for sick fish symptoms, water testing, tank compatibility, and fish identification — free in your browser.">
+  <meta property="og:url" content="https://www.fishcareai.com/ai-fish-doctor/">
+  <meta property="og:type" content="website">
+  <link rel="manifest" href="/assets/pwa/manifest.json">
+  <link rel="icon" href="/favicon.ico">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What can Coral, the FishCare AI Fish Doctor, help with?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Coral helps diagnose common freshwater and saltwater fish symptoms, interpret ammonia/nitrite/nitrate/pH water tests, check tank mate compatibility, and identify fish species from photos."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Coral AI free to use in my browser?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. You can ask Coral aquarium questions directly in your browser on this page with no download required."
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#061a2b; --surface:#0b263d; --ink:#f1f9ff; --muted:#a7c7dc; --accent:#2eb8ff; --border:rgba(125,235,255,.22); }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    main { max-width:1040px; margin:0 auto; padding:28px 16px 56px; }
+    .hero { text-align:center; max-width:740px; margin:0 auto 22px; }
+    .badge { display:inline-block; padding:5px 12px; border-radius:999px; background:rgba(46,184,255,.15); border:1px solid var(--border); color:#7debff; font-size:12px; font-weight:700; letter-spacing:.04em; text-transform:uppercase; }
+    h1 { margin:12px 0 10px; font-size:clamp(1.75rem, 1.2rem + 2.2vw, 2.65rem); line-height:1.12; }
+    .sub { color:var(--muted); margin:0; font-size:1rem; }
+    .chips { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin:18px 0 20px; }
+    .chip { border:1px solid var(--border); background:rgba(255,255,255,.06); color:var(--ink); border-radius:999px; padding:8px 14px; font-size:13px; font-weight:600; cursor:pointer; transition:all .15s; }
+    .chip:hover { background:rgba(46,184,255,.2); border-color:var(--accent); transform:translateY(-1px); }
+    .coral-frame-wrap { border-radius:20px; overflow:hidden; border:1px solid var(--border); background:#fff; box-shadow:0 24px 60px rgba(0,0,0,.38); height:min(700px, 78vh); min-height:520px; }
+    .coral-frame-wrap iframe { width:100%; height:100%; border:0; display:block; }
+    .faq { max-width:780px; margin:38px auto 0; display:grid; gap:14px; }
+    .faq-item { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:16px 18px; }
+    .faq-item h2 { margin:0 0 6px; font-size:1rem; color:#fff; }
+    .faq-item p { margin:0; font-size:.92rem; color:var(--muted); }
+  </style>
+  <script src="/assets/site-compliance.js" defer></script>
+</head>
+<body>
+  <main>
+    <div class="hero">
+      <span class="badge">✨ Free AI Aquarium Assistant</span>
+      <h1>Coral · AI Fish Doctor &amp; Tank Advisor</h1>
+      <p class="sub">Describe symptoms, upload a photo of your fish or test strip, or check tank mate compatibility — instant aquarium guidance right in your browser.</p>
+    </div>
+
+    <div class="chips" aria-label="Quick starter prompts">
+      <button type="button" class="chip" data-q="My betta has white spots and is lethargic — could it be ich?">🩺 White spots / possible Ich</button>
+      <button type="button" class="chip" data-q="My ammonia is 0.5 ppm and nitrite is 0.25 ppm — what should I do right now?">💧 High ammonia / nitrite rescue</button>
+      <button type="button" class="chip" data-q="Can neon tetras, mystery snails, and a betta live together in a 10 gallon tank?">🐠 Check tank mate compatibility</button>
+      <button type="button" class="chip" data-q="How do I treat fin rot safely in a planted tank?">🌿 Safe fin rot treatment</button>
+      <button type="button" class="chip" data-q="Help me build a beginner 20 gallon freshwater stocking plan">📋 Plan a 20G beginner tank</button>
+    </div>
+
+    <div class="coral-frame-wrap">
+      <iframe id="coral-main-iframe" src="https://coral.fishcareai.com/coral/?embed=1" title="Coral AI Fish Doctor &amp; Aquarium Assistant"></iframe>
+    </div>
+
+    <section class="faq" aria-label="Frequently asked questions">
+      <div class="faq-item">
+        <h2>What can Coral AI help me diagnose?</h2>
+        <p>Coral helps identify common freshwater and reef symptoms (ich, fin rot, swim bladder, velvet, cloudy eyes), explains safe emergency water-change steps, and checks fish compatibility before you buy.</p>
+      </div>
+      <div class="faq-item">
+        <h2>Can I upload a photo of my fish or test strip?</h2>
+        <p>Yes — tap the photo icon inside the Coral chat window above to upload a clear picture of your fish, tank, or water test strip.</p>
+      </div>
+    </section>
+  </main>
+  <script>
+    document.querySelectorAll('.chip').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var q = btn.getAttribute('data-q') || '';
+        var iframe = document.getElementById('coral-main-iframe');
+        if (iframe && q) iframe.src = 'https://coral.fishcareai.com/coral/?embed=1&q=' + encodeURIComponent(q);
+        try { if (window.umami) window.umami.track('coral_landing_prompt_click', { q: q.slice(0, 40) }); } catch (e) {}
+      });
+    });
+  </script>
+</body>
+</html>
